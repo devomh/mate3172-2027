@@ -1,0 +1,401 @@
+---
+title: "Funciones exponenciales: gráficas, transformaciones e interés compuesto"
+unit: "A"
+lesson: 1
+type: concept
+tags: [función exponencial, base, asíntota horizontal, transformaciones, interés compuesto]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Objetivos de aprendizaje
+
+Al terminar esta lección podrás:
+
+- **Evaluar** funciones exponenciales: (a) de forma exacta, con las leyes de exponentes (exponentes cero, negativos y fraccionarios); (b) con calculadora, con 4 cifras significativas, también con un exponente irracional. *(Aplicar)*
+- **Explicar** la gráfica de $f(x) = a^x$: (a) su dominio, su rango, su asíntota horizontal, su punto en el eje $y$ y si crece o decrece, leídos de $a$; (b) por qué la definición pide $a > 0$ y $a \neq 1$, y por qué la gráfica de $\left(\frac{1}{a}\right)^x$ es la de $a^x$ reflejada en el eje $y$. *(Comprender)*
+- **Usar** transformaciones de la gráfica: (a) trazar $y = a^{x-h} + k$, $y = -a^{x-h} + k$ y $y = a^{-x} + k$ a partir de $y = a^x$, con dominio, rango, asíntota horizontal e interceptos; (b) hallar la base $a$ (y $k$) a partir de puntos de la gráfica y de su asíntota. *(Aplicar)*
+- **Calcular** con interés compuesto: (a) la cantidad después de $t$ años para una tasa y una frecuencia de capitalización dadas; (b) el principal que hace falta para llegar a una cantidad dada. *(Aplicar)*
+- **Juzgar** (a) cuál de dos inversiones conviene cuando la tasa, la frecuencia, un bono y el plazo tiran en sentidos opuestos; (b) afirmaciones sobre funciones exponenciales, sus gráficas y el interés compuesto. *(Evaluar)*
+
+> **Dónde encaja:** Es la primera lección del curso. Presenta la función cuya variable está en el exponente y la sigue en sus valores, en su gráfica, en las gráficas que salen de moverla y en el dinero que crece con interés compuesto.
+> La L02 sigue con el número $e$.
+
+> **Práctica:** [Ejercicios resueltos](l01_exercises_funciones_exponenciales.qmd)
+
+> **En clase y después.** La clase recorre Por qué importa y las secciones de la 1 a la 5. Lo
+> marcado **Para leer después** amplía la lección. Los errores comunes, la pregunta frecuente y los
+> ejercicios son para repasar.
+
+## Por qué importa {#por-que-importa}
+
+**¿Cuál oferta conviene?** Tienes \$3000 para ahorrar durante 8 años y dos ofertas:
+
+- una cooperativa paga una tasa de interés anual de 4.25%, capitalizada una vez al año;
+- un banco paga una tasa de interés anual de 4.2%, capitalizada mensualmente.
+
+La cooperativa paga la tasa mayor; el banco suma el interés doce veces al año. ¿Qué pesa más? Para responder hace falta saber cómo crece el dinero con interés compuesto, y ese crecimiento lo describe una función exponencial. Las secciones 1 a 4 presentan esa función, su gráfica y cómo moverla; la sección 5 vuelve a las dos ofertas y las compara.
+
+## 1. La función exponencial
+
+[]{#c1-definicion}En $y = x^2$ la variable es la base y el exponente está fijo. Si se cambian los papeles, con la base fija y la variable en el exponente, se obtiene otra clase de función. Una **función exponencial con base $a$** tiene como base un número fijo, positivo y distinto de 1, y como exponente la variable:
+
+$$
+f(x) = a^x, \qquad a > 0, \quad a \neq 1,
+$$
+
+definida para todo número real $x$. Por ejemplo, $y = 2^x$ (base 2), $y = \left(\frac{1}{2}\right)^x$ (base $\frac{1}{2}$) y $y = 10^x$ (base 10) son funciones exponenciales. Estas tres no lo son:
+
+- $y = x^2$: la variable está en la base, no en el exponente.
+- $y = 1^x$: vale 1 para todo $x$; es la función constante 1. Por eso la definición pide $a \neq 1$.
+- $y = (-4)^x$: en $x = \frac{1}{2}$ da $(-4)^{1/2} = \sqrt{-4}$, que no es un número real. Con una base negativa, $a^x$ no está definida como número real para algunos valores de $x$. Por eso la definición pide $a > 0$.
+
+La base 0 tampoco sirve: $0^{-1} = \frac{1}{0}$ no está definido.
+
+### Evaluar $a^x$ {#c1-evaluar}
+
+Cuando el exponente es un entero o una fracción, el valor exacto de $a^x$ sale de las leyes de exponentes:
+
+$$
+\begin{gathered}
+a^0 = 1, \qquad a^{-n} = \frac{1}{a^n}, \qquad a^{m/n} = \left(\sqrt[n]{a}\right)^m, \\[6pt]
+a^{m+n} = a^m a^n, \qquad \left(a^m\right)^n = a^{mn}.
+\end{gathered}
+$$
+
+Con $f(x) = 4^x$, en $x = \frac{3}{2}$, $x = -\frac{1}{2}$ y $x = 0$, cada paso usa una de esas leyes. En $x = \frac{3}{2}$, la tercera:
+
+$$
+\begin{aligned}
+4^{3/2} &= \left(\sqrt{4}\right)^3 \\
+&= 2^3 \\
+&= 8
+\end{aligned}
+$$
+
+En $x = -\frac{1}{2}$, la segunda y después la tercera:
+
+$$
+\begin{aligned}
+4^{-1/2} &= \frac{1}{4^{1/2}} \\[6pt]
+&= \frac{1}{\sqrt{4}} \\[6pt]
+&= \frac{1}{2}
+\end{aligned}
+$$
+
+Y en $x = 0$, la primera: $4^0 = 1$. Así, $f\left(\frac{3}{2}\right) = 8$, $f\left(-\frac{1}{2}\right) = \frac{1}{2}$ y $f(0) = 1$.
+
+Cuando el exponente es irracional, como $\sqrt{5}$, se usa la calculadora y se da el valor con 4 cifras significativas:
+
+$$
+\begin{aligned}
+4^{\sqrt{5}} &\approx 22.19 \\
+4^{-\sqrt{5}} &\approx 0.04506
+\end{aligned}
+$$
+
+Las leyes de exponentes siguen valiendo con exponentes irracionales: $4^{-\sqrt{5}} = \frac{1}{4^{\sqrt{5}}}$, y $4^{\sqrt{5}} \cdot 4^{-\sqrt{5}} = 4^0 = 1$. Para obtener $0.04506$ hay que dividir 1 entre el valor completo que guarda la calculadora; si se divide entre 22.19, que ya está redondeado, la última cifra sale distinta. Qué significa $4^{\sqrt{5}}$, si $\sqrt{5}$ no es una fracción, está en [Para leer después](#leer-despues).
+
+## 2. Gráficas de funciones exponenciales
+
+[]{#c2-grafica}Para ver la forma de $y = 4^x$, conviene tabular unos valores enteros de $x$, y al lado los de $y = \left(\frac{1}{4}\right)^x$:
+
+| $x$ | $-2$ | $-1$ | $0$ | $1$ | $2$ |
+|---|---|---|---|---|---|
+| $4^x$ | $\frac{1}{16}$ | $\frac{1}{4}$ | $1$ | $4$ | $16$ |
+| $\left(\frac{1}{4}\right)^x$ | $16$ | $4$ | $1$ | $\frac{1}{4}$ | $\frac{1}{16}$ |
+
+Cada valor sale de las leyes de exponentes; por ejemplo, $4^{-2} = \frac{1}{4^2} = \frac{1}{16}$ y $\left(\frac{1}{4}\right)^{-2} = 4^2 = 16$. La segunda fila tiene los mismos valores que la primera, en orden inverso.
+
+![Las gráficas de $y = 4^x$ y $y = \left(\frac{1}{4}\right)^x$ con los puntos de la tabla.](assets/l01_dos_formas.svg){#fig-dos-formas width="100%" fig-alt="Dos curvas en un mismo plano, con x de -3 a 3. La curva azul, y = 4 a la x, sube de izquierda a derecha. La curva roja, y = un cuarto a la x, baja de izquierda a derecha. Las dos se cruzan en el punto (0, 1), marcado. Están marcados los puntos de la tabla: (-2, 16) y (-1, 4) en la roja, (1, 4) y (2, 16) en la azul, y los puntos con valores 1/4 y 1/16, cerca del eje x. Las dos curvas se acercan al eje x, rotulado asíntota y = 0, sin tocarlo: la azul hacia la izquierda y la roja hacia la derecha."}
+
+La curva azul sube de izquierda a derecha; la roja baja. Las dos pasan por $(0, 1)$, y cada una es la otra reflejada en el eje $y$: el punto $(2, 16)$ de la azul corresponde al punto $(-2, 16)$ de la roja. Hacia la izquierda, la azul se acerca al eje $x$ sin tocarlo, porque cada paso de una unidad divide su valor entre 4: $\frac{1}{4}$, $\frac{1}{16}$, $\frac{1}{64}$, y así siguiendo. La roja hace lo mismo hacia la derecha.
+
+::: {.callout-note title="La gráfica de una función exponencial"}
+
+- **Dominio:** $\mathbb{R}$, todos los números reales.
+- **Rango:** $(0, \infty)$.
+- **Asíntota horizontal:** la recta $y = 0$, el eje $x$. La gráfica nunca la toca.
+- **Puntos:** pasa por $(0, 1)$, porque $a^0 = 1$, y por $(1, a)$, porque $a^1 = a$.
+- **Crece o decrece:** crece si $a > 1$; decrece si $0 < a < 1$.
+:::
+
+La recta $y = 0$ es una asíntota horizontal por dos razones juntas. Primero, $a^x > 0$ para todo $x$, así que la gráfica queda por encima del eje $x$ y nunca lo toca. Segundo, de un lado (a la izquierda si $a > 1$, a la derecha si $0 < a < 1$) los valores de $a^x$ se acercan a 0 tanto como se quiera.
+
+Que la segunda fila de la tabla repita la primera al revés tiene una razón:
+
+$$
+\left(\frac{1}{a}\right)^x = \frac{1}{a^x} = a^{-x}.
+$$
+
+El valor de $\left(\frac{1}{a}\right)^x$ en $x$ es el de $a^x$ en $-x$. Por eso la gráfica de $y = \left(\frac{1}{a}\right)^x$ es la de $y = a^x$ reflejada en el eje $y$.
+
+### Lo que decide la base {#c2-bases}
+
+Las gráficas de $y = 2^x$, $y = 4^x$ y $y = 8^x$ cortan el eje $y$ en el mismo punto, $(0, 1)$, porque $2^0 = 4^0 = 8^0 = 1$. Fuera de $x = 0$ se separan:
+
+| $x$ | $2^x$ | $4^x$ | $8^x$ |
+|---|---|---|---|
+| $1$ | $2$ | $4$ | $8$ |
+| $-1$ | $\frac{1}{2}$ | $\frac{1}{4}$ | $\frac{1}{8}$ |
+
+En $x = 1$, la de base mayor va arriba: $2 < 4 < 8$. En $x = -1$ el orden se invierte, $\frac{1}{8} < \frac{1}{4} < \frac{1}{2}$, porque $b^{-1} = \frac{1}{b}$, y de dos números positivos el mayor tiene el recíproco menor. Lo mismo pasa con dos bases distintas cualesquiera: a la derecha de $x = 0$, la gráfica de la base mayor va por encima; a la izquierda va por debajo, más cerca de la asíntota. Con bases mayores que 1, para $x > 0$ la de base mayor además sube más rápido. El [Ejercicio 6 de la página de ejercicios](l01_exercises_funciones_exponenciales.qmd#sec-graficas) compara dos bases menores que 1.
+
+![Las gráficas de $y = 2^x$, $y = 4^x$ y $y = 8^x$.](assets/l01_bases.svg){#fig-bases width="100%" fig-alt="Tres curvas crecientes con x de -2 a 2: y = 2 a la x en azul, y = 4 a la x en rojo, y = 8 a la x en verde. Las tres pasan por el punto (0, 1), marcado. En x = 1 están marcados los puntos (1, 2), (1, 4) y (1, 8): la verde va arriba y la azul abajo. En x = -1 están marcados los puntos (-1, 1/2), (-1, 1/4) y (-1, 1/8), muy cerca del eje x: ahí la verde va abajo y la azul arriba."}
+
+A la derecha del eje $y$ la verde sube más rápido y va arriba; a la izquierda queda abajo, más pegada al eje $x$. Las tres comparten el punto $(0, 1)$ y la asíntota $y = 0$.
+
+## 3. Transformaciones
+
+[]{#c3-transformaciones}Sumar una constante a la variable, sumarla a la función o cambiar un signo mueve la gráfica de $y = a^x$ sin cambiar su forma:
+
+| Ecuación | Qué le pasa a la gráfica de $y = a^x$ |
+|---|---|
+| ${y = a^{x-h}}$ | se desplaza $h$ unidades a la derecha (a la izquierda si $h < 0$) |
+| ${y = a^x + k}$ | se desplaza $k$ unidades hacia arriba (hacia abajo si $k < 0$), y su asíntota pasa a ser $y = k$ |
+| ${y = -a^x}$ | se refleja en el eje $x$; su rango pasa a ser $(-\infty, 0)$ |
+| ${y = a^{-x}}$ | se refleja en el eje $y$ |
+
+El signo de $h$ engaña a primera vista: el valor que $a^x$ toma en $x$, $a^{x-h}$ lo toma en $x + h$, $h$ unidades más a la derecha.
+
+Un desplazamiento horizontal es también un alargamiento o un acortamiento vertical, porque $a^{x+c} = a^c \cdot a^x$: mover la gráfica $c$ unidades a la izquierda es lo mismo que multiplicar todas sus alturas por $a^c$. Con la base 4,
+
+$$
+4^{x+1} = 4^1 \cdot 4^x = 4 \cdot 4^x,
+$$
+
+así que mover $y = 4^x$ una unidad a la izquierda es lo mismo que alargarla verticalmente por un factor de 4.
+
+Cuatro transformaciones de $y = 4^x$, cada una con dominio $\mathbb{R}$:
+
+| Ecuación | Movimiento | Rango | Asíntota | Interceptos |
+|---|---|---|---|---|
+| ${y = 4^x - 4}$ | 4 unidades hacia abajo | ${(-4, \infty)}$ | ${y = -4}$ | en $y$: ${(0, -3)}$; en $x$: ${(1, 0)}$ |
+| ${y = -4^x}$ | reflexión en el eje $x$ | ${(-\infty, 0)}$ | ${y = 0}$ | en $y$: ${(0, -1)}$; ninguno en $x$ |
+| ${y = 4^{x+1}}$ | 1 unidad a la izquierda | ${(0, \infty)}$ | ${y = 0}$ | en $y$: ${(0, 4)}$; ninguno en $x$ |
+| ${y = 4^{-x} - 4}$ | la primera, reflejada en el eje $y$ | ${(-4, \infty)}$ | ${y = -4}$ | en $y$: ${(0, -3)}$; en $x$: ${(-1, 0)}$ |
+
+Los interceptos en $y$ salen de sustituir $x = 0$: $4^0 - 4 = -3$, $-4^0 = -1$, $4^{0+1} = 4$ y $4^{-0} - 4 = -3$. Para el intercepto en $x$ de $y = 4^x - 4$ se pide $y = 0$:
+
+$$
+\begin{aligned}
+4^x - 4 &= 0 \\
+4^x &= 4 \\
+4^x &= 4^1
+\end{aligned}
+$$
+
+y como $4^x$ crece, el único $x$ que da 4 es $x = 1$. En $y = 4^{-x} - 4$, lo mismo da $-x = 1$, es decir, $x = -1$: el intercepto de la primera, reflejado en el eje $y$. Las gráficas de $y = -4^x$ y $y = 4^{x+1}$ no cortan el eje $x$: la primera queda siempre por debajo y la segunda siempre por encima. La primera y la cuarta tienen rango $(-4, \infty)$: el rango de $y = 4^x$ bajó 4 unidades con la gráfica.
+
+![Cuatro transformaciones de $y = 4^x$ (azul), cada una en rojo.](assets/l01_transformaciones.svg){#fig-transformaciones width="100%" fig-alt="Cuatro paneles, con x de -3 a 2 y y de -6 a 10; en cada uno la curva azul es y = 4 a la x y la roja es la transformada. Primer panel, y = 4 a la x menos 4: la azul bajada 4 unidades, con la asíntota y = -4 punteada y los interceptos (0, -3) y (1, 0) marcados. Segundo panel, y = -4 a la x: la azul reflejada en el eje x, por debajo del eje, con el intercepto (0, -1). Tercer panel, y = 4 a la x + 1: la azul movida una unidad a la izquierda, con el intercepto (0, 4). Cuarto panel, y = 4 a la -x menos 4: una curva que baja de izquierda a derecha hacia la asíntota y = -4 punteada, con los interceptos (0, -3) y (-1, 0)."}
+
+En el primer panel la curva roja es la azul bajada 4 unidades, y su asíntota es la recta punteada $y = -4$. En el segundo, la roja es el reflejo de la azul en el eje $x$. En el tercero, la roja va una unidad a la izquierda de la azul y, en cada $x$, 4 veces más alta. En el cuarto, la roja es la del primer panel reflejada en el eje $y$: decrece.
+
+### Tres pasos {#c3-combinada}
+
+Dos formas generales reúnen los desplazamientos y la reflexión en el eje $x$:
+
+$$
+y = a^{x-h} + k \qquad \text{y} \qquad y = -a^{x-h} + k.
+$$
+
+La gráfica de $y = a^{x-h} + k$ es la de $y = a^x$ desplazada $h$ unidades a la derecha y $k$ unidades hacia arriba (a la izquierda o hacia abajo si son negativos): su asíntota horizontal es $y = k$ y su rango $(k, \infty)$. La de $y = -a^{x-h} + k$ tiene la misma asíntota, pero queda debajo de ella: su rango es $(-\infty, k)$.
+
+Una transformación de estas dos formas se describe y se traza siempre en el mismo orden: primero el desplazamiento horizontal, después la reflexión en el eje $x$ y por último el desplazamiento vertical. Con $g(x) = -4^{x-1} + 4$:
+
+1. $y = 4^{x-1}$: $y = 4^x$ desplazada 1 unidad a la derecha. Asíntota $y = 0$, rango $(0, \infty)$.
+2. $y = -4^{x-1}$: la anterior reflejada en el eje $x$. Asíntota $y = 0$, rango $(-\infty, 0)$.
+3. $y = -4^{x-1} + 4$: la anterior desplazada 4 unidades hacia arriba. Asíntota $y = 4$, rango $(-\infty, 4)$.
+
+El orden importa. Subir 4 y después reflejar da $y = -\left(4^{x-1} + 4\right) = -4^{x-1} - 4$, otra función, con asíntota $y = -4$. La asíntota y el rango de $g$ salen de los dos últimos pasos: la reflexión deja la gráfica debajo de $y = 0$, y el desplazamiento vertical la sube, con su asíntota, a $y = 4$. Como $4^{x-1}$ crece, $-4^{x-1}$ decrece, y sumarle 4 no cambia eso: $g$ decrece.
+
+Los interceptos. En $x = 0$:
+
+$$
+\begin{aligned}
+-4^{0-1} + 4 &= -\frac{1}{4} + 4 \\[6pt]
+&= \frac{15}{4}
+\end{aligned}
+$$
+
+así que el intercepto en $y$ es $\left(0, \frac{15}{4}\right)$. Para el intercepto en $x$:
+
+$$
+\begin{aligned}
+-4^{x-1} + 4 &= 0 \\
+4^{x-1} &= 4 \\
+4^{x-1} &= 4^1
+\end{aligned}
+$$
+
+de donde $x - 1 = 1$ y $x = 2$: el intercepto en $x$ es $(2, 0)$. Tres puntos ayudan a trazar la curva: $g(1) = -4^0 + 4 = 3$, $g(2) = 0$ y $g\left(\frac{5}{2}\right) = -4^{3/2} + 4 = -8 + 4 = -4$, es decir, $(1, 3)$, $(2, 0)$ y $\left(\frac{5}{2}, -4\right)$.
+
+![La gráfica de $g(x) = -4^{x-1} + 4$ (rojo) junto a la de $y = 4^x$ (azul).](assets/l01_tres_pasos.svg){#fig-tres-pasos width="100%" fig-alt="Con x de -3 a 3 y y de -6 a 8: la curva azul y = 4 a la x, creciente, y la curva roja g(x) = -4 a la x-1 + 4, que baja de izquierda a derecha. A la izquierda la roja va pegada por debajo de la recta punteada y = 4, rotulada asíntota y = 4. Están marcados el intercepto en y, (0, 15/4), y el intercepto en x, (2, 0)."}
+
+A la izquierda, la curva roja se pega por debajo de la asíntota $y = 4$, sin llegar a ella; hacia la derecha baja cada vez más rápido y cruza el eje $x$ en $(2, 0)$.
+
+## 4. La base desde la gráfica
+
+[]{#c4-base}Toda gráfica $y = a^x$ pasa por $(0, 1)$, así que ese punto no dice nada de $a$. Cualquier otro punto sí. Si la gráfica de $y = a^x$ pasa por $(x_0, y_0)$ con $x_0 \neq 0$, entonces
+
+$$
+a^{x_0} = y_0,
+$$
+
+y se despeja $a$, quedándose con el valor positivo. Si la gráfica es la de $y = a^x + k$, primero la asíntota $y = k$ da $k$, y después un punto da $a^{x_0} = y_0 - k$. Si al despejar no queda ningún $a$ con $a > 0$ y $a \neq 1$, ninguna función de esa forma pasa por esos puntos.
+
+![Dos gráficas de las que se busca la base: (a) una de la forma $y = a^x$; (b) una de la forma $y = a^x + k$.](assets/l01_leer_base.svg){#fig-leer-base width="100%" fig-alt="Dos paneles con una curva roja cada uno, sin su ecuación. En el panel (a), con x de -3 a 2 y y de -2 a 40, una curva que baja de izquierda a derecha, con el punto (-2, 36) marcado. En el panel (b), con x de -3 a 3 y y de -3 a 9, una curva que sube de izquierda a derecha, con la asíntota y = -2 punteada y el punto (2, 7) marcado."}
+
+En el panel (a), la curva pasa por $(-2, 36)$:
+
+$$
+\begin{aligned}
+a^{-2} &= 36 \\[6pt]
+\frac{1}{a^2} &= 36 \\[6pt]
+a^2 &= \frac{1}{36}
+\end{aligned}
+$$
+
+Las soluciones de $a^2 = \frac{1}{36}$ son $a = -\frac{1}{6}$ y $a = \frac{1}{6}$; la base es positiva, así que $a = \frac{1}{6}$ y la curva es $y = \left(\frac{1}{6}\right)^x$. Comprobación: $\left(\frac{1}{6}\right)^{-2} = 6^2 = 36$. Que la curva baje concuerda con una base menor que 1.
+
+En el panel (b), la asíntota es $y = -2$, así que $k = -2$, y la curva pasa por $(2, 7)$:
+
+$$
+\begin{aligned}
+a^2 - 2 &= 7 \\
+a^2 &= 9
+\end{aligned}
+$$
+
+Las soluciones de $a^2 = 9$ son $a = -3$ y $a = 3$; se queda $a = 3$, y la curva es $y = 3^x - 2$. Comprobación: $3^2 - 2 = 9 - 2 = 7$.
+
+## 5. Interés compuesto
+
+[]{#c5-interes}Una cuenta de ahorros paga interés a una **tasa de interés anual** $r$, que en las fórmulas se escribe en forma decimal: 4.5% es $r = 0.045$. Si el interés se **capitaliza** $n$ veces al año, el año se divide en $n$ períodos, y al final de cada uno se suma a la cuenta el interés del período, la fracción $\frac{r}{n}$ de lo que había. Sumar la fracción $\frac{r}{n}$ de una cantidad es multiplicarla por $1 + \frac{r}{n}$. Así, un período multiplica la cantidad por $1 + \frac{r}{n}$, y $j$ períodos la multiplican por $\left(1 + \frac{r}{n}\right)^j$. Desde el segundo período, el interés se calcula también sobre el interés ya sumado: por eso se llama **interés compuesto**. En $t$ años hay $nt$ períodos:
+
+$$
+A(t) = P\left(1 + \frac{r}{n}\right)^{nt}
+$$
+
+- $A(t)$: la cantidad en la cuenta después de $t$ años;
+- $P$: el **principal**, lo que se deposita al inicio;
+- $r$: la tasa de interés anual, en forma decimal;
+- $n$: las veces que se capitaliza al año: anual, $n = 1$; semestral, $n = 2$; trimestral, $n = 4$; mensual, $n = 12$; diariamente, $n = 365$;
+- $t$: el número de años.
+
+Para $P$, $r > 0$ y $n$ fijos, $A(t) = P\left(\left(1 + \frac{r}{n}\right)^n\right)^t$ es una función exponencial de $t$, con base $\left(1 + \frac{r}{n}\right)^n$, multiplicada por $P$.
+
+Un ejemplo: \$3000 a una tasa de interés anual de 4.5%, durante 8 años. Capitalizado trimestralmente, cada trimestre multiplica la cantidad por $1 + \frac{0.045}{4} = 1.01125$. El primer año, trimestre a trimestre:
+
+| Trimestre $j$ | $0$ | $1$ | $2$ | $3$ | $4$ |
+|---|---|---|---|---|---|
+| ${3000(1.01125)^j}$ | \$3000.00 | \$3033.75 | \$3067.88 | \$3102.39 | \$3137.30 |
+
+Cada valor se calcula con la fórmula, sin redondear, y solo se muestra al centavo. Si se calcula cada trimestre a partir del anterior ya redondeado, al final del año sale un centavo de diferencia. Capitalizado una vez al año, el primer año da $3000(1.045) = 3135.00$, es decir, \$3135.00, menos que los \$3137.30 de la capitalización trimestral: con cuatro períodos, el interés de los primeros trimestres gana a su vez interés en los trimestres siguientes.
+
+Después de los 8 años, con cada frecuencia ($nt$ es $8n$):
+
+| Capitalización | $n$ | Expresión | Cantidad | Aumento sobre la fila anterior |
+|---|---|---|---|---|
+| anual | $1$ | ${3000(1.045)^{8}}$ | \$4266.30 | |
+| semestral | $2$ | ${3000(1.0225)^{16}}$ | \$4282.86 | \$16.56 |
+| trimestral | $4$ | ${3000(1.01125)^{32}}$ | \$4291.35 | \$8.49 |
+| mensual | $12$ | ${3000(1.00375)^{96}}$ | \$4297.09 | \$5.74 |
+| diaria | $365$ | ${3000\left(1+\frac{0.045}{365}\right)^{2920}}$ | \$4299.89 | \$2.80 |
+
+En la fila diaria, $\frac{0.045}{365}$ no tiene un decimal finito: no se redondea a mano, sino que se deja que la calculadora lo use con todas sus cifras. Con $r > 0$ y $t > 0$, capitalizar más veces al año da más: en la tabla, cada fila supera a la anterior, pero cada aumento es menor que el anterior. La cantidad no crece sin límite al aumentar $n$; la [Pregunta frecuente](#pregunta-frecuente) lo muestra con $n$ en los millones, y la L02 nombra el límite.
+
+### El principal que hace falta {#c5-al-reves}
+
+La fórmula también se usa al revés: para tener una cantidad $A$ después de $t$ años, se divide entre el factor de crecimiento,
+
+$$
+P = \frac{A}{\left(1 + \frac{r}{n}\right)^{nt}}.
+$$
+
+Por ejemplo, para tener \$4000 dentro de 8 años, a una tasa de interés anual de 4.5% capitalizada mensualmente: $1 + \frac{0.045}{12} = 1.00375$ y $nt = 12 \cdot 8 = 96$, así que
+
+$$
+P = \frac{4000}{(1.00375)^{96}} \approx 2792.58497,
+$$
+
+un número entre \$2792.58 y \$2792.59, más cerca de \$2792.58. Un depósito es un número entero de centavos, así que hay que redondear. Se comprueba cada opción calculando la cantidad que alcanza:
+
+| Depósito | Cantidad después de 8 años |
+|---|---|
+| \$2792.58, el centavo más cercano | \$3999.99: no llega a la meta |
+| \$2792.59, el centavo siguiente | \$4000.01: llega a la meta |
+
+::: {.callout-important}
+Un depósito que debe alcanzar una meta se redondea hacia arriba al centavo, aunque el centavo más cercano quede por debajo. Aquí el depósito es \$2792.59, y $2792.59(1.00375)^{96} \approx 4000.01$ alcanza los \$4000.
+:::
+
+### Las dos ofertas {#c5-ofertas}
+
+Ya se puede responder la pregunta del principio. Dos ofertas se comparan con el mismo principal y el mismo plazo: \$3000 durante 8 años.
+
+- La cooperativa, 4.25% capitalizado una vez al año: $3000(1.0425)^8 \approx 4185.33$, es decir, \$4185.33.
+- El banco, 4.2% capitalizado mensualmente: $1 + \frac{0.042}{12} = 1.0035$ y $nt = 96$, así que $3000(1.0035)^{96} \approx 4195.56$, es decir, \$4195.56.
+
+El banco da \$10.23 más con la tasa menor, porque capitaliza doce veces al año. La regla "gana la tasa mayor" falla aquí: hay que calcular las dos cantidades. En un año, cada \$100 ganan \$4.25 en la cooperativa y \$4.28 en el banco: cada año el banco multiplica la cantidad por $(1.0035)^{12} \approx 1.0428$, más que el $1.0425$ de la cooperativa, así que, con el mismo principal, va delante al final de cualquier año.
+
+## Para leer después {#leer-despues}
+
+**Qué significa $4^{\sqrt{5}}$.** Las leyes de exponentes dan $4^x$ cuando $x$ es una fracción: $4^{m/n} = \left(\sqrt[n]{4}\right)^m$. Pero $\sqrt{5}$ no es una fracción. Sus truncamientos sí lo son: $2.2 = \frac{22}{10}$, $2.23 = \frac{223}{100}$, y así siguiendo. Así que 4 elevado a cada truncamiento tiene un valor conocido:
+
+| Truncamiento de $\sqrt{5}$ | $2$ | $2.2$ | $2.23$ | $2.236$ | $2.23606$ | $2.236067$ |
+|---|---|---|---|---|---|---|
+| $4$ elevado a él | $16.00$ | $21.11$ | $22.01$ | $22.19$ | $22.19$ | $22.19$ |
+
+Las tres últimas potencias coinciden en 4 cifras significativas, y coinciden con el valor de la calculadora, $4^{\sqrt{5}} \approx 22.19$. A medida que los truncamientos se acercan a $\sqrt{5}$, las potencias se acercan a un solo número, y ese número es, por definición, $4^{\sqrt{5}}$. Que ese número existe se enuncia aquí y se demuestra en cálculo. Las leyes de exponentes siguen valiendo con exponentes irracionales; por ejemplo,
+
+$$
+\left(4^{\sqrt{5}}\right)^{\sqrt{5}} = 4^{\sqrt{5} \cdot \sqrt{5}} = 4^5 = 1024.
+$$
+
+## Errores comunes {#errores-comunes}
+
+1. **Leer $-4^x$ como $(-4)^x$.** El exponente afecta solo al 4: $-4^2 = -(4^2) = -16$, mientras que $(-4)^2 = 16$. La gráfica de $y = -4^x$ es la de $y = 4^x$ reflejada en el eje $x$; $y = (-4)^x$ ni siquiera es una función exponencial.
+2. **Mover $y = 4^{x+1}$ a la derecha.** Como $x + 1 = x - (-1)$, aquí $h = -1$: la gráfica se mueve una unidad a la izquierda. El punto $(1, 4)$ de $y = 4^x$ pasa a $(0, 4)$.
+3. **Dejar la asíntota de $y = 4^x - 4$ en $y = 0$.** Al bajar la gráfica 4 unidades baja también su asíntota: es $y = -4$, y el rango es $(-4, \infty)$.
+4. **Escribir la tasa como porcentaje.** Con $r = 4.5$ en lugar de $r = 0.045$, los \$3000 a 4.5% capitalizado una vez al año durante 8 años se convierten en $3000(5.5)^8 \approx 2512018136.72$: más de dos mil millones de dólares. Lo correcto es $3000(1.045)^8 \approx 4266.30$, es decir, \$4266.30.
+
+## Pregunta frecuente {#pregunta-frecuente}
+
+**¿Y si se capitaliza cada segundo?** Un año de 365 días tiene $365 \cdot 24 \cdot 60 \cdot 60 = 31536000$ segundos. Con $n = 31536000$, los \$3000 a 4.5% durante 8 años llegan a \$4299.99: solo \$0.10 más que con la capitalización diaria, \$4299.89. La cantidad sigue creciendo con $n$, pero se acerca a un límite, y la capitalización diaria ya está cerca de él. La L02 le da nombre a ese límite. Este cálculo necesita toda la precisión de la computadora: una calculadora de 10 dígitos guarda $1 + \frac{0.045}{31536000}$ como $1.000000001$ y da \$3860.90, muy lejos.
+
+## Ejercicios
+
+- En la [página de ejercicios](l01_exercises_funciones_exponenciales.qmd):
+    - [Evaluar](l01_exercises_funciones_exponenciales.qmd#sec-evaluar) (Ejercicios 1 a 3): valores exactos, valores con calculadora y las leyes de exponentes con $f$.
+    - [Gráficas](l01_exercises_funciones_exponenciales.qmd#sec-graficas) (Ejercicios 4 a 6): dos bases recíprocas, cuándo una función es exponencial y cuál gráfica va arriba.
+    - [Transformaciones](l01_exercises_funciones_exponenciales.qmd#sec-transformaciones) (Ejercicios 7 a 10): un desplazamiento, tres pasos con base 2, reflejar en el eje $y$ y al revés, y desplazar o alargar.
+    - [La base desde la gráfica](l01_exercises_funciones_exponenciales.qmd#sec-base) (Ejercicios 11 a 13): la base desde un punto, con la asíntota, y dos puntos que pueden no dar ninguna función.
+    - [Interés compuesto](l01_exercises_funciones_exponenciales.qmd#sec-interes) (Ejercicios 14 y 15): tres frecuencias, y cuánto depositar hoy.
+    - [Juicio y transferencia](l01_exercises_funciones_exponenciales.qmd#sec-juicio) (Ejercicios 16 y 17): ocho afirmaciones, y un bono frente a una tasa.
+    - [Casos especiales y errores comunes](l01_exercises_funciones_exponenciales.qmd#sec-casos).
+- **Ejercicios del texto:** sección 4.1, impares 1-39 y 47-55.
+
+## Resumen
+
+| Idea | Notación | Qué dice |
+|---|---|---|
+| función exponencial | ${f(x) = a^x}$ | base $a > 0$, $a \neq 1$; la variable está en el exponente |
+| dominio y rango | $\mathbb{R}$; ${(0, \infty)}$ | se define para todo $x$, y $a^x > 0$ |
+| asíntota horizontal | ${y = 0}$ | la gráfica se acerca al eje $x$ de un lado y nunca lo toca |
+| punto en el eje $y$ | ${(0, 1)}$ | toda gráfica $y = a^x$ pasa por él, porque $a^0 = 1$ |
+| crece o decrece | ${a > 1}$; ${0 < a < 1}$ | crece si $a > 1$; decrece si $0 < a < 1$ |
+| reflexión en el eje $y$ | ${\left(\frac{1}{a}\right)^x = a^{-x}}$ | la gráfica de base $\frac{1}{a}$ es la de base $a$ reflejada en el eje $y$ |
+| desplazamientos | ${y = a^{x-h} + k}$ | $h$ unidades a la derecha y $k$ hacia arriba; asíntota $y = k$, rango $(k, \infty)$ |
+| con reflexión en el eje $x$ | ${y = -a^{x-h} + k}$ | asíntota $y = k$, rango $(-\infty, k)$ |
+| interés compuesto | ${A(t) = P\left(1+\frac{r}{n}\right)^{nt}}$ | la cantidad tras $t$ años: principal $P$, tasa anual $r$ en forma decimal, $n$ capitalizaciones al año |
+
+## Ideas clave
+
+- Una función exponencial es $f(x) = a^x$, con base $a > 0$, $a \neq 1$ y la variable en el exponente. Su dominio es $\mathbb{R}$, su rango $(0, \infty)$ y su asíntota horizontal $y = 0$; pasa por $(0, 1)$, crece si $a > 1$ y decrece si $0 < a < 1$.
+- La gráfica de $y = a^{x-h} + k$ es la de $y = a^x$ desplazada $h$ unidades a la derecha y $k$ unidades hacia arriba (a la izquierda o hacia abajo si son negativos): su asíntota horizontal es $y = k$ y su rango $(k, \infty)$. La de $y = -a^{x-h} + k$ tiene la misma asíntota, pero queda debajo de ella: su rango es $(-\infty, k)$.
+- Con interés compuesto, $A(t) = P\left(1 + \frac{r}{n}\right)^{nt}$, con la tasa anual $r$ en forma decimal y $n$ capitalizaciones por año. Con $r > 0$ y $t > 0$, capitalizar más veces al año da más, pero la cantidad no crece sin límite: de mensual a diario cambia poco. Una tasa algo menor capitalizada más veces puede dar más.
+
+## Lecturas adicionales
+
+- **Texto del curso:** Stewart, Redlin y Watson, *Precálculo*, sexta edición, sección 4.1 (funciones exponenciales e interés compuesto).

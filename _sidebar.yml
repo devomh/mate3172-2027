@@ -1,0 +1,12 @@
+# GENERATED for the public site (decision 0032): the released lessons only. Do not edit.
+website:
+  sidebar:
+    contents:
+    - text: Inicio
+      href: index.qmd
+    - section: Unidad I — Funciones exponenciales y logarítmicas (L01)
+      contents:
+      - text: L01 · Funciones exponenciales
+        href: u01_exponenciales_logaritmos/l01_concept_funciones_exponenciales.qmd
+      - text: <span class="nav-lnum">L01 · </span>Ejercicios
+        href: u01_exponenciales_logaritmos/l01_exercises_funciones_exponenciales.qmd

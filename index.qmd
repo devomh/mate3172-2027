@@ -1,0 +1,65 @@
+---
+title: "MATE 3172 — Precálculo II"
+subtitle: "Universidad de Puerto Rico en Humacao · Departamento de Matemáticas"
+toc: false
+---
+
+Este curso es la segunda parte de la secuencia de Precálculo (MATE 3171-MATE 3172) y continúa el
+estudio de las funciones. Empieza con las funciones exponenciales y logarítmicas y sus
+aplicaciones, pasa por las sucesiones, las series y el teorema del binomio, estudia las funciones
+trigonométricas, primero de números reales y luego de ángulos, con la trigonometría del triángulo
+y las leyes de senos y de cosenos, y termina con las identidades, las ecuaciones trigonométricas y
+la forma polar de los números complejos.
+
+Cada número y cada figura de estas páginas se verificó con código antes de publicarse.
+
+::: {.callout-tip}
+## Empieza aquí
+
+Cada lección tiene dos páginas: una de conceptos, con ejemplos resueltos, y una de ejercicios.
+Comienza por la primera lección de la Unidad A, las funciones exponenciales.
+:::
+
+## Cómo funciona el curso
+
+- **Las páginas de conceptos** presentan cada idea con su definición, sus propiedades y ejemplos
+  resueltos paso a paso. Empieza por ellas en cada lección.
+- **Las páginas de ejercicios** ofrecen más ejercicios de los mismos procedimientos, incluidos
+  casos especiales y ejercicios más retadores, resueltos paso a paso, con la solución a un clic.
+  Intenta cada ejercicio antes de abrir su solución.
+- **Las pruebas cortas de repaso** en Moodle acompañan las lecciones y repasan sus ideas
+  principales.
+
+## Contenido del curso
+
+| Unidad | Qué harás |
+|---|---|
+| A. Funciones exponenciales y logarítmicas | Graficar funciones exponenciales y logarítmicas; usar las leyes de los logaritmos; resolver ecuaciones exponenciales y logarítmicas; modelar crecimiento, decaimiento e interés compuesto |
+| B. Sucesiones y series | Hallar términos de sucesiones; usar la notación de suma; sucesiones aritméticas y geométricas y sus sumas; desarrollar binomios con el teorema del binomio |
+| C. Funciones trigonométricas de números reales | El círculo unitario; las funciones trigonométricas y sus gráficas (amplitud, periodo y desfase); las funciones trigonométricas inversas; el movimiento armónico |
+| D. Funciones trigonométricas de ángulos | Medir ángulos en grados y radianes; resolver triángulos rectángulos; resolver triángulos con las leyes de senos y de cosenos |
+| E. Identidades trigonométricas | Verificar identidades; usar las fórmulas de adición, del ángulo doble y del ángulo medio; resolver ecuaciones trigonométricas |
+| F. Forma polar de números complejos | Escribir números complejos en forma polar; multiplicarlos y dividirlos; calcular potencias y raíces con el teorema de De Moivre |
+
+## Qué podrás hacer
+
+Al terminar el curso podrás:
+
+1. comunicar relaciones cuantitativas con el lenguaje de las funciones, sus gráficas y sus
+   ecuaciones;
+2. resolver problemas de las ciencias con ecuaciones exponenciales, logarítmicas y
+   trigonométricas;
+3. transformar expresiones trigonométricas de una forma a otra, una destreza que usarás en
+   Cálculo;
+4. trabajar con sucesiones, sumas y la expansión de un binomio, ideas que preparan los conceptos
+   fundamentales del Cálculo.
+
+## Cómo se evalúa
+
+| | |
+|---|---|
+| **Exámenes parciales** | Al menos tres, en el salón de clases. |
+| **Examen final comprensivo** | Cubre todo el curso. |
+| **Pruebas cortas de repaso** | En Moodle, a lo largo del semestre. |
+
+Los pesos de cada evaluación se anuncian el primer día de clases, conforme al prontuario del curso.

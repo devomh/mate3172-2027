@@ -1,0 +1,1025 @@
+---
+title: "Funciones exponenciales: gráficas, transformaciones e interés compuesto: ejercicios"
+unit: "A"
+lesson: 1
+type: exercises
+tags: [función exponencial, base, asíntota horizontal, transformaciones, interés compuesto]
+difficulty: introductory
+---
+
+# Funciones exponenciales: gráficas, transformaciones e interés compuesto: ejercicios
+
+> **Página de conceptos:** [Funciones exponenciales: gráficas, transformaciones e interés compuesto](l01_concept_funciones_exponenciales.qmd). Léela primero.
+
+Una **función exponencial** con base $a$ es $f(x) = a^x$, con $a > 0$ y $a \neq 1$. Las leyes de exponentes que más se usan
+aquí son $a^0 = 1$, $a^{-n} = \frac{1}{a^n}$, $a^{m/n} = \left(\sqrt[n]{a}\right)^m$, $a^{m+n} = a^m a^n$ y
+$\left(a^m\right)^n = a^{mn}$. Un valor de calculadora se da con 4 cifras significativas, y el dinero, al centavo. Intenta
+cada ejercicio antes de abrir la solución.
+
+## Evaluar {#sec-evaluar}
+
+#### Ejercicio 1 (Básico)
+
+Sea $f(x) = 27^x$. Calcula el valor exacto de **(a)** $f\left(\frac{2}{3}\right)$; **(b)** $f\left(-\frac{1}{3}\right)$;
+**(c)** $f\left(\frac{4}{3}\right)$; **(d)** $f(-1)$; **(e)** $f(0)$. En cada uno, di qué ley de exponentes usas.
+
+::: {.solucion}
+**Respuesta:** (a) $f\left(\frac{2}{3}\right) = 9$; (b) $f\left(-\frac{1}{3}\right) = \frac{1}{3}$; (c)
+$f\left(\frac{4}{3}\right) = 81$; (d) $f(-1) = \frac{1}{27}$; (e) $f(0) = 1$.
+
+Como $3^3 = 27$, la raíz cúbica de $27$ es $\sqrt[3]{27} = 3$.
+
+**(a)** Con la ley del exponente fraccionario, $a^{m/n} = \left(\sqrt[n]{a}\right)^m$:
+
+$$
+\begin{aligned}
+27^{2/3} &= \left(\sqrt[3]{27}\right)^{2} && \text{exponente fraccionario} \\
+&= 3^{2} \\
+&= 9
+\end{aligned}
+$$
+
+**(b)** Primero la ley del exponente negativo, $a^{-n} = \frac{1}{a^n}$; luego la del exponente fraccionario:
+
+$$
+\begin{aligned}
+27^{-1/3} &= \frac{1}{27^{1/3}} && \text{exponente negativo} \\[6pt]
+&= \frac{1}{\sqrt[3]{27}} && \text{exponente fraccionario} \\[6pt]
+&= \frac{1}{3}
+\end{aligned}
+$$
+
+**(c)** Otra vez el exponente fraccionario:
+
+$$
+\begin{aligned}
+27^{4/3} &= \left(\sqrt[3]{27}\right)^{4} && \text{exponente fraccionario} \\
+&= 3^{4} \\
+&= 81
+\end{aligned}
+$$
+
+**(d)** El exponente negativo:
+
+$$
+\begin{aligned}
+27^{-1} &= \frac{1}{27} && \text{exponente negativo}
+\end{aligned}
+$$
+
+**(e)** El exponente cero, $a^0 = 1$:
+
+$$
+\begin{aligned}
+27^{0} &= 1 && \text{exponente cero}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+$$
+\begin{aligned}
+27^{-1/3} &= -3 && \text{Incorrecto: el signo del exponente no pasa al valor}
+\end{aligned}
+$$
+
+Un exponente negativo indica el recíproco, no el opuesto: $27^{-1/3} = \frac{1}{3}$. Con una base positiva, la potencia
+$a^x$ es positiva para todo $x$, así que $f$ nunca da un valor negativo.
+:::
+
+#### Ejercicio 2 (Básico)
+
+Usa una calculadora y da cada valor con 4 cifras significativas: **(a)** $6^{\sqrt{3}}$; **(b)** $6^{-\pi}$. Con $b = 0.4$ y
+$c = 2.5$: **(c)** $b^{c}$; **(d)** $b^{-\sqrt{2}}$.
+
+::: {.solucion}
+**Respuesta:** (a) $6^{\sqrt{3}} \approx 22.27$; (b) $6^{-\pi} \approx 0.003592$; (c) $(0.4)^{2.5} \approx 0.1012$; (d)
+$(0.4)^{-\sqrt{2}} \approx 3.654$.
+
+Escribe el exponente entero en la calculadora, con la tecla de la raíz o la de $\pi$, y redondea solo el resultado.
+
+**(a)**
+
+$$
+\begin{aligned}
+6^{\sqrt{3}} &\approx 22.27
+\end{aligned}
+$$
+
+**(b)**
+
+$$
+\begin{aligned}
+6^{-\pi} &\approx 0.003592
+\end{aligned}
+$$
+
+**(c)**
+
+$$
+\begin{aligned}
+(0.4)^{2.5} &\approx 0.1012
+\end{aligned}
+$$
+
+**(d)**
+
+$$
+\begin{aligned}
+(0.4)^{-\sqrt{2}} &\approx 3.654
+\end{aligned}
+$$
+
+En (b), los ceros después del punto no son cifras significativas: las cuatro son $3592$. En (d), el resultado es mayor
+que 1: $(0.4)^{-\sqrt{2}} = \frac{1}{(0.4)^{\sqrt{2}}}$, y $(0.4)^{\sqrt{2}}$ es menor que 1 porque la base está entre 0 y 1 y
+el exponente es positivo.
+:::
+
+::: {.error-comun}
+$$
+\begin{aligned}
+6^{\sqrt{3}} &\approx 6^{1.7} && \text{Incorrecto: el exponente se redondeó antes de la potencia}
+\end{aligned}
+$$
+
+$6^{1.7} \approx 21.03$, no $22.27$: el error del exponente crece al elevar. Se redondea solo al final.
+
+$$
+\begin{aligned}
+(0.4)^{-\sqrt{2}} &= -(0.4)^{\sqrt{2}} && \text{Incorrecto: el exponente negativo da el recíproco}
+\end{aligned}
+$$
+
+Lo correcto es $(0.4)^{-\sqrt{2}} = \frac{1}{(0.4)^{\sqrt{2}}} \approx 3.654$, un número positivo.
+:::
+
+#### Ejercicio 3 (Intermedio)
+
+Sea $f(x) = 5^x$. Escribe cada expresión en términos de $f(x)$: **(a)** $\frac{f(x + 2)}{f(x)}$; **(b)** $f(x + 1) - f(x)$;
+**(c)** $f(2x)$; **(d)** $f(-x)$.
+
+::: {.solucion title="Pista"}
+Escribe cada valor de $f$ como una potencia de 5, por ejemplo $f(x + 2) = 5^{x + 2}$, y separa el exponente con una ley.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $25$; (b) $4f(x)$; (c) $f(x)^2$; (d) $\frac{1}{f(x)}$.
+
+**(a)**
+
+$$
+\begin{aligned}
+\frac{f(x + 2)}{f(x)} &= \frac{5^{x + 2}}{5^{x}} \\[6pt]
+&= \frac{5^{x} \cdot 5^{2}}{5^{x}} && a^{m+n} = a^m a^n \\[6pt]
+&= 25
+\end{aligned}
+$$
+
+**(b)**
+
+$$
+\begin{aligned}
+f(x + 1) - f(x) &= 5^{x + 1} - 5^{x} \\
+&= 5 \cdot 5^{x} - 5^{x} \\
+&= 4 \cdot 5^{x} \\
+&= 4f(x)
+\end{aligned}
+$$
+
+**(c)** $f(2x) = 5^{2x} = \left(5^{x}\right)^{2} = f(x)^2$.
+
+**(d)** $f(-x) = 5^{-x} = \frac{1}{5^{x}} = \frac{1}{f(x)}$.
+:::
+
+::: {.error-comun}
+**Incorrecto:** $f(x + 1) - f(x) = 5$ y $f(2x) = 2f(x)$.
+
+Las dos fallan ya en un valor. En $x = 0$: $f(1) - f(0) = 5 - 1 = 4$, no $5$. En $x = 1$: $f(2) = 25$, mientras que
+$2f(1) = 10$. Sumar 1 al exponente **multiplica** por 5, y duplicar el exponente **eleva al cuadrado**.
+:::
+
+## Gráficas {#sec-graficas}
+
+#### Ejercicio 4 (Básico)
+
+Sean $f(x) = \left(\frac{5}{2}\right)^x$ y $g(x) = (0.4)^x$.
+
+**(a)** Haz una tabla de valores de $f$ y de $g$ en $x = -1, 0, 1, 2$.
+
+**(b)** Para cada función, da el dominio, el rango, la asíntota horizontal, el punto donde corta el eje $y$ y si crece o
+decrece. Explica, a partir de la base, por qué.
+
+**(c)** Traza las dos gráficas en los mismos ejes.
+
+**(d)** Explica por qué $g(x) = f(-x)$ y qué dice eso de las dos gráficas.
+
+::: {.solucion}
+**Respuesta:** (a) $f$: $\frac{2}{5}, 1, \frac{5}{2}, \frac{25}{4}$; $g$: $\frac{5}{2}, 1, \frac{2}{5}, \frac{4}{25}$. (b) Las
+dos tienen dominio $\mathbb{R}$, rango $(0, \infty)$, asíntota horizontal $y = 0$ y cortan el eje $y$ en $(0, 1)$; $f$
+crece, porque $\frac{5}{2} > 1$, y $g$ decrece, porque $0 < 0.4 < 1$. (c) La figura. (d) $0.4 = \frac{2}{5}$, así que
+$g(x) = \left(\frac{5}{2}\right)^{-x} = f(-x)$: la gráfica de $g$ es la reflexión de la de $f$ en el eje $y$.
+
+**(a)** Como decimal, $0.4 = \frac{2}{5}$, y las potencias salen exactas. Por ejemplo:
+
+$$
+\begin{aligned}
+f(-1) &= \left(\frac{5}{2}\right)^{-1} \\[6pt]
+&= \frac{2}{5}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+g(2) &= \left(\frac{2}{5}\right)^{2} \\[6pt]
+&= \frac{4}{25}
+\end{aligned}
+$$
+
+| $x$ | $-1$ | $0$ | $1$ | $2$ |
+|:---:|:---:|:---:|:---:|:---:|
+| $f(x)$ | $\frac{2}{5}$ | $1$ | $\frac{5}{2}$ | $\frac{25}{4}$ |
+| $g(x)$ | $\frac{5}{2}$ | $1$ | $\frac{2}{5}$ | $\frac{4}{25}$ |
+
+**(b)** Lo que comparten viene de la definición: $a^x$ tiene sentido para todo número real $x$ (dominio $\mathbb{R}$) y,
+con $a > 0$, es siempre positiva (rango $(0, \infty)$); se acerca a $0$ por un lado sin llegar a $0$ (asíntota $y = 0$); y
+$a^0 = 1$ (intercepto en $y$, $(0, 1)$). Lo que las separa es la base: $f$ tiene base $\frac{5}{2} > 1$ y crece; $g$ tiene base
+$0.4$, entre $0$ y $1$, y decrece. La tabla lo muestra: los valores de $f$ suben y los de $g$ bajan.
+
+**(c)**
+
+![Las gráficas de $f(x) = \left(\frac{5}{2}\right)^x$ y $g(x) = (0.4)^x$.](assets/l01_exercises_ej4.svg){#fig-ej4 width="100%" fig-alt="En azul, la curva de f(x) = (5/2)^x, que crece de izquierda a derecha; en rojo, la de g(x) = (0.4)^x, que decrece. Las dos se acercan al eje x sin tocarlo y se cortan en el punto (0, 1). Están marcados los puntos de la tabla: de f, (-1, 2/5), (1, 5/2) y (2, 25/4); de g, (-1, 5/2), (1, 2/5) y (2, 4/25). Las dos curvas son simétricas respecto del eje y."}
+
+**(d)** La base de $g$ es la recíproca de la de $f$: $0.4 = \frac{2}{5} = \left(\frac{5}{2}\right)^{-1}$. Por la ley
+$\left(a^m\right)^n = a^{mn}$,
+
+$$
+g(x) = \left(\left(\frac{5}{2}\right)^{-1}\right)^x = \left(\frac{5}{2}\right)^{-x} = f(-x).
+$$
+
+El valor de $g$ en $x$ es el de $f$ en $-x$: el punto $(x, y)$ está en la gráfica de $f$ si y solo si $(-x, y)$ está en la
+de $g$. La gráfica de $g$ es la **reflexión en el eje $y$** de la de $f$. En la tabla, $f(-1) = \frac{2}{5} = g(1)$ y
+$f(1) = \frac{5}{2} = g(-1)$.
+:::
+
+::: {.error-comun}
+**Incorrecto:** "$g$ crece porque su base es positiva".
+
+Toda función exponencial tiene base positiva, así que eso no distingue nada. Lo que decide es si la base es mayor que 1 o
+está entre 0 y 1: $0 < 0.4 < 1$, y $g$ decrece. En la tabla, $g(1) = \frac{2}{5}$ es menor que $g(0) = 1$.
+:::
+
+#### Ejercicio 5 (Intermedio)
+
+¿Es cada una una función exponencial según la definición? ¿Por qué?
+
+1. $y = (-5)^x$
+2. $y = \left(2^0\right)^x$
+3. $y = (\sqrt{3} - 1)^x$
+4. $y = x^5$
+5. $y = 7^{-x}$
+6. $y = \pi^x$
+7. $y = (1 - \sqrt{2})^x$
+
+::: {.solucion}
+**Respuesta:** (1) no; (2) no; (3) sí; (4) no; (5) sí; (6) sí; (7) no.
+
+1. **No.** La base, $-5$, es negativa: por ejemplo, $(-5)^{1/2} = \sqrt{-5}$ no es un número real.
+2. **No.** La base es $2^0 = 1$, y $1^x = 1$ para todo $x$: es una función constante.
+3. **Sí.** La base es $\sqrt{3} - 1 \approx 0.7321$, un número entre $0$ y $1$; la función decrece.
+4. **No.** La variable está en la base y el exponente es fijo: es una potencia, no una exponencial.
+5. **Sí.** $7^{-x} = \left(7^{-1}\right)^x = \left(\frac{1}{7}\right)^x$: la base es $\frac{1}{7}$, entre $0$ y $1$.
+6. **Sí.** La base es $\pi$, un número mayor que $1$; la función crece.
+7. **No.** La base es $1 - \sqrt{2} \approx -0.4142$, negativa.
+:::
+
+::: {.error-comun}
+**Incorrecto:** "(5) no es exponencial porque tiene un exponente negativo"; "(3) no, porque tiene una raíz"; "(2) sí,
+porque su base es 2".
+
+El signo del exponente no importa: $7^{-x}$ es $\left(\frac{1}{7}\right)^x$. Una raíz tampoco: $\sqrt{3} - 1$ es un número
+positivo distinto de $1$, como cualquier otra base. Y en (2) la base no es $2$, sino $2^0 = 1$, que la definición excluye.
+:::
+
+#### Ejercicio 6 (Avanzado)
+
+Sean $p = 0.7$ y $q = 0.5$. Sin calculadora: ¿para qué valores de $x$ es $p^x > q^x$? ¿Para cuáles es menor? ¿Para
+cuáles son iguales? Justifica con las gráficas de $y = (0.7)^x$ y $y = (0.5)^x$ y con la razón
+$\frac{(0.7)^x}{(0.5)^x}$, y comprueba en $x = 2$ y en $x = -2$.
+
+::: {.solucion title="Pista"}
+Las dos gráficas pasan por $(0, 1)$: mira por cuánto multiplica cada base un paso de una unidad hacia la derecha, y hacia
+la izquierda.
+:::
+
+::: {.solucion}
+**Respuesta:** $(0.7)^x > (0.5)^x$ para $x > 0$; $(0.7)^x < (0.5)^x$ para $x < 0$; son iguales solo en $x = 0$, donde las
+dos valen $1$.
+
+Las dos gráficas pasan por $(0, 1)$ y las dos decrecen, porque las dos bases están entre $0$ y $1$. Cada unidad
+hacia la derecha multiplica $(0.7)^x$ por $0.7$ y $(0.5)^x$ por $0.5$, así que, desde el punto común $(0, 1)$, la curva
+$y = (0.5)^x$ baja más y queda por debajo. Cada unidad hacia la izquierda divide entre la base: $(0.5)^x$ se duplica y
+$(0.7)^x$ solo se multiplica por $\frac{10}{7}$, así que la curva $y = (0.5)^x$ sube más y queda por encima. Es la regla
+de la [sección 2 de la página de conceptos](l01_concept_funciones_exponenciales.qmd#c2-bases) con $2^x$, $4^x$ y $8^x$: para
+$x > 0$ la base mayor da el valor mayor, y para $x < 0$, la menor. Las bases menores que $1$ la siguen igual.
+
+La razón de las dos lo confirma: $\frac{(0.7)^x}{(0.5)^x} = \left(\frac{7}{5}\right)^x$, una exponencial de base
+$\frac{7}{5} > 1$, que es mayor que $1$ para $x > 0$, menor que $1$ para $x < 0$ e igual a $1$ en $x = 0$.
+
+Las comprobaciones, exactas:
+
+$$
+\begin{aligned}
+(0.7)^{2} &= \frac{49}{100} \\[6pt]
+(0.5)^{2} &= \frac{1}{4} \\[6pt]
+(0.7)^{-2} &= \frac{100}{49} \\[6pt]
+(0.5)^{-2} &= 4
+\end{aligned}
+$$
+
+En $x = 2$: $\frac{49}{100} > \frac{1}{4} = \frac{25}{100}$. En $x = -2$: $\frac{100}{49} \approx 2.041$, menor que $4$.
+:::
+
+::: {.error-comun}
+**Incorrecto:** "la base mayor siempre da el valor mayor".
+
+Solo para $x > 0$. En $x = -2$, la base mayor da $(0.7)^{-2} = \frac{100}{49}$, menos que $(0.5)^{-2} = 4$; en $x = 0$ las
+dos dan $1$.
+:::
+
+## Transformaciones {#sec-transformaciones}
+
+#### Ejercicio 7 (Básico)
+
+A partir de la gráfica de $y = 6^x$, estudia **(a)** $f(x) = 6^x + 2$; **(b)** $g(x) = 6^{x-1}$. Para cada una, di qué
+transformación de $y = 6^x$ es y da su dominio, su rango, su asíntota horizontal y su intercepto en $y$. Luego traza
+su gráfica.
+
+::: {.solucion}
+**Respuesta:** (a) Un desplazamiento vertical de 2 hacia arriba: dominio $\mathbb{R}$, rango $(2, \infty)$, asíntota
+$y = 2$, intercepto en $y$: $(0, 3)$. (b) Un desplazamiento horizontal de 1 hacia la derecha: dominio $\mathbb{R}$, rango
+$(0, \infty)$, asíntota $y = 0$, intercepto en $y$: $\left(0, \frac{1}{6}\right)$. También $g(x) = \frac{1}{6} \cdot 6^x$.
+
+**(a)** Sumar 2 a cada valor sube cada punto 2 unidades: $(x, y)$ pasa a $(x, y + 2)$. La asíntota $y = 0$ sube a
+$y = 2$, y el rango $(0, \infty)$ pasa a $(2, \infty)$. El dominio no cambia. El intercepto en $y$:
+
+$$
+\begin{aligned}
+f(0) &= 6^{0} + 2 \\
+&= 1 + 2 \\
+&= 3
+\end{aligned}
+$$
+
+**(b)** Cambiar $x$ por $x - 1$ mueve cada punto 1 unidad a la derecha: el valor que $y = 6^x$ tenía en $x$, $g$ lo tiene
+en $x + 1$. Un desplazamiento horizontal no cambia la asíntota ni el rango. El intercepto en $y$:
+
+$$
+\begin{aligned}
+g(0) &= 6^{0 - 1} \\[6pt]
+&= \frac{1}{6}
+\end{aligned}
+$$
+
+Por la ley $a^{m+n} = a^m a^n$, $g(x) = 6^{x} \cdot 6^{-1} = \frac{1}{6} \cdot 6^x$: la misma curva es también un acortamiento
+vertical de $y = 6^x$ por el factor $\frac{1}{6}$.
+
+![(a) $y = 6^x$ y $f(x) = 6^x + 2$; (b) $y = 6^x$ y $g(x) = 6^{x-1}$.](assets/l01_exercises_ej7.svg){#fig-ej7 width="100%" fig-alt="Dos paneles. En los dos, en azul, la curva y = 6^x, que pasa por (0, 1). Panel (a): en rojo, f(x) = 6^x + 2, la curva azul subida 2 unidades; se acerca por la izquierda a la recta punteada y = 2 y corta el eje y en el punto marcado (0, 3). Panel (b): en rojo, g(x) = 6^(x - 1), la curva azul movida 1 unidad a la derecha; se acerca al eje x, su asíntota y = 0, y corta el eje y en el punto marcado (0, 1/6)."}
+:::
+
+::: {.error-comun}
+**Incorrecto:** "$g(x) = 6^{x-1}$ es $y = 6^x$ movida 1 unidad a la izquierda".
+
+El signo engaña: $g(1) = 6^0 = 1$, así que el punto $(0, 1)$ de $y = 6^x$ aparece en $g$ en $x = 1$, una unidad **a la
+derecha**. Restar dentro del exponente mueve la gráfica a la derecha.
+:::
+
+#### Ejercicio 8 (Intermedio)
+
+Sea $g(x) = -2^{x+1} + 8$.
+
+**(a)** Describe los pasos que llevan de $y = 2^x$ a $g$, en este orden: el desplazamiento horizontal, la reflexión y el
+desplazamiento vertical.
+
+**(b)** Da el dominio, el rango y la asíntota horizontal de $g$.
+
+**(c)** Halla los interceptos de la gráfica de $g$ con los dos ejes, en forma exacta.
+
+**(d)** Traza la gráfica de $g$.
+
+::: {.solucion}
+**Respuesta:** (a) 1 unidad a la izquierda, reflexión en el eje $x$, 8 unidades hacia arriba. (b) Dominio $\mathbb{R}$,
+rango $(-\infty, 8)$, asíntota $y = 8$. (c) Intercepto en $y$: $(0, 6)$; intercepto en $x$: $(2, 0)$.
+
+**(a)** $y = 2^x \to y = 2^{x+1}$ (desplazamiento horizontal de 1 a la izquierda) $\to y = -2^{x+1}$ (reflexión en el eje
+$x$) $\to y = -2^{x+1} + 8$ (desplazamiento vertical de 8 hacia arriba).
+
+**(b)** Como $2^{x+1} > 0$, $-2^{x+1} < 0$ y $g(x) < 8$ para todo $x$. La reflexión lleva el rango $(0, \infty)$ a
+$(-\infty, 0)$, y subir 8 lo lleva a $(-\infty, 8)$; la asíntota $y = 0$ sube a $y = 8$.
+
+**(c)** Intercepto en $y$:
+
+$$
+\begin{aligned}
+g(0) &= -2^{0 + 1} + 8 \\
+&= -2 + 8 \\
+&= 6
+\end{aligned}
+$$
+
+Intercepto en $x$:
+
+$$
+\begin{aligned}
+-2^{x + 1} + 8 &= 0 \\
+2^{x + 1} &= 8 \\
+2^{x + 1} &= 2^{3} \\
+x + 1 &= 3 && \text{misma base, mismo exponente} \\
+x &= 2
+\end{aligned}
+$$
+
+Como $y = 2^x$ crece, dos potencias de $2$ que son iguales tienen el mismo exponente.
+
+**(d)** Puntos: $(-1, 7)$, $(0, 6)$, $(1, 4)$ y $(2, 0)$.
+
+![$y = 2^x$ y $g(x) = -2^{x+1} + 8$.](assets/l01_exercises_ej8.svg){#fig-ej8 width="100%" fig-alt="En azul, la curva y = 2^x, que crece. En rojo, g(x) = -2^(x + 1) + 8, que decrece: por la izquierda se acerca desde abajo a la recta punteada y = 8, pasa por los puntos marcados (-1, 7), (0, 6), (1, 4) y (2, 0), y sigue bajando."}
+:::
+
+::: {.error-comun}
+**Incorrecto:** "el rango de $g$ es $(8, \infty)$".
+
+La reflexión puso la gráfica **debajo** de la asíntota: $g(0) = 6 < 8$. El rango es $(-\infty, 8)$.
+
+**Incorrecto:** leer $-2^{x+1}$ como $(-2)^{x+1}$.
+
+$-2^{x+1}$ es el opuesto de $2^{x+1}$. En $x = 1$: $-2^{2} = -4$, mientras que $(-2)^{2} = 4$. Además, $(-2)^x$ no es una
+función exponencial.
+:::
+
+#### Ejercicio 9 (Intermedio)
+
+**(a)** Sea $g(x) = 2^{-x} - 8$. Da los pasos desde $y = 2^x$, el dominio, el rango, la asíntota horizontal y los
+interceptos con los dos ejes, en forma exacta. ¿Crece o decrece? Traza su gráfica.
+
+**(b)** Escribe la función cuya gráfica es la de $y = \left(\frac{1}{3}\right)^x$ desplazada 2 unidades a la derecha,
+reflejada en el eje $x$ y desplazada 5 unidades hacia abajo. Da su rango, su asíntota horizontal y su intercepto en $y$.
+
+::: {.solucion}
+**Respuesta:** (a) Reflexión en el eje $y$ y 8 unidades hacia abajo; dominio $\mathbb{R}$, rango $(-8, \infty)$, asíntota
+$y = -8$, interceptos $(0, -7)$ y $(-3, 0)$; decrece. (b) $y = -\left(\frac{1}{3}\right)^{x-2} - 5$, con rango
+$(-\infty, -5)$, asíntota $y = -5$ e intercepto en $y$: $(0, -14)$.
+
+**(a)** $y = 2^x \to y = 2^{-x}$ (reflexión en el eje $y$) $\to y = 2^{-x} - 8$ (8 hacia abajo). El rango $(0, \infty)$
+baja a $(-8, \infty)$ y la asíntota, a $y = -8$. Los interceptos:
+
+$$
+\begin{aligned}
+g(0) &= 2^{0} - 8 \\
+&= -7
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+2^{-x} - 8 &= 0 \\
+2^{-x} &= 2^{3} \\
+-x &= 3 \\
+x &= -3
+\end{aligned}
+$$
+
+$g$ decrece: $2^{-x} = \left(\frac{1}{2}\right)^x$ tiene base $\frac{1}{2}$, entre $0$ y $1$, y restar 8 no cambia eso.
+
+![$y = 2^x$ y $g(x) = 2^{-x} - 8$.](assets/l01_exercises_ej9.svg){#fig-ej9 width="100%" fig-alt="En azul, la curva y = 2^x, que crece. En rojo, g(x) = 2^(-x) - 8, que decrece: baja desde arriba a la izquierda, corta el eje x en el punto marcado (-3, 0) y el eje y en el punto marcado (0, -7), y por la derecha se acerca desde arriba a la recta punteada y = -8."}
+
+**(b)** Los tres pasos, en orden: $y = \left(\frac{1}{3}\right)^{x-2}$, luego $y = -\left(\frac{1}{3}\right)^{x-2}$, luego
+$y = -\left(\frac{1}{3}\right)^{x-2} - 5$. La reflexión deja los valores en $(-\infty, 0)$ y bajar 5 los lleva a
+$(-\infty, -5)$. El intercepto en $y$:
+
+$$
+\begin{aligned}
+y &= -\left(\frac{1}{3}\right)^{0 - 2} - 5 \\[6pt]
+&= -9 - 5 \\
+&= -14
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Incorrecto:** en (b), $y = -\left(\frac{1}{3}\right)^{x+2} - 5$.
+
+Moverla a la derecha es cambiar $x$ por $x - 2$, no por $x + 2$.
+
+**Incorrecto:** en (a), "$g$ crece, porque $2 > 1$".
+
+La base de $2^{-x}$ es $\frac{1}{2}$, no $2$: la reflexión en el eje $y$ convierte una curva que crece en una que decrece.
+
+**Incorrecto:** en (a), el intercepto en $x$ en $(3, 0)$.
+
+De $2^{-x} = 2^3$ sale $-x = 3$, es decir, $x = -3$. En $x = 3$, $g(3) = \frac{1}{8} - 8$, que no es $0$.
+:::
+
+#### Ejercicio 10 (Avanzado)
+
+**(a)** Muestra que $3^{x-2} = \frac{1}{9} \cdot 3^x$. ¿Qué dice esto de las gráficas?
+
+**(b)** Para $y = a^x$, ¿qué desplazamiento horizontal da la misma gráfica que multiplicar por $a^3$?
+
+**(c)** ¿Algún desplazamiento horizontal de $y = 2^x$ da $y = -2^x$? ¿Por qué?
+
+::: {.solucion title="Pista"}
+Separa el exponente de $3^{x-2}$ con la ley $a^{m+n} = a^m a^n$.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) Desplazar 2 unidades a la derecha la gráfica de $y = 3^x$ da la misma curva que su acortamiento
+vertical por el factor $\frac{1}{9}$. (b) Un desplazamiento de 3 unidades a la izquierda. (c) No: todo desplazamiento
+horizontal de $y = 2^x$ queda por encima del eje $x$, y $y = -2^x$, por debajo.
+
+**(a)**
+
+$$
+\begin{aligned}
+3^{x - 2} &= 3^{x} \cdot 3^{-2} && a^{m+n} = a^m a^n \\[6pt]
+&= \frac{1}{9} \cdot 3^{x} && \text{exponente negativo}
+\end{aligned}
+$$
+
+Las dos expresiones son iguales para todo $x$, así que tienen la misma gráfica: la de $y = 3^x$ movida 2 a la derecha, o
+con cada valor multiplicado por $\frac{1}{9}$, un acortamiento vertical.
+
+**(b)** Con la misma ley, $a^3 \cdot a^x = a^{x+3}$ para todo $x$: 3 unidades a la izquierda.
+
+**(c)** Un desplazamiento horizontal de $y = 2^x$ es $y = 2^{x-h}$. Como $2^{x-h}$ es una potencia de base positiva, es
+positiva para todo $x$: rango $(0, \infty)$. En cambio, $-2^x < 0$ para todo $x$, con rango $(-\infty, 0)$. Ningún valor
+de $h$ las hace coincidir.
+:::
+
+::: {.error-comun}
+**Incorrecto:** en (b), "3 unidades a la derecha".
+
+A la derecha es $a^{x-3} = \frac{1}{a^3} \cdot a^x$: eso **divide** entre $a^3$. Multiplicar por $a^3$ es $a^{x+3}$, 3
+unidades a la izquierda.
+:::
+
+## La base desde la gráfica {#sec-base}
+
+#### Ejercicio 11 (Básico)
+
+La gráfica de $f(x) = a^x$ pasa por el punto dado. Halla la base $a$. **(a)** $(4, 81)$; **(b)**
+$\left(-\frac{1}{2}, 5\right)$; **(c)** $\left(\frac{3}{2}, 27\right)$. En (b) y (c), eleva los dos lados al recíproco del
+exponente.
+
+::: {.solucion}
+**Respuesta:** (a) $a = 3$; (b) $a = \frac{1}{25}$; (c) $a = 9$.
+
+Que el punto $(x, y)$ esté en la gráfica quiere decir que $a^x = y$. Se despeja $a$, recordando que la base es positiva.
+
+**(a)** El punto da $a^4 = 81$. Como $3^4 = 81$, la ecuación tiene dos soluciones reales, $3$ y $-3$, pero la base de
+una función exponencial es positiva: $a$ es la raíz cuarta positiva de $81$.
+
+$$
+\begin{aligned}
+a &= 81^{1/4} \\
+&= 3
+\end{aligned}
+$$
+
+**(b)** Para deshacer el exponente $-\frac{1}{2}$ se eleva a su recíproco, $-2$, con la ley $\left(a^m\right)^n = a^{mn}$:
+
+$$
+\begin{aligned}
+a^{-1/2} &= 5 \\
+\left(a^{-1/2}\right)^{-2} &= 5^{-2} \\[6pt]
+a &= \frac{1}{25}
+\end{aligned}
+$$
+
+Comprobación: $\left(\frac{1}{25}\right)^{-1/2} = 25^{1/2} = 5$.
+
+**(c)** Del mismo modo, se eleva a $\frac{2}{3}$:
+
+$$
+\begin{aligned}
+a^{3/2} &= 27 \\
+\left(a^{3/2}\right)^{2/3} &= 27^{2/3} \\
+a &= 9
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Incorrecto:** en (a), "$a = \pm 3$".
+
+$a = -3$ resuelve $a^4 = 81$, pero no es una base: la definición pide $a > 0$.
+
+**Incorrecto:** en (b), "$a = 5^{-1/2}$".
+
+Eso pasa el exponente al otro lado sin invertirlo. Para deshacer $-\frac{1}{2}$ hay que elevar a $-2$. Comprobación:
+$\left(5^{-1/2}\right)^{-1/2} = 5^{1/4}$, que no es $5$.
+:::
+
+#### Ejercicio 12 (Intermedio)
+
+La figura muestra la gráfica de $y = a^x + k$, su asíntota horizontal y uno de sus puntos. Halla $k$, $a$ y el rango.
+
+![La gráfica de $y = a^x + k$.](assets/l01_exercises_ej12.svg){#fig-ej12 width="100%" fig-alt="Una curva roja que crece de izquierda a derecha. Por la izquierda se acerca desde arriba a la recta punteada y = -5, sin tocarla. Pasa por el punto marcado (2, 31)."}
+
+::: {.solucion}
+**Respuesta:** $k = -5$, $a = 6$; el rango es $(-5, \infty)$.
+
+La asíntota de $y = a^x + k$ es $y = k$, así que $k = -5$. El punto $(2, 31)$ está en la gráfica:
+
+$$
+\begin{aligned}
+a^{2} - 5 &= 31 \\
+a^{2} &= 36 \\
+a = 6 \quad &\text{o} \quad a = -6
+\end{aligned}
+$$
+
+La base es positiva: $a = 6$, y la función es $y = 6^x - 5$. Su rango es el de $y = 6^x$ bajado 5: $(-5, \infty)$.
+:::
+
+::: {.error-comun}
+$$
+\begin{aligned}
+a^{2} &= 31 && \text{Incorrecto: se olvidó la asíntota}
+\end{aligned}
+$$
+
+El punto da $a^2 + k = 31$, no $a^2 = 31$. Con $k = -5$, $a^2 = 36$.
+:::
+
+#### Ejercicio 13 (Avanzado)
+
+La gráfica de $y = a^x + k$ pasa por los dos puntos. Halla $a$ y $k$, o muestra que ninguna función exponencial pasa por
+los dos. **(a)** $(0, 3)$ y $(2, 18)$; **(b)** $(0, -1)$ y $(1, -2)$.
+
+::: {.solucion title="Pista"}
+Empieza por el punto en el eje $y$, que da $k$ porque $a^0 = 1$.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $a = 4$ y $k = 2$: $y = 4^x + 2$. (b) Los puntos dan $k = -2$ y $a = 0$; como la base debe ser positiva,
+ninguna función exponencial pasa por los dos.
+
+**(a)**
+
+$$
+\begin{aligned}
+a^{0} + k &= 3 \\
+1 + k &= 3 \\
+k &= 2
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+a^{2} + 2 &= 18 \\
+a^{2} &= 16 \\
+a = 4 \quad &\text{o} \quad a = -4
+\end{aligned}
+$$
+
+La base es positiva: $a = 4$.
+
+**(b)**
+
+$$
+\begin{aligned}
+1 + k &= -1 \\
+k &= -2
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+a^{1} - 2 &= -2 \\
+a &= 0
+\end{aligned}
+$$
+
+Una función exponencial pide $a > 0$, y $a = 0$ no lo cumple. La gráfica lo explica: con $k = -2$, la asíntota es
+$y = -2$, y $a^x - 2 > -2$ para toda base $a$ y todo $x$. El punto $(1, -2)$ está **sobre** la asíntota, y la gráfica nunca
+la toca.
+:::
+
+::: {.error-comun}
+**Incorrecto:** en (a), "$k = 3$".
+
+Eso toma $a^0$ como $0$. Pero $a^0 = 1$, así que el punto $(0, 3)$ da $1 + k = 3$.
+
+**Incorrecto:** en (b), dar $y = 0^x - 2$ como respuesta.
+
+$0^x$ no es una función exponencial: su base no es positiva. La respuesta es que no hay ninguna.
+:::
+
+## Interés compuesto {#sec-interes}
+
+Si se depositan $P$ dólares a una tasa de interés anual $r$ (como decimal) capitalizada $n$ veces al año, la cantidad
+después de $t$ años es
+
+$$
+A(t) = P\left(1 + \frac{r}{n}\right)^{nt},
+$$
+
+como en la [sección 5 de la página de conceptos](l01_concept_funciones_exponenciales.qmd#c5-interes).
+
+#### Ejercicio 14 (Básico)
+
+Se depositan \$2000 al 3.6% de interés anual. Halla la cantidad después de 10 años si el interés se capitaliza **(a)**
+anualmente; **(b)** trimestralmente; **(c)** mensualmente.
+
+::: {.solucion}
+**Respuesta:** (a) \$2848.57; (b) \$2862.05; (c) \$2865.11.
+
+Aquí $P = 2000$, $r = 0.036$ y $t = 10$; solo cambia $n$.
+
+**(a)** Anualmente, $n = 1$:
+
+$$
+\begin{aligned}
+A &= 2000\left(1 + \frac{0.036}{1}\right)^{1 \cdot 10} \\[6pt]
+&= 2000(1.036)^{10} \\
+&\approx 2848.57
+\end{aligned}
+$$
+
+**(b)** Trimestralmente, $n = 4$: cada trimestre paga $\frac{0.036}{4} = 0.009$, y en 10 años hay $4 \cdot 10 = 40$
+trimestres.
+
+$$
+\begin{aligned}
+A &= 2000\left(1 + \frac{0.036}{4}\right)^{4 \cdot 10} \\[6pt]
+&= 2000(1.009)^{40} \\
+&\approx 2862.05
+\end{aligned}
+$$
+
+**(c)** Mensualmente, $n = 12$:
+
+$$
+\begin{aligned}
+A &= 2000\left(1 + \frac{0.036}{12}\right)^{12 \cdot 10} \\[6pt]
+&= 2000(1.003)^{120} \\
+&\approx 2865.11
+\end{aligned}
+$$
+
+Con la misma tasa, capitalizar más veces al año da un poco más.
+:::
+
+::: {.error-comun}
+$$
+\begin{aligned}
+A &= 2000(1.009)^{10} && \text{Incorrecto: el exponente es } nt \text{, no } t
+\end{aligned}
+$$
+
+El exponente cuenta los períodos: 40 trimestres en 10 años.
+
+$$
+\begin{aligned}
+A &= 2000\left(1 + \frac{3.6}{4}\right)^{40} && \text{Incorrecto: la tasa va como decimal}
+\end{aligned}
+$$
+
+3.6% es $0.036$, no $3.6$.
+:::
+
+#### Ejercicio 15 (Intermedio)
+
+¿Cuánto hay que depositar hoy, al 5.2% de interés anual capitalizado trimestralmente, para tener \$7500 dentro de 6
+años? Luego comprueba tu respuesta calculando la cantidad que se obtiene.
+
+::: {.solucion title="Pista"}
+Escribe la fórmula del interés compuesto con $A = 7500$ y despeja $P$.
+:::
+
+::: {.solucion}
+**Respuesta:** \$5500.92, que es $P \approx 5500.9104$ redondeado hacia arriba al centavo. Con ese depósito, la cantidad
+a los 6 años es \$7500.01.
+
+$1 + \frac{0.052}{4} = 1.013$ y $nt = 4 \cdot 6 = 24$, así que $P(1.013)^{24} = 7500$:
+
+$$
+\begin{aligned}
+P &= \frac{7500}{(1.013)^{24}} \\[6pt]
+&\approx 5500.9104
+\end{aligned}
+$$
+
+Un depósito que debe llegar a una meta se redondea **hacia arriba**, al centavo siguiente, como en la
+[sección 5 de la página de conceptos](l01_concept_funciones_exponenciales.qmd#c5-al-reves): \$5500.92. La comprobación:
+
+$$
+\begin{aligned}
+5500.92(1.013)^{24} &\approx 7500.01
+\end{aligned}
+$$
+
+que llega a la meta. ¿Por qué no al centavo más cercano, \$5500.91? Porque se queda corto:
+
+$$
+\begin{aligned}
+5500.91(1.013)^{24} &\approx 7499.9994
+\end{aligned}
+$$
+
+Redondeado al centavo, eso se muestra como \$7500.00, igual que la meta, aunque le falta menos de un centavo. La regla
+de redondear hacia arriba vale también cuando lo que falta no se ve.
+:::
+
+::: {.error-comun}
+$$
+\begin{aligned}
+P &= 7500(1.013)^{24} && \text{Incorrecto: se multiplicó por el factor}
+\end{aligned}
+$$
+
+Eso es lo que llegarían a ser \$7500 en 6 años, más que la meta. El principal es lo que, **multiplicado** por
+$(1.013)^{24}$, da \$7500: hay que dividir.
+:::
+
+## Juicio y transferencia {#sec-juicio}
+
+#### Ejercicio 16 (Intermedio)
+
+¿Verdadero o falso? Da la razón.
+
+1. La gráfica de $y = 5^x - 2$ nunca toca la recta $y = -2$.
+2. $y = -3^x$ y $y = (-3)^x$ son la misma función.
+3. Si $a > 1$, entonces $a^x > 1$ para todo $x$.
+4. Se depositan \$2000 por 10 años con interés capitalizado anualmente. Si la tasa se duplica, de 3% a 6%, el interés
+   ganado se duplica.
+5. En la misma cuenta al 3%, capitalizar diariamente en vez de anualmente duplica el interés.
+6. $y = 2^{x+3}$ es 8 veces $y = 2^x$.
+7. El rango de $y = -2^x + 3$ es $(3, \infty)$.
+8. Las gráficas de $y = 7^x$ y $y = \left(\frac{1}{7}\right)^x$ se cortan en un solo punto, que está en el eje $y$.
+
+::: {.solucion}
+**Respuesta:** (1) V; (2) F; (3) F; (4) F; (5) F; (6) V; (7) F; (8) V.
+
+1. **Verdadero.** $5^x > 0$ para todo $x$, así que $5^x - 2 > -2$: la gráfica queda siempre por encima de su asíntota
+   $y = -2$.
+2. **Falso.** $-3^x$ es el opuesto de $3^x$: está definida para todo $x$ y es siempre negativa. $(-3)^x$ tiene base
+   negativa, no es una función exponencial y ni siquiera está definida en $x = \frac{1}{2}$. En $x = 2$: $-3^2 = -9$,
+   mientras que $(-3)^2 = 9$.
+3. **Falso.** Para $x < 0$, $a^x < 1$: con $a = 2$, $2^{-1} = \frac{1}{2}$. Y en $x = 0$, $a^0 = 1$. Lo cierto: si $a > 1$,
+   $a^x > 1$ exactamente para $x > 0$.
+4. **Falso.** El interés es $A - P$:
+
+   $$
+   \begin{aligned}
+   2000(1.03)^{10} - 2000 &\approx 687.83
+   \end{aligned}
+   $$
+
+   $$
+   \begin{aligned}
+   2000(1.06)^{10} - 2000 &\approx 1581.70
+   \end{aligned}
+   $$
+
+   Al 6% se gana **más del doble**: $2 \cdot 687.83 = 1375.66$, menos que $1581.70$, porque el interés también gana
+   interés. En un solo año el interés sí se duplicaría exactamente, de $2000 \cdot 0.03$ a $2000 \cdot 0.06$.
+5. **Falso.** Capitalizado diariamente,
+
+   $$
+   \begin{aligned}
+   2000\left(1 + \frac{0.03}{365}\right)^{3650} - 2000 &\approx 699.68
+   \end{aligned}
+   $$
+
+   apenas más que \$687.83, lejos del doble. Lo cierto: capitalizar más veces aumenta el interés, pero poco.
+6. **Verdadero.** $2^{x+3} = 2^3 \cdot 2^x = 8 \cdot 2^x$ para todo $x$.
+7. **Falso.** $2^x > 0$, así que $-2^x < 0$ y $-2^x + 3 < 3$: el rango es $(-\infty, 3)$.
+8. **Verdadero.** $\left(\frac{1}{7}\right)^x = 7^{-x}$, y $7^x = 7^{-x}$ solo si $x = -x$, es decir, si $x = 0$ (como
+   $y = 7^x$ crece, potencias iguales tienen el mismo exponente). El único punto común es $(0, 1)$, en el eje $y$.
+:::
+
+::: {.error-comun}
+**Incorrecto:** en (3), "verdadero: $2^1 = 2$, $2^2 = 4$, $2^3 = 8$, todos mayores que 1".
+
+Esos ejemplos solo miran $x > 0$. Un "para todo $x$" incluye los negativos y el cero: $2^{-1} = \frac{1}{2}$ y $2^0 = 1$ no
+son mayores que 1.
+:::
+
+#### Ejercicio 17 (Avanzado)
+
+Tienes \$6000 para depositar. Una cooperativa añade un bono de \$300 al abrir la cuenta y paga 3% de interés anual
+capitalizado anualmente. Un banco no añade nada y paga 4.5% de interés anual capitalizado mensualmente.
+
+**(a)** Calcula cuánto tendría cada cuenta al final de cada uno de los años 1 a 5.
+
+**(b)** ¿Cuál escogerías si necesitas el dinero en 2 años? ¿Y en 5 años?
+
+**(c)** ¿A partir de qué año completo va delante el banco?
+
+::: {.solucion title="Pista"}
+Escribe primero la cantidad de cada cuenta después de $t$ años con la fórmula del interés compuesto.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) La tabla de abajo. (b) En 2 años, la cooperativa; en 5 años, el banco. (c) Desde el año 4.
+
+**(a)** En la cooperativa, el principal es $6000 + 300 = 6300$, y la cantidad después de $t$ años es
+$6300(1 + 0.03)^t = 6300(1.03)^t$. En el banco, $1 + \frac{0.045}{12} = 1.00375$, y la cantidad es $6000(1.00375)^{12t}$.
+En el año 2:
+
+$$
+\begin{aligned}
+6300(1.03)^{2} &\approx 6683.67
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+6000(1.00375)^{24} &\approx 6563.94
+\end{aligned}
+$$
+
+| Año | Cooperativa | Banco |
+|:---:|---:|---:|
+| 1 | \$6489.00 | \$6275.64 |
+| 2 | \$6683.67 | \$6563.94 |
+| 3 | \$6884.18 | \$6865.49 |
+| 4 | \$7090.71 | \$7180.89 |
+| 5 | \$7303.43 | \$7510.77 |
+
+**(b)** En 2 años, la cooperativa da más: \$6683.67 contra \$6563.94. En 5 años, el banco: \$7510.77 contra \$7303.43.
+
+**(c)** En el año 3 la cooperativa todavía va delante (\$6884.18 contra \$6865.49); en el año 4 el banco la pasa (\$7180.89
+contra \$7090.71). Y ya no la suelta: cada año, el banco multiplica su cantidad por $(1.00375)^{12}$, que es mayor que el
+$1.03$ de la cooperativa. El bono da ventaja al principio; la tasa mayor, con el tiempo.
+:::
+
+::: {.error-comun}
+**Incorrecto:** "el banco, porque su tasa es mayor".
+
+La tasa sola no decide: el bono hace que la cooperativa vaya delante los primeros 3 años. Hay que comparar las cantidades
+en el plazo que importa.
+
+**Incorrecto:** calcular la cooperativa como $6000(1.03)^t$.
+
+El bono se deposita al abrir la cuenta, así que también gana interés: el principal es \$6300.
+:::
+
+## Casos especiales y errores comunes {#sec-casos}
+
+::: {.error-comun}
+**Incorrecto:** al buscar la base de $y = a^x$ se llega a $a^2 = 49$, y se responde "$a = \pm 7$".
+
+La ecuación tiene dos soluciones, $a = 7$ y $a = -7$, pero solo $a = 7$ es una base: la definición pide $a > 0$.
+:::
+
+::: {.error-comun}
+Se depositan \$1200 al 5% de interés anual capitalizado diariamente, por 10 años. El factor diario es
+$1 + \frac{0.05}{365} \approx 1.000137$, con 7 cifras, y no termina: se deja entero en la calculadora.
+
+$$
+\begin{aligned}
+1200\left(1 + \frac{0.05}{365}\right)^{3650} &\approx 1728.59 && \text{Incorrecto: el factor se redondeó a } 1.0001
+\end{aligned}
+$$
+
+Con el factor redondeado, $1200(1.0001)^{3650} \approx 1728.59$: ese es el valor de otra potencia.
+
+Con el factor sin redondear,
+
+$$
+\begin{aligned}
+1200\left(1 + \frac{0.05}{365}\right)^{3650} &\approx 1978.40
+\end{aligned}
+$$
+
+El exponente $3650$ multiplica el efecto del redondeo: \$1728.59 en vez de \$1978.40. El factor $1 + \frac{r}{n}$ no se
+redondea; solo la cantidad final.
+:::
+
+::: {.error-comun}
+Al resolver $2^x + 3 = 3$ se responde $x = 0$. Pero al sustituir:
+
+$$
+\begin{aligned}
+2^{0} + 3 &= 3 && \text{Incorrecto: } 2^0 = 1 \text{, y el lado izquierdo es } 4
+\end{aligned}
+$$
+
+La ecuación $2^x = 0$ no tiene solución: $2^x > 0$ para todo $x$. En la gráfica, $y = 2^x + 3$ nunca llega a su asíntota
+$y = 3$.
+:::
+
+::: {.error-comun}
+Al buscar $y = a^x$ que pase por $(0, 5)$ se responde $a = 5$. Pero al sustituir el punto:
+
+$$
+\begin{aligned}
+5^{0} &= 5 && \text{Incorrecto: } a^0 = 1 \text{ para toda base}
+\end{aligned}
+$$
+
+No hay ninguna: $a^0 = 1$ para toda base $a$, así que toda gráfica de $y = a^x$ pasa por $(0, 1)$ y ninguna pasa por
+$(0, 5)$.
+:::
