@@ -1,0 +1,2066 @@
+---
+title: "Funciones logarítmicas: definición, gráficas, logaritmo común y logaritmo natural: ejercicios"
+unit: "A"
+lesson: 3
+type: exercises
+tags: [función logarítmica, función inversa, logaritmo común, logaritmo natural, asíntota vertical, dominio, decibeles]
+difficulty: introductory
+---
+
+# Funciones logarítmicas: definición, gráficas, logaritmo común y logaritmo natural: ejercicios
+
+> **Página de conceptos:** [Funciones logarítmicas: definición, gráficas, logaritmo común y logaritmo natural](l03_concept_funciones_logaritmicas.qmd). Léela primero.
+
+Para una base $a > 0$, $a \neq 1$, la **forma logarítmica** $\log_a x = y$ equivale a la **forma exponencial** $a^y = x$: el
+logaritmo es el exponente. $\log$ sin base es el **logaritmo común**, de base 10, y $\ln$ es el **logaritmo natural**, de
+base $e$. En esta página, un valor de calculadora se da con 4 cifras significativas, y los valores intermedios no se
+redondean. Intenta cada ejercicio antes de abrir la solución.
+
+## Usar la definición {#sec-definicion}
+
+Las dos formas están en la [sección 1 de la página de conceptos](l03_concept_funciones_logaritmicas.qmd#c1-formas), y también
+las [cuatro propiedades](l03_concept_funciones_logaritmicas.qmd#c1-propiedades).
+
+#### Ejercicio 1 (Básico)
+
+Escribe cada igualdad en la otra forma: la exponencial en forma logarítmica, y la logarítmica en forma exponencial.
+
+**(a)** $6^4 = 1296$
+
+**(b)** $\log_{32} 8 = \frac{3}{5}$
+
+**(c)** $10^{-5} = \frac{1}{100000}$
+
+**(d)** $\log_{1/3} 81 = -4$
+
+**(e)** $e^y = 7$
+
+**(f)** $\log x = \frac{5}{2}$
+
+::: {.guiado}
+::: {.paso}
+**(a)** $6^4 = 1296$ equivale a
+
+- $\log_4 1296 = 6$
+
+  El 4 es el exponente, y el logaritmo es el exponente: va solo, al otro lado. La base es 6.
+- [$\log_6 1296 = 4$]{.correcta}
+- $\log_{1296} 6 = 4$
+
+  La base y el número están intercambiados: esto dice $1296^4 = 6$.
+:::
+
+::: {.paso}
+**(b)** $\log_{32} 8 = \frac{3}{5}$ equivale a
+
+- [$32^{3/5} = 8$]{.correcta}
+- $8^{3/5} = 32$
+
+  La base es el subíndice, 32; el 8 es el número que resulta.
+- $\left(\frac{3}{5}\right)^{32} = 8$
+
+  $\frac{3}{5}$ es el logaritmo, y el logaritmo es el exponente, no la base.
+:::
+
+::: {.paso}
+**(c)** $10^{-5} = \frac{1}{100000}$ equivale a
+
+- $\log(-5) = \frac{1}{100000}$
+
+  $-5$ es el exponente: es el valor del logaritmo, no el número que va dentro.
+- $\log\left(\frac{1}{100000}\right) = 5$
+
+  Se perdió el signo del exponente: $10^5$ es $100000$.
+- [$\log\left(\frac{1}{100000}\right) = -5$]{.correcta}
+:::
+
+::: {.paso}
+**(d)** $\log_{1/3} 81 = -4$ equivale a
+
+- $81^{-4} = \frac{1}{3}$
+
+  La base y el número están intercambiados: la base es el subíndice, $\frac{1}{3}$.
+- [$\left(\frac{1}{3}\right)^{-4} = 81$]{.correcta}
+- $(-4)^{1/3} = 81$
+
+  $-4$ es el exponente, no la base. Además, una base nunca es negativa.
+:::
+
+::: {.paso}
+**(e)** $e^y = 7$ equivale a
+
+- $\ln y = 7$
+
+  Esto dice $e^7 = y$: el exponente y el número están intercambiados.
+- $\log 7 = y$
+
+  Esto dice $10^y = 7$. Con base $e$ el logaritmo es $\ln$.
+- [$\ln 7 = y$]{.correcta}
+:::
+
+::: {.paso}
+**(f)** $\log x = \frac{5}{2}$ equivale a
+
+- [$10^{5/2} = x$]{.correcta}
+- $x^{10} = \frac{5}{2}$
+
+  10 es la base, no el exponente: el exponente es el logaritmo, $\frac{5}{2}$.
+- $e^{5/2} = x$
+
+  Esto equivale a $\ln x = \frac{5}{2}$. $\log$ sin base es de base 10.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $\log_6 1296 = 4$; (b) $32^{3/5} = 8$; (c) $\log\left(\frac{1}{100000}\right) = -5$; (d)
+$\left(\frac{1}{3}\right)^{-4} = 81$; (e) $\ln 7 = y$; (f) $10^{5/2} = x$.
+
+En las dos formas hay los mismos tres datos: la base, el exponente y el número. La base es la misma en las dos, y el
+logaritmo es el exponente.
+
+**(a)** Base 6, exponente 4, número 1296: $\log_6 1296 = 4$.
+
+**(b)** Base 32, exponente $\frac{3}{5}$, número 8: $32^{3/5} = 8$. Se comprueba con una raíz:
+
+$$
+\begin{aligned}
+32^{3/5} &= \left(\sqrt[5]{32}\right)^3 \\
+&= 2^3 \\
+&= 8
+\end{aligned}
+$$
+
+**(c)** Base 10, exponente $-5$, número $\frac{1}{100000}$. Con base 10 se escribe $\log$, sin la base:
+$\log\left(\frac{1}{100000}\right) = -5$.
+
+**(d)** Base $\frac{1}{3}$, exponente $-4$, número 81. Se comprueba:
+
+$$
+\begin{aligned}
+\left(\frac{1}{3}\right)^{-4} &= 3^4 \\
+&= 81
+\end{aligned}
+$$
+
+**(e)** Base $e$, exponente $y$, número 7. Con base $e$ se escribe $\ln$: $\ln 7 = y$.
+
+**(f)** $\log$ sin base es de base 10. Exponente $\frac{5}{2}$, número $x$: $10^{5/2} = x$.
+:::
+
+::: {.error-comun}
+$$
+\begin{aligned}
+\log_{4} 1296 &= 6 && \text{Incorrecto: en } 6^4 \text{ el exponente es 4, y se tomó como base}
+\end{aligned}
+$$
+
+La base del logaritmo es la base de la potencia, 6:
+
+$$
+\begin{aligned}
+\log_{6} 1296 &= 4
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 2 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Evalúa sin calculadora, en forma exacta.
+
+**(a)** $\log_5 625$
+
+**(b)** $\log_2\left(\frac{1}{32}\right)$
+
+**(c)** $\log_{81} 27$
+
+**(d)** $\log_{1/4} 64$
+
+::: {.guiado}
+Escribe cada valor como decimal.
+
+**(a)** $\log_5 625 =$ [$4$]{.casilla}
+
+**(b)** $\log_2\left(\frac{1}{32}\right) =$ [$-5$]{.casilla}
+
+**(c)** $\log_{81} 27 =$ [$0.75$]{.casilla}
+
+**(d)** $\log_{1/4} 64 =$ [$-3$]{.casilla}
+
+::: {.paso}
+En (c), la base y el número son potencias de 3: $81 = 3^m$ con $m =$ [$4$]{.casilla} y $27 = 3^n$ con $n =$ [$3$]{.casilla}
+:::
+
+::: {.paso}
+Sea $y = \log_{81} 27$, es decir, $81^y = 27$. Escrita con potencias de 3, esta igualdad da
+
+- $3y = 4$
+
+  Los números están intercambiados: $81^y$ es $\left(3^4\right)^y$, así que el 4 multiplica a $y$.
+- [$4y = 3$]{.correcta}
+- $4 + y = 3$
+
+  En $\left(3^4\right)^y$ los exponentes se multiplican. Se suman en un producto, $3^4 \cdot 3^y$.
+:::
+
+::: {.paso}
+En (d), el signo del exponente es
+
+- positivo, porque 64 es mayor que 1
+
+  Con la base $\frac{1}{4}$, un exponente positivo da un número menor que 1.
+- positivo, porque la base es positiva
+
+  El signo de la base no decide el del exponente: $4^{-1}$ también tiene base positiva.
+- [negativo, porque la base es menor que 1 y 64 es mayor que 1]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $4$; (b) $-5$; (c) $\frac{3}{4} = 0.75$, con $m = 4$ y $n = 3$; (d) $-3$.
+
+Cada logaritmo es un exponente: se busca la potencia de la base que da el número.
+
+**(a)**
+
+$$
+\begin{aligned}
+\log_{5} 625 &= \log_{5} 5^4 \\
+&= 4 && \text{el exponente de 5 que da 625}
+\end{aligned}
+$$
+
+**(b)**
+
+$$
+\begin{aligned}
+\log_{2}\left(\frac{1}{32}\right) &= \log_{2} 2^{-5} && \text{porque } 2^5 = 32 \\
+&= -5
+\end{aligned}
+$$
+
+**(c)** 27 no es una potencia de 81 con exponente entero, pero los dos son potencias de 3: $81 = 3^4$ y $27 = 3^3$. Sea
+$y = \log_{81} 27$.
+
+$$
+\begin{aligned}
+81^y &= 27 && \text{forma exponencial} \\
+\left(3^4\right)^y &= 3^3 && \text{todo en base 3} \\
+3^{4y} &= 3^3 \\
+4y &= 3 && \text{potencias iguales de 3: exponentes iguales} \\
+y &= \frac{3}{4}
+\end{aligned}
+$$
+
+Como decimal, $\frac{3}{4} = 0.75$.
+
+**(d)** Sea $y = \log_{1/4} 64$.
+
+$$
+\begin{aligned}
+\left(\frac{1}{4}\right)^y &= 64 && \text{forma exponencial} \\
+4^{-y} &= 4^3 && \text{todo en base 4} \\
+-y &= 3 \\
+y &= -3
+\end{aligned}
+$$
+
+Una base menor que 1 da un número mayor que 1 solo con un exponente negativo.
+:::
+
+::: {.error-comun}
+$$
+\begin{aligned}
+\log_{81} 27 &= \frac{27}{81} && \text{Incorrecto: el logaritmo es un exponente, no un cociente}
+\end{aligned}
+$$
+
+$\frac{27}{81}$ es $\frac{1}{3}$, y $81^{1/3}$ no es 27: es la raíz cúbica de 81, que es menor que 5 porque $5^3 = 125$. El exponente
+correcto es $\frac{3}{4}$:
+
+$$
+\begin{aligned}
+81^{3/4} &= \left(\sqrt[4]{81}\right)^3 \\
+&= 3^3 \\
+&= 27
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Evalúa sin calculadora, en forma exacta.
+
+**(a)** $\log_3 729$
+
+**(b)** $\log_7\left(\frac{1}{49}\right)$
+
+**(c)** $\log_{16} 32$
+
+**(d)** $\log_{1/5} 125$
+
+::: {.guiado}
+Escribe cada valor como decimal.
+
+**(a)** $\log_3 729 =$ [$6$]{.casilla}
+
+**(b)** $\log_7\left(\frac{1}{49}\right) =$ [$-2$]{.casilla}
+
+**(c)** $\log_{16} 32 =$ [$1.25$]{.casilla}
+
+**(d)** $\log_{1/5} 125 =$ [$-3$]{.casilla}
+
+::: {.paso}
+En (c), la base y el número son potencias de 2: $16 = 2^m$ con $m =$ [$4$]{.casilla} y $32 = 2^n$ con $n =$ [$5$]{.casilla}
+:::
+
+::: {.paso}
+Sea $y = \log_{16} 32$, es decir, $16^y = 32$. Escrita con potencias de 2, esta igualdad da
+
+- [$4y = 5$]{.correcta}
+- $5y = 4$
+
+  Los números están intercambiados: $16^y$ es $\left(2^4\right)^y$, así que el 4 multiplica a $y$.
+- $4 + y = 5$
+
+  En $\left(2^4\right)^y$ los exponentes se multiplican. Se suman en un producto, $2^4 \cdot 2^y$.
+:::
+
+::: {.paso}
+En (d), el signo del exponente es
+
+- positivo, porque 125 es mayor que 1
+
+  Con la base $\frac{1}{5}$, un exponente positivo da un número menor que 1.
+- [negativo, porque la base es menor que 1 y 125 es mayor que 1]{.correcta}
+- positivo, porque la base es positiva
+
+  El signo de la base no decide el del exponente: $5^{-1}$ también tiene base positiva.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $6$; (b) $-2$; (c) $\frac{5}{4} = 1.25$, con $m = 4$ y $n = 5$; (d) $-3$.
+
+**(a)**
+
+$$
+\begin{aligned}
+\log_{3} 729 &= \log_{3} 3^6 \\
+&= 6
+\end{aligned}
+$$
+
+**(b)**
+
+$$
+\begin{aligned}
+\log_{7}\left(\frac{1}{49}\right) &= \log_{7} 7^{-2} \\
+&= -2
+\end{aligned}
+$$
+
+**(c)** Sea $y = \log_{16} 32$, con $16 = 2^4$ y $32 = 2^5$.
+
+$$
+\begin{aligned}
+16^y &= 32 && \text{forma exponencial} \\
+\left(2^4\right)^y &= 2^5 && \text{todo en base 2} \\
+4y &= 5 \\
+y &= \frac{5}{4}
+\end{aligned}
+$$
+
+Como decimal, $\frac{5}{4} = 1.25$.
+
+**(d)** Sea $y = \log_{1/5} 125$.
+
+$$
+\begin{aligned}
+\left(\frac{1}{5}\right)^y &= 125 && \text{forma exponencial} \\
+5^{-y} &= 5^3 && \text{todo en base 5} \\
+y &= -3
+\end{aligned}
+$$
+
+Una base menor que 1 da un número mayor que 1 solo con un exponente negativo.
+:::
+::::
+
+:::: {.variante}
+Evalúa sin calculadora, en forma exacta.
+
+**(a)** $\log 10000000$
+
+**(b)** $\log_6\left(\frac{1}{216}\right)$
+
+**(c)** $\log_4 128$
+
+**(d)** $\log_{1/3} 9$
+
+::: {.guiado}
+Escribe cada valor como decimal.
+
+**(a)** $\log 10000000 =$ [$7$]{.casilla}
+
+**(b)** $\log_6\left(\frac{1}{216}\right) =$ [$-3$]{.casilla}
+
+**(c)** $\log_4 128 =$ [$3.5$]{.casilla}
+
+**(d)** $\log_{1/3} 9 =$ [$-2$]{.casilla}
+
+::: {.paso}
+En (c), la base y el número son potencias de 2: $4 = 2^m$ con $m =$ [$2$]{.casilla} y $128 = 2^n$ con $n =$ [$7$]{.casilla}
+:::
+
+::: {.paso}
+Sea $y = \log_4 128$, es decir, $4^y = 128$. Escrita con potencias de 2, esta igualdad da
+
+- $7y = 2$
+
+  Los números están intercambiados: $4^y$ es $\left(2^2\right)^y$, así que el 2 multiplica a $y$.
+- $2 + y = 7$
+
+  En $\left(2^2\right)^y$ los exponentes se multiplican. Se suman en un producto, $2^2 \cdot 2^y$.
+- [$2y = 7$]{.correcta}
+:::
+
+::: {.paso}
+En (d), el signo del exponente es
+
+- [negativo, porque la base es menor que 1 y 9 es mayor que 1]{.correcta}
+- positivo, porque 9 es mayor que 1
+
+  Con la base $\frac{1}{3}$, un exponente positivo da un número menor que 1.
+- positivo, porque la base es positiva
+
+  El signo de la base no decide el del exponente: $3^{-1}$ también tiene base positiva.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $7$; (b) $-3$; (c) $\frac{7}{2} = 3.5$, con $m = 2$ y $n = 7$; (d) $-2$.
+
+**(a)** $\log$ sin base es de base 10:
+
+$$
+\begin{aligned}
+\log 10000000 &= \log 10^7 \\
+&= 7
+\end{aligned}
+$$
+
+**(b)**
+
+$$
+\begin{aligned}
+\log_{6}\left(\frac{1}{216}\right) &= \log_{6} 6^{-3} \\
+&= -3
+\end{aligned}
+$$
+
+**(c)** Sea $y = \log_4 128$, con $4 = 2^2$ y $128 = 2^7$.
+
+$$
+\begin{aligned}
+4^y &= 128 && \text{forma exponencial} \\
+\left(2^2\right)^y &= 2^7 && \text{todo en base 2} \\
+2y &= 7 \\
+y &= \frac{7}{2}
+\end{aligned}
+$$
+
+Como decimal, $\frac{7}{2} = 3.5$.
+
+**(d)** Sea $y = \log_{1/3} 9$.
+
+$$
+\begin{aligned}
+\left(\frac{1}{3}\right)^y &= 9 && \text{forma exponencial} \\
+3^{-y} &= 3^2 && \text{todo en base 3} \\
+y &= -2
+\end{aligned}
+$$
+
+Una base menor que 1 da un número mayor que 1 solo con un exponente negativo.
+:::
+::::
+:::::
+
+#### Ejercicio 3 (Intermedio)
+
+Simplifica sin calculadora.
+
+**(a)** $\log_7 7^{-4}$
+
+**(b)** $6^{\log_6 35}$
+
+**(c)** $\ln e^{2x - 1}$
+
+**(d)** $10^{2 + \log 3}$
+
+**(e)** $\log_6\left(\log_2 64\right)$
+
+**(f)** $2^{-\log_2 9}$
+
+**(g)** ¿Para qué $x$ se cumple $e^{\ln(2x - 1)} = 2x - 1$? ¿Y la igualdad que obtuviste en (c)?
+
+::: {.solucion}
+**Respuesta:** (a) $-4$; (b) $35$; (c) $2x - 1$; (d) $300$; (e) $1$; (f) $\frac{1}{9}$; (g) la primera, para
+$x > \frac{1}{2}$; la de (c), para todo $x$.
+
+**(a)** Por $\log_a a^x = x$, el logaritmo con base 7 de $7^{-4}$ es $-4$.
+
+**(b)** Por $a^{\log_a x} = x$, con 35 positivo, el resultado es $35$.
+
+**(c)** $\ln$ tiene base $e$, así que deshace la potencia de $e$ y queda el exponente completo: $2x - 1$.
+
+**(d)** Primero se separa la suma del exponente:
+
+$$
+\begin{aligned}
+10^{2 + \log 3} &= 10^2 \cdot 10^{\log 3} && \text{ley de exponentes} \\
+&= 100 \cdot 3 && 10^{\log 3} = 3 \\
+&= 300
+\end{aligned}
+$$
+
+**(e)** De adentro hacia afuera:
+
+$$
+\begin{aligned}
+\log_{6}\left(\log_{2} 64\right) &= \log_{6} 6 && \text{porque } 2^6 = 64 \\
+&= 1
+\end{aligned}
+$$
+
+**(f)** El signo menos del exponente da un recíproco:
+
+$$
+\begin{aligned}
+2^{-\log_{2} 9} &= \frac{1}{2^{\log_{2} 9}} \\[6pt]
+&= \frac{1}{9}
+\end{aligned}
+$$
+
+**(g)** En $e^{\ln(2x - 1)}$ lo que está dentro del logaritmo es $2x - 1$, y tiene que ser positivo: $x > \frac{1}{2}$. Para los
+demás $x$ el lado izquierdo no existe. En (c), dentro del logaritmo está $e^{2x - 1}$, que es positivo para todo $x$: la
+igualdad se cumple siempre.
+:::
+
+::: {.error-comun}
+$$
+\begin{aligned}
+10^{2 + \log 3} &= 100 + 3 && \text{Incorrecto: una suma en el exponente es un producto de potencias}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+10^{2 + \log 3} &= 100 \cdot 3
+\end{aligned}
+$$
+
+En (f):
+
+$$
+\begin{aligned}
+2^{-\log_{2} 9} &= -9 && \text{Incorrecto: una potencia de 2 es positiva}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+2^{-\log_{2} 9} &= \frac{1}{9}
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 4 (Intermedio)
+
+Halla el número $x$ o la base $a$.
+
+**(a)** $\log_6 x = -2$
+
+**(b)** $\log_{25} x = \frac{3}{2}$
+
+**(c)** $\log_a 64 = 6$
+
+**(d)** $\log_a\left(\frac{1}{27}\right) = -3$
+
+**(e)** $\log_a 8 = \frac{3}{4}$
+
+::: {.solucion}
+**Respuesta:** (a) $x = \frac{1}{36}$; (b) $x = 125$; (c) $a = 2$; (d) $a = 3$; (e) $a = 16$.
+
+En todas, el primer paso es la forma exponencial.
+
+**(a)**
+
+$$
+\begin{aligned}
+x &= 6^{-2} \\
+&= \frac{1}{36}
+\end{aligned}
+$$
+
+**(b)**
+
+$$
+\begin{aligned}
+x &= 25^{3/2} \\
+&= \left(\sqrt{25}\right)^3 \\
+&= 125
+\end{aligned}
+$$
+
+**(c)**
+
+$$
+\begin{aligned}
+\log_{a} 64 &= 6 \\
+a^6 &= 64 \\
+a = 2 \quad &\text{o} \quad a = -2
+\end{aligned}
+$$
+
+Una base es positiva, así que se descarta $-2$ y queda $a = 2$.
+
+**(d)**
+
+$$
+\begin{aligned}
+a^{-3} &= \frac{1}{27} \\[6pt]
+a^3 &= 27 && \text{recíprocos de los dos lados} \\
+a &= 3
+\end{aligned}
+$$
+
+**(e)** Para quitar el exponente $\frac{3}{4}$, los dos lados se elevan a $\frac{4}{3}$:
+
+$$
+\begin{aligned}
+a^{3/4} &= 8 \\
+\left(a^{3/4}\right)^{4/3} &= 8^{4/3} \\
+a &= \left(\sqrt[3]{8}\right)^4 \\
+a &= 16
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (a):
+
+$$
+\begin{aligned}
+\log_{6} x &= -2 \\
+x &= 6 \cdot (-2) && \text{Incorrecto: el logaritmo es un exponente, no un factor}
+\end{aligned}
+$$
+
+El producto es $-12$, que ni siquiera tiene logaritmo. Lo correcto es $x = 6^{-2}$.
+
+En (e):
+
+$$
+\begin{aligned}
+\log_{a} 8 &= \frac{3}{4} \\[6pt]
+a &= 8^{3/4} && \text{Incorrecto: la base y el número están intercambiados}
+\end{aligned}
+$$
+
+Eso resuelve $\log_8 a = \frac{3}{4}$. Aquí la base es $a$ y el número es 8: $a^{3/4} = 8$.
+:::
+
+#### Ejercicio 5 (Intermedio)
+
+**(a)** Explica, a partir de $5^y$, por qué ni 0 ni $-25$ tienen logaritmo con base 5.
+
+**(b)** Un compañero contesta $\log_5 (-25) = -2$. ¿De qué número es $-2$ el logaritmo con base 5?
+
+**(c)** ¿Por qué 1 no puede ser una base? Prueba con $\log_1 7$ y con $\log_1 1$.
+
+**(d)** Sin calculadora, ¿entre qué dos números enteros consecutivos está $\log_5 60$?
+
+**(e)** ¿Cómo sabes que 60 tiene un solo logaritmo con base 5?
+
+::: {.solucion}
+**Respuesta:** (a) porque $5^y > 0$ para todo $y$; (b) de $\frac{1}{25}$; (c) porque $1^y = 1$ para todo $y$: 7 no tendría
+logaritmo y 1 los tendría todos; (d) entre 2 y 3; (e) porque $5^x$ crece, así que es uno a uno.
+
+**(a)** $\log_5 0 = y$ equivale a $5^y = 0$, y $\log_5(-25) = y$ equivale a $5^y = -25$. Como $5^y$ es positivo para todo $y$,
+ninguna de las dos tiene solución.
+
+**(b)** El número cuyo logaritmo con base 5 es $-2$ es $5^{-2}$:
+
+$$
+\begin{aligned}
+5^{-2} &= \frac{1}{25}
+\end{aligned}
+$$
+
+El signo menos del exponente da un recíproco, no un número negativo.
+
+**(c)** $\log_1 7 = y$ equivale a $1^y = 7$, y eso nunca pasa, porque $1^y = 1$. $\log_1 1 = y$ equivale a $1^y = 1$, que se
+cumple con cualquier $y$: no habría un valor, sino infinitos.
+
+**(d)** $5^2 = 25$ y $5^3 = 125$, y 60 está entre 25 y 125. Como $5^x$ crece, el exponente que da 60 está entre 2 y 3:
+
+$$
+2 < \log_5 60 < 3
+$$
+
+**(e)** $5^x$ crece: si un exponente es mayor que otro, su potencia también es mayor. Por eso dos exponentes distintos nunca
+dan los dos 60. Es lo que significa ser uno a uno
+([sección 1 de la página de conceptos](l03_concept_funciones_logaritmicas.qmd#c1-inversa)).
+:::
+
+::: {.error-comun}
+$$
+\begin{aligned}
+\log_{5} 60 &= \frac{60}{5} && \text{Incorrecto: el logaritmo no es un cociente}
+\end{aligned}
+$$
+
+El cociente es 12, y $5^{12}$ es mucho mayor que 60, porque ya $5^3 = 125$. Lo que se busca es el exponente:
+
+$$
+5^2 < 60 < 5^3
+$$
+:::
+
+## Gráficas {#sec-graficas}
+
+El reflejo en la recta $y = x$ y lo que decide la base están en la
+[sección 2 de la página de conceptos](l03_concept_funciones_logaritmicas.qmd#c2-reflejo).
+
+#### Ejercicio 6 (Básico)
+
+Sea $f(x) = \left(\frac{1}{3}\right)^x$.
+
+**(a)** Haz una tabla de $f$ con los enteros $x$ desde $-2$ hasta 2.
+
+**(b)** Usa solo esa tabla para hacer una de $f^{-1}(x) = \log_{1/3} x$, y explica por qué basta.
+
+**(c)** Traza las dos gráficas y la recta $y = x$.
+
+**(d)** Da el dominio, el rango, la asíntota y el intercepto de cada función, y di si crece o decrece. ¿Qué cosas se
+intercambiaron y cuál no?
+
+::: {.solucion}
+**Respuesta:** (a) y (b) en las tablas de abajo; (c) en la figura; (d) se intercambiaron el dominio y el rango, las asíntotas
+$y = 0$ y $x = 0$, y los interceptos $(0, 1)$ y $(1, 0)$; no se intercambió que las dos decrecen.
+
+**(a)** Un exponente negativo da un recíproco: $f(-2) = 3^2 = 9$ y $f(-1) = 3$.
+
+| $x$ | $-2$ | $-1$ | $0$ | $1$ | $2$ |
+|:--|:--|:--|:--|:--|:--|
+| $f(x)$ | $9$ | $3$ | $1$ | $\frac{1}{3}$ | $\frac{1}{9}$ |
+
+**(b)** Son las mismas parejas, con las filas intercambiadas:
+
+| $x$ | $9$ | $3$ | $1$ | $\frac{1}{3}$ | $\frac{1}{9}$ |
+|:--|:--|:--|:--|:--|:--|
+| $f^{-1}(x)$ | $-2$ | $-1$ | $0$ | $1$ | $2$ |
+
+Basta con intercambiarlas porque $f^{-1}(x) = y$ equivale a $f(y) = x$: cada salida de $f$ es una entrada de $f^{-1}$. Por
+ejemplo, $f(-2) = 9$ dice que $\log_{1/3} 9 = -2$.
+
+**(c)** Cada punto $(p, q)$ de la gráfica de $f$ da el punto $(q, p)$ de la de $f^{-1}$: su reflejo en la recta $y = x$.
+
+![$f(x) = \left(\frac{1}{3}\right)^x$, su inversa $f^{-1}(x) = \log_{1/3} x$ y la recta $y = x$.](assets/l03_exercises_ej6.svg){#fig-ej6 width="100%" fig-alt="En azul, la curva y = (1/3)^x, que decrece, con los puntos marcados (-1, 3) y (0, 1); por la derecha se acerca al eje x. En rojo, y = log con base 1/3 de x, que también decrece, con los puntos marcados (3, -1) y (1, 0); cerca del eje y sube y sale por arriba de la ventana. Las dos curvas son reflejo una de la otra en la recta punteada y = x."}
+
+**(d)**
+
+| | $f(x) = \left(\frac{1}{3}\right)^x$ | $f^{-1}(x) = \log_{1/3} x$ |
+|:--|:--|:--|
+| Dominio | $\mathbb{R}$ | $(0, \infty)$ |
+| Rango | $(0, \infty)$ | $\mathbb{R}$ |
+| Asíntota | horizontal, $y = 0$ | vertical, $x = 0$ |
+| Intercepto | en $y$: $(0, 1)$ | en $x$: $(1, 0)$ |
+| Crece o decrece | decrece | decrece |
+
+El dominio, el rango, la asíntota y el intercepto cambian $x$ por $y$. Que las dos decrecen no se intercambia.
+:::
+
+::: {.error-comun}
+**Incorrecto:** "$f^{-1}$ crece, porque es la inversa de una función que decrece".
+
+La inversa no va al revés: intercambia las entradas con las salidas. En la tabla de (b), cuando $x$ baja de 9 a $\frac{1}{9}$, el
+logaritmo sube de $-2$ a 2. Leída de menor a mayor $x$, la función baja: $f^{-1}$ decrece, como $f$.
+:::
+
+#### Ejercicio 7 (Intermedio)
+
+**(a)** Sin calculadora, ordena de menor a mayor $\log_2 x$, $\ln x$ y $\log x$ para dos valores de $x$: primero 10 y después 0.1.
+Explica la razón.
+
+**(b)** Calcula $\ln x$ y $\log x$ en los dos números, y di entre qué enteros consecutivos está $\log_2 x$ en cada uno.
+¿Coincide con (a)?
+
+**(c)** ¿En qué $x$ son iguales los tres?
+
+::: {.solucion}
+**Respuesta:** (a) en $x = 10$, $\log x < \ln x < \log_2 x$; en $x = 0.1$, $\log_2 x < \ln x < \log x$. (b) $\ln 10 \approx 2.303$,
+$\log 10 = 1$ y $\log_2 10$ está entre 3 y 4; $\ln 0.1 \approx -2.303$, $\log 0.1 = -1$ y $\log_2 0.1$ está entre $-4$ y $-3$; sí
+coincide. (c) En $x = 1$.
+
+**(a)** Las bases, en orden, son $2 < e < 10$, y las tres son mayores que 1.
+
+En $x = 10$, que es mayor que 1, los exponentes son positivos, y una base menor necesita un exponente mayor para llegar al
+mismo número. El logaritmo de base 2 es el mayor, y el de base 10, el menor.
+
+En $x = 0.1$, que está entre 0 y 1, los exponentes son negativos, y una base menor necesita uno más lejos de 0. Entre
+números negativos, el más lejos de 0 es el menor: ahora el logaritmo de base 2 es el menor.
+
+**(b)** Con la tecla `ln`:
+
+$$
+\begin{aligned}
+\ln 10 &\approx 2.303
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\ln 0.1 &\approx -2.303
+\end{aligned}
+$$
+
+$\log 10 = 1$ porque $10^1 = 10$, y $\log 0.1 = -1$ porque $10^{-1} = 0.1$. Para la base 2 bastan las potencias:
+
+- $2^3 = 8$ y $2^4 = 16$, y 10 está entre ellas: $3 < \log_2 10 < 4$.
+- $2^{-4} = 0.0625$ y $2^{-3} = 0.125$, y 0.1 está entre ellas: $-4 < \log_2 0.1 < -3$.
+
+En orden, $1 < 2.303 < 3 < \log_2 10$ para $x = 10$ y $\log_2 0.1 < -3 < -2.303 < -1$ para $x = 0.1$: coincide con (a).
+
+**(c)** En $x = 1$ los tres valen 0, porque $a^0 = 1$ con cualquier base. En los demás $x > 0$ el orden es el de (a), uno para
+$x > 1$ y el otro para $0 < x < 1$, así que no son iguales.
+:::
+
+::: {.error-comun}
+**Incorrecto:** "la base mayor va arriba, así que $\log_2 10 < \ln 10 < \log 10$".
+
+Ese es el orden de las exponenciales para $x > 0$: $2^x < e^x < 10^x$. En un logaritmo se pregunta por el exponente, y de
+estas tres bases, la mayor necesita el exponente menor para llegar a 10: $\log 10 < \ln 10 < \log_2 10$.
+:::
+
+#### Ejercicio 8 (Avanzado)
+
+La gráfica de $y = \log_a x$ pasa por el punto dado. Halla todas las bases $a$ posibles, o demuestra que no hay ninguna. Donde
+haya una sola, di si la gráfica crece o decrece.
+
+**(a)** $\left(\frac{1}{4}, 2\right)$
+
+**(b)** $\left(27, \frac{3}{2}\right)$
+
+**(c)** $(5, 0)$
+
+**(d)** $(1, 0)$
+
+::: {.solucion title="Pista"}
+Escribe cada uno en forma exponencial: si el punto es $(x_0, y_0)$, entonces $a^{y_0} = x_0$. Antes de resolver, mira el exponente.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $a = \frac{1}{2}$, y la gráfica decrece; (b) $a = 9$, y crece; (c) ninguna; (d) todas: cualquier
+$a > 0$, $a \neq 1$.
+
+**(a)** El punto dice que el logaritmo de $\frac{1}{4}$ es 2:
+
+$$
+\begin{aligned}
+\log_{a}\left(\frac{1}{4}\right) &= 2 \\[6pt]
+a^2 &= \frac{1}{4} \\[6pt]
+a = \frac{1}{2} \quad &\text{o} \quad a = -\frac{1}{2}
+\end{aligned}
+$$
+
+Una base es positiva: $a = \frac{1}{2}$. Es menor que 1, así que la gráfica decrece.
+
+**(b)** El punto dice $\log_a 27 = \frac{3}{2}$:
+
+$$
+\begin{aligned}
+a^{3/2} &= 27 \\
+a &= 27^{2/3} && \text{los dos lados, elevados a } \tfrac{2}{3} \\
+a &= \left(\sqrt[3]{27}\right)^2 \\
+a &= 9
+\end{aligned}
+$$
+
+La base es mayor que 1, así que la gráfica crece.
+
+**(c)** El punto dice $a^0 = 5$. Pero $a^0 = 1$ con cualquier base, así que la igualdad es falsa para todas: ninguna gráfica
+$y = \log_a x$ pasa por $(5, 0)$.
+
+**(d)** El punto dice $a^0 = 1$, que es cierto para toda base. Todas las gráficas pasan por $(1, 0)$, y ese punto no permite saber
+cuál es la base.
+:::
+
+::: {.error-comun}
+En (b):
+
+$$
+\begin{aligned}
+\log_{a} 27 &= \frac{3}{2} \\[6pt]
+a &= 27^{3/2} && \text{Incorrecto: 27 se tomó como base, y es el número}
+\end{aligned}
+$$
+
+La base es $a$: $a^{3/2} = 27$.
+
+**Incorrecto:** en (c), $a = 5$. La gráfica de $y = \log_5 x$ pasa por $(5, 1)$, no por $(5, 0)$, porque $\log_5 5 = 1$.
+:::
+
+## Transformaciones y dominio {#sec-transformaciones}
+
+El orden de los pasos es el de la L01: el desplazamiento horizontal, la reflexión y el desplazamiento vertical
+([sección 3 de la página de conceptos](l03_concept_funciones_logaritmicas.qmd#c3-combinada)).
+
+#### Ejercicio 9 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Sea $g(x) = -\log_2 (x - 1) + 3$.
+
+**(a)** Describe los pasos que llevan de $y = \log_2 x$ a $g$, en este orden: el desplazamiento horizontal, la reflexión y el
+desplazamiento vertical.
+
+**(b)** Da el dominio, la asíntota vertical y el rango de $g$.
+
+**(c)** Halla el intercepto en $x$.
+
+**(d)** Halla $g(x)$ donde lo que está dentro del logaritmo es 1, y donde es la base, 2. Traza la gráfica.
+
+::: {.guiado}
+La asíntota vertical es $x =$ [$1$]{.casilla}
+
+La gráfica corta el eje $x$ en $x =$ [$9$]{.casilla}
+
+::: {.paso}
+Para pasar de $y = \log_2 x$ a $y = \log_2 (x - 1)$, la gráfica se mueve 1 unidad
+
+- hacia la izquierda
+
+  El signo engaña: $y = \log_2 (x - 1)$ vale 0 en $x = 2$, así que el punto $(1, 0)$ pasó a $(2, 0)$.
+- [hacia la derecha]{.correcta}
+- verticalmente, hacia arriba
+
+  Subir 1 unidad es sumar 1 a la función, $\log_2 x + 1$; aquí se resta 1 dentro del logaritmo.
+:::
+
+::: {.paso}
+El dominio de $g$ es
+
+- [$(1, \infty)$]{.correcta}
+- $(0, \infty)$
+
+  Ese es el dominio de $y = \log_2 x$. En $g$ lo que está dentro es $x - 1$, y tiene que ser positivo.
+- $\mathbb{R}$
+
+  Ese es el rango. En $x = 0$, por ejemplo, dentro queda $-1$, que no tiene logaritmo.
+:::
+
+::: {.paso}
+Cuando $g(x) = 0$, el logaritmo vale 3. Lo que está dentro es $x - 1 =$ [$8$]{.casilla}
+:::
+
+::: {.paso}
+Entonces el intercepto en $x$ está en $x =$ [$9$]{.casilla}
+:::
+
+::: {.paso}
+Donde lo que está dentro es 1, el logaritmo es 0 y $g(x) =$ [$3$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) 1 unidad a la derecha, reflexión en el eje $x$, 3 unidades hacia arriba. (b) Dominio $(1, \infty)$, asíntota
+vertical $x = 1$, rango $\mathbb{R}$. (c) $(9, 0)$. (d) $g(2) = 3$ y $g(3) = 2$.
+
+**(a)** $y = \log_2 x \to y = \log_2 (x - 1)$ (desplazamiento horizontal de 1 a la derecha) $\to y = -\log_2 (x - 1)$ (reflexión
+en el eje $x$) $\to y = -\log_2 (x - 1) + 3$ (desplazamiento vertical de 3 hacia arriba).
+
+**(b)** Lo que está dentro del logaritmo tiene que ser positivo: $x - 1 > 0$, es decir, $x > 1$. La asíntota $x = 0$ se movió
+con la gráfica a $x = 1$. La reflexión y el desplazamiento vertical no cambian el dominio ni la asíntota vertical, y el rango
+sigue siendo $\mathbb{R}$.
+
+**(c)** En el eje $x$, $g(x) = 0$:
+
+$$
+\begin{aligned}
+-\log_{2}(x - 1) + 3 &= 0 \\
+\log_{2}(x - 1) &= 3 \\
+x - 1 &= 2^3 && \text{forma exponencial} \\
+x - 1 &= 8 \\
+x &= 9
+\end{aligned}
+$$
+
+**(d)** Dentro hay 1 cuando $x - 1 = 1$, en $x = 2$:
+
+$$
+\begin{aligned}
+g(2) &= -\log_{2} 1 + 3 \\
+&= 3
+\end{aligned}
+$$
+
+Dentro está la base cuando $x - 1 = 2$, en $x = 3$:
+
+$$
+\begin{aligned}
+g(3) &= -\log_{2} 2 + 3 \\
+&= -1 + 3 \\
+&= 2
+\end{aligned}
+$$
+
+La gráfica pasa por $(2, 3)$, $(3, 2)$ y $(9, 0)$. Decrece en todo su dominio, y cerca de la asíntota sube sin límite.
+
+![$y = \log_2 x$ y $g(x) = -\log_2 (x - 1) + 3$.](assets/l03_exercises_ej9.svg){#fig-ej9 width="100%" fig-alt="En azul, la curva y = log con base 2 de x, que crece. En rojo, g(x) = -log con base 2 de (x - 1) + 3, que decrece: sale por arriba de la ventana junto a la recta vertical punteada x = 1 y pasa por los puntos marcados (2, 3), (3, 2) y (9, 0)."}
+:::
+
+::: {.error-comun}
+**Incorrecto:** "la asíntota es $y = 3$, por el $+ 3$".
+
+Una asíntota horizontal $y = k$ es de una exponencial. La gráfica de $g$ cruza la recta $y = 3$ en el punto $(2, 3)$ y sigue bajando.
+La asíntota de $g$ es vertical, donde lo que está dentro del logaritmo es 0: $x = 1$.
+
+**Incorrecto:** mover la gráfica 1 unidad a la izquierda, por el signo menos de $x - 1$.
+
+$y = \log_2 (x - 1)$ vale 0 cuando $x - 1 = 1$, es decir, en $x = 2$: el punto $(1, 0)$ pasó a $(2, 0)$, a la derecha.
+:::
+::::
+
+:::: {.variante}
+Sea $g(x) = -\log_3 (x + 2) + 2$.
+
+**(a)** Describe los pasos que llevan de $y = \log_3 x$ a $g$, en este orden: el desplazamiento horizontal, la reflexión y el
+desplazamiento vertical.
+
+**(b)** Da el dominio, la asíntota vertical y el rango de $g$.
+
+**(c)** Halla el intercepto en $x$.
+
+**(d)** Halla $g(x)$ donde lo que está dentro del logaritmo es 1, y donde es la base, 3. Traza la gráfica.
+
+::: {.guiado}
+La asíntota vertical es $x =$ [$-2$]{.casilla}
+
+La gráfica corta el eje $x$ en $x =$ [$7$]{.casilla}
+
+::: {.paso}
+Para pasar de $y = \log_3 x$ a $y = \log_3 (x + 2)$, la gráfica se mueve 2 unidades
+
+- [hacia la izquierda]{.correcta}
+- hacia la derecha
+
+  El signo engaña: $y = \log_3 (x + 2)$ vale 0 en $x = -1$, así que el punto $(1, 0)$ pasó a $(-1, 0)$.
+- verticalmente, hacia arriba
+
+  Subir 2 unidades es sumar 2 a la función, $\log_3 x + 2$; aquí se suma 2 dentro del logaritmo.
+:::
+
+::: {.paso}
+El dominio de $g$ es
+
+- $(0, \infty)$
+
+  Ese es el dominio de $y = \log_3 x$. En $g$ lo que está dentro es $x + 2$, y tiene que ser positivo.
+- $\mathbb{R}$
+
+  Ese es el rango. En $x = -3$, por ejemplo, dentro queda $-1$, que no tiene logaritmo.
+- [$(-2, \infty)$]{.correcta}
+:::
+
+::: {.paso}
+Cuando $g(x) = 0$, el logaritmo vale 2. Lo que está dentro es $x + 2 =$ [$9$]{.casilla}
+:::
+
+::: {.paso}
+Entonces el intercepto en $x$ está en $x =$ [$7$]{.casilla}
+:::
+
+::: {.paso}
+Donde lo que está dentro es 1, el logaritmo es 0 y $g(x) =$ [$2$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) 2 unidades a la izquierda, reflexión en el eje $x$, 2 unidades hacia arriba. (b) Dominio $(-2, \infty)$, asíntota
+vertical $x = -2$, rango $\mathbb{R}$. (c) $(7, 0)$. (d) $g(-1) = 2$ y $g(1) = 1$.
+
+**(a)** $y = \log_3 x \to y = \log_3 (x + 2) \to y = -\log_3 (x + 2) \to y = -\log_3 (x + 2) + 2$.
+
+**(b)** $x + 2 > 0$, es decir, $x > -2$. La asíntota $x = 0$ se movió a $x = -2$.
+
+**(c)**
+
+$$
+\begin{aligned}
+-\log_{3}(x + 2) + 2 &= 0 \\
+\log_{3}(x + 2) &= 2 \\
+x + 2 &= 3^2 && \text{forma exponencial} \\
+x + 2 &= 9 \\
+x &= 7
+\end{aligned}
+$$
+
+**(d)** Dentro hay 1 cuando $x + 2 = 1$, en $x = -1$:
+
+$$
+\begin{aligned}
+g(-1) &= -\log_{3} 1 + 2 \\
+&= 2
+\end{aligned}
+$$
+
+Dentro está la base cuando $x + 2 = 3$, en $x = 1$:
+
+$$
+\begin{aligned}
+g(1) &= -\log_{3} 3 + 2 \\
+&= 1
+\end{aligned}
+$$
+
+![$y = \log_3 x$ y $g(x) = -\log_3 (x + 2) + 2$.](assets/l03_exercises_ej9_v2.svg){#fig-ej9-v2 width="100%" fig-alt="En azul, la curva y = log con base 3 de x, que crece. En rojo, g(x) = -log con base 3 de (x + 2) + 2, que decrece: sale por arriba de la ventana junto a la recta vertical punteada x = -2 y pasa por los puntos marcados (-1, 2), (1, 1) y (7, 0)."}
+:::
+::::
+
+:::: {.variante}
+Sea $g(x) = -\log_5 (x - 4) - 1$.
+
+**(a)** Describe los pasos que llevan de $y = \log_5 x$ a $g$, en este orden: el desplazamiento horizontal, la reflexión y el
+desplazamiento vertical.
+
+**(b)** Da el dominio, la asíntota vertical y el rango de $g$.
+
+**(c)** Halla el intercepto en $x$.
+
+**(d)** Halla $g(x)$ donde lo que está dentro del logaritmo es 1, y donde es la base, 5. Traza la gráfica.
+
+::: {.guiado}
+La asíntota vertical es $x =$ [$4$]{.casilla}
+
+La gráfica corta el eje $x$ en $x =$ [$4.2$]{.casilla}
+
+::: {.paso}
+Para pasar de $y = \log_5 x$ a $y = \log_5 (x - 4)$, la gráfica se mueve 4 unidades
+
+- hacia la izquierda
+
+  El signo engaña: $y = \log_5 (x - 4)$ vale 0 en $x = 5$, así que el punto $(1, 0)$ pasó a $(5, 0)$.
+- verticalmente, hacia arriba
+
+  Subir 4 unidades es sumar 4 a la función, $\log_5 x + 4$; aquí se resta 4 dentro del logaritmo.
+- [hacia la derecha]{.correcta}
+:::
+
+::: {.paso}
+El dominio de $g$ es
+
+- $(0, \infty)$
+
+  Ese es el dominio de $y = \log_5 x$. En $g$ lo que está dentro es $x - 4$, y tiene que ser positivo.
+- [$(4, \infty)$]{.correcta}
+- $\mathbb{R}$
+
+  Ese es el rango. En $x = 0$, por ejemplo, dentro queda $-4$, que no tiene logaritmo.
+:::
+
+::: {.paso}
+Cuando $g(x) = 0$, el logaritmo vale $-1$. Lo que está dentro, como decimal, es $x - 4 =$ [$0.2$]{.casilla}
+:::
+
+::: {.paso}
+Entonces el intercepto en $x$ está en $x =$ [$4.2$]{.casilla}
+:::
+
+::: {.paso}
+Donde lo que está dentro es 1, el logaritmo es 0 y $g(x) =$ [$-1$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) 4 unidades a la derecha, reflexión en el eje $x$, 1 unidad hacia abajo. (b) Dominio $(4, \infty)$, asíntota
+vertical $x = 4$, rango $\mathbb{R}$. (c) $(4.2, 0)$. (d) $g(5) = -1$ y $g(9) = -2$.
+
+**(a)** $y = \log_5 x \to y = \log_5 (x - 4) \to y = -\log_5 (x - 4) \to y = -\log_5 (x - 4) - 1$.
+
+**(b)** $x - 4 > 0$, es decir, $x > 4$. La asíntota $x = 0$ se movió a $x = 4$.
+
+**(c)**
+
+$$
+\begin{aligned}
+-\log_{5}(x - 4) - 1 &= 0 \\
+\log_{5}(x - 4) &= -1 \\
+x - 4 &= 5^{-1} && \text{forma exponencial} \\
+x - 4 &= 0.2 \\
+x &= 4.2
+\end{aligned}
+$$
+
+**(d)** Dentro hay 1 cuando $x - 4 = 1$, en $x = 5$:
+
+$$
+\begin{aligned}
+g(5) &= -\log_{5} 1 - 1 \\
+&= -1
+\end{aligned}
+$$
+
+Dentro está la base cuando $x - 4 = 5$, en $x = 9$:
+
+$$
+\begin{aligned}
+g(9) &= -\log_{5} 5 - 1 \\
+&= -2
+\end{aligned}
+$$
+
+![$y = \log_5 x$ y $g(x) = -\log_5 (x - 4) - 1$.](assets/l03_exercises_ej9_v3.svg){#fig-ej9-v3 width="100%" fig-alt="En azul, la curva y = log con base 5 de x, que crece. En rojo, g(x) = -log con base 5 de (x - 4) - 1, que decrece: sale por arriba de la ventana junto a la recta vertical punteada x = 4 y pasa por los puntos marcados (4.2, 0), (5, -1) y (9, -2)."}
+:::
+::::
+:::::
+
+#### Ejercicio 10 (Intermedio)
+
+**(a)** Sea $g(x) = \log_6 (-x) - 1$. Describe los pasos desde $y = \log_6 x$. Da el dominio, la asíntota y el intercepto en $x$, y
+di si crece o decrece. ¿Corta la gráfica el eje $y$?
+
+**(b)** Escribe la función cuya gráfica es la de $y = \ln x$ movida 5 unidades a la izquierda, reflejada en el eje $x$ y movida 2
+unidades hacia abajo. Da su dominio, su asíntota y sus dos interceptos, en forma exacta y redondeados.
+
+::: {.solucion}
+**Respuesta:** (a) reflexión en el eje $y$ y 1 unidad hacia abajo; dominio $(-\infty, 0)$, asíntota $x = 0$, intercepto en $x$:
+$(-6, 0)$; decrece; no corta el eje $y$. (b) $y = -\ln(x + 5) - 2$; dominio $(-5, \infty)$, asíntota $x = -5$; intercepto en $y$:
+$(0, -2 - \ln 5)$, con $-2 - \ln 5 \approx -3.609$; intercepto en $x$: $\left(e^{-2} - 5, 0\right)$, con
+$e^{-2} - 5 \approx -4.865$.
+
+**(a)** $y = \log_6 x \to y = \log_6 (-x)$ (reflexión en el eje $y$) $\to y = \log_6 (-x) - 1$ (1 hacia abajo). Dentro está $-x$, y
+$-x > 0$ cuando $x < 0$. Para el intercepto:
+
+$$
+\begin{aligned}
+\log_{6}(-x) - 1 &= 0 \\
+\log_{6}(-x) &= 1 \\
+-x &= 6^1 \\
+x &= -6
+\end{aligned}
+$$
+
+$y = \log_6 x$ crece, y su reflejo en el eje $y$ decrece; bajar la gráfica no cambia eso. No corta el eje $y$ porque 0 no está en
+el dominio.
+
+**(b)** En orden: $\ln x \to \ln(x + 5) \to -\ln(x + 5) \to -\ln(x + 5) - 2$. El dominio sale de $x + 5 > 0$.
+
+Intercepto en $y$, con $x = 0$:
+
+$$
+\begin{aligned}
+-\ln(0 + 5) - 2 &= -2 - \ln 5 \\
+&\approx -3.609
+\end{aligned}
+$$
+
+Intercepto en $x$, con $y = 0$:
+
+$$
+\begin{aligned}
+-\ln(x + 5) - 2 &= 0 \\
+\ln(x + 5) &= -2 \\
+x + 5 &= e^{-2} && \text{forma exponencial} \\
+x &= e^{-2} - 5 \\
+x &\approx -4.865
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Incorrecto:** en (a), "la función no existe, porque dentro del logaritmo hay un signo menos".
+
+El signo menos no hace negativo a $-x$: si $x = -6$, dentro queda 6. La función existe para todo $x < 0$.
+
+**Incorrecto:** en (b), escribir $\ln(x - 5)$ para mover la gráfica a la izquierda.
+
+$\ln(x - 5)$ la mueve 5 unidades a la derecha. A la izquierda es $\ln(x + 5)$, con la asíntota en $x = -5$.
+:::
+
+#### Ejercicio 11 (Intermedio)
+
+Halla el dominio de cada función.
+
+**(a)** $f(x) = \log_7 (10 - 4x)$
+
+**(b)** $f(x) = \ln(3x + 8)$
+
+**(c)** $f(x) = \log\left(x^2 + 5\right)$
+
+**(d)** $f(x) = 9 - \log_2 (6 - x)$
+
+::: {.solucion}
+**Respuesta:** (a) $\left(-\infty, \frac{5}{2}\right)$; (b) $\left(-\frac{8}{3}, \infty\right)$; (c) $\mathbb{R}$; (d) $(-\infty, 6)$.
+
+En cada una, lo que está dentro del logaritmo tiene que ser positivo
+([sección 3 de la página de conceptos](l03_concept_funciones_logaritmicas.qmd#c3-dominio)).
+
+**(a)**
+
+$$
+\begin{aligned}
+10 - 4x &> 0 \\
+-4x &> -10 \\
+x &< \frac{5}{2} && \text{al dividir entre } {-4} \text{ se invierte la desigualdad}
+\end{aligned}
+$$
+
+**(b)**
+
+$$
+\begin{aligned}
+3x + 8 &> 0 \\
+x &> -\frac{8}{3}
+\end{aligned}
+$$
+
+**(c)** $x^2$ nunca es negativo, así que $x^2 + 5$ es positivo para todo $x$. El dominio es $\mathbb{R}$.
+
+**(d)** Solo cuenta lo que está dentro: $6 - x > 0$, es decir, $x < 6$. El 9 y el signo menos de afuera no cambian el dominio.
+:::
+
+::: {.error-comun}
+**Incorrecto:** en (a), pasar de $-4x > -10$ a $x > \frac{5}{2}$, sin invertir la desigualdad.
+
+Con $x = 3$, dentro del logaritmo queda $10 - 12 = -2$, que no tiene logaritmo. Al dividir entre un número negativo la desigualdad se
+invierte: $x < \frac{5}{2}$.
+
+**Incorrecto:** en (b), "el dominio es $x > 0$, porque es un logaritmo".
+
+Lo que tiene que ser positivo es lo que está dentro, $3x + 8$, no $x$. Por ejemplo, $x = -2$ está en el dominio: dentro queda 2.
+:::
+
+#### Ejercicio 12 (Avanzado)
+
+Halla el dominio de cada función, o demuestra que es vacío.
+
+**(a)** $f(x) = \ln\left(x^2 - 4x - 12\right)$
+
+**(b)** $f(x) = \log(x + 5) + \log(3 - 2x)$
+
+**(c)** $f(x) = \log(x - 7) + \log(4 - x)$
+
+::: {.solucion title="Pista"}
+En (a), factoriza y piensa en los signos de los dos factores. En (b) y (c), escribe una condición para cada logaritmo.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $(-\infty, -2) \cup (6, \infty)$; (b) $\left(-5, \frac{3}{2}\right)$; (c) es vacío: esa fórmula no define
+ninguna función.
+
+**(a)** Lo que está dentro se factoriza:
+
+$$
+\begin{aligned}
+x^2 - 4x - 12 &= (x - 6)(x + 2)
+\end{aligned}
+$$
+
+El producto es positivo cuando los dos factores tienen el mismo signo:
+
+- los dos positivos: $x > 6$ y $x > -2$, es decir, $x > 6$;
+- los dos negativos: $x < 6$ y $x < -2$, es decir, $x < -2$.
+
+**(b)** Los dos logaritmos tienen que existir a la vez: $x + 5 > 0$ y $3 - 2x > 0$, es decir, $x > -5$ y $x < \frac{3}{2}$.
+
+**(c)** Hace falta $x - 7 > 0$ y $4 - x > 0$, es decir, $x > 7$ y $x < 4$ a la vez. Un número mayor que 7 no es menor que 4, así que
+ningún $x$ cumple las dos.
+:::
+
+::: {.error-comun}
+**Incorrecto:** en (a), dar solo $x > 6$. Falta el caso de los dos factores negativos. Con $x = -3$, los factores son $-9$ y $-1$, y su
+producto, 9, es positivo.
+
+**Incorrecto:** en (c), dar los números entre 4 y 7. Esos no cumplen ninguna de las dos condiciones: con $x = 5$, dentro de los
+logaritmos quedan $-2$ y $-1$.
+:::
+
+## Con calculadora {#sec-calculadora}
+
+Las dos teclas, y cómo se halla una incógnita que está en un exponente, están en la
+[sección 4 de la página de conceptos](l03_concept_funciones_logaritmicas.qmd#c4-teclas).
+
+#### Ejercicio 13 (Básico)
+
+Evalúa con la calculadora, a 4 cifras significativas.
+
+**(a)** $\log 84$
+
+**(b)** $\ln 0.35$
+
+**(c)** $\log\left(\frac{9}{4}\right)$
+
+**(d)** $\ln\left(2 + \sqrt{7}\right)$
+
+::: {.guiado}
+**(a)** $\log 84 \approx$ [$\log 84 \approx 1.924$]{.casilla}
+
+**(b)** $\ln 0.35 \approx$ [$\ln 0.35 \approx -1.050$]{.casilla}
+
+**(c)** $\log\left(\frac{9}{4}\right) \approx$ [$\log\left(\frac{9}{4}\right) \approx 0.3522$]{.casilla}
+
+**(d)** $\ln\left(2 + \sqrt{7}\right) \approx$ [$\ln\left(2 + \sqrt{7}\right) \approx 1.536$]{.casilla}
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $1.924$; (b) $-1.050$; (c) $0.3522$; (d) $1.536$.
+
+La tecla `log` es la de base 10 y la tecla `ln`, la de base $e$. Todo lo que está dentro del logaritmo va entre paréntesis, y se
+redondea al final.
+
+**(a)** Se escribe `log(84)`.
+
+$$
+\begin{aligned}
+\log 84 &\approx 1.9242793 \\
+&\approx 1.924
+\end{aligned}
+$$
+
+Una estimación lo confirma: $10 < 84 < 100$, así que el logaritmo está entre 1 y 2.
+
+**(b)** Se escribe `ln(0.35)`. Sale negativo porque 0.35 está entre 0 y 1.
+
+$$
+\begin{aligned}
+\ln 0.35 &\approx -1.0498221 \\
+&\approx -1.050
+\end{aligned}
+$$
+
+**(c)** Se escribe `log(9/4)`, con la fracción completa dentro del paréntesis.
+
+$$
+\begin{aligned}
+\log\left(\frac{9}{4}\right) &\approx 0.35218252 \\
+&\approx 0.3522
+\end{aligned}
+$$
+
+**(d)** Se escribe `ln(2+raíz(7))`, donde `raíz` es la tecla de raíz cuadrada, con la suma completa dentro del paréntesis.
+
+$$
+\begin{aligned}
+\ln\left(2 + \sqrt{7}\right) &\approx 1.5359531 \\
+&\approx 1.536
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+$$
+\begin{aligned}
+\log 84 &\approx 4.431 && \text{Incorrecto: es }{\ln 84}\text{, con la otra tecla}
+\end{aligned}
+$$
+
+La estimación lo descubre: $\log 84$ está entre 1 y 2.
+
+$$
+\begin{aligned}
+\log\left(\frac{9}{4}\right) &= \frac{\log 9}{4} && \text{Incorrecto: el 4 está dentro del logaritmo}
+\end{aligned}
+$$
+
+Son números distintos:
+
+$$
+\begin{aligned}
+\frac{\log 9}{4} &\approx 0.2386
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\log\left(\frac{9}{4}\right) &\approx 0.3522
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 14 (Intermedio)
+
+Da cada respuesta en forma exacta y a 4 cifras significativas.
+
+**(a)** Después de $t$ horas quedan $90e^{-0.06t}$ miligramos de una sustancia. ¿Cuándo quedan 36?
+
+**(b)** Halla $x$ si $10^{3x} = 5$.
+
+**(c)** La gráfica de $y = Ce^{rx}$ pasa por $(0, 3)$ y $(4, 21)$. Halla $C$ y $r$. ¿La función crece o decrece?
+
+::: {.solucion}
+**Respuesta:** (a) $t = \frac{\ln 0.4}{-0.06} \approx 15.27$ horas; (b) $x = \frac{\log 5}{3} \approx 0.2330$; (c) $C = 3$ y
+$r = \frac{\ln 7}{4} \approx 0.4865$; crece.
+
+**(a)** Primero se deja sola la potencia de $e$; después se cambia a la forma logarítmica.
+
+$$
+\begin{aligned}
+90e^{-0.06t} &= 36 \\
+e^{-0.06t} &= 0.4 && \text{se divide entre 90} \\
+-0.06t &= \ln 0.4 && \text{forma logarítmica} \\
+t &= \frac{\ln 0.4}{-0.06} \\[6pt]
+t &\approx 15.27
+\end{aligned}
+$$
+
+$\ln 0.4$ es negativo, y al dividirlo entre $-0.06$ el tiempo sale positivo.
+
+**(b)** La base es 10, así que se usa $\log$.
+
+$$
+\begin{aligned}
+10^{3x} &= 5 \\
+3x &= \log 5 \\
+x &= \frac{\log 5}{3} \\[6pt]
+x &\approx 0.2330
+\end{aligned}
+$$
+
+**(c)** En $x = 0$, $e^0 = 1$, así que $y = C$: $C = 3$. Con el otro punto:
+
+$$
+\begin{aligned}
+3e^{4r} &= 21 \\
+e^{4r} &= 7 \\
+4r &= \ln 7 \\
+r &= \frac{\ln 7}{4} \\[6pt]
+r &\approx 0.4865
+\end{aligned}
+$$
+
+La función crece, porque $C$ y $r$ son positivos.
+:::
+
+::: {.error-comun}
+$$
+\begin{aligned}
+90e^{-0.06t} &= 36 \\
+-0.06t &= \ln 36 && \text{Incorrecto: falta dividir entre 90 antes}
+\end{aligned}
+$$
+
+La forma logarítmica se aplica a una potencia sola, y aquí la multiplica 90:
+
+$$
+\begin{aligned}
+e^{-0.06t} &= 0.4 \\
+-0.06t &= \ln 0.4
+\end{aligned}
+$$
+
+En (b):
+
+$$
+\begin{aligned}
+10^{3x} &= 5 \\
+3x &= \ln 5 && \text{Incorrecto: la base es 10, no } e
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+10^{3x} &= 5 \\
+3x &= \log 5
+\end{aligned}
+$$
+:::
+
+## Decibeles {#sec-decibeles}
+
+El **nivel de intensidad** $B$ de un sonido, en decibeles (dB), se calcula a partir de su intensidad física $I$:
+
+$$
+B = 10\log\left(\frac{I}{I_0}\right)
+$$
+
+$I_0$ es la intensidad de un sonido apenas audible
+([sección 5 de la página de conceptos](l03_concept_funciones_logaritmicas.qmd#c5-decibeles)).
+
+#### Ejercicio 15 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+La intensidad de un sonido es $6 \cdot 10^7$ veces $I_0$. Halla su nivel en decibeles, a 4 cifras significativas. Antes de usar la
+calculadora, di entre qué dos números enteros consecutivos está el logaritmo de la fórmula.
+
+::: {.guiado}
+El nivel, en decibeles, es $B \approx$ [$10\log\left(6 \cdot 10^7\right) \approx 77.78$]{.casilla}
+
+::: {.paso}
+$6 \cdot 10^7$ está entre dos potencias de 10 consecutivas, así que su logaritmo está entre [$7$]{.casilla} y [$8$]{.casilla}
+:::
+
+::: {.paso}
+El nivel es
+
+- $\log\left(10 \cdot 6 \cdot 10^7\right)$
+
+  El 10 de la fórmula multiplica al logaritmo; no va dentro.
+- [$10\log\left(6 \cdot 10^7\right)$]{.correcta}
+- $10\ln\left(6 \cdot 10^7\right)$
+
+  La fórmula lleva $\log$, el logaritmo de base 10, no $\ln$.
+:::
+
+::: {.paso}
+Con la calculadora, $\log\left(6 \cdot 10^7\right) \approx$ [$\log\left(6 \cdot 10^7\right) \approx 7.778$]{.casilla}
+:::
+
+::: {.paso}
+Con el logaritmo sin redondear, $B \approx$ [$10\log\left(6 \cdot 10^7\right) \approx 77.78$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $B \approx 77.78$ dB; el logaritmo está entre $7$ y $8$.
+
+Que la intensidad sea $6 \cdot 10^7$ veces $I_0$ quiere decir que $\frac{I}{I_0} = 6 \cdot 10^7$. Antes de la calculadora:
+
+$$
+10^7 < 6 \cdot 10^7 < 10^8
+$$
+
+El logaritmo está entre 7 y 8, y el nivel, entre 70 y 80 dB.
+
+El logaritmo:
+
+$$
+\begin{aligned}
+\log\left(6 \cdot 10^7\right) &\approx 7.778
+\end{aligned}
+$$
+
+El nivel, a partir del logaritmo sin redondear:
+
+$$
+\begin{aligned}
+B &= 10\log\left(6 \cdot 10^7\right) \\
+&\approx 77.78
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+$$
+\begin{aligned}
+10\log\left(6 \cdot 10^7\right) &\approx 179.1 && \text{Incorrecto: se usó la tecla ln}
+\end{aligned}
+$$
+
+La estimación lo descubre: el nivel está entre 70 y 80 dB. La fórmula lleva $\log$, de base 10:
+
+$$
+\begin{aligned}
+10\log\left(6 \cdot 10^7\right) &\approx 77.78
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+La intensidad de un sonido es $3.2 \cdot 10^5$ veces $I_0$. Halla su nivel en decibeles, a 4 cifras significativas. Antes de usar la
+calculadora, di entre qué dos números enteros consecutivos está el logaritmo de la fórmula.
+
+::: {.guiado}
+El nivel, en decibeles, es $B \approx$ [$10\log\left(3.2 \cdot 10^5\right) \approx 55.05$]{.casilla}
+
+::: {.paso}
+$3.2 \cdot 10^5$ está entre dos potencias de 10 consecutivas, así que su logaritmo está entre [$5$]{.casilla} y [$6$]{.casilla}
+:::
+
+::: {.paso}
+El nivel es
+
+- [$10\log\left(3.2 \cdot 10^5\right)$]{.correcta}
+- $\log\left(10 \cdot 3.2 \cdot 10^5\right)$
+
+  El 10 de la fórmula multiplica al logaritmo; no va dentro.
+- $10\ln\left(3.2 \cdot 10^5\right)$
+
+  La fórmula lleva $\log$, el logaritmo de base 10, no $\ln$.
+:::
+
+::: {.paso}
+Con la calculadora, $\log\left(3.2 \cdot 10^5\right) \approx$ [$\log\left(3.2 \cdot 10^5\right) \approx 5.505$]{.casilla}
+:::
+
+::: {.paso}
+Con el logaritmo sin redondear, $B \approx$ [$10\log\left(3.2 \cdot 10^5\right) \approx 55.05$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $B \approx 55.05$ dB; el logaritmo está entre $5$ y $6$.
+
+$$
+10^5 < 3.2 \cdot 10^5 < 10^6
+$$
+
+El logaritmo:
+
+$$
+\begin{aligned}
+\log\left(3.2 \cdot 10^5\right) &\approx 5.505
+\end{aligned}
+$$
+
+El nivel, a partir del logaritmo sin redondear:
+
+$$
+\begin{aligned}
+B &= 10\log\left(3.2 \cdot 10^5\right) \\
+&\approx 55.05
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+La intensidad de un sonido es $8 \cdot 10^{10}$ veces $I_0$. Halla su nivel en decibeles, a 4 cifras significativas. Antes de usar la
+calculadora, di entre qué dos números enteros consecutivos está el logaritmo de la fórmula.
+
+::: {.guiado}
+El nivel, en decibeles, es $B \approx$ [$10\log\left(8 \cdot 10^{10}\right) \approx 109.0$]{.casilla}
+
+::: {.paso}
+$8 \cdot 10^{10}$ está entre dos potencias de 10 consecutivas, así que su logaritmo está entre [$10$]{.casilla} y [$11$]{.casilla}
+:::
+
+::: {.paso}
+El nivel es
+
+- $10\ln\left(8 \cdot 10^{10}\right)$
+
+  La fórmula lleva $\log$, el logaritmo de base 10, no $\ln$.
+- $\log\left(10 \cdot 8 \cdot 10^{10}\right)$
+
+  El 10 de la fórmula multiplica al logaritmo; no va dentro.
+- [$10\log\left(8 \cdot 10^{10}\right)$]{.correcta}
+:::
+
+::: {.paso}
+Con la calculadora, $\log\left(8 \cdot 10^{10}\right) \approx$ [$\log\left(8 \cdot 10^{10}\right) \approx 10.90$]{.casilla}
+:::
+
+::: {.paso}
+Con el logaritmo sin redondear, $B \approx$ [$10\log\left(8 \cdot 10^{10}\right) \approx 109.0$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $B \approx 109.0$ dB; el logaritmo está entre $10$ y $11$.
+
+$$
+10^{10} < 8 \cdot 10^{10} < 10^{11}
+$$
+
+El logaritmo:
+
+$$
+\begin{aligned}
+\log\left(8 \cdot 10^{10}\right) &\approx 10.90
+\end{aligned}
+$$
+
+El nivel, a partir del logaritmo sin redondear:
+
+$$
+\begin{aligned}
+B &= 10\log\left(8 \cdot 10^{10}\right) \\
+&\approx 109.0
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 16 (Intermedio)
+
+**(a)** Un acondicionador de aire suena a 68 dB. ¿Cuántas veces $I_0$ es su intensidad?
+
+**(b)** Otro suena a 48 dB. ¿Cuántas veces más intenso es el primero?
+
+**(c)** Una cubierta puesta en el de 68 dB deja una milésima de su intensidad. ¿Cuántos decibeles baja su nivel? ¿Bajaría lo
+mismo en el de 48 dB?
+
+::: {.solucion}
+**Respuesta:** (a) $10^{6.8}$ veces; redondeado, $6.310 \cdot 10^6$; (b) 100 veces; (c) baja 30 dB; sí, lo mismo.
+
+**(a)** Se deja solo el logaritmo y se cambia a la forma exponencial. Sea $x = \frac{I}{I_0}$.
+
+$$
+\begin{aligned}
+10\log x &= 68 \\
+\log x &= 6.8 \\
+x &= 10^{6.8} && \text{forma exponencial} \\
+x &\approx 6.310 \cdot 10^6
+\end{aligned}
+$$
+
+**(b)** Igual que en (a), la intensidad del segundo es $10^{4.8}$ veces $I_0$. Se comparan las intensidades, no los niveles:
+
+$$
+\begin{aligned}
+\frac{10^{6.8}}{10^{4.8}} &= 10^{6.8 - 4.8} && \text{se restan los exponentes} \\
+&= 10^2 \\
+&= 100
+\end{aligned}
+$$
+
+**(c)** Una milésima es $10^{-3}$. La intensidad que queda es
+
+$$
+\begin{aligned}
+10^{6.8} \cdot 10^{-3} &= 10^{3.8}
+\end{aligned}
+$$
+
+veces $I_0$. El logaritmo baja de 6.8 a 3.8, y el nivel, 10 veces el logaritmo, baja 30 dB. Con el de 48 dB el logaritmo baja de 4.8 a
+1.8, y el nivel también baja 30 dB: cada división de la intensidad entre 10 le quita 1 al logaritmo y 10 dB al nivel, sea cual sea el
+nivel.
+:::
+
+::: {.error-comun}
+**Incorrecto:** en (b), "20 veces más intenso", la diferencia de los niveles, o $\frac{68}{48}$, su cociente.
+
+El nivel es 10 veces un exponente. Una diferencia de 20 dB es una diferencia de 2 en el exponente de 10, y eso multiplica la intensidad
+por $10^2 = 100$.
+:::
+
+## Juicio y transferencia {#sec-juicio}
+
+#### Ejercicio 17 (Intermedio)
+
+Di si cada afirmación es verdadera o falsa, y explica por qué.
+
+**(1)** $\log_3 (-243) = -5$.
+
+**(2)** Un logaritmo puede ser negativo.
+
+**(3)** $\log_7 1 = \log_2 1$.
+
+**(4)** $\log_2 x > \log_5 x$ para todo $x > 0$.
+
+**(5)** La gráfica de $y = \log_4 x$ tiene una asíntota horizontal, porque sube cada vez más despacio.
+
+**(6)** La función $y = \log(-x)$ existe, y su dominio es $(-\infty, 0)$.
+
+**(7)** $10^{\log\left(\frac{1}{3}\right)} = \frac{1}{3}$.
+
+**(8)** Dos fuentes de 70 dB cada una dan, juntas, 140 dB (sus intensidades se suman).
+
+::: {.solucion}
+**Respuesta:** (1) falsa, (2) verdadera, (3) verdadera, (4) falsa, (5) falsa, (6) verdadera, (7) verdadera, (8) falsa.
+
+**(1) Falsa.** $3^y > 0$ para todo $y$, así que $-243$ no tiene logaritmo con base 3. Lo cierto es que
+$\log_3\left(\frac{1}{243}\right) = -5$.
+
+**(2) Verdadera.** Lo que no puede ser negativo es el número que está dentro. Por ejemplo:
+
+$$
+\begin{aligned}
+\log_{2}\left(\frac{1}{2}\right) &= -1
+\end{aligned}
+$$
+
+**(3) Verdadera.** Los dos son 0, porque $7^0 = 1$ y $2^0 = 1$.
+
+**(4) Falsa.** En $x = 1$ los dos valen 0, y para $0 < x < 1$ el orden es el contrario: $\log_2 x < \log_5 x$. Es cierto que
+$\log_2 x > \log_5 x$ para todo $x > 1$.
+
+**(5) Falsa.** Dada cualquier altura $M$, la gráfica llega a ella en $x = 4^M$, y después la pasa, porque crece. Subir cada vez más
+despacio no basta para tener una asíntota horizontal. La única asíntota de esta gráfica es vertical, $x = 0$.
+
+**(6) Verdadera.** Dentro está $-x$, y $-x > 0$ cuando $x < 0$.
+
+**(7) Verdadera.** $a^{\log_a x} = x$ para todo $x > 0$, y $\frac{1}{3} > 0$.
+
+**(8) Falsa.** Se suman las intensidades, no los niveles. Cada fuente tiene $\frac{I}{I_0} = 10^7$, y las dos juntas,
+$2 \cdot 10^7$:
+
+$$
+\begin{aligned}
+B &= 10\log\left(2 \cdot 10^7\right) \\
+&\approx 73.01
+\end{aligned}
+$$
+
+Juntas dan unos 73.01 dB.
+:::
+
+::: {.error-comun}
+**Incorrecto:** en (4), contestar "verdadera" después de probar solo números mayores que 1.
+
+La afirmación habla de todo $x > 0$. Hay que probar también en 1 y entre 0 y 1: con $x = \frac{1}{2}$, $\log_2 x = -1$, y $\log_5 x$
+está entre $-1$ y 0.
+:::
+
+#### Ejercicio 18 (Avanzado)
+
+Un foro pone primero la publicación con la mayor puntuación
+
+$$
+P = \log v + \frac{t}{10},
+$$
+
+donde $v$ son sus votos y $t$ es la hora en que se publicó, contada desde que abrió el foro.
+
+**(a)** La publicación A tiene 800 votos y es de la hora 6. La publicación B tiene 40 votos y es de la hora 20. ¿Cuál va primero?
+
+**(b)** ¿Cuántas horas después se tiene que haber publicado otra que tenga el mismo $P$ con la décima parte de los votos? ¿Por qué?
+
+**(c)** ¿Qué pasa con una publicación nueva, que tiene 0 votos? Alguien propone usar $\log(v + 1)$ en lugar de $\log v$: ¿qué da con 0
+votos? ¿Cambia mucho la puntuación de A?
+
+**(d)** Otra regla es $R = v + \frac{t}{10}$. ¿Cuál de las dos va primero ahora? ¿A qué hora empataría con A una publicación con los votos
+de B?
+
+**(e)** ¿Qué regla usarías en un foro de noticias, y cuál en una lista de las publicaciones más votadas de la semana?
+
+::: {.solucion title="Pista"}
+Para (b): ¿qué le pasa a $\log v$ cuando $v$ se multiplica por 10?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) B, con $P \approx 3.602$ contra $3.503$; (b) 10 horas después; (c) no tiene puntuación, porque $\log 0$ no existe;
+$\log(v + 1)$ da 0, y la puntuación de A casi no cambia; (d) A, con $R = 800.6$ contra $42$; empataría en $t = 7606$; (e) $P$ en el
+foro de noticias, $R$ en la lista de la semana.
+
+**(a)** Para A:
+
+$$
+\begin{aligned}
+\log 800 + \frac{6}{10} &\approx 3.503
+\end{aligned}
+$$
+
+Para B:
+
+$$
+\begin{aligned}
+\log 40 + \frac{20}{10} &\approx 3.602
+\end{aligned}
+$$
+
+B va primero, con menos votos, porque es más reciente.
+
+**(b)** Si $\log v = k$, entonces $v = 10^k$, y la décima parte es $10^{k - 1}$: su logaritmo es $k - 1$. Con la décima parte de los
+votos, $\log v$ baja 1. Para que $P$ no cambie, $\frac{t}{10}$ tiene que subir 1, y eso toma 10 horas.
+
+**(c)** Ninguna potencia de 10 es 0, así que $\log 0$ no existe y la regla no le da puntuación. Con el cambio propuesto,
+
+$$
+\begin{aligned}
+\log(0 + 1) &= 0
+\end{aligned}
+$$
+
+y su puntuación es solo la de su hora. Para A, $\log 801 \approx 2.904$ y $\log 800 \approx 2.903$: casi no cambia.
+
+**(d)** Para A, $R = 800 + 0.6 = 800.6$; para B, $R = 40 + 2 = 42$. Ahora A va primero. Una publicación con 40 votos empata con A
+cuando
+
+$$
+\begin{aligned}
+40 + \frac{t}{10} &= 800.6 \\[6pt]
+\frac{t}{10} &= 760.6 \\[6pt]
+t &= 7606
+\end{aligned}
+$$
+
+A la hora 7606 han pasado más de 300 días.
+
+**(e)** En un foro de noticias conviene $P$: una publicación reciente puede pasar a una vieja que tiene muchos más votos, como B pasó a
+A. En la lista de la semana conviene $R$. Las horas de dos publicaciones de la misma semana se diferencian en 168 como máximo, y eso
+pesa en $R$ a lo más 16.8 votos, poco al lado de cientos de votos. Otra elección también es correcta si se apoya en lo mismo: cuánto pesa
+la hora en cada regla, y si eso sirve al propósito de la lista.
+:::
+
+::: {.error-comun}
+**Incorrecto:** en (e), "$P$ es la regla correcta", sin decir para qué.
+
+Ninguna regla es la correcta sin un propósito. Primero se dice qué debe lograr la lista, por ejemplo que lo nuevo se vea o que gane lo
+más votado, y después se elige la regla que lo logra.
+:::
+
+## Casos especiales y errores comunes {#sec-casos}
+
+La página de conceptos tiene [otros cuatro errores](l03_concept_funciones_logaritmicas.qmd#errores-comunes).
+
+::: {.error-comun}
+**Sacar el número que se suma dentro del logaritmo.**
+
+$$
+\begin{aligned}
+\log(x + 3) &= \log x + 3 && \text{Incorrecto: el 3 está dentro del logaritmo}
+\end{aligned}
+$$
+
+En $x = 7$, el lado izquierdo es $\log 10 = 1$, y el derecho es
+
+$$
+\begin{aligned}
+\log 7 + 3 &\approx 3.845
+\end{aligned}
+$$
+
+Son dos movimientos distintos de la gráfica de $y = \log x$: $y = \log(x + 3)$ la mueve 3 unidades a la izquierda, y
+$y = \log x + 3$, 3 unidades hacia arriba.
+:::
+
+::: {.error-comun}
+**Usar $a^{\log_a x} = x$ sin su condición.**
+
+**Incorrecto:** $10^{\log(-5)} = -5$. El lado izquierdo no existe, porque $-5$ no tiene logaritmo.
+
+La propiedad $a^{\log_a x} = x$ pide $x > 0$. La otra, $\log_a a^x = x$, no pide nada de $x$, porque $a^x$ es positivo para todo $x$. Con
+el mismo $-5$, ahora en el exponente, sí se cumple: $\log 10^{-5} = -5$.
+:::
+
+::: {.error-comun}
+**No mirar el signo del tiempo.** De la [muestra de la L02](l02_concept_exponencial_natural.qmd#c4-desintegracion) quedan
+$f(t) = 40e^{-0.02t}$ gramos $t$ días después de hoy. ¿Cuándo hay 50 gramos?
+
+$$
+\begin{aligned}
+-0.02t &= \ln 1.25 \\
+t &\approx 11.16 && \text{Incorrecto: se perdió el signo menos}
+\end{aligned}
+$$
+
+De ahí saldría "dentro de 11.16 días". Con el signo:
+
+$$
+\begin{aligned}
+40e^{-0.02t} &= 50 \\
+e^{-0.02t} &= 1.25 \\
+-0.02t &= \ln 1.25 \\
+t &\approx -11.16
+\end{aligned}
+$$
+
+El tiempo es negativo: es antes de hoy. Hoy hay 40 gramos y la muestra solo disminuye, así que desde hoy en adelante nunca hay 50.
+:::
+
+::: {.error-comun}
+**Leer $f^{-1}(x)$ como $\frac{1}{f(x)}$.** Sea $f(x) = 4^x$.
+
+**Incorrecto:** $f^{-1}(x) = \frac{1}{4^x}$. El $-1$ de $f^{-1}$ no es un exponente: es parte del nombre de la función inversa.
+
+La inversa de $f$ es $f^{-1}(x) = \log_4 x$. En $x = 2$ son números distintos: $\log_4 2 = \frac{1}{2}$, y
+$\frac{1}{4^2} = \frac{1}{16}$.
+:::

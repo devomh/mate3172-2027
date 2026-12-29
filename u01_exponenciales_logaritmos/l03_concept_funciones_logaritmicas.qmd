@@ -1,0 +1,534 @@
+---
+title: "Funciones logarítmicas: definición, gráficas, logaritmo común y logaritmo natural"
+unit: "A"
+lesson: 3
+type: concept
+tags: [función inversa, función logarítmica, asíntota vertical, logaritmo común, logaritmo natural, decibeles]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Objetivos de aprendizaje
+
+Al terminar esta lección podrás:
+
+- **Explicar** (a) qué es $\log_a x$, y por qué cada número positivo tiene exactamente un logaritmo con base $a$, y 0 y los números negativos ninguno; (b) la gráfica de $y = \log_a x$ como la reflexión de la de $y = a^x$ en la recta $y = x$: su dominio, su rango, su asíntota vertical y su intercepto en $x$, y lo que decide la base. *(Comprender)*
+- **Usar** la definición: (a) pasar una ecuación de la forma exponencial a la logarítmica, y al revés; (b) evaluar logaritmos de forma exacta, con las cuatro propiedades; (c) hallar el número o la base, a partir de una ecuación o de un punto de la gráfica. *(Aplicar)*
+- **Trabajar** con $y = \log_a x$ transformada: (a) desplazar y reflejar su gráfica, con dominio, asíntota vertical e interceptos exactos; (b) hallar el dominio de una función con logaritmos, a partir de lo que está dentro de ellos. *(Aplicar)*
+- **Usar** $\log$ y $\ln$: (a) evaluarlos con calculadora, con las cifras significativas que se pidan; (b) hallar una incógnita que está en el exponente de una potencia de 10 o de $e$. *(Aplicar)*
+- **Usar** la fórmula de los decibeles: (a) de la intensidad al nivel; (b) del nivel, o de dos niveles, a las intensidades. *(Aplicar)*
+- **Juzgar** (a) afirmaciones sobre logaritmos, sus gráficas y los decibeles; (b) cuál de dos reglas de puntuación, una de ellas con un logaritmo, sirve para un propósito. *(Evaluar)*
+
+> **Dónde encaja:** La [L02](l02_concept_exponencial_natural.qmd) dejó dos preguntas con la incógnita en el exponente de una potencia de $e$. Esta lección presenta la función que las responde: el logaritmo, que va de la potencia al exponente.
+> La L04 sigue con las leyes de los logaritmos.
+
+> **Práctica:** [Ejercicios resueltos](l03_exercises_funciones_logaritmicas.qmd)
+
+> **En clase y después.** La clase recorre Por qué importa y las secciones de la 1 a la 5. Lo
+> marcado **Para leer después** amplía la lección. Los errores comunes, la pregunta frecuente y los
+> ejercicios son para repasar.
+
+## Por qué importa {#por-que-importa}
+
+**¿Cuándo quedan 10 gramos?** La [muestra radiactiva de la L02](l02_concept_exponencial_natural.qmd#c4-desintegracion) tiene $f(t) = 40e^{-0.02t}$ gramos después de $t$ días. Para saber cuánto queda en un día dado se calcula una potencia: a los 50 días quedan $40e^{-1} \approx 14.72$ gramos, y a los 100 días, $40e^{-2} \approx 5.413$ gramos.
+
+La masa siempre baja, así que los 10 gramos llegan entre esos dos días. ¿Qué día? Ahora se conoce la masa y se busca $t$:
+
+$$
+40e^{-0.02t} = 10
+$$
+
+La incógnita está en el exponente. Las potencias vistas hasta ahora van del exponente al valor, y no dicen qué día es ese. Hace falta una función que haga el camino de vuelta, de la potencia al exponente. La sección 1 la presenta, y con ella la sección 4 [responde la pregunta](#c4-cuando).
+
+## 1. El logaritmo es un exponente
+
+[]{#c1-inversa}Una función lleva cada entrada a una salida. Aquí interesa el camino contrario: conocida la salida, encontrar la entrada. La [tabla de $f(x) = 4^x$ de la L01](l01_concept_funciones_exponenciales.qmd#c2-grafica) se puede leer en los dos sentidos:
+
+| $x$ | $-2$ | $-1$ | $0$ | $1$ | $2$ |
+|---|---|---|---|---|---|
+| $4^x$ | $\frac{1}{16}$ | $\frac{1}{4}$ | $1$ | $4$ | $16$ |
+
+¿Qué entrada da 16? La tabla responde de abajo hacia arriba: 2. ¿Y cuál da $\frac{1}{4}$? La respuesta es $-1$. Con $y = x^2$ ese camino falla: la salida 4 viene de $x = -2$ y también de $x = 2$, y con solo el 4 no se sabe de cuál de las dos.
+
+La diferencia tiene nombre. Una función $f$ es **uno a uno** si nunca da la misma salida con dos entradas distintas. En la gráfica se reconoce así: ninguna recta horizontal la corta más de una vez.
+
+![La recta $y = 4$ corta una vez la gráfica de $y = 4^x$ (a) y dos veces la de $y = x^2$ (b).](assets/l03_uno_a_uno.svg){#fig-uno-a-uno width="100%" fig-alt="Dos paneles con x de -3 a 3 y y de -1 a 9, cada uno con la recta horizontal y = 4 punteada. En el panel (a), la curva creciente y = 4 a la x corta la recta en un solo punto marcado, (1, 4). En el panel (b), la parábola y = x al cuadrado la corta en dos puntos marcados, (-2, 4) y (2, 4)."}
+
+En el panel (a) cada altura positiva se alcanza una sola vez. En el panel (b) la altura 4 se alcanza dos veces, y eso basta para que $y = x^2$ no sea uno a uno.
+
+Solo cuando $f$ es uno a uno se puede volver de la salida a la entrada. La función que lo hace es la **función inversa** de $f$, y se escribe $f^{-1}$:
+
+$$
+f^{-1}(x) = y \quad \Longleftrightarrow \quad f(y) = x
+$$
+
+Lo que entra en $f^{-1}$ es lo que sale de $f$, así que el dominio y el rango se intercambian. El $-1$ no es un exponente: $f^{-1}(x)$ no significa $\frac{1}{f(x)}$.
+
+La función $f(x) = a^x$ es uno a uno, con cualquier base $a$: siempre crece (si $a > 1$) o siempre decrece (si $0 < a < 1$), y por eso no repite ninguna salida. Entonces tiene inversa. Con $f(x) = 4^x$:
+
+- $f^{-1}(16) = 2$, porque $4^2 = 16$;
+
+- $f^{-1}\left(\frac{1}{4}\right) = -1$, porque $4^{-1} = \frac{1}{4}$.
+
+### El exponente que falta {#c1-definicion}
+
+La inversa de $f(x) = a^x$ se llama **función logarítmica con base $a$**, y su valor en $x$ se escribe $\log_a x$. En palabras: $\log_a x$ es el exponente al que se eleva $a$ para obtener $x$.
+
+$$
+\log_a x = y \quad \Longleftrightarrow \quad a^y = x \qquad (a > 0,\; a \neq 1,\; x > 0)
+$$
+
+Por ejemplo, $\log_4 16 = 2$, porque $4^2 = 16$.
+
+**Cada número positivo tiene exactamente un logaritmo con base $a$.** Tiene uno, porque el rango de $a^x$ es $(0, \infty)$ y cada número positivo es una potencia de $a$. Y no tiene dos, porque $a^x$ no repite ninguna salida.
+
+El exponente no siempre se reconoce a simple vista. ¿Cuánto es $\log_4 10$? Como $4^1 < 10 < 4^2$, el exponente está entre 1 y 2. Es aproximadamente 1.661, y se puede comprobar: $4^{1.661} \approx 10.00$, con 4 cifras significativas. Aquí ese valor solo se comprueba; la L04 enseña a calcularlo.
+
+::: {.callout-important title="Ni 0 ni los números negativos tienen logaritmo"}
+La potencia $a^y$ es positiva con cualquier exponente $y$, así que ninguna da 0 ni un número negativo. El logaritmo mismo sí puede ser negativo o 0, porque es un exponente: $\log_4\left(\frac{1}{4}\right) = -1$.
+:::
+
+### Dos formas de una igualdad {#c1-formas}
+
+Una misma relación entre tres números se escribe de dos formas. En la **forma exponencial** se ve la potencia; en la **forma logarítmica** el exponente queda solo a un lado, porque el logaritmo es el exponente. La base es la misma en las dos.
+
+| Forma exponencial | Forma logarítmica |
+|---|---|
+| ${2^7 = 128}$ | ${\log_2 128 = 7}$ |
+| ${5^{-2} = \frac{1}{25}}$ | ${\log_5\left(\frac{1}{25}\right) = -2}$ |
+| ${9^{3/2} = 27}$ | ${\log_9 27 = \frac{3}{2}}$ |
+| ${7^y = 10}$ | ${\log_7 10 = y}$ |
+
+En la última fila la incógnita es el exponente, y la forma logarítmica la deja despejada: $y = \log_7 10$. Pero la incógnita puede ser cualquiera de los tres números.
+
+**El número.** En $\log_3 x = -4$ se pasa a la forma exponencial:
+
+$$
+\begin{aligned}
+x &= 3^{-4} \\[6pt]
+&= \frac{1}{81}
+\end{aligned}
+$$
+
+**La base.** En $\log_a 49 = 2$ la forma exponencial es una ecuación con $a$:
+
+$$
+\begin{aligned}
+a^2 &= 49 \\
+a &= -7 \text{ o } a = 7
+\end{aligned}
+$$
+
+Una base es positiva y distinta de 1, así que $a = 7$.
+
+### Valores exactos {#c1-evaluar}
+
+Para evaluar un logaritmo sin calculadora se le pone nombre, $y$, se escribe la forma exponencial y se buscan los dos lados como potencias de una misma base. Dos potencias iguales de una misma base (positiva y distinta de 1) tienen exponentes iguales, como en la L02.
+
+En $\log_6 216 = y$, la forma exponencial es $6^y = 216$. Como $216 = 6^3$, sale $y = 3$. En $\log_2\left(\frac{1}{64}\right) = y$ es $2^y = \frac{1}{64} = 2^{-6}$, así que $y = -6$.
+
+El número no tiene que ser una potencia de la base con exponente entero. En $\log_8 32 = y$, ni $8^1 = 8$ ni $8^2 = 64$ dan 32, pero 8 y 32 son potencias de 2:
+
+$$
+\begin{aligned}
+8^y &= 32 \\
+2^{3y} &= 2^5 \\
+3y &= 5 \\
+y &= \frac{5}{3}
+\end{aligned}
+$$
+
+Así, $\log_8 32 = \frac{5}{3}$. Con una base menor que 1 se hace igual. En $\log_{1/2} 16 = y$, $\frac{1}{2}$ es $2^{-1}$:
+
+$$
+\begin{aligned}
+\left(\frac{1}{2}\right)^y &= 16 \\
+2^{-y} &= 2^4 \\
+-y &= 4 \\
+y &= -4
+\end{aligned}
+$$
+
+Entonces $\log_{1/2} 16 = -4$. Comprobación: $\left(\frac{1}{2}\right)^{-4} = 2^4 = 16$.
+
+### Cuatro propiedades {#c1-propiedades}
+
+Cuatro igualdades salen directamente de la definición, con cualquier base $a$ ($a > 0$, $a \neq 1$):
+
+$$
+\log_a 1 = 0, \qquad \log_a a = 1, \qquad \log_a a^x = x, \qquad a^{\log_a x} = x \;\; (x > 0)
+$$
+
+1. $\log_a 1 = 0$, porque $a^0 = 1$: el exponente que da 1 es 0.
+2. $\log_a a = 1$, porque $a^1 = a$: el exponente que da la base es 1.
+3. $\log_a a^x = x$, para todo $x$: el exponente al que se eleva $a$ para obtener $a^x$ es $x$.
+4. $a^{\log_a x} = x$, solo para $x > 0$: si $a$ se eleva al exponente que da $x$, sale $x$. Con $x \leq 0$ ese exponente no existe.
+
+Las dos últimas dicen que cada función deshace lo que hace la otra. Con $f(x) = a^x$ y $f^{-1}(x) = \log_a x$, son $f^{-1}(f(x)) = x$ y $f\left(f^{-1}(x)\right) = x$.
+
+Con base 12:
+
+| Expresión | Valor | Propiedad |
+|---|---|---|
+| ${\log_{12} 1}$ | $0$ | la primera |
+| ${\log_{12} 12}$ | $1$ | la segunda |
+| ${\log_{12} 12^{-7}}$ | $-7$ | la tercera |
+| ${12^{\log_{12} 5}}$ | $5$ | la cuarta |
+
+En la tercera fila el exponente negativo no causa problema: lo que está dentro del logaritmo es $12^{-7}$, un número positivo.
+
+## 2. Gráficas de funciones logarítmicas
+
+[]{#c2-reflejo}La tabla de $y = 4^x$ ya contiene la de $y = \log_4 x$: basta intercambiar sus filas.
+
+| $x$ | $\frac{1}{16}$ | $\frac{1}{4}$ | $1$ | $4$ | $16$ |
+|---|---|---|---|---|---|
+| $\log_4 x$ | $-2$ | $-1$ | $0$ | $1$ | $2$ |
+
+Lo mismo pasa con cualquier base. Si $(p, q)$ está en la gráfica de $y = a^x$, entonces $a^p = q$, es decir, $\log_a q = p$, y $(q, p)$ está en la de $y = \log_a x$. Intercambiar las coordenadas de un punto lo refleja en la recta $y = x$. Por eso la gráfica de $y = \log_a x$ es la de $y = a^x$ reflejada en esa recta.
+
+![Las gráficas de $y = 4^x$ (azul) y $y = \log_4 x$ (rojo), y la recta $y = x$.](assets/l03_reflejo.svg){#fig-reflejo width="100%" fig-alt="Un plano con la misma escala en los dos ejes, de -3 a 6. La curva azul, y = 4 a la x, tiene marcados los puntos (0, 1) y (1, 4). La curva roja, y = logaritmo con base 4 de x, tiene marcados sus reflejos, (1, 0) y (4, 1). Entre las dos, punteada, la recta y = x. La roja está toda a la derecha del eje y: cerca de él baja hasta salir por la parte inferior de la figura, y hacia la derecha sube despacio."}
+
+Cada punto marcado en la curva azul tiene su reflejo en la roja: $(0, 1)$ y $(1, 0)$, $(1, 4)$ y $(4, 1)$. El reflejo intercambia el dominio con el rango, y cambia de eje el intercepto y la asíntota:
+
+| | $y = a^x$ | $y = \log_a x$ |
+|---|---|---|
+| dominio | $\mathbb{R}$ | $(0, \infty)$ |
+| rango | $(0, \infty)$ | $\mathbb{R}$ |
+| intercepto | en $y$: $(0, 1)$ | en $x$: $(1, 0)$ |
+| asíntota | horizontal: $y = 0$ | vertical: $x = 0$ |
+
+La recta $x = 0$, que es el eje $y$, es la **asíntota vertical** de $y = \log_a x$. Cuando $x$ se acerca a 0 por la derecha, la gráfica (con $a > 1$) baja sin límite, sin tocar nunca el eje $y$; con $0 < a < 1$ sube sin límite. En los dos casos se acerca cada vez más al eje.
+
+Asíntota horizontal no hay. En la figura la curva roja sube cada vez más despacio y parece que va a detenerse, pero pasa por cualquier altura: llega a la altura $k$ en $x = 4^k$, y después la supera.
+
+### Lo que decide la base {#c2-bases}
+
+La función $y = \log_a x$ crece si $a > 1$ y decrece si $0 < a < 1$, igual que $y = a^x$. Todas estas gráficas cortan el eje $x$ en $(1, 0)$, porque $\log_a 1 = 0$. Fuera de ese punto las bases se separan:
+
+| $x$ | $\log_2 x$ | $\log_4 x$ | $\log_8 x$ |
+|---|---|---|---|
+| $8$ | $3$ | $\frac{3}{2}$ | $1$ |
+| $\frac{1}{8}$ | $-3$ | $-\frac{3}{2}$ | $-1$ |
+
+En la primera fila, $2^3 = 8$, $4^{3/2} = 8$ y $8^1 = 8$. En la segunda los exponentes son los opuestos, porque $\frac{1}{8} = 8^{-1}$.
+
+![Las gráficas de $y = \log_2 x$, $y = \log_4 x$ y $y = \log_8 x$.](assets/l03_bases.svg){#fig-bases width="100%" fig-alt="Tres curvas crecientes con x de -1 a 10 y y de -4 a 4: y = logaritmo con base 2 de x en azul, con base 4 en rojo y con base 8 en verde. Las tres pasan por el punto (1, 0), marcado. En x = 8 están marcados los puntos (8, 3) en la azul, (8, 3/2) en la roja y (8, 1) en la verde. A la derecha de x = 1 la azul va arriba y la verde abajo. Entre 0 y 1 el orden se invierte: la azul va abajo y la verde arriba."}
+
+De dos bases mayores que 1:
+
+- si $x > 1$, la gráfica de la base menor va por encima, porque una base menor necesita un exponente mayor para llegar al mismo número;
+- si $0 < x < 1$, la de la base menor va por debajo, porque ahí los exponentes son negativos y la base menor necesita uno más lejos de 0.
+
+Es lo contrario de lo que se vio en la L01 con las exponenciales: allí, a la derecha de $x = 0$, la de base mayor va por encima.
+
+**Una base menor que 1.** La función $y = \log_{1/4} x$ se puede escribir con base 4. Se pasa a la forma exponencial y se vuelve:
+
+$$
+\begin{aligned}
+\left(\frac{1}{4}\right)^y &= x \\
+4^{-y} &= x \\
+-y &= \log_4 x \\
+y &= -\log_4 x
+\end{aligned}
+$$
+
+Es decir, $\log_{1/4} x = -\log_4 x$: la gráfica con base $\frac{1}{4}$ es la de base 4 reflejada en el eje $x$, y por eso decrece. Con $a$ en lugar de 4, los mismos pasos dan $\log_{1/a} x = -\log_a x$. Con números: $\log_{1/4} 16 = -2$, porque $\left(\frac{1}{4}\right)^{-2} = 16$, y $\log_4 16 = 2$.
+
+### La base desde un punto {#c2-punto}
+
+Si la gráfica de $y = \log_a x$ pasa por $(x_0, y_0)$, entonces $\log_a x_0 = y_0$, y la forma exponencial da una ecuación para la base:
+
+$$
+a^{y_0} = x_0
+$$
+
+Por ejemplo, si pasa por $(36, -2)$, entonces $\log_a 36 = -2$ y
+
+$$
+\begin{aligned}
+a^{-2} &= 36 \\[6pt]
+\frac{1}{a^2} &= 36 \\[6pt]
+a^2 &= \frac{1}{36}
+\end{aligned}
+$$
+
+Las soluciones son $a = -\frac{1}{6}$ y $a = \frac{1}{6}$, y se queda la positiva: $a = \frac{1}{6}$. Como es menor que 1, la gráfica decrece. La ecuación es la misma que en la L01, donde la gráfica de $y = a^x$ pasaba por $(-2, 36)$: aquí las coordenadas están intercambiadas.
+
+## 3. Transformaciones y dominio
+
+[]{#c3-mover}Las transformaciones de la L01 mueven también la gráfica de $y = \log_4 x$. Una a la vez:
+
+| Función | Movimiento | Dominio | Asíntota vertical | Intercepto en $x$ |
+|---|---|---|---|---|
+| ${y = \log_4 (x + 3)}$ | 3 unidades a la izquierda | $(-3, \infty)$ | ${x = -3}$ | $(-2, 0)$ |
+| ${y = \log_4 x - 2}$ | 2 unidades hacia abajo | $(0, \infty)$ | ${x = 0}$ | $(16, 0)$ |
+| ${y = -\log_4 x}$ | reflexión en el [eje $x$]{.math-nowrap} | $(0, \infty)$ | ${x = 0}$ | $(1, 0)$ |
+| ${y = \log_4 (-x)}$ | reflexión en el [eje $y$]{.math-nowrap} | $(-\infty, 0)$ | ${x = 0}$ | $(-1, 0)$ |
+
+El rango de las cuatro es $\mathbb{R}$. De estos cuatro movimientos, solo el desplazamiento horizontal mueve la asíntota vertical. En la L01 era el desplazamiento vertical el que movía la asíntota horizontal.
+
+Los interceptos en $x$ salen de igualar la función a cero. En la primera, $\log_4 (x + 3) = 0$ dice que $x + 3 = 4^0 = 1$, y $x = -2$. En la segunda, $\log_4 x = 2$ y $x = 4^2 = 16$. En la tercera, $\log_4 x = 0$ y $x = 1$. En la cuarta, $-x = 1$ y $x = -1$.
+
+En $y = \log_4 (-x)$ no se busca el logaritmo de un número negativo. Lo que está dentro es $-x$, y es positivo justamente cuando $x$ es negativo.
+
+La reflexión en el eje $y$ intercambia izquierda y derecha, así que la gráfica que subía hacia la derecha ahora baja: $y = \log_4 (-x)$ decrece. También decrece $y = -\log_4 x$, pero porque la reflexión en el eje $x$ intercambia arriba y abajo.
+
+### Tres pasos {#c3-combinada}
+
+Los movimientos se combinan en el orden de la L01: desplazamiento horizontal, reflexión, desplazamiento vertical. La forma general con la reflexión en el eje $x$ es
+
+$$
+y = -\log_a (x - h) + k,
+$$
+
+con dominio $(h, \infty)$, asíntota vertical $x = h$ y rango $\mathbb{R}$. Ni el signo menos de delante ni $k$ cambian el dominio o la asíntota: sin ese signo, $y = \log_a (x - h) + k$ tiene los mismos.
+
+Con $g(x) = -\log_4 (x + 4) + 2$, $h = -4$ y $k = 2$. Se parte de $y = \log_4 x$:
+
+1. $y = \log_4 (x + 4)$: 4 unidades a la izquierda. Asíntota $x = -4$, dominio $(-4, \infty)$.
+2. $y = -\log_4 (x + 4)$: la anterior reflejada en el eje $x$. La asíntota y el dominio no cambian.
+3. $y = -\log_4 (x + 4) + 2$: la anterior desplazada 2 unidades hacia arriba. Tampoco cambian.
+
+Como $\log_4 (x + 4)$ crece, $-\log_4 (x + 4)$ decrece, y sumarle 2 no cambia eso: $g$ decrece.
+
+Para el intercepto en $x$ se deja solo el logaritmo y se pasa a la forma exponencial:
+
+$$
+\begin{aligned}
+-\log_4 (x + 4) + 2 &= 0 \\
+\log_4 (x + 4) &= 2 \\
+x + 4 &= 4^2 \\
+x &= 12
+\end{aligned}
+$$
+
+Es el punto $(12, 0)$. El intercepto en $y$ sale de $x = 0$:
+
+$$
+\begin{aligned}
+g(0) &= -\log_4 4 + 2 \\
+&= -1 + 2 \\
+&= 1
+\end{aligned}
+$$
+
+Es el punto $(0, 1)$. Un tercer punto fácil está donde lo que hay dentro del logaritmo es 1: $x + 4 = 1$ da $x = -3$, y $g(-3) = -\log_4 1 + 2 = 2$. Es $(-3, 2)$.
+
+![La gráfica de $g(x) = -\log_4 (x + 4) + 2$ (rojo) junto a la de $y = \log_4 x$ (azul).](assets/l03_combinada.svg){#fig-combinada width="100%" fig-alt="Con x de -6 a 14 y y de -3 a 5: la curva azul y = logaritmo con base 4 de x, creciente, a la derecha del eje y, y la curva roja g(x) = - logaritmo con base 4 de (x + 4), + 2, que baja de izquierda a derecha. La recta vertical x = -4 está punteada y rotulada; la roja queda a su derecha y, cerca de ella, sube hasta salir por la parte superior de la figura. En la roja están marcados los puntos (-3, 2), (0, 1) y (12, 0)."}
+
+Cerca de $x = -4$ la curva roja sube sin límite, pegada a su asíntota. Después baja, cada vez más despacio, y cruza el eje $y$ en $(0, 1)$ y el eje $x$ en $(12, 0)$. No se detiene ahí: sigue bajando y pasa por cualquier altura negativa.
+
+### Dentro, solo positivos {#c3-dominio}
+
+El dominio de una función con logaritmos sale de pedir que lo que está dentro de cada logaritmo sea positivo. Una constante que se suma por fuera, o que multiplica al logaritmo, no lo cambia.
+
+::: {.callout-warning title="Positivo: el 0 tampoco sirve"}
+El 0 no tiene logaritmo, así que no puede estar dentro de uno. La condición lleva $>$, nunca $\geq$, y los extremos del dominio que salen de ella quedan fuera.
+:::
+
+**Una condición.** En $f(x) = \log_3 (5 - 4x)$:
+
+$$
+\begin{aligned}
+5 - 4x &> 0 \\
+-4x &> -5 \\
+x &< \frac{5}{4}
+\end{aligned}
+$$
+
+Al dividir entre $-4$, un número negativo, la desigualdad se invierte. El dominio es $\left(-\infty, \frac{5}{4}\right)$.
+
+**Un producto dentro.** En $f(x) = \log_2\left(x^2 - 5x\right)$ hace falta $x^2 - 5x > 0$, es decir, $x(x - 5) > 0$. Un producto de dos factores es positivo cuando los dos tienen el mismo signo:
+
+- los dos positivos: $x > 0$ y $x > 5$, es decir, $x > 5$;
+- los dos negativos: $x < 0$ y $x < 5$, es decir, $x < 0$.
+
+El dominio es $(-\infty, 0) \cup (5, \infty)$.
+
+**Dos logaritmos.** En $f(x) = \log_4 (x + 2) + \log_4 (7 - x)$ deben cumplirse las dos condiciones a la vez: $x + 2 > 0$, que es $x > -2$, y $7 - x > 0$, que es $x < 7$. El dominio es $(-2, 7)$.
+
+## 4. Logaritmo común y logaritmo natural
+
+[]{#c4-teclas}Dos bases tienen nombre y notación propios. El **logaritmo común** es el de base 10 y se escribe sin la base. El **logaritmo natural** es el de base $e$ y se escribe $\ln$:
+
+$$
+\log x = \log_{10} x, \qquad\qquad \ln x = \log_e x
+$$
+
+La definición es la de siempre, con esas bases:
+
+$$
+\log x = y \;\Longleftrightarrow\; 10^y = x, \qquad\qquad \ln x = y \;\Longleftrightarrow\; e^y = x
+$$
+
+Así que $\ln$ es la inversa de la función $e^x$ de la L02: $\ln e^x = x$ para todo $x$, y $e^{\ln x} = x$ para $x > 0$.
+
+Son también las dos teclas de una calculadora científica. Antes de usarlas conviene estimar, con las potencias que quedan a los lados del número. En esta página los valores de calculadora se dan con 4 cifras significativas.
+
+- **$\log 700$.** Como $10^2 < 700 < 10^3$, está entre 2 y 3. La calculadora da $\log 700 \approx 2.845$.
+- **$\ln 20$.** Como $e^2 \approx 7.389$ y $e^3 \approx 20.09$, también está entre 2 y 3, muy cerca de 3. La calculadora da $\ln 20 \approx 2.996$.
+- **$\log 0.03$.** El número es menor que 1, así que el logaritmo es negativo: $\log 0.03 \approx -1.523$.
+
+La estimación ayuda a notar una tecla equivocada. Si para $\log 700$ se oprime la tecla $\ln$, sale $\ln 700 \approx 6.551$, que no está entre 2 y 3.
+
+Los paréntesis también importan. En $\log\left(\frac{7}{2}\right)$ se divide primero y después se toma el logaritmo; en $\frac{\log 7}{2}$ es al revés:
+
+$$
+\log\left(\frac{7}{2}\right) \approx 0.5441, \qquad\qquad \frac{\log 7}{2} \approx 0.4225
+$$
+
+### El día de los 10 gramos {#c4-cuando}
+
+Cuando la incógnita está en el exponente, el plan tiene dos pasos: dejar sola la potencia y pasar a la forma logarítmica, con el logaritmo de la misma base que la potencia. En la muestra, la potencia es de $e$ y el logaritmo es $\ln$:
+
+$$
+\begin{aligned}
+40e^{-0.02t} &= 10 \\[6pt]
+e^{-0.02t} &= \frac{1}{4} \\[6pt]
+-0.02t &= \ln\left(\frac{1}{4}\right) \\[6pt]
+t &= -50\ln\left(\frac{1}{4}\right)
+\end{aligned}
+$$
+
+El segundo paso se puede dar porque $\frac{1}{4}$ es positivo y tiene logaritmo. En el último, dividir entre $-0.02$ es multiplicar por $-50$. La calculadora da
+
+$$
+-50\ln\left(\frac{1}{4}\right) \approx 69.31
+$$
+
+**Quedan 10 gramos a los 69.31 días, aproximadamente:** entre el día 50 y el día 100, como se esperaba. El signo también concuerda: $\ln\left(\frac{1}{4}\right) \approx -1.386$ es negativo, porque $\frac{1}{4} < 1$, y por $-50$ da un $t$ positivo.
+
+Con una potencia de 10 el logaritmo es el común. La potencia de $10^{2x} = 7$ ya está sola: la ecuación equivale a $2x = \log 7$, así que $x = \frac{\log 7}{2} \approx 0.4225$. La L05 estudia más ecuaciones de esta clase.
+
+## 5. Decibeles
+
+[]{#c5-decibeles}La intensidad física de un sonido, $I$, se mide en vatios por metro cuadrado, y de un sonido apenas audible a uno muy fuerte cambia tanto que conviene contar potencias de 10. El **nivel de intensidad** de un sonido, en **decibeles** (dB), es
+
+$$
+B = 10\log\left(\frac{I}{I_0}\right),
+$$
+
+donde $I_0$ es la intensidad de un sonido apenas audible. El cociente $\frac{I}{I_0}$ dice cuántas veces $I_0$ es la intensidad del sonido:
+
+| $\frac{I}{I_0}$ | ${\log\left(\frac{I}{I_0}\right)}$ | $B$ (dB) |
+|---:|---:|---:|
+| $1$ | $0$ | $0$ |
+| $10$ | $1$ | $10$ |
+| $1000$ | $3$ | $30$ |
+| $1000000$ | $6$ | $60$ |
+
+**Multiplicar la intensidad por 10 suma 10 dB, en cualquier nivel.** La razón está en la forma exponencial: si $10^y = x$, entonces $10^{y+1} = 10x$. Al multiplicar el número por 10, su logaritmo común aumenta en 1, y $B$, que es 10 veces ese logaritmo, aumenta en 10.
+
+**Del nivel a la intensidad.** Se deja solo el logaritmo, $\log\left(\frac{I}{I_0}\right) = \frac{B}{10}$, y se pasa a la forma exponencial:
+
+$$
+\frac{I}{I_0} = 10^{B/10}
+$$
+
+En un taller el nivel es de 75 dB, y en un concierto, de 105 dB. En el concierto,
+
+$$
+\begin{aligned}
+\frac{I}{I_0} &= 10^{105/10} \\
+&= 10^{10.5} \\
+&\approx 3.162 \cdot 10^{10}
+\end{aligned}
+$$
+
+En el taller, $\frac{I}{I_0} = 10^{75/10} = 10^{7.5}$. Para comparar los dos sonidos se divide, y los exponentes se restan:
+
+$$
+\begin{aligned}
+\frac{10^{10.5}}{10^{7.5}} &= 10^{10.5 - 7.5} \\
+&= 10^3 \\
+&= 1000
+\end{aligned}
+$$
+
+El concierto tiene 30 dB más que el taller, y su intensidad es 1000 veces la del taller. En general, si un nivel supera a otro en $d$ decibeles, al dividir queda $10^{d/10}$: la intensidad del primero es $10^{d/10}$ veces la del otro.
+
+### Dos bocinas iguales {#c5-dos-bocinas}
+
+Una bocina suena con $\frac{I}{I_0} = 2.5 \cdot 10^9$. Se enciende al lado otra igual. ¿Se duplica el nivel?
+
+Se supone que las intensidades de las dos se suman. Entonces la intensidad sí se duplica, y juntas tienen $\frac{I}{I_0} = 2 \cdot 2.5 \cdot 10^9 = 5 \cdot 10^9$. Los niveles son
+
+$$
+10\log\left(2.5 \cdot 10^9\right) \approx 93.98, \qquad\qquad 10\log\left(5 \cdot 10^9\right) \approx 96.99
+$$
+
+Con una bocina hay 93.98 dB, y con dos, 96.99 dB. El nivel no se duplica: sube unos 3 dB.
+
+Esos 3 dB no dependen de esta bocina. Como $2 = 10^{\log 2}$, si $10^y = x$, entonces $2x = 10^{\log 2} \cdot 10^y = 10^{y + \log 2}$. Duplicar la intensidad suma $\log 2 \approx 0.3010$ al exponente y $10\log 2 \approx 3.010$ dB al nivel, sea cual sea el nivel.
+
+El logaritmo convierte un "por" en un "más", y así acerca cantidades muy distintas. ¿Cuál escala conviene, entonces? Depende del propósito. Para sumar dos fuentes de sonido se usan las intensidades, porque los niveles no se suman. Para comparar un taller con un concierto en una misma escala, los decibeles: 75 y 105 se leen mejor que dos números de los que uno es 1000 veces el otro. Sin un propósito, ninguna de las dos es la correcta.
+
+## Para leer después {#leer-despues}
+
+**Toda exponencial es una potencia de $e$.** Un número positivo $a$ es $e^{\ln a}$, por la cuarta propiedad con base $e$. Por eso, con una base $a$ cualquiera,
+
+$$
+a^x = \left(e^{\ln a}\right)^x = e^{(\ln a)x}
+$$
+
+Es la función $e^{rx}$ de la L02, con $r = \ln a$. Por ejemplo, $4^x = e^{rx}$ con $r = \ln 4 \approx 1.386$. Si $a > 1$, $\ln a$ es positivo, y si $0 < a < 1$, es negativo. El signo de $r$ y la base dicen lo mismo: si la función crece o decrece.
+
+**La colmena.** La L02 dejó otra pregunta: el $t_0$ de [su colmena](l02_concept_exponencial_natural.qmd#c4-denominador), que cumple $e^{0.3t_0} = 14$. Se responde con el método de la sección 4. La potencia ya está sola y 14 es positivo:
+
+$$
+\begin{aligned}
+e^{0.3t_0} &= 14 \\
+0.3t_0 &= \ln 14 \\[6pt]
+t_0 &= \frac{\ln 14}{0.3}
+\end{aligned}
+$$
+
+Son aproximadamente 8.797 semanas. En ese momento la colmena tiene la mitad de las abejas a las que se acerca.
+
+## Errores comunes {#errores-comunes}
+
+1. **Leer $\log_2 256$ como una división.** $\frac{256}{2} = 128$ no es el logaritmo. La pregunta es a qué exponente se eleva 2 para obtener 256: $\log_2 256 = 8$, porque $2^8 = 256$.
+2. **Darle logaritmo a un número negativo.** $\log(-100)$ no es $-2$: no existe, porque ninguna potencia de 10 es negativa. El número cuyo logaritmo común es $-2$ es $10^{-2} = 0.01$.
+3. **Decir que $g(x) = -\log_4 (x + 4) + 2$ tiene asíntota $y = 2$.** Es la costumbre de las exponenciales. La asíntota de $g$ es vertical, $x = -4$, y su gráfica pasa por todas las alturas, también por la 2, en $(-3, 2)$.
+4. **Usar $\log$ con una potencia de $e$.** En la muestra, $-50\log\left(\frac{1}{4}\right) \approx 30.10$ días. Pero a los 30.10 días quedan unos 21.91 gramos, no 10. La base del logaritmo tiene que ser la de la potencia: con $e$, la tecla es $\ln$.
+
+## Pregunta frecuente {#pregunta-frecuente}
+
+**¿Y si la base es 7?** Muchas calculadoras tienen solo dos teclas de logaritmos, $\log$ y $\ln$; algunas tienen otra para cualquier base. Sin esa tecla, la definición da al menos una estimación. Para $\log_7 100$: $7^2 = 49$ y $7^3 = 343$, y 100 está entre los dos, así que $\log_7 100$ está entre 2 y 3. La L04 muestra cómo obtener el valor con cualquiera de las dos teclas.
+
+## Ejercicios
+
+- En la [página de ejercicios](l03_exercises_funciones_logaritmicas.qmd):
+    - [Usar la definición](l03_exercises_funciones_logaritmicas.qmd#sec-definicion) (Ejercicios 1 a 5): de una forma a la otra, valores sin calculadora, las propiedades, el número o la base, y quién tiene logaritmo.
+    - [Gráficas](l03_exercises_funciones_logaritmicas.qmd#sec-graficas) (Ejercicios 6 a 8): la tabla al revés, tres bases con dos números, y la base desde un punto.
+    - [Transformaciones y dominio](l03_exercises_funciones_logaritmicas.qmd#sec-transformaciones) (Ejercicios 9 a 12): de la fórmula a la gráfica, otro reflejo, y dominios con una o más condiciones.
+    - [Con calculadora](l03_exercises_funciones_logaritmicas.qmd#sec-calculadora) (Ejercicios 13 y 14): $\log$, $\ln$ y la incógnita en el exponente.
+    - [Decibeles](l03_exercises_funciones_logaritmicas.qmd#sec-decibeles) (Ejercicios 15 y 16): del sonido al nivel y del nivel a la intensidad.
+    - [Juicio y transferencia](l03_exercises_funciones_logaritmicas.qmd#sec-juicio) (Ejercicios 17 y 18): ocho afirmaciones y el orden de las publicaciones de un foro.
+    - [Casos especiales y errores comunes](l03_exercises_funciones_logaritmicas.qmd#sec-casos).
+- **Ejercicios del texto:** sección 4.3, impares 1-59, 63-67 y 87-91.
+
+## Resumen
+
+| Idea | Notación | Qué dice |
+|---|---|---|
+| función inversa | ${f^{-1}(x) = y}$ | equivale a ${f(y) = x}$; existe si $f$ es uno a uno; dominio y rango se intercambian |
+| logaritmo con base $a$ | ${\log_a x = y}$ | equivale a ${a^y = x}$, con $a > 0$, $a \neq 1$ y $x > 0$: el logaritmo es el exponente |
+| las cuatro propiedades | ${\log_a 1 = 0}$, ${\log_a a = 1}$, ${\log_a a^x = x}$, ${a^{\log_a x} = x}$ | la tercera, para todo $x$; la cuarta, solo si $x > 0$ |
+| gráfica de un logaritmo | ${y = \log_a x}$ | dominio $(0, \infty)$, rango $\mathbb{R}$, asíntota vertical ${x = 0}$; pasa por $(1, 0)$; crece si $a > 1$ y decrece si $0 < a < 1$ |
+| desplazada y reflejada | ${y = -\log_a (x - h) + k}$ | dominio $(h, \infty)$, asíntota vertical ${x = h}$, rango $\mathbb{R}$ |
+| logaritmo común | ${\log x}$ | base 10: ${\log x = y}$ equivale a ${10^y = x}$ |
+| logaritmo natural | ${\ln x}$ | base $e$: ${\ln x = y}$ equivale a ${e^y = x}$; sirve para hallar una incógnita en el exponente de una potencia de $e$ |
+| nivel de un sonido | ${B = 10\log\left(\frac{I}{I_0}\right)}$ | en decibeles; al revés, ${\frac{I}{I_0} = 10^{B/10}}$; intensidad por 10, 10 dB más |
+
+## Ideas clave
+
+- Con $a > 0$, $a \neq 1$ y $x > 0$, $\log_a x$ es el exponente al que se eleva $a$ para obtener $x$: $\log_a x = y$ equivale a $a^y = x$. Por eso $\log_a a^x = x$ para todo $x$, y $a^{\log_a x} = x$ si $x > 0$. Ni 0 ni los números negativos tienen logaritmo.
+- La gráfica de $y = \log_a x$ es la de $y = a^x$ reflejada en la recta $y = x$: dominio $(0, \infty)$, rango $\mathbb{R}$, asíntota vertical $x = 0$, y pasa por $(1, 0)$. En $y = \log_a (x - h) + k$ y en $y = -\log_a (x - h) + k$ el dominio es $(h, \infty)$ y la asíntota vertical es $x = h$; $k$ no las cambia.
+- $\log x$ es el logaritmo con base 10 y $\ln x$ el logaritmo con base $e$. Si la incógnita está en el exponente de una potencia de $e$, se deja la potencia sola y se pasa a la forma logarítmica: con $q > 0$, $e^{rt} = q$ equivale a $rt = \ln q$.
+- El nivel de un sonido en decibeles es $B = 10\log\left(\frac{I}{I_0}\right)$. Multiplicar la intensidad por 10 suma 10 dB; multiplicarla por 2 suma unos 3 dB, sea cual sea el nivel. Si un nivel supera a otro en $d$ decibeles, su intensidad es $10^{d/10}$ veces la del otro.
+
+## Lecturas adicionales
+
+- **Texto del curso:** Stewart, Redlin y Watson, *Precálculo*, sexta edición, sección 4.3 (las funciones logarítmicas).
