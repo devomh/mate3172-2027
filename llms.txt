@@ -4,7 +4,9 @@
 
 - [Inicio](https://devomh.github.io/mate3172-2027/index.md)
 
-## Unidad I — Funciones exponenciales y logarítmicas (L01)
+## Unidad I — Funciones exponenciales y logarítmicas (L01–L02)
 
 - [L01 · Funciones exponenciales](https://devomh.github.io/mate3172-2027/u01_exponenciales_logaritmos/l01_concept_funciones_exponenciales.md)
 - [L01 · Ejercicios](https://devomh.github.io/mate3172-2027/u01_exponenciales_logaritmos/l01_exercises_funciones_exponenciales.md)
+- [L02 · Función exponencial natural](https://devomh.github.io/mate3172-2027/u01_exponenciales_logaritmos/l02_concept_exponencial_natural.md)
+- [L02 · Ejercicios](https://devomh.github.io/mate3172-2027/u01_exponenciales_logaritmos/l02_exercises_exponencial_natural.md)

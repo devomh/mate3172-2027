@@ -1,0 +1,515 @@
+---
+title: "La función exponencial natural: el número e, interés continuo y modelos"
+unit: "A"
+lesson: 2
+type: concept
+tags: [número e, función exponencial natural, interés capitalizado continuamente, desintegración radiactiva, crecimiento logístico]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Objetivos de aprendizaje
+
+Al terminar esta lección podrás:
+
+- **Explicar** (a) qué es el número $e$, a partir de los valores de $\left(1 + \frac{1}{n}\right)^n$; (b) la gráfica de $f(x) = e^x$: su dominio, su rango, su asíntota y su lugar entre $y = 2^x$ y $y = 3^x$. *(Comprender)*
+- **Trabajar** con potencias de $e$: (a) evaluarlas con calculadora, con las cifras significativas que se pidan; (b) simplificarlas con las leyes de exponentes. *(Aplicar)*
+- **Usar** la gráfica de $y = e^x$: (a) transformarla, con rango, asíntota horizontal e interceptos exactos; (b) decidir por el signo de $r$, con $C > 0$, si $y = Ce^{rx}$ crece o decrece, y hallar $C$ y $r$ a partir de dos puntos, uno de ellos en el eje $y$, cuando las potencias de $e$ coinciden. *(Aplicar)*
+- **Calcular** con interés capitalizado continuamente: (a) la cantidad después de $t$ años; (b) el principal que llega a una cantidad dada. *(Aplicar)*
+- **Usar** un modelo dado con $e$: (a) desintegración radiactiva, la cantidad inicial y la que queda; (b) crecimiento logístico, el valor inicial, valores posteriores y el valor al que se acerca. *(Aplicar)*
+- **Juzgar** (a) cuál de dos opciones conviene, pesando la tasa, la frecuencia y el tiempo disponible; (b) afirmaciones sobre $e$, $e^x$ y los modelos. *(Evaluar)*
+
+> **Dónde encaja:** La [L01](l01_concept_funciones_exponenciales.qmd) terminó con una cuenta que se capitaliza cada vez más seguido y una cantidad que se acerca a un límite sin nombre. Esta lección le da nombre a ese límite, con el número $e$, y usa la función $e^x$ en el dinero y en dos modelos.
+> La L03 sigue con los logaritmos.
+
+> **Práctica:** [Ejercicios resueltos](l02_exercises_exponencial_natural.qmd)
+
+> **En clase y después.** La clase recorre Por qué importa y las secciones de la 1 a la 4. Lo
+> marcado **Para leer después** amplía la lección. Los errores comunes, la pregunta frecuente y los
+> ejercicios son para repasar.
+
+## Por qué importa {#por-que-importa}
+
+**¿Cuánto vale "a cada instante"?** Tienes \$4500 para ahorrar durante 6 años y dos ofertas:
+
+- el banco A paga una tasa de interés anual de 3.9% y anuncia que capitaliza "a cada instante";
+- el banco B paga una tasa de interés anual de 3.95%, capitalizada mensualmente.
+
+¿Compensa capitalizar a cada instante una tasa menor? La fórmula de la L01 pide el número $n$ de capitalizaciones al año, y "a cada instante" no da ninguno. La misma lección dejó una pista: al capitalizar cada segundo, la cantidad se acercaba a un límite que todavía no tenía nombre. Las secciones 1 y 2 presentan el número que hace falta y su función; la sección 3 calcula ese límite y [responde la pregunta](#c3-ofertas).
+
+## 1. El número $e$
+
+[]{#c1-un-dolar}Para ver qué hace la frecuencia por sí sola, conviene la cuenta más sencilla posible: \$1, al 100% anual, durante un año. Ningún banco paga esa tasa; se escoge porque así, en la fórmula del interés compuesto $A(t) = P\left(1 + \frac{r}{n}\right)^{nt}$, con $P = 1$, $r = 1$ y $t = 1$, solo queda $n$:
+
+$$
+\left(1 + \frac{1}{n}\right)^n
+$$
+
+Los tres primeros valores salen a mano. Con una capitalización al año, $\left(1 + \frac{1}{1}\right)^1 = 2$: el dólar se duplica. Con dos,
+
+$$
+\begin{aligned}
+\left(1 + \frac{1}{2}\right)^2 &= \left(\frac{3}{2}\right)^2 \\[6pt]
+&= \frac{9}{4} \\[6pt]
+&= 2.25
+\end{aligned}
+$$
+
+y con cuatro,
+
+$$
+\begin{aligned}
+\left(1 + \frac{1}{4}\right)^4 &= \left(\frac{5}{4}\right)^4 \\[6pt]
+&= \frac{625}{256} \\[6pt]
+&\approx 2.44141
+\end{aligned}
+$$
+
+La tabla sigue con calculadora, con 5 decimales para que se vean las diferencias:
+
+| Capitalización | $n$ | $\left(1 + \frac{1}{n}\right)^n$ |
+|---|---:|---:|
+| anual | 1 | 2.00000 |
+| semestral | 2 | 2.25000 |
+| trimestral | 4 | 2.44141 |
+| mensual | 12 | 2.61304 |
+| diaria | 365 | 2.71457 |
+| cada hora | 8760 | 2.71813 |
+| cada minuto | 525600 | 2.71828 |
+
+Capitalizar más veces da más, pero cada vez se gana menos: de anual a semestral el dólar gana 25 centavos; de cada hora a cada minuto no gana ni una milésima de dólar. Los valores aumentan con $n$ y, aun así, todos quedan por debajo de un mismo número. Eso vale para todo $n$, no solo para los de la tabla; aquí se enuncia sin demostrarlo.
+
+### El número al que se acercan {#c1-definicion}
+
+El **número $e$** es el número al que se acercan los valores de esa tabla:
+
+$$
+\left(1 + \frac{1}{n}\right)^n \ \text{ se acerca a } \ e \ \text{ cuando } n \text{ crece sin límite.}
+$$
+
+Su valor es $e \approx 2.718281828$; con 4 cifras significativas, las que usa esta página, $e \approx 2.718$. Está entre 2 y 3. Es un número irracional: sus decimales no terminan ni se repiten, así que ningún decimal finito es exactamente $e$, y por eso en las fórmulas se escribe la letra. El $1828$ que se ve dos veces seguidas no es un período: los decimales que siguen son $459045$. Es un número fijo, como $\pi$, no una variable.
+
+¿Por qué los valores no se acercan a 1? La base $1 + \frac{1}{n}$ sí lo hace: con $n = 12$, $365$ y $8760$ vale, con 5 decimales, $1.08333$, $1.00274$ y $1.00011$. Y 1 elevado a cualquier exponente es 1. Pero la base nunca es 1, y mientras se acerca a 1 el exponente $n$ crece. Los dos cambios ocurren a la vez: no se puede llevar primero la base a 1 y mover después el exponente. Lo que sale de los dos juntos es $e$.
+
+## 2. La función exponencial natural
+
+[]{#c2-natural}Como $e$ es positivo y distinto de 1, sirve de base. La función exponencial con base $e$ se llama **función exponencial natural**:
+
+$$
+f(x) = e^x
+$$
+
+Como $e > 1$, vale para ella todo lo que la L01 dice de una base mayor que 1: su dominio es $\mathbb{R}$, su rango es $(0, \infty)$, su asíntota horizontal es $y = 0$, y crece. Pasa por $(0, 1)$, porque $e^0 = 1$, y por $(1, e)$, porque $e^1 = e$.
+
+Como $2 < e < 3$, su gráfica queda entre las de $y = 2^x$ y $y = 3^x$, pero el orden depende del lado:
+
+$$
+2^x < e^x < 3^x \ \text{ si } x > 0, \qquad\qquad 3^x < e^x < 2^x \ \text{ si } x < 0.
+$$
+
+En $x = 0$ las tres valen 1. Los valores en $x = 1$ y en $x = -1$ muestran el cambio de orden:
+
+| $x$ | $2^x$ | $e^x$ | $3^x$ |
+|---:|---:|---:|---:|
+| $-1$ | 0.5000 | 0.3679 | 0.3333 |
+| $1$ | 2 | 2.718 | 3 |
+
+![Las gráficas de $y = 2^x$ (verde), $y = e^x$ (azul) y $y = 3^x$ (rojo).](assets/l02_entre_dos_y_tres.svg){#fig-entre-dos-y-tres width="100%" fig-alt="Con x de -2 a 2 y y de -1 a 9: tres curvas crecientes que se cruzan en el punto marcado (0, 1). A la derecha del eje y, la roja, y = 3 a la x, va arriba, la azul, y = e a la x, en medio y la verde, y = 2 a la x, abajo. A la izquierda el orden es el contrario y las tres se acercan al eje x. Sobre la curva azul está marcado el punto (1, e)."}
+
+Las tres curvas se cruzan en $(0, 1)$. A la derecha, la base mayor va arriba; a la izquierda, va abajo. La de $e^x$ queda en medio en los dos lados.
+
+### Evaluar y simplificar {#c2-evaluar}
+
+La calculadora tiene una tecla $e^x$. Todo el exponente va dentro de ella, entre paréntesis, y un factor que está delante multiplica después de calcular la potencia. Aquí, con 4 cifras significativas:
+
+$$
+e^{1.6} \approx 4.953
+$$
+
+$$
+e^{-0.9} \approx 0.4066
+$$
+
+$$
+4e^{0.25} \approx 5.136
+$$
+
+::: {.callout-warning title="El factor no entra en la potencia"}
+En $4e^{0.25}$ el exponente afecta solo a $e$. Con el 4 dentro sale otro número: $(4e)^{0.25} \approx 1.816$.
+:::
+
+Las leyes de exponentes valen para $e$ como para cualquier otra base positiva:
+
+$$
+e^m e^n = e^{m+n}, \qquad \left(e^m\right)^n = e^{mn}, \qquad e^{-n} = \frac{1}{e^n}, \qquad e^0 = 1.
+$$
+
+De la primera y la tercera sale la del cociente: $\frac{e^m}{e^n} = e^m e^{-n} = e^{m-n}$.
+
+Con estas leyes una expresión se simplifica sin calculadora, y el resultado es exacto. Primero se multiplican los exponentes de una potencia de potencia; después se suman los de un producto:
+
+$$
+\begin{aligned}
+\left(e^2\right)^3 e^{-5} &= e^6 e^{-5} \\
+&= e^{6-5} \\
+&= e
+\end{aligned}
+$$
+
+Con la variable en el exponente se hace igual:
+
+$$
+\begin{aligned}
+\left(e^x\right)^2 e^{-3x} &= e^{2x} e^{-3x} \\
+&= e^{2x-3x} \\
+&= e^{-x} \\
+&= \frac{1}{e^x}
+\end{aligned}
+$$
+
+La primera ley también se lee de derecha a izquierda: $e^{x+1} = e \cdot e^x$, porque $e = e^1$.
+
+### Mover la gráfica de $e^x$ {#c2-mover}
+
+La gráfica de $y = e^x$ se mueve como la de cualquier $y = a^x$: con los pasos de la L01, en el mismo orden. Con $g(x) = -e^{x+2} + 1$:
+
+1. $y = e^{x+2}$: $y = e^x$ desplazada 2 unidades a la izquierda. Asíntota $y = 0$, rango $(0, \infty)$.
+2. $y = -e^{x+2}$: la anterior reflejada en el eje $x$. Asíntota $y = 0$, rango $(-\infty, 0)$.
+3. $y = -e^{x+2} + 1$: la anterior desplazada 1 unidad hacia arriba. Asíntota $y = 1$, rango $(-\infty, 1)$.
+
+Como $e^{x+2}$ crece, $-e^{x+2}$ decrece, y sumarle 1 no cambia eso: $g$ decrece.
+
+El intercepto en $y$ sale de $x = 0$. Primero el valor exacto y después el redondeado:
+
+$$
+\begin{aligned}
+-e^{0+2} + 1 &= 1 - e^2 \\
+&\approx -6.389
+\end{aligned}
+$$
+
+Es el punto $\left(0, 1 - e^2\right)$. Para el intercepto en $x$ se iguala a cero y se escriben los dos lados como potencias de $e$:
+
+$$
+\begin{aligned}
+-e^{x+2} + 1 &= 0 \\
+e^{x+2} &= 1 \\
+e^{x+2} &= e^0
+\end{aligned}
+$$
+
+Dos potencias iguales de $e$ tienen exponentes iguales, porque $e^x$ crece y no repite ningún valor. Entonces $x + 2 = 0$ y $x = -2$: el intercepto en $x$ es $(-2, 0)$, exacto. Un tercer punto ayuda a trazar la curva: $g(-1) = -e^{-1+2} + 1 = 1 - e \approx -1.718$.
+
+![La gráfica de $g(x) = -e^{x+2} + 1$ (rojo) junto a la de $y = e^x$ (azul).](assets/l02_mover.svg){#fig-mover width="100%" fig-alt="Con x de -6 a 2 y y de -8 a 6: la curva azul y = e a la x, creciente, y la curva roja g(x) = -e a la x+2, + 1, que baja de izquierda a derecha. A la izquierda la roja va pegada por debajo de la recta punteada y = 1, rotulada asíntota y = 1. Están marcados el intercepto en x, (-2, 0), y el intercepto en y, (0, 1 - e al cuadrado)."}
+
+A la izquierda, la curva roja se pega por debajo de la asíntota $y = 1$, sin llegar a ella; después baja cada vez más rápido, cruza el eje $x$ en $(-2, 0)$ y el eje $y$ más abajo de $-6$.
+
+Este método pide que el número del otro lado sea una potencia de $e$ que se reconozca, como $1 = e^0$. En $e^x = 5$ el 5 no lo es: esa ecuación tiene solución, pero para escribirla hace falta un logaritmo, que llega en la L03.
+
+### ¿Crece o decrece? {#c2-signo}
+
+En los modelos, la variable del exponente suele venir multiplicada por un número $r$. Una ley de exponentes dice qué función es esa:
+
+$$
+e^{rx} = \left(e^r\right)^x, \qquad r \neq 0.
+$$
+
+Es una función exponencial cuya base es $e^r$, no $e$. (Con $r = 0$ sería la constante 1.) Como $e^x$ crece y $e^0 = 1$, el signo de $r$ decide de qué lado de 1 cae esa base:
+
+- si $r > 0$, entonces $e^r > 1$ y $e^{rx}$ crece;
+- si $r < 0$, entonces $0 < e^r < 1$ y $e^{rx}$ decrece.
+
+En $y = Ce^{rx}$, con $C > 0$, el factor $C$ es el valor en $x = 0$, porque $Ce^0 = C$: la gráfica pasa por $(0, C)$. Multiplicar por un número positivo no cambia si crece o decrece, ni la asíntota $y = 0$, ni el rango $(0, \infty)$.
+
+Con $C = 2$ y $r = 0.4$ la base es $e^{0.4} \approx 1.492$, mayor que 1; con $r = -0.4$ es $e^{-0.4} \approx 0.6703$, menor que 1:
+
+| $x$ | $-2$ | $-1$ | $0$ | $1$ | $2$ |
+|---|---:|---:|---:|---:|---:|
+| $2e^{0.4x}$ | 0.8987 | 1.341 | 2.000 | 2.984 | 4.451 |
+| $2e^{-0.4x}$ | 4.451 | 2.984 | 2.000 | 1.341 | 0.8987 |
+
+La primera fila crece y la segunda decrece. Son los mismos valores en orden inverso, porque cambiar el signo de $r$ es cambiar $x$ por $-x$, y eso refleja la gráfica en el eje $y$.
+
+### De dos puntos a la fórmula {#c2-dos-puntos}
+
+También se puede ir al revés: de los puntos a la fórmula. Supón que la gráfica de $y = Ce^{rx}$ pasa por $(0, 4)$ y $\left(5, 4e^3\right)$. El punto del eje $y$ da $C$ de inmediato, porque $e^0 = 1$: $C = 4$. El otro punto da una ecuación para $r$; al dividirla entre $C$ queda una potencia de $e$ en cada lado:
+
+$$
+\begin{aligned}
+4e^{5r} &= 4e^3 \\
+e^{5r} &= e^3
+\end{aligned}
+$$
+
+Dos potencias iguales de $e$ tienen exponentes iguales. El exponente de la izquierda no es $r$, sino $r$ por la $x$ del punto, $5r$; por eso falta resolver una ecuación lineal:
+
+$$
+\begin{aligned}
+5r &= 3 \\
+r &= \frac{3}{5}
+\end{aligned}
+$$
+
+La función es $y = 4e^{3x/5}$, y crece porque $r > 0$. Se comprueba en $x = 5$: el exponente es $\frac{3 \cdot 5}{5} = 3$, y $4e^3 \approx 80.34$ es la altura del segundo punto. Si al dividir sale un número positivo que no se reconoce como potencia de $e$, hace falta el logaritmo de la L03.
+
+## 3. Interés capitalizado continuamente
+
+[]{#c3-limite}En la sección 1 la tasa era 100% y solo cambiaba $n$. Con una tasa $r > 0$ cualquiera aparece el mismo número $e$, y basta un cambio de letra para verlo. En $A = P\left(1 + \frac{r}{n}\right)^{nt}$ se pone $m = \frac{n}{r}$. Entonces $\frac{r}{n} = \frac{1}{m}$, y como $n = mr$, el exponente $nt$ es $m \cdot rt$. La cantidad queda así:
+
+$$
+P\left(1 + \frac{1}{m}\right)^{m \cdot rt} = P\left[\left(1 + \frac{1}{m}\right)^m\right]^{rt}
+$$
+
+El corchete es la expresión de la sección 1, con $m$ en lugar de $n$. Cuando $n$ crece sin límite, $m$ también (no hace falta que sea entero), y el corchete se acerca a $e$. La cantidad a la que se acerca la cuenta es la del **interés capitalizado continuamente**:
+
+$$
+A(t) = Pe^{rt}
+$$
+
+donde $P$ es el principal, $r$ la tasa de interés anual en forma decimal, $t$ el número de años y $A(t)$ la cantidad después de $t$ años.
+
+La cuenta de la L01 tenía $P = 3000$, $r = 0.045$ y $t = 8$. Tres filas de su tabla, con dos columnas nuevas, dejan ver el corchete:
+
+| $n$ | $m = \frac{n}{r}$ | $\left(1 + \frac{1}{m}\right)^m$ | $A$ |
+|---:|---:|---:|---:|
+| 1 | 22.22 | 2.65954 | \$4266.30 |
+| 12 | 266.7 | 2.71320 | \$4297.09 |
+| 365 | 8111 | 2.71811 | \$4299.89 |
+
+Los valores de $m$ se muestran redondeados, pero se calcula con $m$ sin redondear. La tercera columna se acerca a $e$, y la cuarta, a la cantidad con capitalización continua. Como $rt = 0.045 \cdot 8 = 0.36$,
+
+$$
+\begin{aligned}
+A &= 3000e^{0.045 \cdot 8} \\
+&= 3000e^{0.36} \\
+&\approx 4299.99
+\end{aligned}
+$$
+
+Son \$4299.99: \$2.90 más que con la capitalización mensual y \$0.10 más que con la diaria. Es, al centavo, la misma cantidad que la L01 encontró capitalizando cada segundo. Ese es el límite que faltaba por nombrar.
+
+::: {.callout-important title="Un tope para cada tasa"}
+Con $r > 0$ y $t > 0$, $Pe^{rt}$ es más que la cantidad que da cualquier número $n$ de capitalizaciones al año con la misma tasa. La comparación es antes de redondear: al centavo, las dos pueden verse iguales, como pasa al capitalizar cada segundo.
+:::
+
+### El principal que hace falta {#c3-al-reves}
+
+Si lo que se conoce es la meta $A$, se despeja $P$. En $A = Pe^{rt}$ se divide entre el factor $e^{rt}$, y dividir entre él es multiplicar por su recíproco, $e^{-rt}$:
+
+$$
+P = \frac{A}{e^{rt}} = Ae^{-rt}
+$$
+
+¿Cuánto hay que depositar hoy, al 4.4% capitalizado continuamente, para tener \$9000 dentro de 5 años? Aquí $rt = 0.044 \cdot 5 = 0.22$:
+
+$$
+\begin{aligned}
+P &= 9000e^{-0.044 \cdot 5} \\
+&= 9000e^{-0.22} \\
+&\approx 7222.6692
+\end{aligned}
+$$
+
+Hay que depositar \$7222.67. Como en la L01, un depósito para una meta se redondea al centavo de arriba, para que no se quede corto. Aquí ese centavo es también el más cercano, pero no siempre coinciden: cuando el más cercano es el de abajo, con él la cuenta no llega a la meta. La comprobación:
+
+$$
+7222.67e^{0.22} \approx 9000.00
+$$
+
+### Lo que vale "a cada instante" {#c3-ofertas}
+
+Ya se puede responder la pregunta del principio: \$4500 durante 6 años, en el banco A a 3.9% capitalizado continuamente o en el banco B a 3.95% capitalizado mensualmente. En el banco A,
+
+$$
+\begin{aligned}
+4500e^{0.039 \cdot 6} &= 4500e^{0.234} \\
+&\approx 5686.40
+\end{aligned}
+$$
+
+y en el banco B,
+
+$$
+\begin{aligned}
+4500\left(1 + \frac{0.0395}{12}\right)^{12 \cdot 6} &= 4500\left(1 + \frac{0.0395}{12}\right)^{72} \\[6pt]
+&\approx 5701.27
+\end{aligned}
+$$
+
+El banco B da \$14.87 más, aunque capitaliza menos veces. Para saber cuánto vale "a cada instante" por sí solo, se deja fija la tasa del banco A y se cambia solo la frecuencia. Con 3.9% capitalizado mensualmente,
+
+$$
+4500\left(1 + \frac{0.039}{12}\right)^{72} \approx 5684.24
+$$
+
+así que pasar de mensual a continuo añade \$2.16 en seis años. Aquí, cinco centésimas de punto en la tasa pesan más que eso.
+
+El plazo no cambia quién gana entre estos dos bancos. Cada uno multiplica la cuenta por un factor fijo al año, $e^{0.039} \approx 1.03977$ el A y $\left(1 + \frac{0.0395}{12}\right)^{12} \approx 1.04022$ el B, y el del B es mayor.
+
+En [las dos ofertas de la L01](l01_concept_funciones_exponenciales.qmd#c5-ofertas) pasó lo contrario: entre 4.25% capitalizado una vez al año y 4.2% capitalizado mensualmente, dio más la tasa menor. Ni la tasa ni la frecuencia deciden por sí solas: hay que calcular.
+
+## 4. Dos modelos con $e$
+
+[]{#c4-desintegracion}Una sustancia radiactiva pierde masa con el tiempo, y en cada unidad de tiempo pierde la misma fracción de lo que había al comenzar esa unidad. El modelo de la **desintegración radiactiva** es
+
+$$
+f(t) = Ce^{-rt}, \qquad C > 0, \quad r > 0,
+$$
+
+donde $f(t)$ es lo que queda después de un tiempo $t$. Es la función $y = Ce^{rx}$ de la sección 2 con el signo menos escrito delante de $r$; por eso decrece. $C$ es la cantidad inicial, porque $f(0) = Ce^0 = C$. Cada unidad de tiempo multiplica la cantidad por $e^{-r}$, que es menor que 1.
+
+Una muestra tiene $f(t) = 40e^{-0.02t}$ gramos después de $t$ días. Al principio hay 40 gramos. A los 25 días el exponente es $-0.02 \cdot 25 = -0.5$, y quedan $40e^{-0.5} \approx 24.26$ gramos. Los demás valores salen igual:
+
+| $t$ (días) | exponente $-0.02t$ | $f(t)$ (gramos) |
+|---:|---:|---:|
+| 0 | $0$ | 40 |
+| 25 | $-0.5$ | 24.26 |
+| 50 | $-1$ | 14.72 |
+| 100 | $-2$ | 5.413 |
+
+Un día multiplica la masa por $e^{-0.02} \approx 0.9802$. Cada día se pierde cerca de 1.980% de lo que había: casi 2%, pero no 2%. El 0.02 del exponente no es la fracción que se pierde en un día.
+
+![La masa que queda, $f(t) = 40e^{-0.02t}$, en gramos, después de $t$ días.](assets/l02_desintegracion.svg){#fig-desintegracion width="100%" fig-alt="Con t de 0 a 150 días y la masa de 0 a 45 gramos: una curva azul que baja, rápido al principio y más despacio después, y se acerca al eje horizontal sin tocarlo. El eje horizontal está punteado y rotulado asíntota y = 0. Están marcados los puntos (0, 40), (25, 24.26), (50, 14.72) y (100, 5.413)."}
+
+La curva empieza en 40 y baja cada vez más despacio. Se acerca a 0, su asíntota, y nunca llega: una potencia de $e$ nunca es 0.
+
+### Crecer hasta un tope {#c4-logistico}
+
+En una escuela con un número fijo de estudiantes, el número de los que conocen un rumor no puede crecer para siempre como $e^{rt}$: llega un momento en que casi no queda a quién contárselo. El **modelo de crecimiento logístico** crece, pero con un tope:
+
+$$
+f(t) = \frac{L}{1 + e^{-r(t - t_0)}}, \qquad L > 0, \quad r > 0.
+$$
+
+Todo depende del tamaño de la potencia $e^{-r(t - t_0)}$:
+
+- mucho antes de $t_0$, el exponente es positivo y grande, la potencia es enorme y $f$ está cerca de 0;
+- en $t = t_0$, la potencia es $e^0 = 1$ y $f\left(t_0\right) = \frac{L}{2}$, la mitad del tope;
+- mucho después de $t_0$, la potencia se acerca a 0, el denominador se acerca a 1 y $f$ se acerca a $L$.
+
+Cuando $t$ crece, el signo menos del exponente hace que la potencia $e^{-r(t - t_0)}$ decrezca; el denominador decrece con ella, y por eso $f$ crece.
+
+El tope $L$ se llama **capacidad de carga**. No se alcanza, porque la potencia nunca es 0 y el denominador es siempre mayor que 1. La gráfica tiene dos asíntotas horizontales: $y = 0$ hacia la izquierda y $y = L$ hacia la derecha.
+
+En una escuela, después de $t$ días han oído un rumor
+
+$$
+f(t) = \frac{600}{1 + e^{-0.8(t - 5)}}
+$$
+
+estudiantes: $L = 600$, $r = 0.8$ y $t_0 = 5$. En $t = 0$ el exponente es $-0.8(0 - 5) = 4$, la potencia es $e^4 \approx 54.60$ y
+
+$$
+\frac{600}{1 + e^4} \approx 11
+$$
+
+Desde aquí, un número de estudiantes o de abejas se redondea a la unidad más cercana.
+
+| $t$ (días) | $e^{-0.8(t - 5)}$ | $f(t)$ (estudiantes) |
+|---:|---:|---:|
+| 0 | 54.60 | 11 |
+| 2 | 11.02 | 50 |
+| 5 | 1 | 300 |
+| 8 | 0.09072 | 550 |
+| 10 | 0.01832 | 589 |
+
+![Los estudiantes que han oído el rumor después de $t$ días.](assets/l02_logistica.svg){#fig-logistica width="100%" fig-alt="Con t de 0 a 12 días y de 0 a 680 estudiantes: una curva azul en forma de S. Empieza en el punto marcado (0, 11), sube despacio, sube más deprisa alrededor del punto marcado (5, 300) y se aplana por debajo de la recta punteada y = 600, rotulada capacidad de carga; el punto (10, 589) está marcado cerca de esa recta."}
+
+La curva sube despacio al principio, más deprisa alrededor de $t = 5$, donde va por la mitad, y se aplana por debajo de la recta $y = 600$.
+
+### Leer el principio y el final {#c4-denominador}
+
+Un modelo logístico viene a menudo en otra forma, sin $t_0$ y con un número $c$ que puede no ser 1:
+
+$$
+f(t) = \frac{N}{c + be^{-rt}}, \qquad N, c, b, r > 0.
+$$
+
+De ella se leen dos valores sin hacer una tabla:
+
+- **El principio.** En $t = 0$, $e^0 = 1$ y $f(0) = \frac{N}{c + b}$.
+- **El final.** Cuando $t$ crece, $e^{-rt}$ se acerca a 0, el denominador se acerca a $c$ y $f$ se acerca a $\frac{N}{c}$, no a $N$.
+
+Las abejas de una colmena, después de $t$ semanas, son $f(t) = \frac{90000}{3 + 42e^{-0.3t}}$. Al principio,
+
+$$
+\begin{aligned}
+f(0) &= \frac{90000}{3 + 42} \\[6pt]
+&= \frac{90000}{45} \\[6pt]
+&= 2000
+\end{aligned}
+$$
+
+Al final, la colmena se acerca a $\frac{90000}{3} = 30000$ abejas. Para verlo en la fórmula, se dividen el numerador y el denominador entre $c = 3$:
+
+$$
+\frac{90000}{3 + 42e^{-0.3t}} = \frac{30000}{1 + 14e^{-0.3t}}
+$$
+
+Ahora el denominador empieza con 1 y el numerador es la capacidad de carga, $L = 30000$. Al dividir cambia también el número que multiplica a la potencia: es otro $b$, el de antes entre $c$, $\frac{42}{3} = 14$. La función es la misma. A las 10 semanas hay 17678 abejas y a las 20, 28994, cada vez más cerca de 30000.
+
+Con $c = 1$, la forma es $f(t) = \frac{L}{1 + be^{-rt}}$, que empieza en $\frac{L}{1 + b}$ y se acerca a $L$.
+
+## Para leer después {#leer-despues}
+
+**Las dos formas del modelo logístico son una.** El exponente $-r(t - t_0)$ es $rt_0 - rt$, y una ley de exponentes separa la potencia:
+
+$$
+e^{-r(t - t_0)} = e^{rt_0} e^{-rt}
+$$
+
+Así que $\frac{L}{1 + e^{-r(t - t_0)}}$ es $\frac{L}{1 + be^{-rt}}$ con $b = e^{rt_0}$. En el rumor, $rt_0 = 0.8 \cdot 5 = 4$ y $b = e^4 \approx 54.60$:
+
+$$
+f(t) = \frac{600}{1 + e^4 e^{-0.8t}}
+$$
+
+**Lo que añadirá el logaritmo.** Pasar de $t_0$ a $b$ es calcular una potencia. Al revés es más difícil: la colmena, dividida entre 3, tiene otro $b$, 14, y para hallar su $t_0$ hay que resolver $e^{0.3t_0} = 14$. "¿Cuándo quedan 10 gramos de la muestra?" es una pregunta de la misma clase: $40e^{-0.02t} = 10$. En las dos la incógnita está en el exponente, y el número del otro lado no es una potencia de $e$ que se reconozca. El logaritmo natural, en la L03, las responde.
+
+**Cuando $m$ no es entero.** En la sección 3, $m = \frac{n}{r}$ no tiene por qué ser entero, y en su tabla ninguno de los tres lo es. La definición de $e$ usa números enteros $n$, pero $\left(1 + \frac{1}{m}\right)^m$ se acerca a $e$ también cuando $m$ crece sin límite pasando por números que no son enteros. Aquí se enuncia sin demostrarlo; la tercera columna de esa tabla lo muestra.
+
+## Errores comunes {#errores-comunes}
+
+1. **Escribir la tasa como porcentaje.** En la cuenta de \$3000 a 4.5% durante 8 años, con $r = 4.5$ en lugar de $r = 0.045$ el exponente es 36 y sale $3000e^{36} \approx 1.293 \times 10^{19}$ dólares. Lo correcto es $3000e^{0.36} \approx 4299.99$, es decir, \$4299.99.
+2. **Redondear $e$ antes de calcular la potencia.** En la misma cuenta, con 2.7 en lugar de $e$ sale $3000(2.7)^{0.36} \approx 4289.55$: faltan \$10.44. Se usa la tecla $e^x$ y se redondea solo al final.
+3. **Decir que $y = 2e^{-0.4x}$ crece, porque $e > 1$.** La base de esa función no es $e$, sino $e^{-0.4} \approx 0.6703$, menor que 1. Como $r = -0.4$ es negativo, decrece.
+4. **Leer el numerador como el valor al que se acerca el modelo.** La colmena $f(t) = \frac{90000}{3 + 42e^{-0.3t}}$ no se acerca a 90000 abejas: el denominador se acerca a 3, no a 1, y $f$ se acerca a $\frac{90000}{3} = 30000$.
+
+## Pregunta frecuente {#pregunta-frecuente}
+
+**¿Por qué mi calculadora da 1?** Al probar $\left(1 + \frac{1}{n}\right)^n$ con un $n$ muy grande, una calculadora puede dar 1. No falla el número $e$, falla el redondeo. Con $n = 10000000000$, la base es $1.0000000001$, que tiene 11 dígitos. Una calculadora que guarda 10 la convierte en 1, y 1 elevado a cualquier exponente es 1. El valor verdadero, con 4 cifras significativas, es $2.718$. El error se nota ya antes: con $n = 525600$, esa calculadora guarda $1.000001903$ y da $2.71887$, no el $2.71828$ de la tabla de la sección 1. Para calcular con $e$ no uses un $n$ enorme: usa la tecla $e^x$.
+
+## Ejercicios
+
+- En la [página de ejercicios](l02_exercises_exponencial_natural.qmd):
+    - [Evaluar con $e$](l02_exercises_exponencial_natural.qmd#sec-evaluar) (Ejercicios 1 a 3): potencias de $e$ con calculadora, leyes de exponentes y por qué los valores no se acercan a 1.
+    - [Gráficas](l02_exercises_exponencial_natural.qmd#sec-graficas) (Ejercicios 4 a 8): cuál gráfica va arriba, tres pasos con base $e$, de la fórmula a la gráfica y al revés, la base de $e^{rx}$, y dos puntos que pueden no dar ninguna función.
+    - [Interés capitalizado continuamente](l02_exercises_exponencial_natural.qmd#sec-interes) (Ejercicios 9 a 12): la cantidad, el depósito para una meta, una comparación a la que le falta un dato y otra vez el cambio de variable.
+    - [Modelos con $e$](l02_exercises_exponencial_natural.qmd#sec-modelos) (Ejercicios 13 a 15): lo que queda de una sustancia, un servicio nuevo y una gripe.
+    - [Juicio y transferencia](l02_exercises_exponencial_natural.qmd#sec-juicio) (Ejercicios 16 y 17): ocho afirmaciones y dos programas de práctica.
+    - [Casos especiales y errores comunes](l02_exercises_exponencial_natural.qmd#sec-casos).
+- **Ejercicios del texto:** sección 4.2, impares 1-13 y 21-25.
+
+## Resumen
+
+| Idea | Notación | Qué dice |
+|---|---|---|
+| el número $e$ | ${e \approx 2.718}$ | el número al que se acerca $\left(1+\frac{1}{n}\right)^n$ cuando $n$ crece sin límite |
+| función exponencial natural | ${f(x) = e^x}$ | base $e$; dominio $\mathbb{R}$, rango $(0, \infty)$, asíntota $y = 0$; crece, entre $2^x$ y $3^x$ |
+| crece o decrece | ${y = Ce^{rx}}$ | con $C > 0$: pasa por $(0, C)$; crece si $r > 0$ y decrece si $r < 0$ |
+| interés capitalizado continuamente | ${A(t) = Pe^{rt}}$ | la cantidad tras $t$ años: principal $P$, tasa anual $r$ en forma decimal |
+| el principal para una meta | ${P = Ae^{-rt}}$ | lo que hay que depositar hoy para tener $A$ en $t$ años; al centavo de arriba |
+| desintegración radiactiva | ${f(t) = Ce^{-rt}}$ | con $C$ y $r$ positivos: empieza en $C$ y se acerca a 0 sin llegar |
+| crecimiento logístico | ${f(t) = \frac{L}{1+e^{-r(t-t_0)}}}$ | con $L$ y $r$ positivos: vale $\frac{L}{2}$ en $t_0$ y se acerca a $L$ sin llegar |
+| logístico con $c$ en el denominador | ${f(t) = \frac{N}{c+be^{-rt}}}$ | con $N$, $c$, $b$, $r$ positivos: empieza en $\frac{N}{c+b}$ y se acerca a $\frac{N}{c}$ |
+
+## Ideas clave
+
+- El número $e \approx 2.718$ es el número al que se acerca $\left(1 + \frac{1}{n}\right)^n$ cuando $n$ crece sin límite. La función exponencial natural es $f(x) = e^x$: tiene dominio $\mathbb{R}$, rango $(0, \infty)$ y asíntota horizontal $y = 0$, y crece. Como $2 < e < 3$, su gráfica queda entre las de $y = 2^x$ y $y = 3^x$: $2^x < e^x < 3^x$ si $x > 0$, y el orden se invierte si $x < 0$.
+- $e^{rx} = \left(e^r\right)^x$, con $r \neq 0$, es una exponencial con base $e^r$. Por eso $y = Ce^{rx}$, con $C > 0$, pasa por $(0, C)$, crece si $r > 0$ y decrece si $r < 0$. Un modelo de desintegración, $f(t) = Ce^{-rt}$ con $r > 0$, empieza en $C$ y se acerca a 0 sin llegar.
+- Con interés capitalizado continuamente, $A(t) = Pe^{rt}$, con la tasa anual $r$ en forma decimal. Con $r > 0$ y $t > 0$, da más, antes de redondear al centavo, que cualquier número de capitalizaciones al año con la misma tasa; pero una tasa mayor capitalizada menos veces puede dar más.
+- El modelo de crecimiento logístico $f(t) = \frac{L}{1 + be^{-rt}}$, con $L$, $b$ y $r$ positivos, empieza en $\frac{L}{1 + b}$, crece y se acerca a $L$ sin llegar. Si el denominador es $c + be^{-rt}$, con $c$ positivo, el valor al que se acerca es el numerador dividido entre $c$.
+
+## Lecturas adicionales
+
+- **Texto del curso:** Stewart, Redlin y Watson, *Precálculo*, sexta edición, sección 4.2 (la función exponencial natural).

@@ -1,0 +1,2008 @@
+---
+title: "La función exponencial natural: el número e, interés continuo y modelos: ejercicios"
+unit: "A"
+lesson: 2
+type: exercises
+tags: [número e, función exponencial natural, interés capitalizado continuamente, desintegración radiactiva, crecimiento logístico]
+difficulty: introductory
+---
+
+# La función exponencial natural: el número e, interés continuo y modelos: ejercicios
+
+> **Página de conceptos:** [La función exponencial natural: el número e, interés continuo y modelos](l02_concept_exponencial_natural.qmd). Léela primero.
+
+La **función exponencial natural** es $f(x) = e^x$, la función exponencial con base $e \approx 2.718$. Las leyes de
+exponentes son las de cualquier base: $e^0 = 1$, $e^{-x} = \frac{1}{e^x}$, $e^x e^y = e^{x+y}$,
+$\frac{e^x}{e^y} = e^{x-y}$ y $\left(e^x\right)^y = e^{xy}$. En esta página, un valor de calculadora se da con 4 cifras significativas; el dinero, al
+centavo; y un conteo (hogares, personas), a la unidad. Los valores intermedios no se redondean. Intenta cada ejercicio
+antes de abrir la solución.
+
+## Evaluar con $e$ {#sec-evaluar}
+
+#### Ejercicio 1 (Básico)
+
+Evalúa con la calculadora, a 4 cifras significativas.
+
+**(a)** $e^{2.7}$
+
+**(b)** $e^{-1.3}$
+
+**(c)** $7e^{0.35}$
+
+**(d)** $e^{\pi}$
+
+::: {.guiado}
+**(a)** $e^{2.7} \approx$ [$e^{2.7} \approx 14.88$]{.casilla}
+
+**(b)** $e^{-1.3} \approx$ [$e^{-1.3} \approx 0.2725$]{.casilla}
+
+**(c)** $7e^{0.35} \approx$ [$7e^{0.35} \approx 9.933$]{.casilla}
+
+**(d)** $e^{\pi} \approx$ [$e^{\pi} \approx 23.14$]{.casilla}
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $14.88$; (b) $0.2725$; (c) $9.933$; (d) $23.14$.
+
+Usa la tecla $e^x$ y escribe el exponente completo entre paréntesis. Redondea al final.
+
+**(a)** Se escribe `e^(2.7)`.
+
+$$
+\begin{aligned}
+e^{2.7} &\approx 14.879732 \\
+&\approx 14.88
+\end{aligned}
+$$
+
+**(b)** Se escribe `e^(-1.3)`, con el signo menos dentro del paréntesis.
+
+$$
+\begin{aligned}
+e^{-1.3} &\approx 0.27253179 \\
+&\approx 0.2725
+\end{aligned}
+$$
+
+**(c)** Se escribe `e^(0.35)` y después se multiplica por 7.
+
+$$
+\begin{aligned}
+7e^{0.35} &\approx 9.9334728 \\
+&\approx 9.933
+\end{aligned}
+$$
+
+**(d)** El exponente se escribe con la tecla $\pi$, no con un decimal.
+
+$$
+\begin{aligned}
+e^{\pi} &\approx 23.140693 \\
+&\approx 23.14
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+$$
+\begin{aligned}
+e^{-1.3} &= -e^{1.3} && \text{Incorrecto: el signo menos está en el exponente}
+\end{aligned}
+$$
+
+Un exponente negativo da un recíproco, que es positivo:
+
+$$
+\begin{aligned}
+e^{-1.3} &= \frac{1}{e^{1.3}}
+\end{aligned}
+$$
+
+En (c) hay otro error frecuente:
+
+$$
+\begin{aligned}
+7e^{0.35} &= (7e)^{0.35} && \text{Incorrecto: el exponente es solo de } e
+\end{aligned}
+$$
+
+Primero se calcula la potencia $e^{0.35}$ y después se multiplica por 7.
+:::
+
+#### Ejercicio 2 (Intermedio)
+
+Simplifica, en forma exacta.
+
+**(a)** $e^4 \cdot e^{-6}$
+
+**(b)** $\dfrac{\left(e^{2x}\right)^3}{e^x}$
+
+**(c)** $e^{x+2} - e^x$, como un múltiplo de $e^x$
+
+**(d)** $\left(e^x + e^{-x}\right)^2 - 2$
+
+::: {.guiado}
+::: {.paso}
+**(a)** $e^4 \cdot e^{-6}$ es igual a
+
+- $e^{-24}$
+
+  Al multiplicar potencias de la misma base, los exponentes se suman; aquí se multiplicaron.
+- [$\frac{1}{e^2}$]{.correcta}
+- $-e^2$
+
+  El signo menos está en el exponente: indica un recíproco, no un número negativo.
+:::
+
+::: {.paso}
+**(b)** $\frac{\left(e^{2x}\right)^3}{e^x}$ es igual a
+
+- [$e^{5x}$]{.correcta}
+- $e^{4x}$
+
+  Aquí se sumó $2 + 3$ y se restó $1$. En la potencia de una potencia, los exponentes se multiplican: $2x \cdot 3 = 6x$.
+- $e^6$
+
+  La $x$ no se cancela: al dividir, los exponentes se restan, y $6x - x$ no es $6$.
+:::
+
+::: {.paso}
+**(c)** $e^{x+2} - e^x$ es igual a
+
+- $e^2$
+
+  Los exponentes se restan en un cociente, no en una resta. En $x = 0$, la expresión vale $e^2 - 1$, no $e^2$.
+- $e^{2x}$
+
+  $e^{2x}$ es $\left(e^x\right)^2$, no $e^2 e^x$. En $x = 0$, la expresión vale $e^2 - 1$, y $e^{2x}$ vale $1$.
+- [$\left(e^2 - 1\right)e^x$]{.correcta}
+:::
+
+::: {.paso}
+**(d)** $\left(e^x + e^{-x}\right)^2 - 2$ es igual a
+
+- $e^{2x} + e^{-2x} - 2$
+
+  Falta el término del medio del cuadrado, $2e^x e^{-x}$.
+- [$e^{2x} + e^{-2x}$]{.correcta}
+- $e^{x^2} + e^{-x^2}$
+
+  El cuadrado de $e^x$ es $e^{2x}$: el exponente se multiplica por 2, no se eleva al cuadrado.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $\frac{1}{e^2}$; (b) $e^{5x}$; (c) $\left(e^2 - 1\right)e^x$; (d) $e^{2x} + e^{-2x}$.
+
+**(a)**
+
+$$
+\begin{aligned}
+e^4 \cdot e^{-6} &= e^{4 - 6} && \text{se suman los exponentes} \\
+&= e^{-2} \\
+&= \frac{1}{e^2}
+\end{aligned}
+$$
+
+**(b)**
+
+$$
+\begin{aligned}
+\frac{\left(e^{2x}\right)^3}{e^x} &= \frac{e^{6x}}{e^x} && \text{potencia de una potencia} \\[6pt]
+&= e^{6x - x} && \text{cociente de potencias} \\
+&= e^{5x}
+\end{aligned}
+$$
+
+**(c)**
+
+$$
+\begin{aligned}
+e^{x + 2} - e^x &= e^2 e^x - e^x \\
+&= \left(e^2 - 1\right)e^x && \text{factor común } e^x
+\end{aligned}
+$$
+
+**(d)**
+
+$$
+\begin{aligned}
+\left(e^x + e^{-x}\right)^2 - 2 &= e^{2x} + 2e^x e^{-x} + e^{-2x} - 2 \\
+&= e^{2x} + 2 + e^{-2x} - 2 && e^x e^{-x} = e^0 = 1 \\
+&= e^{2x} + e^{-2x}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+$$
+\begin{aligned}
+e^{x + 2} &= e^x + e^2 && \text{Incorrecto: la suma está en el exponente}
+\end{aligned}
+$$
+
+Una suma en el exponente es un producto de potencias:
+
+$$
+\begin{aligned}
+e^{x + 2} &= e^x \cdot e^2
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 3 (Intermedio)
+
+**(a)** Calcula $\left(1 + \frac{1}{n}\right)^n$ para $n = 3$, $30$, $300$ y $3000$, a 4 cifras significativas.
+
+**(b)** Resta de $e$ cada valor sin redondear. ¿Entre cuánto, más o menos, se divide la diferencia cada vez que $n$ se
+multiplica por 10?
+
+**(c)** Una compañera dice: "$1 + \frac{1}{n}$ se acerca a 1, y 1 elevado a cualquier potencia es 1; entonces los valores
+se acercan a 1". ¿Qué valor de (a) basta para refutarla, y qué más hay que saber de los valores? ¿Cómo muestra (b) el
+número al que sí se acercan?
+
+::: {.solucion}
+**Respuesta:** (a) $2.370$, $2.674$, $2.714$ y $2.718$. (b) Las diferencias son $0.3479$, $0.04396$, $0.004517$ y
+$0.0004529$: cada una se divide, más o menos, entre 10. (c) Basta cualquiera, ya el primero, $2.370$, si se sabe que los
+valores suben con $n$. En (b), las diferencias con $e$ se acercan a 0.
+
+**(a) y (b)** La última columna divide cada diferencia, sin redondear, entre la de la fila siguiente.
+
+| $n$ | Valor | $e$ menos el valor | Cociente |
+|---:|---:|---:|---:|
+| $3$ | $2.370$ | $0.3479$ | $7.914$ |
+| $30$ | $2.674$ | $0.04396$ | $9.734$ |
+| $300$ | $2.714$ | $0.004517$ | $9.973$ |
+| $3000$ | $2.718$ | $0.0004529$ | |
+
+Los cocientes están cada vez más cerca de 10.
+
+**(c)** En $n = 3$ el valor ya es mayor que 2. Los valores suben cuando $n$ crece ([sección 1 de la página de
+conceptos](l02_concept_exponencial_natural.qmd#c1-un-dolar)), así que ninguno de los siguientes vuelve hacia 1.
+
+La compañera mira la base y olvida el exponente. La base $1 + \frac{1}{n}$ se acerca a 1, pero nunca es 1, y el exponente
+$n$ crece al mismo tiempo.
+
+En (b), la distancia entre los valores y $e$ se hace más pequeña con cada $n$ de la tabla: se divide, más o
+menos, entre 10. Eso es lo que se ve cuando los valores se acercan a $e$.
+:::
+
+::: {.error-comun}
+**Incorrecto:** "con $n = 3000$ sale $2.718$, así que ese valor es $e$".
+
+Los dos números solo coinciden al redondear a 4 cifras. La diferencia es $0.0004529$, no 0.
+:::
+
+## Gráficas {#sec-graficas}
+
+#### Ejercicio 4 (Básico)
+
+**(a)** Sin calculadora, ordena de menor a mayor $2^x$, $e^x$ y $3^x$ en $x = 1.5$ y en $x = -1.5$. Explica por qué.
+
+**(b)** Comprueba los dos órdenes con la calculadora.
+
+**(c)** Da el dominio, el rango, la asíntota horizontal y el intercepto en $y$ de $y = e^x$. ¿Cuáles de ellos comparte
+$y = 2^x$? ¿En qué punto se encuentran las tres gráficas?
+
+::: {.solucion}
+**Respuesta:** (a) En $x = 1.5$, $2^x < e^x < 3^x$; en $x = -1.5$, $3^x < e^x < 2^x$. (b) Con el exponente $1.5$: $2.828$,
+$4.482$ y $5.196$; con el exponente $-1.5$: $0.3536$, $0.2231$ y $0.1925$. (c) Dominio $\mathbb{R}$, rango $(0, \infty)$, asíntota $y = 0$,
+intercepto en $y$ $(0, 1)$; $y = 2^x$ comparte los cuatro. Las tres gráficas se encuentran en $(0, 1)$.
+
+**(a)** Las bases están en el orden $2 < e < 3$. Con el exponente positivo $1.5$, a mayor base, mayor potencia:
+
+$$
+2^{1.5} < e^{1.5} < 3^{1.5}
+$$
+
+Con el exponente $-1.5$ se tienen los recíprocos de esas potencias. El recíproco de un número positivo mayor es menor,
+así que el orden se invierte:
+
+$$
+\frac{1}{3^{1.5}} < \frac{1}{e^{1.5}} < \frac{1}{2^{1.5}}
+$$
+
+**(b)** Los valores confirman los dos órdenes:
+
+| $x$ | $2^x$ | $e^x$ | $3^x$ |
+|---:|---:|---:|---:|
+| $1.5$ | $2.828$ | $4.482$ | $5.196$ |
+| $-1.5$ | $0.3536$ | $0.2231$ | $0.1925$ |
+
+**(c)** $e$ es una base mayor que 1, igual que 2 y 3, y toda base elevada a la 0 da 1. Por eso las tres gráficas pasan por $(0, 1)$. Fuera de $x = 0$, las tres potencias son distintas.
+:::
+
+::: {.error-comun}
+**Incorrecto:** dar en $x = -1.5$ el mismo orden que en $x = 1.5$, "porque $e$ siempre está en medio".
+
+$e^x$ sí queda en medio en los dos casos, pero los extremos cambian de lugar: $3^{-1.5} \approx 0.1925$ es el menor y
+$2^{-1.5} \approx 0.3536$ es el mayor.
+:::
+
+#### Ejercicio 5 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Sea $g(x) = -e^{x+1} + 1$.
+
+**(a)** Describe los pasos que llevan de $y = e^x$ a $g$, en este orden: el desplazamiento horizontal, la reflexión y el
+desplazamiento vertical.
+
+**(b)** Da el rango y la asíntota horizontal de $g$.
+
+**(c)** Halla los interceptos de la gráfica de $g$ con los dos ejes, en forma exacta. Redondea también el intercepto en
+$y$.
+
+**(d)** Traza la gráfica de $g$.
+
+::: {.guiado}
+La gráfica corta el eje $y$ en $y \approx$ [$-e^{0 + 1} + 1 \approx -1.718$]{.casilla}
+
+La gráfica corta el eje $x$ en $x =$ [$-1$]{.casilla}
+
+::: {.paso}
+Para pasar de $y = e^x$ a $y = e^{x+1}$, la gráfica se mueve 1 unidad
+
+- hacia la derecha
+
+  El signo engaña: $y = e^{x+1}$ vale $1$ en $x = -1$, no en $x = 1$.
+- verticalmente, hacia arriba
+
+  Subir 1 unidad es sumar 1 a la función, $e^x + 1$; aquí se suma en el exponente.
+- [hacia la izquierda]{.correcta}
+:::
+
+::: {.paso}
+La reflexión deja la asíntota en $y = 0$. Después del desplazamiento vertical, la asíntota es
+
+$y =$ [$1$]{.casilla}
+:::
+
+::: {.paso}
+El rango de $g$ es
+
+- [$(-\infty, 1)$]{.correcta}
+- $(1, \infty)$
+
+  La reflexión puso la gráfica debajo de su asíntota, no encima.
+- $(-\infty, 0)$
+
+  Ese es el rango antes del desplazamiento vertical.
+:::
+
+::: {.paso}
+El intercepto en $y$ sale de $x = 0$: $g(0) = -e^{0 + 1} + 1 \approx$ [$-e^{0 + 1} + 1 \approx -1.718$]{.casilla}
+:::
+
+::: {.paso}
+El intercepto en $x$ sale de $g(x) = 0$, es decir, de $e^{x+1} = 1$. El número $1$ es $e^m$ con $m =$ [$0$]{.casilla}
+:::
+
+::: {.paso}
+Los exponentes son iguales, así que $x =$ [$-1$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) 1 unidad a la izquierda, reflexión en el eje $x$, 1 unidad hacia arriba. (b) Rango $(-\infty, 1)$,
+asíntota $y = 1$. (c) Intercepto en $y$: $(0, 1 - e)$, con $1 - e \approx -1.718$; intercepto en $x$: $(-1, 0)$.
+
+**(a)** $y = e^x \to y = e^{x+1}$ (desplazamiento horizontal de 1 a la izquierda) $\to y = -e^{x+1}$ (reflexión en el eje
+$x$) $\to y = -e^{x+1} + 1$ (desplazamiento vertical de 1 hacia arriba).
+
+**(b)** La reflexión lleva el rango $(0, \infty)$ a $(-\infty, 0)$, y subir 1 lo lleva a $(-\infty, 1)$; la asíntota
+$y = 0$ sube a $y = 1$.
+
+**(c)** Intercepto en $y$:
+
+$$
+\begin{aligned}
+g(0) &= -e^{0 + 1} + 1 \\
+&= 1 - e \\
+&\approx -1.718
+\end{aligned}
+$$
+
+Intercepto en $x$:
+
+$$
+\begin{aligned}
+-e^{x + 1} + 1 &= 0 \\
+e^{x + 1} &= 1 \\
+e^{x + 1} &= e^{0} \\
+x + 1 &= 0 && \text{misma base, mismo exponente} \\
+x &= -1
+\end{aligned}
+$$
+
+Como $y = e^x$ crece, dos potencias de $e$ que son iguales tienen el mismo exponente.
+
+**(d)** Dibuja la asíntota $y = 1$ y los dos interceptos. Un tercer punto es $\left(1, 1 - e^2\right)$, con
+$1 - e^2 \approx -6.389$.
+
+![$y = e^x$ y $g(x) = -e^{x+1} + 1$.](assets/l02_exercises_ej5.svg){#fig-ej5 width="100%" fig-alt="En azul, la curva y = e^x, que crece. En rojo, g(x) = -e^(x + 1) + 1, que decrece: por la izquierda se acerca desde abajo a la recta punteada y = 1, pasa por los puntos marcados (-1, 0) y (0, 1 - e), y sigue bajando."}
+:::
+
+::: {.error-comun}
+$$
+\begin{aligned}
+-e^{0 + 1} + 1 &= 1 && \text{Incorrecto: se tomó } e^{0 + 1} \text{ como } 0
+\end{aligned}
+$$
+
+El exponente es $0 + 1 = 1$, y $e^1$ es $e$:
+
+$$
+\begin{aligned}
+-e^{0 + 1} + 1 &= 1 - e
+\end{aligned}
+$$
+
+**Incorrecto:** mover la gráfica 1 unidad a la derecha, por el signo $+$ de $x + 1$.
+
+$y = e^{x+1}$ vale $1$ cuando $x + 1 = 0$, es decir, en $x = -1$: el punto $(0, 1)$ pasó a $(-1, 1)$, a la izquierda.
+:::
+::::
+
+:::: {.variante}
+Sea $g(x) = -e^{x+1} + e^2$.
+
+**(a)** Describe los pasos que llevan de $y = e^x$ a $g$, en este orden: el desplazamiento horizontal, la reflexión y el
+desplazamiento vertical.
+
+**(b)** Da el rango y la asíntota horizontal de $g$.
+
+**(c)** Halla los interceptos de la gráfica de $g$ con los dos ejes, en forma exacta. Redondea también el intercepto en
+$y$.
+
+**(d)** Traza la gráfica de $g$.
+
+::: {.guiado}
+La gráfica corta el eje $y$ en $y \approx$ [$-e^{0 + 1} + e^2 \approx 4.671$]{.casilla}
+
+La gráfica corta el eje $x$ en $x =$ [$1$]{.casilla}
+
+::: {.paso}
+Para pasar de $y = e^x$ a $y = e^{x+1}$, la gráfica se mueve 1 unidad
+
+- verticalmente, hacia arriba
+
+  Subir 1 unidad es sumar 1 a la función, $e^x + 1$; aquí se suma en el exponente.
+- [hacia la izquierda]{.correcta}
+- hacia la derecha
+
+  El signo engaña: $y = e^{x+1}$ vale $1$ en $x = -1$, no en $x = 1$.
+:::
+
+::: {.paso}
+La reflexión deja la asíntota en $y = 0$. Después del desplazamiento vertical, la asíntota es
+
+$y \approx$ [$e^2 \approx 7.389$]{.casilla}
+:::
+
+::: {.paso}
+El rango de $g$ es
+
+- $\left(e^2, \infty\right)$
+
+  La reflexión puso la gráfica debajo de su asíntota, no encima.
+- $(-\infty, 0)$
+
+  Ese es el rango antes del desplazamiento vertical.
+- [$\left(-\infty, e^2\right)$]{.correcta}
+:::
+
+::: {.paso}
+El intercepto en $y$ sale de $x = 0$: $g(0) = -e^{0 + 1} + e^2 \approx$ [$-e^{0 + 1} + e^2 \approx 4.671$]{.casilla}
+:::
+
+::: {.paso}
+El intercepto en $x$ sale de $g(x) = 0$, es decir, de $e^{x+1} = e^2$. El número $e^2$ es $e^m$ con $m =$ [$2$]{.casilla}
+:::
+
+::: {.paso}
+Los exponentes son iguales, así que $x =$ [$1$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) 1 unidad a la izquierda, reflexión en el eje $x$, $e^2$ unidades hacia arriba. (b) Rango
+$\left(-\infty, e^2\right)$, asíntota $y = e^2$, con $e^2 \approx 7.389$. (c) Intercepto en $y$: $\left(0, e^2 - e\right)$,
+con $e^2 - e \approx 4.671$; intercepto en $x$: $(1, 0)$.
+
+**(a)** $y = e^x \to y = e^{x+1} \to y = -e^{x+1} \to y = -e^{x+1} + e^2$.
+
+**(b)** La reflexión lleva el rango a $(-\infty, 0)$, y subir $e^2$ lo lleva a $\left(-\infty, e^2\right)$; la asíntota
+$y = 0$ sube a $y = e^2$.
+
+$$
+\begin{aligned}
+e^2 &\approx 7.389
+\end{aligned}
+$$
+
+**(c)** Intercepto en $y$:
+
+$$
+\begin{aligned}
+g(0) &= -e^{0 + 1} + e^2 \\
+&= e^2 - e \\
+&\approx 4.671
+\end{aligned}
+$$
+
+Intercepto en $x$:
+
+$$
+\begin{aligned}
+-e^{x + 1} + e^2 &= 0 \\
+e^{x + 1} &= e^2 \\
+x + 1 &= 2 && \text{misma base, mismo exponente} \\
+x &= 1
+\end{aligned}
+$$
+
+**(d)** Un tercer punto está en $x = -2$: $g(-2) = -e^{-1} + e^2 \approx 7.021$.
+
+![$y = e^x$ y $g(x) = -e^{x+1} + e^2$.](assets/l02_exercises_ej5_v2.svg){#fig-ej5-v2 width="100%" fig-alt="En azul, la curva y = e^x, que crece. En rojo, g(x) = -e^(x + 1) + e^2, que decrece: por la izquierda se acerca desde abajo a la recta punteada y = e^2, pasa por los puntos marcados (0, e^2 - e) y (1, 0), y sigue bajando."}
+:::
+::::
+
+:::: {.variante}
+Sea $g(x) = -e^{x+2} + e^3$.
+
+**(a)** Describe los pasos que llevan de $y = e^x$ a $g$, en este orden: el desplazamiento horizontal, la reflexión y el
+desplazamiento vertical.
+
+**(b)** Da el rango y la asíntota horizontal de $g$.
+
+**(c)** Halla los interceptos de la gráfica de $g$ con los dos ejes, en forma exacta. Redondea también el intercepto en
+$y$.
+
+**(d)** Traza la gráfica de $g$.
+
+::: {.guiado}
+La gráfica corta el eje $y$ en $y \approx$ [$-e^{0 + 2} + e^3 \approx 12.70$]{.casilla}
+
+La gráfica corta el eje $x$ en $x =$ [$1$]{.casilla}
+
+::: {.paso}
+Para pasar de $y = e^x$ a $y = e^{x+2}$, la gráfica se mueve 2 unidades
+
+- [hacia la izquierda]{.correcta}
+- hacia la derecha
+
+  El signo engaña: $y = e^{x+2}$ vale $1$ en $x = -2$, no en $x = 2$.
+- verticalmente, hacia arriba
+
+  Subir 2 unidades es sumar 2 a la función, $e^x + 2$; aquí se suma en el exponente.
+:::
+
+::: {.paso}
+La reflexión deja la asíntota en $y = 0$. Después del desplazamiento vertical, la asíntota es
+
+$y \approx$ [$e^3 \approx 20.09$]{.casilla}
+:::
+
+::: {.paso}
+El rango de $g$ es
+
+- $(-\infty, 0)$
+
+  Ese es el rango antes del desplazamiento vertical.
+- [$\left(-\infty, e^3\right)$]{.correcta}
+- $\left(e^3, \infty\right)$
+
+  La reflexión puso la gráfica debajo de su asíntota, no encima.
+:::
+
+::: {.paso}
+El intercepto en $y$ sale de $x = 0$: $g(0) = -e^{0 + 2} + e^3 \approx$ [$-e^{0 + 2} + e^3 \approx 12.70$]{.casilla}
+:::
+
+::: {.paso}
+El intercepto en $x$ sale de $g(x) = 0$, es decir, de $e^{x+2} = e^3$. El número $e^3$ es $e^m$ con $m =$ [$3$]{.casilla}
+:::
+
+::: {.paso}
+Los exponentes son iguales, así que $x =$ [$1$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) 2 unidades a la izquierda, reflexión en el eje $x$, $e^3$ unidades hacia arriba. (b) Rango
+$\left(-\infty, e^3\right)$, asíntota $y = e^3$, con $e^3 \approx 20.09$. (c) Intercepto en $y$:
+$\left(0, e^3 - e^2\right)$, con $e^3 - e^2 \approx 12.70$; intercepto en $x$: $(1, 0)$.
+
+**(a)** $y = e^x \to y = e^{x+2} \to y = -e^{x+2} \to y = -e^{x+2} + e^3$.
+
+**(b)** La reflexión lleva el rango a $(-\infty, 0)$, y subir $e^3$ lo lleva a $\left(-\infty, e^3\right)$; la asíntota
+$y = 0$ sube a $y = e^3$.
+
+$$
+\begin{aligned}
+e^3 &\approx 20.09
+\end{aligned}
+$$
+
+**(c)** Intercepto en $y$:
+
+$$
+\begin{aligned}
+g(0) &= -e^{0 + 2} + e^3 \\
+&= e^3 - e^2 \\
+&\approx 12.70
+\end{aligned}
+$$
+
+Intercepto en $x$:
+
+$$
+\begin{aligned}
+-e^{x + 2} + e^3 &= 0 \\
+e^{x + 2} &= e^3 \\
+x + 2 &= 3 && \text{misma base, mismo exponente} \\
+x &= 1
+\end{aligned}
+$$
+
+**(d)** Un tercer punto está en $x = -3$: $g(-3) = -e^{-1} + e^3 \approx 19.72$.
+
+![$y = e^x$ y $g(x) = -e^{x+2} + e^3$.](assets/l02_exercises_ej5_v3.svg){#fig-ej5-v3 width="100%" fig-alt="En azul, la curva y = e^x, que crece. En rojo, g(x) = -e^(x + 2) + e^3, que decrece: por la izquierda se acerca desde abajo a la recta punteada y = e^3, pasa por los puntos marcados (0, e^3 - e^2) y (1, 0), y sigue bajando."}
+:::
+::::
+:::::
+
+#### Ejercicio 6 (Intermedio)
+
+**(a)** Sea $g(x) = e^{-x} - e^3$. Describe los pasos desde $y = e^x$. Da el rango, la asíntota horizontal y los dos
+interceptos en forma exacta, y di si $g$ crece o decrece.
+
+**(b)** Escribe la función cuya gráfica es la de $y = e^x$ movida 4 unidades a la izquierda, reflejada en el eje $x$ y movida
+3 unidades hacia abajo. Da su rango, su asíntota horizontal y su intercepto en $y$.
+
+::: {.solucion}
+**Respuesta:** (a) Reflexión en el eje $y$ y $e^3$ unidades hacia abajo; rango $\left(-e^3, \infty\right)$; asíntota
+$y = -e^3$; intercepto en $y$ $\left(0, 1 - e^3\right)$; intercepto en $x$ $(-3, 0)$; decrece. (b) $y = -e^{x+4} - 3$; rango
+$(-\infty, -3)$; asíntota $y = -3$; intercepto en $y$ $\left(0, -e^4 - 3\right)$.
+
+**(a)** $y = e^x \to y = e^{-x}$ (reflexión en el eje $y$) $\to y = e^{-x} - e^3$ (desplazamiento vertical de $e^3$ hacia
+abajo).
+
+La reflexión en el eje $y$ no cambia el rango $(0, \infty)$ ni la asíntota $y = 0$. Bajar $e^3$ los lleva a
+$\left(-e^3, \infty\right)$ y a $y = -e^3$, con $-e^3 \approx -20.09$.
+
+$$
+\begin{aligned}
+g(0) &= e^{0} - e^3 \\
+&= 1 - e^3 \\
+&\approx -19.09
+\end{aligned}
+$$
+
+El intercepto en $x$ sale de $g(x) = 0$:
+
+$$
+\begin{aligned}
+e^{-x} - e^3 &= 0 \\
+e^{-x} &= e^3 \\
+-x &= 3 && \text{misma base, mismo exponente} \\
+x &= -3
+\end{aligned}
+$$
+
+$g$ decrece: $e^{-x} = \left(\frac{1}{e}\right)^x$ tiene base menor que 1, y bajar la gráfica no cambia eso.
+
+**(b)** $y = e^x \to y = e^{x+4} \to y = -e^{x+4} \to y = -e^{x+4} - 3$. La reflexión lleva el rango a $(-\infty, 0)$, y bajar
+3 lo lleva a $(-\infty, -3)$. En $x = 0$:
+
+$$
+\begin{aligned}
+-e^{0 + 4} - 3 &= -e^4 - 3 \\
+&\approx -57.60
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Incorrecto:** en (a), dar el intercepto en $x$ en $x = 3$.
+
+La igualdad es de los exponentes completos: $-x = 3$, no $x = 3$.
+
+**Incorrecto:** en (b), escribir $e^{x-4}$ para mover la gráfica a la izquierda.
+
+$y = e^{x-4}$ vale $1$ en $x = 4$: esa gráfica se movió a la derecha. A la izquierda es $e^{x+4}$, que vale $1$ en $x = -4$.
+:::
+
+#### Ejercicio 7 (Intermedio)
+
+Escribe cada función como $y = Ce^{rx}$. Da $C$, $r$ y la base $e^r$, esta a 4 cifras significativas, y di si la función crece
+o decrece.
+
+**(1)** $y = e^{0.3x}$
+
+**(2)** $y = e^{-1.2x}$
+
+**(3)** $y = \left(\dfrac{1}{e}\right)^{-x/2}$
+
+**(4)** $y = \dfrac{1}{e^{-0.7x}}$
+
+**(5)** $y = 5e^{-x/4}$
+
+::: {.solucion}
+**Respuesta:**
+
+| Función | $C$ | $r$ | Base $e^r$ | |
+|:---|---:|---:|---:|:---|
+| (1) $y = e^{0.3x}$ | $1$ | $0.3$ | $1.350$ | crece |
+| (2) $y = e^{-1.2x}$ | $1$ | $-1.2$ | $0.3012$ | decrece |
+| (3) $y = e^{0.5x}$ | $1$ | $0.5$ | $1.649$ | crece |
+| (4) $y = e^{0.7x}$ | $1$ | $0.7$ | $2.014$ | crece |
+| (5) $y = 5e^{-0.25x}$ | $5$ | $-0.25$ | $0.7788$ | decrece |
+
+(1), (2) y (5) ya tienen la forma pedida; en (5), $-\frac{x}{4} = -0.25x$. $C$ es el valor en $x = 0$: la gráfica de (5) corta
+el eje $y$ en $(0, 5)$, y las otras cuatro, en $(0, 1)$.
+
+**(3)** La base $\frac{1}{e}$ es $e^{-1}$:
+
+$$
+\begin{aligned}
+\left(\frac{1}{e}\right)^{-x/2} &= \left(e^{-1}\right)^{-x/2} \\
+&= e^{x/2} && \text{los dos signos se cancelan}
+\end{aligned}
+$$
+
+**(4)** El recíproco cambia el signo del exponente:
+
+$$
+\begin{aligned}
+\frac{1}{e^{-0.7x}} &= e^{0.7x}
+\end{aligned}
+$$
+
+Con $C > 0$, el signo de $r$ decide ([sección 2 de la página de
+conceptos](l02_concept_exponencial_natural.qmd#c2-signo)): si $r > 0$, la base $e^r$ es mayor que 1 y la función crece; si
+$r < 0$, la base es menor que 1 y la función decrece.
+:::
+
+::: {.error-comun}
+**Incorrecto:** "(3) decrece, porque $\frac{1}{e} < 1$".
+
+El exponente de (3) no es $x$, sino $-\frac{x}{2}$. La base menor que 1 y el signo menos se cancelan: queda $e^{x/2}$, que
+crece.
+
+**Incorrecto:** "(4) decrece, por el signo menos".
+
+La potencia con signo menos está en el denominador, y los dos efectos se cancelan: queda $e^{0.7x}$, que crece. Escribe
+primero la forma $Ce^{rx}$ y mira después el signo de $r$.
+:::
+
+#### Ejercicio 8 (Avanzado)
+
+La gráfica de $y = Ce^{rx}$ debe pasar por los dos puntos dados. Halla $C$ y $r$, o muestra que no existe una función así. Si
+existe, di si crece o decrece.
+
+**(a)** $(0, 3)$ y $(2, 3e)$
+
+**(b)** $(0, 5)$ y $\left(3, \dfrac{5}{e^2}\right)$
+
+**(c)** $(0, -2)$ y $(1, 4)$
+
+::: {.solucion title="Pista"}
+El punto del eje $y$ da $C$. Sustituye el otro punto y divide entre $C$. Antes de igualar exponentes, mira el signo del
+número que queda.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $C = 3$ y $r = \frac{1}{2}$; crece. (b) $C = 5$ y $r = -\frac{2}{3}$; decrece. (c) No existe.
+
+En $x = 0$, $Ce^{r \cdot 0} = C$: el punto que está en el eje $y$ da $C$ ([sección 2 de la página de
+conceptos](l02_concept_exponencial_natural.qmd#c2-dos-puntos)).
+
+**(a)** $C = 3$. El segundo punto da $r$:
+
+$$
+\begin{aligned}
+3e^{2r} &= 3e \\
+e^{2r} &= e^{1} \\
+2r &= 1 && \text{misma base, mismo exponente} \\
+r &= \frac{1}{2}
+\end{aligned}
+$$
+
+La función es $y = 3e^{x/2}$. Crece, porque $C > 0$ y $r > 0$.
+
+**(b)** $C = 5$. El segundo punto da $r$:
+
+$$
+\begin{aligned}
+5e^{3r} &= \frac{5}{e^2} \\[6pt]
+e^{3r} &= e^{-2} \\
+3r &= -2 \\
+r &= -\frac{2}{3}
+\end{aligned}
+$$
+
+La función es $y = 5e^{-2x/3}$. Decrece, porque $C > 0$ y $r < 0$.
+
+**(c)** El primer punto obliga a $C = -2$. Toda potencia de $e$ es positiva, así que $-2e^{rx}$ es negativo para todo $r$ y
+todo $x$, y nunca vale 4. En el segundo punto haría falta $e^r = -2$, que es imposible.
+:::
+
+::: {.error-comun}
+**Incorrecto:** en (a), responder $r = 2$.
+
+Ese $2$ es la $x$ del segundo punto, y multiplica a $r$ en el exponente: $2r = 1$. Con $r = 2$, el valor en $x = 2$ sería
+$3e^4$, no $3e$.
+
+**Incorrecto:** en (c), pasar de $e^r = -2$ a $r = -2$.
+
+$e^{-2}$ no es $-2$: es $\frac{1}{e^2}$, un número positivo.
+:::
+
+## Interés capitalizado continuamente {#sec-interes}
+
+Si se depositan $P$ dólares a una tasa de interés anual $r$ (como decimal), capitalizada continuamente, la cantidad después
+de $t$ años es
+
+$$
+A(t) = Pe^{rt}.
+$$
+
+La fórmula viene de la [sección 3 de la página de conceptos](l02_concept_exponencial_natural.qmd#c3-limite).
+
+#### Ejercicio 9 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Se depositan \$4200 a una tasa de interés anual de 3.4%, capitalizada continuamente. ¿Qué cantidad hay después de 7 años?
+Redondea al centavo.
+
+::: {.guiado}
+La cantidad, en dólares, es $A \approx$ [$4200e^{0.238} \approx 5328.58$]{.casilla}
+
+::: {.paso}
+La tasa como decimal es $r =$ [$0.034$]{.casilla}
+:::
+
+::: {.paso}
+El exponente es $rt =$ [$0.238$]{.casilla}
+:::
+
+::: {.paso}
+La cantidad después de 7 años es
+
+- $(4200e)^{0.238}$
+
+  El exponente es solo de $e$: primero la potencia, después el producto por $4200$.
+- $4200e^{23.8}$
+
+  Aquí la tasa se usó como porcentaje, $3.4$. En la fórmula va como decimal, y el exponente es 100 veces menor.
+- [$4200e^{0.238}$]{.correcta}
+:::
+
+::: {.paso}
+El factor, a 4 cifras significativas, es $e^{0.238} \approx$ [$e^{0.238} \approx 1.269$]{.casilla}
+:::
+
+::: {.paso}
+Sin redondear el factor, y al centavo, $A \approx$ [$4200e^{0.238} \approx 5328.58$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** \$5328.58
+
+La tasa como decimal y el exponente:
+
+$$
+\begin{aligned}
+r &= \frac{3.4}{100} \\[6pt]
+&= 0.034
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+rt &= 0.034 \cdot 7 \\
+&= 0.238
+\end{aligned}
+$$
+
+La cantidad:
+
+$$
+\begin{aligned}
+A &= Pe^{rt} \\
+&= 4200e^{0.238} \\
+&\approx 5328.58
+\end{aligned}
+$$
+
+El factor muestra cuánto crece cada dólar en los 7 años. Se puede mirar redondeado, pero la cuenta se hace con el factor
+completo:
+
+$$
+\begin{aligned}
+e^{0.238} &\approx 1.269
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+$$
+\begin{aligned}
+4200e^{0.238} &= 4200(1.269) && \text{Incorrecto: el factor se redondeó antes de multiplicar}
+\end{aligned}
+$$
+
+Esa cuenta da \$5329.80, más de un dólar por encima de los \$5328.58 correctos. Deja $e^{0.238}$ en la calculadora y redondea
+al final.
+:::
+::::
+
+:::: {.variante}
+Se depositan \$1800 a una tasa de interés anual de 5.6%, capitalizada continuamente. ¿Qué cantidad hay después de 15 años?
+Redondea al centavo.
+
+::: {.guiado}
+La cantidad, en dólares, es $A \approx$ [$1800e^{0.84} \approx 4169.46$]{.casilla}
+
+::: {.paso}
+La tasa como decimal es $r =$ [$0.056$]{.casilla}
+:::
+
+::: {.paso}
+El exponente es $rt =$ [$0.84$]{.casilla}
+:::
+
+::: {.paso}
+La cantidad después de 15 años es
+
+- [$1800e^{0.84}$]{.correcta}
+- $(1800e)^{0.84}$
+
+  El exponente es solo de $e$: primero la potencia, después el producto por $1800$.
+- $1800e^{84}$
+
+  Aquí la tasa se usó como porcentaje, $5.6$. En la fórmula va como decimal, y el exponente es 100 veces menor.
+:::
+
+::: {.paso}
+El factor, a 4 cifras significativas, es $e^{0.84} \approx$ [$e^{0.84} \approx 2.316$]{.casilla}
+:::
+
+::: {.paso}
+Sin redondear el factor, y al centavo, $A \approx$ [$1800e^{0.84} \approx 4169.46$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** \$4169.46
+
+$$
+\begin{aligned}
+r &= \frac{5.6}{100} \\[6pt]
+&= 0.056
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+rt &= 0.056 \cdot 15 \\
+&= 0.84
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+A &= Pe^{rt} \\
+&= 1800e^{0.84} \\
+&\approx 4169.46
+\end{aligned}
+$$
+
+El factor, a 4 cifras significativas:
+
+$$
+\begin{aligned}
+e^{0.84} &\approx 2.316
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Se depositan \$6500 a una tasa de interés anual de 2.7%, capitalizada continuamente. ¿Qué cantidad hay después de 4 años?
+Redondea al centavo.
+
+::: {.guiado}
+La cantidad, en dólares, es $A \approx$ [$6500e^{0.108} \approx 7241.31$]{.casilla}
+
+::: {.paso}
+La tasa como decimal es $r =$ [$0.027$]{.casilla}
+:::
+
+::: {.paso}
+El exponente es $rt =$ [$0.108$]{.casilla}
+:::
+
+::: {.paso}
+La cantidad después de 4 años es
+
+- $6500e^{10.8}$
+
+  Aquí la tasa se usó como porcentaje, $2.7$. En la fórmula va como decimal, y el exponente es 100 veces menor.
+- [$6500e^{0.108}$]{.correcta}
+- $(6500e)^{0.108}$
+
+  El exponente es solo de $e$: primero la potencia, después el producto por $6500$.
+:::
+
+::: {.paso}
+El factor, a 4 cifras significativas, es $e^{0.108} \approx$ [$e^{0.108} \approx 1.114$]{.casilla}
+:::
+
+::: {.paso}
+Sin redondear el factor, y al centavo, $A \approx$ [$6500e^{0.108} \approx 7241.31$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** \$7241.31
+
+$$
+\begin{aligned}
+r &= \frac{2.7}{100} \\[6pt]
+&= 0.027
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+rt &= 0.027 \cdot 4 \\
+&= 0.108
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+A &= Pe^{rt} \\
+&= 6500e^{0.108} \\
+&\approx 7241.31
+\end{aligned}
+$$
+
+El factor, a 4 cifras significativas:
+
+$$
+\begin{aligned}
+e^{0.108} &\approx 1.114
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 10 (Intermedio)
+
+Quieres tener \$12000 dentro de 9 años. Una cuenta paga una tasa de interés anual de 4.1%, capitalizada continuamente.
+¿Cuánto debes depositar hoy? Comprueba tu respuesta calculando la cantidad que alcanza ese depósito.
+
+::: {.solucion}
+**Respuesta:** \$8297.11
+
+El exponente es $rt = 0.041 \cdot 9 = 0.369$. Se despeja $P$:
+
+$$
+\begin{aligned}
+Pe^{0.369} &= 12000 \\
+P &= \frac{12000}{e^{0.369}} \\[6pt]
+P &= 12000e^{-0.369}
+\end{aligned}
+$$
+
+La calculadora da, con 4 decimales:
+
+$$
+\begin{aligned}
+12000e^{-0.369} &\approx 8297.1049
+\end{aligned}
+$$
+
+El centavo más cercano es \$8297.10, por debajo del valor exacto. Con él se llega a \$11999.99, un centavo menos que la
+meta. Por eso el depósito se redondea **hacia arriba**, a \$8297.11.
+
+Comprobación:
+
+$$
+\begin{aligned}
+8297.11e^{0.369} &\approx 12000.01
+\end{aligned}
+$$
+
+La meta se alcanza.
+:::
+
+::: {.error-comun}
+$$
+\begin{aligned}
+Pe^{0.369} &= 12000 \\
+P &= 12000e^{0.369} && \text{Incorrecto: se multiplicó donde se divide}
+\end{aligned}
+$$
+
+Esa es la cantidad que darían \$12000 depositados hoy, más que la meta. El depósito que se busca es menor que \$12000,
+porque la cuenta gana intereses:
+
+$$
+\begin{aligned}
+Pe^{0.369} &= 12000 \\
+P &= 12000e^{-0.369}
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 11 (Intermedio)
+
+Vas a depositar \$5200 por 6 años. El banco A ofrece 4.7% de interés anual, capitalizado continuamente. El banco B ofrece
+4.75% de interés anual, pero no dice cuántas veces al año capitaliza.
+
+**(a)** ¿Qué cantidad da el banco A?
+
+**(b)** ¿Qué cantidad da el banco B si capitaliza $n = 1$, $2$, $4$ o $12$ veces al año?
+
+**(c)** ¿Qué banco escogerías para cada $n$ de (b)? Explica por qué, con las tasas y la frecuencia.
+
+**(d)** ¿Cambiaría tu decisión con otro número de años?
+
+::: {.solucion}
+**Respuesta:** (a) \$6894.05. (b) \$6869.54, \$6891.76, \$6903.16 y \$6910.87. (c) A si B capitaliza 1 o 2 veces al año; B si
+capitaliza 4 o 12. (d) No.
+
+**(a)** El exponente es $0.047 \cdot 6 = 0.282$.
+
+$$
+\begin{aligned}
+5200e^{0.282} &\approx 6894.05
+\end{aligned}
+$$
+
+**(b)** Con interés compuesto, la cantidad en el banco B es $5200\left(1 + \frac{0.0475}{n}\right)^{6n}$. Por ejemplo,
+con $n = 4$:
+
+$$
+\begin{aligned}
+5200\left(1 + \frac{0.0475}{4}\right)^{24} &\approx 6903.16
+\end{aligned}
+$$
+
+| $n$ | Banco B | Banco A | Da más |
+|---:|---:|---:|:---:|
+| $1$ | \$6869.54 | \$6894.05 | A |
+| $2$ | \$6891.76 | \$6894.05 | A |
+| $4$ | \$6903.16 | \$6894.05 | B |
+| $12$ | \$6910.87 | \$6894.05 | B |
+
+**(c)** La tasa de B es mayor, pero A capitaliza continuamente. Con $n = 1$ y $n = 2$, la tasa mayor de B no compensa la
+capitalización continua de A. Con $n = 4$ y $n = 12$ sí la compensa. Antes de escoger, pregunta en el banco B cuántas veces
+al año capitaliza: ese es el dato que falta.
+
+**(d)** No cambia. Esto es lo que da \$1 en un año:
+
+| | A | B, $n = 1$ | B, $n = 2$ | B, $n = 4$ | B, $n = 12$ |
+|:---|---:|---:|---:|---:|---:|
+| \$1 en un año | $1.04812$ | $1.04750$ | $1.04806$ | $1.04835$ | $1.04855$ |
+
+En $t$ años, cada factor se eleva a la $t$. Con $t > 0$, el factor mayor da la potencia mayor, así que el orden de los
+factores se conserva ([sección 3 de la página de conceptos](l02_concept_exponencial_natural.qmd#c3-ofertas)).
+:::
+
+::: {.error-comun}
+**Incorrecto:** "A, porque nada capitaliza más que continuamente".
+
+Eso vale cuando la tasa es la misma. Aquí B tiene una tasa mayor, y con $n = 4$ da \$6903.16, más que los \$6894.05 de A. Hay
+que comparar la tasa y la frecuencia juntas.
+:::
+
+#### Ejercicio 12 (Avanzado)
+
+¿A qué número se acerca cada expresión cuando $n$ crece sin límite? Escribe primero cada una con un paréntesis de la forma
+$\left(1 + \frac{1}{m}\right)^m$. Da el número exacto y a 4 cifras significativas, y compáralo con el valor de la expresión
+en $n = 1000$.
+
+**(a)** $\left(1 + \dfrac{0.06}{n}\right)^n$
+
+**(b)** $\left(1 + \dfrac{1}{2n}\right)^n$
+
+**(c)** $\left(1 + \dfrac{2}{n}\right)^{3n}$
+
+::: {.solucion title="Pista"}
+En (a), pon $m = \frac{n}{0.06}$: entonces $\frac{0.06}{n} = \frac{1}{m}$ y $n = 0.06m$. En (b) y (c), busca del mismo modo
+la $m$ que convierte la fracción en $\frac{1}{m}$, y escribe el exponente con $m$.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $e^{0.06} \approx 1.062$; (b) $e^{1/2} \approx 1.649$; (c) $e^6 \approx 403.4$.
+
+En las tres se busca la $m$ que convierte la fracción en $\frac{1}{m}$. Cuando $n$ crece sin límite, $m$ también, y
+$\left(1 + \frac{1}{m}\right)^m$ se acerca a $e$, aunque $m$ no sea un número entero ([sección 3 de la página de
+conceptos](l02_concept_exponencial_natural.qmd#c3-limite)).
+
+**(a)** Con $m = \frac{n}{0.06}$, $n = 0.06m$ y $\frac{0.06}{n} = \frac{1}{m}$. La expresión es
+
+$$
+\begin{aligned}
+\left(1 + \frac{1}{m}\right)^{0.06m} &= \left(\left(1 + \frac{1}{m}\right)^{m}\right)^{0.06}
+\end{aligned}
+$$
+
+y se acerca a
+
+$$
+\begin{aligned}
+e^{0.06} &\approx 1.062
+\end{aligned}
+$$
+
+En $n = 1000$:
+
+$$
+\begin{aligned}
+\left(1 + \frac{0.06}{1000}\right)^{1000} &\approx 1.062
+\end{aligned}
+$$
+
+**(b)** Con $m = 2n$, $n = \frac{m}{2}$ y $\frac{1}{2n} = \frac{1}{m}$. La expresión es
+
+$$
+\begin{aligned}
+\left(1 + \frac{1}{m}\right)^{m/2} &= \left(\left(1 + \frac{1}{m}\right)^{m}\right)^{1/2}
+\end{aligned}
+$$
+
+y se acerca a
+
+$$
+\begin{aligned}
+e^{1/2} &\approx 1.649
+\end{aligned}
+$$
+
+En $n = 1000$:
+
+$$
+\begin{aligned}
+\left(1 + \frac{1}{2000}\right)^{1000} &\approx 1.649
+\end{aligned}
+$$
+
+**(c)** Con $m = \frac{n}{2}$, $n = 2m$, $3n = 6m$ y $\frac{2}{n} = \frac{1}{m}$. La expresión es
+
+$$
+\begin{aligned}
+\left(1 + \frac{1}{m}\right)^{6m} &= \left(\left(1 + \frac{1}{m}\right)^{m}\right)^{6}
+\end{aligned}
+$$
+
+y se acerca a
+
+$$
+\begin{aligned}
+e^{6} &\approx 403.4
+\end{aligned}
+$$
+
+En $n = 1000$:
+
+$$
+\begin{aligned}
+\left(1 + \frac{2}{1000}\right)^{3000} &\approx 401.0
+\end{aligned}
+$$
+
+En (a) y (b), el valor en $n = 1000$ ya coincide con el número en 4 cifras. En (c) la diferencia todavía se ve.
+:::
+
+::: {.error-comun}
+**Incorrecto:** en (b), responder $e$.
+
+El paréntesis pide el exponente $m = 2n$, y la expresión solo tiene $n$, la mitad. Por eso queda $e^{1/2}$.
+
+**Incorrecto:** en (c), responder $e^{2/3}$.
+
+El $2$ y el $3$ se multiplican: $3n = 3 \cdot 2m = 6m$, y queda $e^6$.
+:::
+
+## Modelos con $e$ {#sec-modelos}
+
+#### Ejercicio 13 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Después de $t$ días quedan $f(t) = 80e^{-0.035t}$ gramos de una sustancia radiactiva.
+
+**(a)** ¿Cuál es la masa inicial?
+
+**(b)** ¿Qué masa queda después de 20 días?
+
+**(c)** ¿Qué por ciento de la masa inicial es?
+
+::: {.guiado}
+La masa que queda después de 20 días, en gramos, es $f(20) \approx$ [$80e^{-0.7} \approx 39.73$]{.casilla}
+
+::: {.paso}
+La masa inicial, en gramos, es $f(0) =$ [$80$]{.casilla}
+:::
+
+::: {.paso}
+La función $f$
+
+- [decrece, porque su base $e^{-0.035}$ es menor que 1]{.correcta}
+- crece, porque $e > 1$
+
+  La base que decide es $e^{-0.035}$, no $e$: el exponente lleva un signo menos.
+- decrece, porque sus valores son negativos
+
+  Sus valores son positivos: $80e^{-0.035t}$ es 80 por una potencia de $e$. El signo menos está en el exponente.
+:::
+
+::: {.paso}
+En $t = 20$, el exponente es $-0.035 \cdot 20 =$ [$-0.7$]{.casilla}
+:::
+
+::: {.paso}
+El factor, a 4 cifras significativas, es $e^{-0.7} \approx$ [$e^{-0.7} \approx 0.4966$]{.casilla}
+:::
+
+::: {.paso}
+Sin redondear el factor, la masa que queda, en gramos, es $f(20) \approx$ [$80e^{-0.7} \approx 39.73$]{.casilla}
+:::
+
+::: {.paso}
+El por ciento de la masa inicial que queda es $\approx$ [$100e^{-0.7} \approx 49.66$]{.casilla}%
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $80$ gramos. (b) $39.73$ gramos, aproximadamente. (c) El $49.66$%.
+
+**(a)**
+
+$$
+\begin{aligned}
+f(0) &= 80e^{0} \\
+&= 80
+\end{aligned}
+$$
+
+**(b)** El exponente es
+
+$$
+\begin{aligned}
+-0.035 \cdot 20 &= -0.7
+\end{aligned}
+$$
+
+y la masa que queda es
+
+$$
+\begin{aligned}
+f(20) &= 80e^{-0.7} \\
+&\approx 39.73
+\end{aligned}
+$$
+
+**(c)** El factor $e^{-0.7}$ es la parte de la masa inicial que queda:
+
+$$
+\begin{aligned}
+e^{-0.7} &\approx 0.4966
+\end{aligned}
+$$
+
+En por ciento,
+
+$$
+\begin{aligned}
+100e^{-0.7} &\approx 49.66
+\end{aligned}
+$$
+
+Ese por ciento no depende de la masa inicial: solo depende del exponente.
+:::
+
+::: {.error-comun}
+$$
+\begin{aligned}
+80e^{-0.7} &= 80e^{0.7} && \text{Incorrecto: se perdió el signo menos del exponente}
+\end{aligned}
+$$
+
+$80e^{0.7}$ es más que 80: quedaría más sustancia que al principio. En una desintegración, la masa que queda es menor que la
+inicial. Con el signo menos, el factor es menor que 1:
+
+$$
+\begin{aligned}
+80e^{-0.7} &= \frac{80}{e^{0.7}}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Después de $t$ horas quedan $f(t) = 250e^{-0.008t}$ miligramos de una sustancia radiactiva.
+
+**(a)** ¿Cuál es la masa inicial?
+
+**(b)** ¿Qué masa queda después de 60 horas?
+
+**(c)** ¿Qué por ciento de la masa inicial es?
+
+::: {.guiado}
+La masa que queda después de 60 horas, en miligramos, es $f(60) \approx$ [$250e^{-0.48} \approx 154.7$]{.casilla}
+
+::: {.paso}
+La masa inicial, en miligramos, es $f(0) =$ [$250$]{.casilla}
+:::
+
+::: {.paso}
+La función $f$
+
+- crece, porque $e > 1$
+
+  La base que decide es $e^{-0.008}$, no $e$: el exponente lleva un signo menos.
+- decrece, porque sus valores son negativos
+
+  Sus valores son positivos: $250e^{-0.008t}$ es 250 por una potencia de $e$. El signo menos está en el exponente.
+- [decrece, porque su base $e^{-0.008}$ es menor que 1]{.correcta}
+:::
+
+::: {.paso}
+En $t = 60$, el exponente es $-0.008 \cdot 60 =$ [$-0.48$]{.casilla}
+:::
+
+::: {.paso}
+El factor, a 4 cifras significativas, es $e^{-0.48} \approx$ [$e^{-0.48} \approx 0.6188$]{.casilla}
+:::
+
+::: {.paso}
+Sin redondear el factor, la masa que queda, en miligramos, es $f(60) \approx$ [$250e^{-0.48} \approx 154.7$]{.casilla}
+:::
+
+::: {.paso}
+El por ciento de la masa inicial que queda es $\approx$ [$100e^{-0.48} \approx 61.88$]{.casilla}%
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $250$ miligramos. (b) $154.7$ miligramos, aproximadamente. (c) El $61.88$%.
+
+**(a)**
+
+$$
+\begin{aligned}
+f(0) &= 250e^{0} \\
+&= 250
+\end{aligned}
+$$
+
+**(b)**
+
+$$
+\begin{aligned}
+-0.008 \cdot 60 &= -0.48
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+f(60) &= 250e^{-0.48} \\
+&\approx 154.7
+\end{aligned}
+$$
+
+**(c)**
+
+$$
+\begin{aligned}
+e^{-0.48} &\approx 0.6188
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+100e^{-0.48} &\approx 61.88
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Después de $t$ años quedan $f(t) = 12e^{-0.14t}$ kilogramos de una sustancia radiactiva.
+
+**(a)** ¿Cuál es la masa inicial?
+
+**(b)** ¿Qué masa queda después de 9 años?
+
+**(c)** ¿Qué por ciento de la masa inicial es?
+
+::: {.guiado}
+La masa que queda después de 9 años, en kilogramos, es $f(9) \approx$ [$12e^{-1.26} \approx 3.404$]{.casilla}
+
+::: {.paso}
+La masa inicial, en kilogramos, es $f(0) =$ [$12$]{.casilla}
+:::
+
+::: {.paso}
+La función $f$
+
+- decrece, porque sus valores son negativos
+
+  Sus valores son positivos: $12e^{-0.14t}$ es 12 por una potencia de $e$. El signo menos está en el exponente.
+- [decrece, porque su base $e^{-0.14}$ es menor que 1]{.correcta}
+- crece, porque $e > 1$
+
+  La base que decide es $e^{-0.14}$, no $e$: el exponente lleva un signo menos.
+:::
+
+::: {.paso}
+En $t = 9$, el exponente es $-0.14 \cdot 9 =$ [$-1.26$]{.casilla}
+:::
+
+::: {.paso}
+El factor, a 4 cifras significativas, es $e^{-1.26} \approx$ [$e^{-1.26} \approx 0.2837$]{.casilla}
+:::
+
+::: {.paso}
+Sin redondear el factor, la masa que queda, en kilogramos, es $f(9) \approx$ [$12e^{-1.26} \approx 3.404$]{.casilla}
+:::
+
+::: {.paso}
+El por ciento de la masa inicial que queda es $\approx$ [$100e^{-1.26} \approx 28.37$]{.casilla}%
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $12$ kilogramos. (b) $3.404$ kilogramos, aproximadamente. (c) El $28.37$%.
+
+**(a)**
+
+$$
+\begin{aligned}
+f(0) &= 12e^{0} \\
+&= 12
+\end{aligned}
+$$
+
+**(b)**
+
+$$
+\begin{aligned}
+-0.14 \cdot 9 &= -1.26
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+f(9) &= 12e^{-1.26} \\
+&\approx 3.404
+\end{aligned}
+$$
+
+**(c)**
+
+$$
+\begin{aligned}
+e^{-1.26} &\approx 0.2837
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+100e^{-1.26} &\approx 28.37
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 14 (Intermedio)
+
+Un servicio nuevo de internet llega a un pueblo. Después de $t$ meses lo tienen
+
+$$
+f(t) = \frac{2400}{1 + e^{-0.45(t - 8)}}
+$$
+
+hogares.
+
+**(a)** Calcula $f(0)$, $f(8)$ y $f(16)$, a la unidad.
+
+**(b)** ¿Qué significan aquí $L = 2400$ y $t_0 = 8$?
+
+**(c)** Suma el primer valor de (a) y el último. ¿Qué notas, y por qué ocurre?
+
+**(d)** ¿Llega $f$ a valer $2400$ en algún momento?
+
+::: {.solucion}
+**Respuesta:** (a) $64$, $1200$ y $2336$ hogares. (b) $L$ es el número de hogares al que $f$ se acerca; $t_0$ es el mes en que lo
+tiene la mitad de ellos. (c) Suman $2400$, que es $L$: los meses $0$ y $16$ están a la misma distancia del mes $8$. (d) No.
+
+**(a)** En $t = 0$, el exponente es $-0.45(0 - 8) = 3.6$, positivo:
+
+$$
+\begin{aligned}
+f(0) &= \frac{2400}{1 + e^{3.6}} \\[6pt]
+&\approx 64
+\end{aligned}
+$$
+
+En $t = 8$, el exponente es $0$:
+
+$$
+\begin{aligned}
+f(8) &= \frac{2400}{1 + e^{0}} \\[6pt]
+&= 1200
+\end{aligned}
+$$
+
+En $t = 16$, el exponente es $-0.45(16 - 8) = -3.6$:
+
+$$
+\begin{aligned}
+f(16) &= \frac{2400}{1 + e^{-3.6}} \\[6pt]
+&\approx 2336
+\end{aligned}
+$$
+
+**(b)** Cuando $t$ crece, $e^{-0.45(t - 8)}$ se acerca a 0, el denominador se acerca a 1 y $f(t)$ se acerca a $2400$. En
+$t = 8$, $f$ vale la mitad, $1200$ ([sección 4 de la página de
+conceptos](l02_concept_exponencial_natural.qmd#c4-logistico)).
+
+**(c)** Los exponentes en $t = 0$ y $t = 16$ son opuestos, $3.6$ y $-3.6$. Con $u = e^{3.6}$, $e^{-3.6} = \frac{1}{u}$, y el
+valor en $t = 16$ es
+
+$$
+\begin{aligned}
+\frac{2400}{1 + \frac{1}{u}} &= \frac{2400u}{u + 1} && \text{se multiplica arriba y abajo por } u
+\end{aligned}
+$$
+
+La suma de los dos valores, sin redondear, es
+
+$$
+\begin{aligned}
+\frac{2400}{1 + u} + \frac{2400u}{1 + u} &= \frac{2400(1 + u)}{1 + u} \\[6pt]
+&= 2400
+\end{aligned}
+$$
+
+**(d)** Una potencia de $e$ es positiva, así que el denominador $1 + e^{-0.45(t - 8)}$ siempre es mayor que 1. Entonces
+$f(t) < 2400$ para todo $t$.
+:::
+
+::: {.error-comun}
+$$
+\begin{aligned}
+-0.45(0 - 8) &= -3.6 && \text{Incorrecto: } 0 - 8 \text{ también es negativo}
+\end{aligned}
+$$
+
+El producto de dos números negativos es positivo:
+
+$$
+\begin{aligned}
+-0.45(0 - 8) &= 3.6
+\end{aligned}
+$$
+
+Con el signo equivocado saldrían $2336$ hogares al empezar, el valor de $t = 16$.
+:::
+
+#### Ejercicio 15 (Intermedio)
+
+En un recinto universitario, el número de personas que han tenido la gripe después de $t$ días es
+
+$$
+f(t) = \frac{9000}{6 + 174e^{-0.4t}}.
+$$
+
+**(a)** Calcula $f(0)$, $f(5)$ y $f(10)$, a la unidad.
+
+**(b)** ¿A qué número se acerca $f(t)$ cuando $t$ crece? ¿Por qué?
+
+**(c)** Escribe $f$ en la forma $\dfrac{L}{1 + be^{-0.4t}}$, con otro $b$.
+
+::: {.solucion}
+**Respuesta:** (a) $50$, $305$ y $980$ personas. (b) A $1500$. (c) $f(t) = \frac{1500}{1 + 29e^{-0.4t}}$; el otro $b$ es $29$.
+
+**(a)**
+
+$$
+\begin{aligned}
+f(0) &= \frac{9000}{6 + 174e^{0}} \\[6pt]
+&= \frac{9000}{180} \\[6pt]
+&= 50
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+f(5) &= \frac{9000}{6 + 174e^{-2}} \\[6pt]
+&\approx 305
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+f(10) &= \frac{9000}{6 + 174e^{-4}} \\[6pt]
+&\approx 980
+\end{aligned}
+$$
+
+**(b)** Cuando $t$ crece, $e^{-0.4t}$ se acerca a 0 y el denominador se acerca a 6. Entonces $f(t)$ se acerca a
+
+$$
+\begin{aligned}
+\frac{9000}{6} &= 1500
+\end{aligned}
+$$
+
+**(c)** El denominador debe empezar con 1. Se dividen el numerador y el denominador entre 6:
+
+$$
+\begin{aligned}
+\frac{9000}{6 + 174e^{-0.4t}} &= \frac{9000/6}{6/6 + (174/6)e^{-0.4t}} \\[8pt]
+&= \frac{1500}{1 + 29e^{-0.4t}}
+\end{aligned}
+$$
+
+En esta forma, el numerador $1500$ es el número de (b).
+:::
+
+::: {.error-comun}
+**Incorrecto:** en (b), responder $9000$, el numerador.
+
+El numerador es el valor al que se acerca $f$ solo cuando el denominador se acerca a 1. Aquí se acerca a 6.
+
+En (a) hay otro error frecuente:
+
+$$
+\begin{aligned}
+\frac{9000}{6 + 174e^{0}} &= \frac{9000}{6} && \text{Incorrecto: se tomó } e^0 \text{ como } 0
+\end{aligned}
+$$
+
+$e^0 = 1$, y el denominador en $t = 0$ es $6 + 174$:
+
+$$
+\begin{aligned}
+\frac{9000}{6 + 174e^{0}} &= \frac{9000}{180}
+\end{aligned}
+$$
+:::
+
+## Juicio y transferencia {#sec-juicio}
+
+#### Ejercicio 16 (Intermedio)
+
+Di si cada afirmación es verdadera o falsa, y explica por qué.
+
+**(1)** $e$ es igual a $2.718$.
+
+**(2)** $e^x < 3^x$ para todo $x$.
+
+**(3)** Si $n$ es bastante grande, $\left(1 + \frac{1}{n}\right)^n > 3$.
+
+**(4)** $y = e^{-x}$ es una función exponencial con base $\frac{1}{e}$.
+
+**(5)** Con el mismo principal, la misma tasa y el mismo plazo, todos positivos, capitalizar continuamente da más que capitalizar
+cada hora, antes de redondear al centavo.
+
+**(6)** Con \$2600 al 5% de interés anual, capitalizado continuamente, 20 años dan el doble de lo que dan 10.
+
+**(7)** Si después de $t$ días quedan $f(t) = 90e^{-0.03t}$ gramos, algún día quedan exactamente 0.
+
+**(8)** Si $f(t) = \dfrac{800}{1 + e^{-0.7(t - 4)}}$, entonces $f(4) = 400$.
+
+::: {.solucion}
+**Respuesta:** (1) falsa, (2) falsa, (3) falsa, (4) verdadera, (5) verdadera, (6) falsa, (7) falsa, (8) verdadera.
+
+**(1) Falsa.** $e$ es irracional: sus decimales no terminan ni se repiten. $2.718$ es $e$ redondeado a 4 cifras:
+$e \approx 2.718$.
+
+**(2) Falsa.** En $x = 0$ los dos valen 1, y para $x < 0$ el orden se invierte: $e^x > 3^x$. Es cierto que $e^x < 3^x$ para todo
+$x > 0$.
+
+**(3) Falsa.** Los valores suben con $n$, pero se quedan por debajo de $e$, que es menor que 3. Es cierto que
+$\left(1 + \frac{1}{n}\right)^n < e$ para todo $n$.
+
+**(4) Verdadera.** Por las leyes de exponentes, $e^{-x} = \left(e^{-1}\right)^x$, y la base $\frac{1}{e}$ es positiva y
+distinta de 1:
+
+$$
+\begin{aligned}
+e^{-x} &= \left(\frac{1}{e}\right)^x
+\end{aligned}
+$$
+
+**(5) Verdadera.** Para todo $n$, también para las horas de un año, la cantidad se queda por debajo de $Pe^{rt}$. Al centavo
+pueden empatar: con \$100 al 5% por un año, las dos cuentas dan \$105.13.
+
+**(6) Falsa.** Son \$4286.68 a los 10 años y \$7067.53 a los 20, menos del doble. Duplicar el tiempo eleva el factor al
+cuadrado:
+
+$$
+\begin{aligned}
+e^{0.05 \cdot 20} &= \left(e^{0.05 \cdot 10}\right)^2
+\end{aligned}
+$$
+
+Los segundos 10 años multiplican otra vez por $e^{0.5} \approx 1.649$, que aquí es menor que 2.
+
+**(7) Falsa.** Una potencia de $e$ nunca es 0, así que $f(t) > 0$ para todo $t$. Es cierto que $f(t)$ se acerca a 0.
+
+**(8) Verdadera.** En $t = 4$ el exponente es 0:
+
+$$
+\begin{aligned}
+f(4) &= \frac{800}{1 + e^{0}} \\[6pt]
+&= 400
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Incorrecto:** dar (2) por verdadera después de probar con $x = 1$ y $x = 2$.
+
+"Para todo $x$" incluye el 0 y los negativos. Un solo valor de $x$ en el que falla, como $x = 0$, hace falsa la afirmación.
+:::
+
+#### Ejercicio 17 (Avanzado)
+
+Dos programas de práctica enseñan a escribir a máquina. Después de $t$ semanas, una persona escribe, en palabras por minuto,
+
+$$
+f(t) = 70 - 50e^{-0.25t}
+$$
+
+con el programa 1, y
+
+$$
+g(t) = 90 - 70e^{-0.1t}
+$$
+
+con el programa 2.
+
+**(a)** ¿Dónde empieza cada programa, y a qué valor se acerca? Explícalo a partir de la potencia de $e$ de cada fórmula.
+
+**(b)** Calcula los dos en $t = 4$, $8$, $16$ y $24$.
+
+**(c)** ¿Cuál le recomendarías a una persona que tiene 8 semanas? ¿Y a una que tiene 24?
+
+**(d)** ¿Cambia el mejor programa al pasar las semanas? Si cambia, ¿desde qué semana entera, y puede volver a cambiar?
+
+::: {.solucion title="Pista"}
+En $t = 0$ la potencia de $e$ vale 1; cuando $t$ crece, se acerca a 0. Para (d), calcula los dos programas semana por
+semana.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) Los dos empiezan en $20$ palabras por minuto; $f$ se acerca a $70$ y $g$ a $90$. (b) $f$: $51.61$, $63.23$,
+$69.08$ y $69.88$; $g$: $43.08$, $58.55$, $75.87$ y $83.65$. (c) Con 8 semanas, el programa 1; con 24, el programa 2. (d) Sí,
+desde la semana $12$, y no vuelve a cambiar.
+
+**(a)** En $t = 0$, las dos potencias valen $e^0 = 1$:
+
+$$
+\begin{aligned}
+f(0) &= 70 - 50e^{0} \\
+&= 20
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+g(0) &= 90 - 70e^{0} \\
+&= 20
+\end{aligned}
+$$
+
+Cuando $t$ crece, $e^{-0.25t}$ y $e^{-0.1t}$ se acercan a 0. Lo que se resta desaparece poco a poco, y quedan $70$ y $90$.
+
+**(b)**
+
+| $t$ (semanas) | $f(t)$, programa 1 | $g(t)$, programa 2 |
+|---:|---:|---:|
+| $4$ | $51.61$ | $43.08$ |
+| $8$ | $63.23$ | $58.55$ |
+| $16$ | $69.08$ | $75.87$ |
+| $24$ | $69.88$ | $83.65$ |
+
+**(c)** A las 8 semanas el programa 1 va delante, $63.23$ contra $58.55$. A las 24 va delante el programa 2, $83.65$ contra
+$69.88$. El programa 1 se acerca más rápido a su tope, porque $0.25 > 0.1$ y, con $t > 0$, su potencia $e^{-0.25t}$ está
+más cerca de 0 que $e^{-0.1t}$; pero ese tope es más bajo.
+
+**(d)** Se calculan los dos programas semana por semana. Desde la semana 1 hasta la 11 va delante el programa 1; en la 12 pasa
+delante el programa 2:
+
+| $t$ (semanas) | $f(t)$, programa 1 | $g(t)$, programa 2 |
+|---:|---:|---:|
+| $11$ | $66.80$ | $66.70$ |
+| $12$ | $67.51$ | $68.92$ |
+
+No vuelve a cambiar. $f(t) < 70$ para todo $t$, porque a 70 se le resta un número positivo. $g$ crece, porque lo que se le
+resta a 90, $70e^{-0.1t}$, decrece. En la semana 13, $g$ ya vale $70.92$, más que 70. Desde ahí, $g$ está por encima de 70 y $f$ por debajo.
+
+![Los dos programas durante 30 semanas.](assets/l02_exercises_ej17.svg){#fig-ej17 width="100%" fig-alt="Dos curvas que suben desde el punto marcado (0, 20), con las semanas en el eje horizontal y las palabras por minuto en el vertical. La azul, f, sube más rápido al principio y se acerca desde abajo a la recta punteada y = 70. La roja, g, sube más despacio, cruza a la azul entre las semanas 11 y 12 y se acerca desde abajo a la recta punteada y = 90."}
+:::
+
+::: {.error-comun}
+**Incorrecto:** "el programa 2 siempre es mejor, porque su tope es 90".
+
+El tope dice adónde se acerca el programa con mucho tiempo, no cómo va en la semana 8. Con 8 semanas da más el programa 1.
+
+**Incorrecto:** "los programas empiezan en 70 y en 90".
+
+Esos son los valores a los que se acercan. En $t = 0$ la potencia de $e$ vale 1, no 0, y los dos empiezan en $20$.
+:::
+
+## Casos especiales y errores comunes {#sec-casos}
+
+::: {.error-comun}
+$$
+\begin{aligned}
+e^{1 + 2} &= e + e^2 && \text{Incorrecto: la suma está en el exponente}
+\end{aligned}
+$$
+
+$e^{1 + 2} = e^3 \approx 20.09$, mientras que $e + e^2 \approx 10.11$. Una suma en el exponente es un producto:
+
+$$
+\begin{aligned}
+e^{1 + 2} &= e \cdot e^2
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+$$
+\begin{aligned}
+50e^{-0.6} &= (50e)^{-0.6} && \text{Incorrecto: el exponente es solo de } e
+\end{aligned}
+$$
+
+No son el mismo número:
+
+$$
+\begin{aligned}
+50e^{-0.6} &\approx 27.44
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+(50e)^{-0.6} &\approx 0.05249
+\end{aligned}
+$$
+
+En $Ce^u$, primero se calcula la potencia $e^u$ y después se multiplica por $C$.
+:::
+
+::: {.error-comun}
+**Incorrecto:** "$25e^{-0.1t} = 0$ tiene solución: basta con esperar lo suficiente".
+
+La ecuación no tiene solución. Una potencia de $e$ es positiva con cualquier exponente, así que $25e^{-0.1t} > 0$ para todo
+$t$. Los valores se acercan a 0, pero ninguno es 0.
+:::
+
+::: {.error-comun}
+Sea $f(t) = \dfrac{900}{1 + e^{-0.5(t - 6)}}$.
+
+**Incorrecto:** "la calculadora da $f(80) = 900$, así que $f$ llega a $900$ en $t = 80$".
+
+Una calculadora de 10 cifras muestra $900$ porque redondea: lo que falta para $900$ no cabe en sus 10 cifras. La ecuación
+$f(t) = 900$ no tiene solución. Haría falta que el denominador fuera 1, es decir, $e^{-0.5(t - 6)} = 0$, y una potencia de
+$e$ nunca es 0.
+:::
