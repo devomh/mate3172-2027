@@ -9,3 +9,9 @@
 #quarto-sidebar .sidebar-section .sidebar-item a:has(.nav-lnum) { padding-left: 1.1rem; font-size: 0.92em; }
 #quarto-sidebar .sidebar-section .sidebar-item:not(:has(.nav-lnum)) .menu-text { font-weight: 500; }
 #quarto-sidebar .sidebar-section .sidebar-item:not(:has(.nav-lnum)):not(:first-child) { margin-top: 0.5rem; }
+
+/* A figure's maximum height (owner, 2026-12-29): width="100%" let a square graph fill the window on a
+   PC monitor. It still shrinks with a narrow column, and a click still enlarges it. A figure with two
+   rows of panels takes the class .figura-alta: {#fig-x .figura-alta width="100%" ...}. */
+main figure img { max-height: 480px; width: auto !important; max-width: 100%; display: block; margin-inline: auto; }
+main figure img.figura-alta { max-height: 700px; }

@@ -12,7 +12,7 @@ duration: "75 mins"
 
 Al terminar esta lección podrás:
 
-- **Evaluar** funciones exponenciales: (a) de forma exacta, con las leyes de exponentes (exponentes cero, negativos y fraccionarios); (b) con calculadora, con 4 cifras significativas, también con un exponente irracional. *(Aplicar)*
+- **Evaluar** funciones exponenciales: (a) de forma exacta, con las leyes de exponentes (exponentes cero, negativos y fraccionarios); (b) con calculadora, con las cifras significativas que se pidan, también con un exponente irracional. *(Aplicar)*
 - **Explicar** la gráfica de $f(x) = a^x$: (a) su dominio, su rango, su asíntota horizontal, su punto en el eje $y$ y si crece o decrece, leídos de $a$; (b) por qué la definición pide $a > 0$ y $a \neq 1$, y por qué la gráfica de $\left(\frac{1}{a}\right)^x$ es la de $a^x$ reflejada en el eje $y$. *(Comprender)*
 - **Usar** transformaciones de la gráfica: (a) trazar $y = a^{x-h} + k$, $y = -a^{x-h} + k$ y $y = a^{-x} + k$ a partir de $y = a^x$, con dominio, rango, asíntota horizontal e interceptos; (b) hallar la base $a$ (y $k$) a partir de puntos de la gráfica y de su asíntota. *(Aplicar)*
 - **Calcular** con interés compuesto: (a) la cantidad después de $t$ años para una tasa y una frecuencia de capitalización dadas; (b) el principal que hace falta para llegar a una cantidad dada. *(Aplicar)*
@@ -85,7 +85,7 @@ $$
 
 Y en $x = 0$, la primera: $4^0 = 1$. Así, $f\left(\frac{3}{2}\right) = 8$, $f\left(-\frac{1}{2}\right) = \frac{1}{2}$ y $f(0) = 1$.
 
-Cuando el exponente es irracional, como $\sqrt{5}$, se usa la calculadora y se da el valor con 4 cifras significativas:
+Cuando el exponente es irracional, como $\sqrt{5}$, se usa la calculadora y se redondea el valor a cierta cantidad de cifras significativas; aquí, 4:
 
 $$
 \begin{aligned}
@@ -139,7 +139,7 @@ Las gráficas de $y = 2^x$, $y = 4^x$ y $y = 8^x$ cortan el eje $y$ en el mismo 
 | $1$ | $2$ | $4$ | $8$ |
 | $-1$ | $\frac{1}{2}$ | $\frac{1}{4}$ | $\frac{1}{8}$ |
 
-En $x = 1$, la de base mayor va arriba: $2 < 4 < 8$. En $x = -1$ el orden se invierte, $\frac{1}{8} < \frac{1}{4} < \frac{1}{2}$, porque $b^{-1} = \frac{1}{b}$, y de dos números positivos el mayor tiene el recíproco menor. Lo mismo pasa con dos bases distintas cualesquiera: a la derecha de $x = 0$, la gráfica de la base mayor va por encima; a la izquierda va por debajo, más cerca de la asíntota. Con bases mayores que 1, para $x > 0$ la de base mayor además sube más rápido. El [Ejercicio 6 de la página de ejercicios](l01_exercises_funciones_exponenciales.qmd#sec-graficas) compara dos bases menores que 1.
+En $x = 1$, la de base mayor va arriba: $2 < 4 < 8$. En $x = -1$ el orden se invierte, $\frac{1}{8} < \frac{1}{4} < \frac{1}{2}$, porque $b^{-1} = \frac{1}{b}$, y de dos números positivos el mayor tiene el recíproco menor. Lo mismo pasa con dos bases distintas cualesquiera: a la derecha de $x = 0$, la gráfica de la base mayor va por encima; a la izquierda va por debajo. Con bases mayores que 1, la de base mayor además sube más rápido para $x > 0$ y queda más cerca de la asíntota para $x < 0$. El [Ejercicio 6 de la página de ejercicios](l01_exercises_funciones_exponenciales.qmd#sec-graficas) compara dos bases menores que 1.
 
 ![Las gráficas de $y = 2^x$, $y = 4^x$ y $y = 8^x$.](assets/l01_bases.svg){#fig-bases width="100%" fig-alt="Tres curvas crecientes con x de -2 a 2: y = 2 a la x en azul, y = 4 a la x en rojo, y = 8 a la x en verde. Las tres pasan por el punto (0, 1), marcado. En x = 1 están marcados los puntos (1, 2), (1, 4) y (1, 8): la verde va arriba y la azul abajo. En x = -1 están marcados los puntos (-1, 1/2), (-1, 1/4) y (-1, 1/8), muy cerca del eje x: ahí la verde va abajo y la azul arriba."}
 
@@ -164,7 +164,7 @@ $$
 4^{x+1} = 4^1 \cdot 4^x = 4 \cdot 4^x,
 $$
 
-así que mover $y = 4^x$ una unidad a la izquierda es lo mismo que alargarla verticalmente por un factor de 4.
+así que mover $y = 4^x$ una unidad a la izquierda es lo mismo que alargarla verticalmente por un factor de 4. Alargar una gráfica suele cambiar su forma; en la de una función exponencial da la misma curva, desplazada, y por eso la forma no cambia.
 
 Cuatro transformaciones de $y = 4^x$, cada una con dominio $\mathbb{R}$:
 
@@ -187,7 +187,7 @@ $$
 
 y como $4^x$ crece, el único $x$ que da 4 es $x = 1$. En $y = 4^{-x} - 4$, lo mismo da $-x = 1$, es decir, $x = -1$: el intercepto de la primera, reflejado en el eje $y$. Las gráficas de $y = -4^x$ y $y = 4^{x+1}$ no cortan el eje $x$: la primera queda siempre por debajo y la segunda siempre por encima. La primera y la cuarta tienen rango $(-4, \infty)$: el rango de $y = 4^x$ bajó 4 unidades con la gráfica.
 
-![Cuatro transformaciones de $y = 4^x$ (azul), cada una en rojo.](assets/l01_transformaciones.svg){#fig-transformaciones width="100%" fig-alt="Cuatro paneles, con x de -3 a 2 y y de -6 a 10; en cada uno la curva azul es y = 4 a la x y la roja es la transformada. Primer panel, y = 4 a la x menos 4: la azul bajada 4 unidades, con la asíntota y = -4 punteada y los interceptos (0, -3) y (1, 0) marcados. Segundo panel, y = -4 a la x: la azul reflejada en el eje x, por debajo del eje, con el intercepto (0, -1). Tercer panel, y = 4 a la x + 1: la azul movida una unidad a la izquierda, con el intercepto (0, 4). Cuarto panel, y = 4 a la -x menos 4: una curva que baja de izquierda a derecha hacia la asíntota y = -4 punteada, con los interceptos (0, -3) y (-1, 0)."}
+![Cuatro transformaciones de $y = 4^x$ (azul), cada una en rojo.](assets/l01_transformaciones.svg){#fig-transformaciones .figura-alta width="100%" fig-alt="Cuatro paneles, con x de -3 a 2 y y de -6 a 10; en cada uno la curva azul es y = 4 a la x y la roja es la transformada. Primer panel, y = 4 a la x menos 4: la azul bajada 4 unidades, con la asíntota y = -4 punteada y los interceptos (0, -3) y (1, 0) marcados. Segundo panel, y = -4 a la x: la azul reflejada en el eje x, por debajo del eje, con el intercepto (0, -1). Tercer panel, y = 4 a la x + 1: la azul movida una unidad a la izquierda, con el intercepto (0, 4). Cuarto panel, y = 4 a la -x menos 4: una curva que baja de izquierda a derecha hacia la asíntota y = -4 punteada, con los interceptos (0, -3) y (-1, 0)."}
 
 En el primer panel la curva roja es la azul bajada 4 unidades, y su asíntota es la recta punteada $y = -4$. En el segundo, la roja es el reflejo de la azul en el eje $x$. En el tercero, la roja va una unidad a la izquierda de la azul y, en cada $x$, 4 veces más alta. En el cuarto, la roja es la del primer panel reflejada en el eje $y$: decrece.
 
@@ -201,7 +201,9 @@ $$
 
 La gráfica de $y = a^{x-h} + k$ es la de $y = a^x$ desplazada $h$ unidades a la derecha y $k$ unidades hacia arriba (a la izquierda o hacia abajo si son negativos): su asíntota horizontal es $y = k$ y su rango $(k, \infty)$. La de $y = -a^{x-h} + k$ tiene la misma asíntota, pero queda debajo de ella: su rango es $(-\infty, k)$.
 
-Una transformación de estas dos formas se describe y se traza siempre en el mismo orden: primero el desplazamiento horizontal, después la reflexión en el eje $x$ y por último el desplazamiento vertical. Con $g(x) = -4^{x-1} + 4$:
+La reflexión en el eje $y$ se combina con un desplazamiento vertical en $y = a^{-x} + k$, como $y = 4^{-x} - 4$ en la tabla anterior: es la gráfica de $y = a^x$ reflejada en el eje $y$ y desplazada $k$ unidades hacia arriba (hacia abajo si $k < 0$), con asíntota $y = k$ y rango $(k, \infty)$.
+
+Una transformación de las dos formas generales se describe y se traza siempre en el mismo orden: primero el desplazamiento horizontal, después la reflexión en el eje $x$ y por último el desplazamiento vertical. Con $g(x) = -4^{x-1} + 4$:
 
 1. $y = 4^{x-1}$: $y = 4^x$ desplazada 1 unidad a la derecha. Asíntota $y = 0$, rango $(0, \infty)$.
 2. $y = -4^{x-1}$: la anterior reflejada en el eje $x$. Asíntota $y = 0$, rango $(-\infty, 0)$.
@@ -268,6 +270,18 @@ a^2 &= 9
 $$
 
 Las soluciones de $a^2 = 9$ son $a = -3$ y $a = 3$; se queda $a = 3$, y la curva es $y = 3^x - 2$. Comprobación: $3^2 - 2 = 9 - 2 = 7$.
+
+Un exponente fraccionario se deshace elevando los dos lados a su recíproco, por la ley $\left(a^m\right)^n = a^{mn}$. Si la gráfica de $y = a^x$ pasa por $\left(\frac{3}{2}, 8\right)$:
+
+$$
+\begin{aligned}
+a^{3/2} &= 8 \\
+\left(a^{3/2}\right)^{2/3} &= 8^{2/3} \\
+a &= 4
+\end{aligned}
+$$
+
+Comprobación: $4^{3/2} = 8$, como en la sección 1.
 
 ## 5. Interés compuesto
 
@@ -393,7 +407,7 @@ $$
 ## Ideas clave
 
 - Una función exponencial es $f(x) = a^x$, con base $a > 0$, $a \neq 1$ y la variable en el exponente. Su dominio es $\mathbb{R}$, su rango $(0, \infty)$ y su asíntota horizontal $y = 0$; pasa por $(0, 1)$, crece si $a > 1$ y decrece si $0 < a < 1$.
-- La gráfica de $y = a^{x-h} + k$ es la de $y = a^x$ desplazada $h$ unidades a la derecha y $k$ unidades hacia arriba (a la izquierda o hacia abajo si son negativos): su asíntota horizontal es $y = k$ y su rango $(k, \infty)$. La de $y = -a^{x-h} + k$ tiene la misma asíntota, pero queda debajo de ella: su rango es $(-\infty, k)$.
+- La gráfica de $y = a^{x-h} + k$ es la de $y = a^x$ desplazada $h$ unidades a la derecha y $k$ unidades hacia arriba (a la izquierda o hacia abajo si son negativos): su asíntota horizontal es $y = k$ y su rango $(k, \infty)$. La de $y = -a^{x-h} + k$ tiene la misma asíntota, pero queda debajo de ella: su rango es $(-\infty, k)$. La de $y = a^{-x} + k$ es la de $y = a^x$ reflejada en el eje $y$ y desplazada $k$ unidades hacia arriba: también tiene asíntota $y = k$ y rango $(k, \infty)$.
 - Con interés compuesto, $A(t) = P\left(1 + \frac{r}{n}\right)^{nt}$, con la tasa anual $r$ en forma decimal y $n$ capitalizaciones por año. Con $r > 0$ y $t > 0$, capitalizar más veces al año da más, pero la cantidad no crece sin límite: de mensual a diario cambia poco. Una tasa algo menor capitalizada más veces puede dar más.
 
 ## Lecturas adicionales

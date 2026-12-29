@@ -13,21 +13,88 @@ difficulty: introductory
 
 Una **función exponencial** con base $a$ es $f(x) = a^x$, con $a > 0$ y $a \neq 1$. Las leyes de exponentes que más se usan
 aquí son $a^0 = 1$, $a^{-n} = \frac{1}{a^n}$, $a^{m/n} = \left(\sqrt[n]{a}\right)^m$, $a^{m+n} = a^m a^n$ y
-$\left(a^m\right)^n = a^{mn}$. Un valor de calculadora se da con 4 cifras significativas, y el dinero, al centavo. Intenta
-cada ejercicio antes de abrir la solución.
+$\left(a^m\right)^n = a^{mn}$. En esta página, un valor de calculadora se da con 4 cifras significativas, y el dinero, al
+centavo. Intenta cada ejercicio antes de abrir la solución.
 
 ## Evaluar {#sec-evaluar}
 
 #### Ejercicio 1 (Básico)
 
-Sea $f(x) = 27^x$. Calcula el valor exacto de **(a)** $f\left(\frac{2}{3}\right)$; **(b)** $f\left(-\frac{1}{3}\right)$;
-**(c)** $f\left(\frac{4}{3}\right)$; **(d)** $f(-1)$; **(e)** $f(0)$. En cada uno, di qué ley de exponentes usas.
+::::: {.variantes}
+:::: {.variante}
+Sea $f(x) = 27^x$. Calcula cada valor exacto y di qué ley de exponentes usas.
+
+**(a)** $f\left(\frac{2}{3}\right)$
+
+**(b)** $f\left(-\frac{1}{3}\right)$
+
+**(c)** $f\left(\frac{4}{3}\right)$
+
+**(d)** $f(-1)$
+
+**(e)** $f(0)$
+
+::: {.guiado}
+Una fracción se escribe con una barra, como 2/5.
+
+**(a)** $f\left(\frac{2}{3}\right) =$ [$9$]{.casilla}
+
+**(b)** $f\left(-\frac{1}{3}\right) =$ [$\frac{1}{3} \approx 0.3333$]{.casilla}
+
+**(c)** $f\left(\frac{4}{3}\right) =$ [$81$]{.casilla}
+
+**(d)** $f(-1) =$ [$\frac{1}{27} \approx 0.03704$]{.casilla}
+
+**(e)** $f(0) =$ [$1$]{.casilla}
+
+::: {.paso}
+La raíz cúbica de la base: $\sqrt[3]{27} =$ [$3$]{.casilla}
+:::
+
+::: {.paso}
+Con ella, los exponentes fraccionarios de (a) y (c):
+
+$27^{2/3} =$ [$9$]{.casilla}
+
+$27^{4/3} =$ [$81$]{.casilla}
+:::
+
+::: {.paso}
+En (b), el exponente negativo dice que $27^{-1/3}$ es igual a
+
+- $-3$
+
+  El signo del exponente no pasa al valor: una potencia de base positiva es positiva.
+- [$\frac{1}{27^{1/3}}$]{.correcta}
+- $-\frac{1}{27^{1/3}}$
+
+  Un exponente negativo indica el recíproco, sin cambiar el signo.
+:::
+
+::: {.paso}
+Los dos recíprocos:
+
+$27^{-1/3} =$ [$\frac{1}{3} \approx 0.3333$]{.casilla}
+
+$27^{-1} =$ [$\frac{1}{27} \approx 0.03704$]{.casilla}
+:::
+
+::: {.paso}
+El exponente cero: $27^0 =$ [$1$]{.casilla}
+:::
+:::
 
 ::: {.solucion}
 **Respuesta:** (a) $f\left(\frac{2}{3}\right) = 9$; (b) $f\left(-\frac{1}{3}\right) = \frac{1}{3}$; (c)
 $f\left(\frac{4}{3}\right) = 81$; (d) $f(-1) = \frac{1}{27}$; (e) $f(0) = 1$.
 
-Como $3^3 = 27$, la raíz cúbica de $27$ es $\sqrt[3]{27} = 3$.
+La raíz cúbica de $27$ se usa en (a), (b) y (c):
+
+$$
+\begin{aligned}
+\sqrt[3]{27} &= 3 && \text{porque } 3^3 = 27
+\end{aligned}
+$$
 
 **(a)** Con la ley del exponente fraccionario, $a^{m/n} = \left(\sqrt[n]{a}\right)^m$:
 
@@ -86,23 +153,88 @@ $$
 Un exponente negativo indica el recíproco, no el opuesto: $27^{-1/3} = \frac{1}{3}$. Con una base positiva, la potencia
 $a^x$ es positiva para todo $x$, así que $f$ nunca da un valor negativo.
 :::
+::::
 
-#### Ejercicio 2 (Básico)
+:::: {.variante}
+Sea $f(x) = 8^x$. Calcula cada valor exacto y di qué ley de exponentes usas.
 
-Usa una calculadora y da cada valor con 4 cifras significativas: **(a)** $6^{\sqrt{3}}$; **(b)** $6^{-\pi}$. Con $b = 0.4$ y
-$c = 2.5$: **(c)** $b^{c}$; **(d)** $b^{-\sqrt{2}}$.
+**(a)** $f\left(\frac{2}{3}\right)$
+
+**(b)** $f\left(-\frac{1}{3}\right)$
+
+**(c)** $f\left(\frac{4}{3}\right)$
+
+**(d)** $f(-1)$
+
+**(e)** $f(0)$
+
+::: {.guiado}
+Una fracción se escribe con una barra, como 2/5.
+
+**(a)** $f\left(\frac{2}{3}\right) =$ [$4$]{.casilla}
+
+**(b)** $f\left(-\frac{1}{3}\right) =$ [$\frac{1}{2} = 0.5$]{.casilla}
+
+**(c)** $f\left(\frac{4}{3}\right) =$ [$16$]{.casilla}
+
+**(d)** $f(-1) =$ [$\frac{1}{8} = 0.125$]{.casilla}
+
+**(e)** $f(0) =$ [$1$]{.casilla}
+
+::: {.paso}
+La raíz cúbica de la base: $\sqrt[3]{8} =$ [$2$]{.casilla}
+:::
+
+::: {.paso}
+Con ella, los exponentes fraccionarios de (a) y (c):
+
+$8^{2/3} =$ [$4$]{.casilla}
+
+$8^{4/3} =$ [$16$]{.casilla}
+:::
+
+::: {.paso}
+En (b), el exponente negativo dice que $8^{-1/3}$ es igual a
+
+- [$\frac{1}{8^{1/3}}$]{.correcta}
+- $-2$
+
+  El signo del exponente no pasa al valor: una potencia de base positiva es positiva.
+- $-\frac{1}{8^{1/3}}$
+
+  Un exponente negativo indica el recíproco, sin cambiar el signo.
+:::
+
+::: {.paso}
+Los dos recíprocos:
+
+$8^{-1/3} =$ [$\frac{1}{2} = 0.5$]{.casilla}
+
+$8^{-1} =$ [$\frac{1}{8} = 0.125$]{.casilla}
+:::
+
+::: {.paso}
+El exponente cero: $8^0 =$ [$1$]{.casilla}
+:::
+:::
 
 ::: {.solucion}
-**Respuesta:** (a) $6^{\sqrt{3}} \approx 22.27$; (b) $6^{-\pi} \approx 0.003592$; (c) $(0.4)^{2.5} \approx 0.1012$; (d)
-$(0.4)^{-\sqrt{2}} \approx 3.654$.
+**Respuesta:** (a) $f\left(\frac{2}{3}\right) = 4$; (b) $f\left(-\frac{1}{3}\right) = \frac{1}{2}$; (c)
+$f\left(\frac{4}{3}\right) = 16$; (d) $f(-1) = \frac{1}{8}$; (e) $f(0) = 1$.
 
-Escribe el exponente entero en la calculadora, con la tecla de la raíz o la de $\pi$, y redondea solo el resultado.
+$$
+\begin{aligned}
+\sqrt[3]{8} &= 2 && \text{porque } 2^3 = 8
+\end{aligned}
+$$
 
 **(a)**
 
 $$
 \begin{aligned}
-6^{\sqrt{3}} &\approx 22.27
+8^{2/3} &= \left(\sqrt[3]{8}\right)^{2} && \text{exponente fraccionario} \\
+&= 2^{2} \\
+&= 4
 \end{aligned}
 $$
 
@@ -110,7 +242,9 @@ $$
 
 $$
 \begin{aligned}
-6^{-\pi} &\approx 0.003592
+8^{-1/3} &= \frac{1}{8^{1/3}} && \text{exponente negativo} \\[6pt]
+&= \frac{1}{\sqrt[3]{8}} && \text{exponente fraccionario} \\[6pt]
+&= \frac{1}{2}
 \end{aligned}
 $$
 
@@ -118,7 +252,9 @@ $$
 
 $$
 \begin{aligned}
-(0.4)^{2.5} &\approx 0.1012
+8^{4/3} &= \left(\sqrt[3]{8}\right)^{4} && \text{exponente fraccionario} \\
+&= 2^{4} \\
+&= 16
 \end{aligned}
 $$
 
@@ -126,9 +262,177 @@ $$
 
 $$
 \begin{aligned}
-(0.4)^{-\sqrt{2}} &\approx 3.654
+8^{-1} &= \frac{1}{8} && \text{exponente negativo}
 \end{aligned}
 $$
+
+**(e)**
+
+$$
+\begin{aligned}
+8^{0} &= 1 && \text{exponente cero}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Sea $f(x) = 125^x$. Calcula cada valor exacto y di qué ley de exponentes usas.
+
+**(a)** $f\left(\frac{2}{3}\right)$
+
+**(b)** $f\left(-\frac{1}{3}\right)$
+
+**(c)** $f\left(\frac{4}{3}\right)$
+
+**(d)** $f(-1)$
+
+**(e)** $f(0)$
+
+::: {.guiado}
+Una fracción se escribe con una barra, como 2/7.
+
+**(a)** $f\left(\frac{2}{3}\right) =$ [$25$]{.casilla}
+
+**(b)** $f\left(-\frac{1}{3}\right) =$ [$\frac{1}{5} = 0.2$]{.casilla}
+
+**(c)** $f\left(\frac{4}{3}\right) =$ [$625$]{.casilla}
+
+**(d)** $f(-1) =$ [$\frac{1}{125} = 0.008$]{.casilla}
+
+**(e)** $f(0) =$ [$1$]{.casilla}
+
+::: {.paso}
+La raíz cúbica de la base: $\sqrt[3]{125} =$ [$5$]{.casilla}
+:::
+
+::: {.paso}
+Con ella, los exponentes fraccionarios de (a) y (c):
+
+$125^{2/3} =$ [$25$]{.casilla}
+
+$125^{4/3} =$ [$625$]{.casilla}
+:::
+
+::: {.paso}
+En (b), el exponente negativo dice que $125^{-1/3}$ es igual a
+
+- $-5$
+
+  El signo del exponente no pasa al valor: una potencia de base positiva es positiva.
+- $-\frac{1}{125^{1/3}}$
+
+  Un exponente negativo indica el recíproco, sin cambiar el signo.
+- [$\frac{1}{125^{1/3}}$]{.correcta}
+:::
+
+::: {.paso}
+Los dos recíprocos:
+
+$125^{-1/3} =$ [$\frac{1}{5} = 0.2$]{.casilla}
+
+$125^{-1} =$ [$\frac{1}{125} = 0.008$]{.casilla}
+:::
+
+::: {.paso}
+El exponente cero: $125^0 =$ [$1$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $f\left(\frac{2}{3}\right) = 25$; (b) $f\left(-\frac{1}{3}\right) = \frac{1}{5}$; (c)
+$f\left(\frac{4}{3}\right) = 625$; (d) $f(-1) = \frac{1}{125}$; (e) $f(0) = 1$.
+
+$$
+\begin{aligned}
+\sqrt[3]{125} &= 5 && \text{porque } 5^3 = 125
+\end{aligned}
+$$
+
+**(a)**
+
+$$
+\begin{aligned}
+125^{2/3} &= \left(\sqrt[3]{125}\right)^{2} && \text{exponente fraccionario} \\
+&= 5^{2} \\
+&= 25
+\end{aligned}
+$$
+
+**(b)**
+
+$$
+\begin{aligned}
+125^{-1/3} &= \frac{1}{125^{1/3}} && \text{exponente negativo} \\[6pt]
+&= \frac{1}{\sqrt[3]{125}} && \text{exponente fraccionario} \\[6pt]
+&= \frac{1}{5}
+\end{aligned}
+$$
+
+**(c)**
+
+$$
+\begin{aligned}
+125^{4/3} &= \left(\sqrt[3]{125}\right)^{4} && \text{exponente fraccionario} \\
+&= 5^{4} \\
+&= 625
+\end{aligned}
+$$
+
+**(d)**
+
+$$
+\begin{aligned}
+125^{-1} &= \frac{1}{125} && \text{exponente negativo}
+\end{aligned}
+$$
+
+**(e)**
+
+$$
+\begin{aligned}
+125^{0} &= 1 && \text{exponente cero}
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 2 (Básico)
+
+Usa una calculadora y da cada valor con 4 cifras significativas. En (c) y (d), $b = 0.4$ y $c = 2.5$.
+
+**(a)** $6^{\sqrt{3}}$
+
+**(b)** $6^{-\pi}$
+
+**(c)** $b^{c}$
+
+**(d)** $b^{-\sqrt{2}}$
+
+::: {.guiado}
+**(a)** $6^{\sqrt{3}} \approx$ [$6^{\sqrt{3}} \approx 22.27$]{.casilla}
+
+**(b)** $6^{-\pi} \approx$ [$6^{-\pi} \approx 0.003592$]{.casilla}
+
+**(c)** $b^{c} \approx$ [$(0.4)^{2.5} \approx 0.1012$]{.casilla}
+
+**(d)** $b^{-\sqrt{2}} \approx$ [$(0.4)^{-\sqrt{2}} \approx 3.654$]{.casilla}
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $6^{\sqrt{3}} \approx 22.27$; (b) $6^{-\pi} \approx 0.003592$; (c) $(0.4)^{2.5} \approx 0.1012$; (d)
+$(0.4)^{-\sqrt{2}} \approx 3.654$.
+
+Escribe la base, la tecla de potencia y el exponente completo entre paréntesis, con la tecla de la raíz o la de $\pi$.
+Redondea solo el resultado:
+
+| | Base | Exponente | Resultado sin redondear a 4 cifras | Con 4 cifras |
+|:---:|:---:|:---:|:---:|:---:|
+| (a) | $6$ | $(\sqrt{3})$ | $22.273963$ | $22.27$ |
+| (b) | $6$ | $(-\pi)$ | $0.0035922433$ | $0.003592$ |
+| (c) | $0.4$ | $(2.5)$ | $0.10119289$ | $0.1012$ |
+| (d) | $0.4$ | $(-\sqrt{2})$ | $3.6540304$ | $3.654$ |
 
 En (b), los ceros después del punto no son cifras significativas: las cuatro son $3592$. En (d), el resultado es mayor
 que 1: $(0.4)^{-\sqrt{2}} = \frac{1}{(0.4)^{\sqrt{2}}}$, y $(0.4)^{\sqrt{2}}$ es menor que 1 porque la base está entre 0 y 1 y
@@ -155,8 +459,65 @@ Lo correcto es $(0.4)^{-\sqrt{2}} = \frac{1}{(0.4)^{\sqrt{2}}} \approx 3.654$, u
 
 #### Ejercicio 3 (Intermedio)
 
-Sea $f(x) = 5^x$. Escribe cada expresión en términos de $f(x)$: **(a)** $\frac{f(x + 2)}{f(x)}$; **(b)** $f(x + 1) - f(x)$;
-**(c)** $f(2x)$; **(d)** $f(-x)$.
+Sea $f(x) = 5^x$. Escribe cada expresión en términos de $f(x)$.
+
+**(a)** $\frac{f(x + 2)}{f(x)}$
+
+**(b)** $f(x + 1) - f(x)$
+
+**(c)** $f(2x)$
+
+**(d)** $f(-x)$
+
+::: {.guiado title="Escoge cada respuesta"}
+::: {.paso}
+**(a)** $\frac{f(x + 2)}{f(x)}$ es igual a
+
+- $2$
+
+  Al restar los exponentes, $(x + 2) - x = 2$, queda el exponente, no el valor: es $5^2$.
+- [$25$]{.correcta}
+- $10$
+
+  $5^2$ es $5 \cdot 5$, no $5 \cdot 2$.
+:::
+
+::: {.paso}
+**(b)** $f(x + 1) - f(x)$ es igual a
+
+- $5$
+
+  Falla ya en $x = 0$: $f(1) - f(0) = 5 - 1 = 4$.
+- $5f(x)$
+
+  Eso es solo $f(x + 1)$; falta restar $f(x)$.
+- [$4f(x)$]{.correcta}
+:::
+
+::: {.paso}
+**(c)** $f(2x)$ es igual a
+
+- [$f(x)^2$]{.correcta}
+- $2f(x)$
+
+  Falla ya en $x = 1$: $f(2) = 25$, mientras que $2f(1) = 10$.
+- $f(x^2)$
+
+  Falla ya en $x = 1$: $f(2 \cdot 1) = 25$, mientras que $f(1^2) = 5$. Se eleva al cuadrado la potencia, no el exponente.
+:::
+
+::: {.paso}
+**(d)** $f(-x)$ es igual a
+
+- $-f(x)$
+
+  Un exponente negativo indica el recíproco, no el opuesto: $5^{-x}$ es positivo para todo $x$.
+- [$\frac{1}{f(x)}$]{.correcta}
+- $\frac{1}{5}f(x)$
+
+  Eso es $5^{x - 1}$, es decir, $f(x - 1)$. El recíproco es el de la potencia completa.
+:::
+:::
 
 ::: {.solucion title="Pista"}
 Escribe cada valor de $f$ como una potencia de 5, por ejemplo $f(x + 2) = 5^{x + 2}$, y separa el exponente con una ley.
@@ -350,9 +711,12 @@ dos dan $1$.
 
 #### Ejercicio 7 (Básico)
 
-A partir de la gráfica de $y = 6^x$, estudia **(a)** $f(x) = 6^x + 2$; **(b)** $g(x) = 6^{x-1}$. Para cada una, di qué
-transformación de $y = 6^x$ es y da su dominio, su rango, su asíntota horizontal y su intercepto en $y$. Luego traza
-su gráfica.
+A partir de la gráfica de $y = 6^x$, estudia estas dos funciones. Para cada una, di qué transformación de $y = 6^x$ es y
+da su dominio, su rango, su asíntota horizontal y su intercepto en $y$. Luego traza su gráfica.
+
+**(a)** $f(x) = 6^x + 2$
+
+**(b)** $g(x) = 6^{x-1}$
 
 ::: {.solucion}
 **Respuesta:** (a) Un desplazamiento vertical de 2 hacia arriba: dominio $\mathbb{R}$, rango $(2, \infty)$, asíntota
@@ -395,6 +759,8 @@ derecha**. Restar dentro del exponente mueve la gráfica a la derecha.
 
 #### Ejercicio 8 (Intermedio)
 
+::::: {.variantes}
+:::: {.variante}
 Sea $g(x) = -2^{x+1} + 8$.
 
 **(a)** Describe los pasos que llevan de $y = 2^x$ a $g$, en este orden: el desplazamiento horizontal, la reflexión y el
@@ -405,6 +771,56 @@ desplazamiento vertical.
 **(c)** Halla los interceptos de la gráfica de $g$ con los dos ejes, en forma exacta.
 
 **(d)** Traza la gráfica de $g$.
+
+::: {.guiado}
+Asíntota horizontal: $y =$ [$8$]{.casilla}
+
+La gráfica corta el eje $y$ en $y =$ [$6$]{.casilla}
+
+La gráfica corta el eje $x$ en $x =$ [$2$]{.casilla}
+
+::: {.paso}
+Para pasar de $y = 2^x$ a $y = 2^{x+1}$, la gráfica se mueve 1 unidad
+
+- hacia la derecha
+
+  El signo engaña: $y = 2^{x+1}$ vale $1$ en $x = -1$, no en $x = 1$.
+- [hacia la izquierda]{.correcta}
+- verticalmente, hacia arriba
+
+  Subir 1 unidad es sumar 1 a la función, $2^x + 1$; aquí se suma en el exponente.
+:::
+
+::: {.paso}
+La reflexión deja la asíntota en $y = 0$. Después de subir 8 unidades, la asíntota es
+
+$y =$ [$8$]{.casilla}
+:::
+
+::: {.paso}
+El rango de $g$ es
+
+- [$(-\infty, 8)$]{.correcta}
+- $(8, \infty)$
+
+  La reflexión puso la gráfica debajo de su asíntota, no encima.
+- $(-\infty, 0)$
+
+  Ese es el rango antes de subir 8 unidades.
+:::
+
+::: {.paso}
+El intercepto en $y$ sale de $x = 0$: $g(0) = -2^{0 + 1} + 8 =$ [$6$]{.casilla}
+:::
+
+::: {.paso}
+El intercepto en $x$ sale de $g(x) = 0$. Entonces $2^{x+1} =$ [$8$]{.casilla}, que es $2$ elevado a [$3$]{.casilla}
+:::
+
+::: {.paso}
+Los exponentes son iguales, así que $x =$ [$2$]{.casilla}
+:::
+:::
 
 ::: {.solucion}
 **Respuesta:** (a) 1 unidad a la izquierda, reflexión en el eje $x$, 8 unidades hacia arriba. (b) Dominio $\mathbb{R}$,
@@ -455,6 +871,206 @@ La reflexión puso la gráfica **debajo** de la asíntota: $g(0) = 6 < 8$. El ra
 $-2^{x+1}$ es el opuesto de $2^{x+1}$. En $x = 1$: $-2^{2} = -4$, mientras que $(-2)^{2} = 4$. Además, $(-2)^x$ no es una
 función exponencial.
 :::
+::::
+
+:::: {.variante}
+Sea $g(x) = -3^{x+2} + 27$.
+
+**(a)** Describe los pasos que llevan de $y = 3^x$ a $g$, en este orden: el desplazamiento horizontal, la reflexión y el
+desplazamiento vertical.
+
+**(b)** Da el dominio, el rango y la asíntota horizontal de $g$.
+
+**(c)** Halla los interceptos de la gráfica de $g$ con los dos ejes, en forma exacta.
+
+**(d)** Traza la gráfica de $g$.
+
+::: {.guiado}
+Asíntota horizontal: $y =$ [$27$]{.casilla}
+
+La gráfica corta el eje $y$ en $y =$ [$18$]{.casilla}
+
+La gráfica corta el eje $x$ en $x =$ [$1$]{.casilla}
+
+::: {.paso}
+Para pasar de $y = 3^x$ a $y = 3^{x+2}$, la gráfica se mueve 2 unidades
+
+- [hacia la izquierda]{.correcta}
+- hacia la derecha
+
+  El signo engaña: $y = 3^{x+2}$ vale $1$ en $x = -2$, no en $x = 2$.
+- verticalmente, hacia arriba
+
+  Subir 2 unidades es sumar 2 a la función, $3^x + 2$; aquí se suma en el exponente.
+:::
+
+::: {.paso}
+La reflexión deja la asíntota en $y = 0$. Después de subir 27 unidades, la asíntota es
+
+$y =$ [$27$]{.casilla}
+:::
+
+::: {.paso}
+El rango de $g$ es
+
+- $(27, \infty)$
+
+  La reflexión puso la gráfica debajo de su asíntota, no encima.
+- $(-\infty, 0)$
+
+  Ese es el rango antes de subir 27 unidades.
+- [$(-\infty, 27)$]{.correcta}
+:::
+
+::: {.paso}
+El intercepto en $y$ sale de $x = 0$: $g(0) = -3^{0 + 2} + 27 =$ [$18$]{.casilla}
+:::
+
+::: {.paso}
+El intercepto en $x$ sale de $g(x) = 0$. Entonces $3^{x+2} =$ [$27$]{.casilla}, que es $3$ elevado a [$3$]{.casilla}
+:::
+
+::: {.paso}
+Los exponentes son iguales, así que $x =$ [$1$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) 2 unidades a la izquierda, reflexión en el eje $x$, 27 unidades hacia arriba. (b) Dominio $\mathbb{R}$,
+rango $(-\infty, 27)$, asíntota $y = 27$. (c) Intercepto en $y$: $(0, 18)$; intercepto en $x$: $(1, 0)$.
+
+**(a)** $y = 3^x \to y = 3^{x+2}$ (2 a la izquierda) $\to y = -3^{x+2}$ (reflexión en el eje $x$)
+$\to y = -3^{x+2} + 27$ (27 hacia arriba).
+
+**(b)** Como $-3^{x+2} < 0$, $g(x) < 27$ para todo $x$. La asíntota $y = 0$ sube a $y = 27$.
+
+**(c)** Intercepto en $y$:
+
+$$
+\begin{aligned}
+g(0) &= -3^{0 + 2} + 27 \\
+&= -9 + 27 \\
+&= 18
+\end{aligned}
+$$
+
+Intercepto en $x$:
+
+$$
+\begin{aligned}
+-3^{x + 2} + 27 &= 0 \\
+3^{x + 2} &= 27 \\
+3^{x + 2} &= 3^{3} \\
+x + 2 &= 3 && \text{misma base, mismo exponente} \\
+x &= 1
+\end{aligned}
+$$
+
+**(d)** Puntos: $(-2, 26)$, $(-1, 24)$, $(0, 18)$ y $(1, 0)$.
+
+![$y = 3^x$ y $g(x) = -3^{x+2} + 27$.](assets/l01_exercises_ej8_v2.svg){width="100%" fig-alt="En azul, la curva y = 3^x, que crece. En rojo, g(x) = -3^(x + 2) + 27, que decrece: por la izquierda se acerca desde abajo a la recta punteada y = 27, pasa por los puntos marcados (-2, 26), (-1, 24), (0, 18) y (1, 0), y sigue bajando."}
+:::
+::::
+
+:::: {.variante}
+Sea $g(x) = -2^{x+1} + 16$.
+
+**(a)** Describe los pasos que llevan de $y = 2^x$ a $g$, en este orden: el desplazamiento horizontal, la reflexión y el
+desplazamiento vertical.
+
+**(b)** Da el dominio, el rango y la asíntota horizontal de $g$.
+
+**(c)** Halla los interceptos de la gráfica de $g$ con los dos ejes, en forma exacta.
+
+**(d)** Traza la gráfica de $g$.
+
+::: {.guiado}
+Asíntota horizontal: $y =$ [$16$]{.casilla}
+
+La gráfica corta el eje $y$ en $y =$ [$14$]{.casilla}
+
+La gráfica corta el eje $x$ en $x =$ [$3$]{.casilla}
+
+::: {.paso}
+Para pasar de $y = 2^x$ a $y = 2^{x+1}$, la gráfica se mueve 1 unidad
+
+- hacia la derecha
+
+  El signo engaña: $y = 2^{x+1}$ vale $1$ en $x = -1$, no en $x = 1$.
+- verticalmente, hacia arriba
+
+  Subir 1 unidad es sumar 1 a la función, $2^x + 1$; aquí se suma en el exponente.
+- [hacia la izquierda]{.correcta}
+:::
+
+::: {.paso}
+La reflexión deja la asíntota en $y = 0$. Después de subir 16 unidades, la asíntota es
+
+$y =$ [$16$]{.casilla}
+:::
+
+::: {.paso}
+El rango de $g$ es
+
+- $(16, \infty)$
+
+  La reflexión puso la gráfica debajo de su asíntota, no encima.
+- [$(-\infty, 16)$]{.correcta}
+- $(-\infty, 0)$
+
+  Ese es el rango antes de subir 16 unidades.
+:::
+
+::: {.paso}
+El intercepto en $y$ sale de $x = 0$: $g(0) = -2^{0 + 1} + 16 =$ [$14$]{.casilla}
+:::
+
+::: {.paso}
+El intercepto en $x$ sale de $g(x) = 0$. Entonces $2^{x+1} =$ [$16$]{.casilla}, que es $2$ elevado a [$4$]{.casilla}
+:::
+
+::: {.paso}
+Los exponentes son iguales, así que $x =$ [$3$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) 1 unidad a la izquierda, reflexión en el eje $x$, 16 unidades hacia arriba. (b) Dominio $\mathbb{R}$,
+rango $(-\infty, 16)$, asíntota $y = 16$. (c) Intercepto en $y$: $(0, 14)$; intercepto en $x$: $(3, 0)$.
+
+**(a)** $y = 2^x \to y = 2^{x+1}$ (1 a la izquierda) $\to y = -2^{x+1}$ (reflexión en el eje $x$)
+$\to y = -2^{x+1} + 16$ (16 hacia arriba).
+
+**(b)** Como $-2^{x+1} < 0$, $g(x) < 16$ para todo $x$. La asíntota $y = 0$ sube a $y = 16$.
+
+**(c)** Intercepto en $y$:
+
+$$
+\begin{aligned}
+g(0) &= -2^{0 + 1} + 16 \\
+&= -2 + 16 \\
+&= 14
+\end{aligned}
+$$
+
+Intercepto en $x$:
+
+$$
+\begin{aligned}
+-2^{x + 1} + 16 &= 0 \\
+2^{x + 1} &= 16 \\
+2^{x + 1} &= 2^{4} \\
+x + 1 &= 4 && \text{misma base, mismo exponente} \\
+x &= 3
+\end{aligned}
+$$
+
+**(d)** Puntos: $(-1, 15)$, $(0, 14)$, $(1, 12)$, $(2, 8)$ y $(3, 0)$.
+
+![$y = 2^x$ y $g(x) = -2^{x+1} + 16$.](assets/l01_exercises_ej8_v3.svg){width="100%" fig-alt="En azul, la curva y = 2^x, que crece. En rojo, g(x) = -2^(x + 1) + 16, que decrece: por la izquierda se acerca desde abajo a la recta punteada y = 16, pasa por los puntos marcados (-1, 15), (0, 14), (1, 12), (2, 8) y (3, 0), y sigue bajando."}
+:::
+::::
+:::::
 
 #### Ejercicio 9 (Intermedio)
 
@@ -566,9 +1182,14 @@ unidades a la izquierda.
 
 #### Ejercicio 11 (Básico)
 
-La gráfica de $f(x) = a^x$ pasa por el punto dado. Halla la base $a$. **(a)** $(4, 81)$; **(b)**
-$\left(-\frac{1}{2}, 5\right)$; **(c)** $\left(\frac{3}{2}, 27\right)$. En (b) y (c), eleva los dos lados al recíproco del
+La gráfica de $f(x) = a^x$ pasa por el punto dado. Halla la base $a$. En (b) y (c), eleva los dos lados al recíproco del
 exponente.
+
+**(a)** $(4, 81)$
+
+**(b)** $\left(-\frac{1}{2}, 5\right)$
+
+**(c)** $\left(\frac{3}{2}, 27\right)$
 
 ::: {.solucion}
 **Respuesta:** (a) $a = 3$; (b) $a = \frac{1}{25}$; (c) $a = 9$.
@@ -654,7 +1275,11 @@ El punto da $a^2 + k = 31$, no $a^2 = 31$. Con $k = -5$, $a^2 = 36$.
 #### Ejercicio 13 (Avanzado)
 
 La gráfica de $y = a^x + k$ pasa por los dos puntos. Halla $a$ y $k$, o muestra que ninguna función exponencial pasa por
-los dos. **(a)** $(0, 3)$ y $(2, 18)$; **(b)** $(0, -1)$ y $(1, -2)$.
+los dos.
+
+**(a)** $(0, 3)$ y $(2, 18)$
+
+**(b)** $(0, -1)$ y $(1, -2)$
 
 ::: {.solucion title="Pista"}
 Empieza por el punto en el eje $y$, que da $k$ porque $a^0 = 1$.
@@ -728,13 +1353,66 @@ como en la [sección 5 de la página de conceptos](l01_concept_funciones_exponen
 
 #### Ejercicio 14 (Básico)
 
-Se depositan \$2000 al 3.6% de interés anual. Halla la cantidad después de 10 años si el interés se capitaliza **(a)**
-anualmente; **(b)** trimestralmente; **(c)** mensualmente.
+::::: {.variantes}
+:::: {.variante}
+Se depositan \$2000 al 3.6% de interés anual. Halla la cantidad después de 10 años si el interés se capitaliza:
+
+**(a)** anualmente
+
+**(b)** trimestralmente
+
+**(c)** mensualmente
+
+::: {.guiado}
+Las cantidades, en dólares y al centavo:
+
+**(a)** [$2000(1.036)^{10} \approx 2848.57$]{.casilla}
+
+**(b)** [$2000(1.009)^{40} \approx 2862.05$]{.casilla}
+
+**(c)** [$2000(1.003)^{120} \approx 2865.11$]{.casilla}
+
+::: {.paso}
+La tasa anual en forma decimal: $r =$ [$0.036$]{.casilla}
+:::
+
+::: {.paso}
+En (a), $n = 1$ y hay 10 períodos: $A \approx$ [$2000(1.036)^{10} \approx 2848.57$]{.casilla}
+:::
+
+::: {.paso}
+En (b), cada trimestre multiplica la cantidad por $1 + \frac{r}{4} =$ [$1.009$]{.casilla}, y en 10 años hay
+[$40$]{.casilla} trimestres
+:::
+
+::: {.paso}
+En (c), cada mes multiplica la cantidad por $1 + \frac{r}{12} =$ [$1.003$]{.casilla}, y en 10 años hay
+[$120$]{.casilla} meses
+:::
+
+::: {.paso}
+Con esos factores y exponentes, las otras dos cantidades:
+
+**(b)** [$2000(1.009)^{40} \approx 2862.05$]{.casilla}
+
+**(c)** [$2000(1.003)^{120} \approx 2865.11$]{.casilla}
+:::
+:::
 
 ::: {.solucion}
 **Respuesta:** (a) \$2848.57; (b) \$2862.05; (c) \$2865.11.
 
-Aquí $P = 2000$, $r = 0.036$ y $t = 10$; solo cambia $n$.
+Aquí $P = 2000$, $r = 0.036$ y $t = 10$; solo cambia $n$. Los factores y los exponentes de (b) y (c):
+
+$$
+\begin{aligned}
+\frac{3.6}{100} &= 0.036 && r \\[6pt]
+1 + \frac{0.036}{4} &= 1.009 && \text{por trimestre} \\[6pt]
+4 \cdot 10 &= 40 && \text{trimestres} \\
+1 + \frac{0.036}{12} &= 1.003 && \text{por mes} \\[6pt]
+12 \cdot 10 &= 120 && \text{meses}
+\end{aligned}
+$$
 
 **(a)** Anualmente, $n = 1$:
 
@@ -787,6 +1465,148 @@ $$
 
 3.6% es $0.036$, no $3.6$.
 :::
+::::
+
+:::: {.variante}
+Se depositan \$3500 al 2.4% de interés anual. Halla la cantidad después de 15 años si el interés se capitaliza:
+
+**(a)** anualmente
+
+**(b)** trimestralmente
+
+**(c)** mensualmente
+
+::: {.guiado}
+Las cantidades, en dólares y al centavo:
+
+**(a)** [$3500(1.024)^{15} \approx 4995.37$]{.casilla}
+
+**(b)** [$3500(1.006)^{60} \approx 5011.26$]{.casilla}
+
+**(c)** [$3500(1.002)^{180} \approx 5014.85$]{.casilla}
+
+::: {.paso}
+La tasa anual en forma decimal: $r =$ [$0.024$]{.casilla}
+:::
+
+::: {.paso}
+En (a), $n = 1$ y hay 15 períodos: $A \approx$ [$3500(1.024)^{15} \approx 4995.37$]{.casilla}
+:::
+
+::: {.paso}
+En (b), cada trimestre multiplica la cantidad por $1 + \frac{r}{4} =$ [$1.006$]{.casilla}, y en 15 años hay
+[$60$]{.casilla} trimestres
+:::
+
+::: {.paso}
+En (c), cada mes multiplica la cantidad por $1 + \frac{r}{12} =$ [$1.002$]{.casilla}, y en 15 años hay
+[$180$]{.casilla} meses
+:::
+
+::: {.paso}
+Con esos factores y exponentes, las otras dos cantidades:
+
+**(b)** [$3500(1.006)^{60} \approx 5011.26$]{.casilla}
+
+**(c)** [$3500(1.002)^{180} \approx 5014.85$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) \$4995.37; (b) \$5011.26; (c) \$5014.85.
+
+Aquí $P = 3500$, $r = 0.024$ y $t = 15$; solo cambia $n$:
+
+$$
+\begin{aligned}
+\frac{2.4}{100} &= 0.024 && r \\[6pt]
+1 + \frac{0.024}{4} &= 1.006 && \text{por trimestre} \\[6pt]
+4 \cdot 15 &= 60 && \text{trimestres} \\
+1 + \frac{0.024}{12} &= 1.002 && \text{por mes} \\[6pt]
+12 \cdot 15 &= 180 && \text{meses}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+3500(1.024)^{15} &\approx 4995.37 && \text{(a)} \\
+3500(1.006)^{60} &\approx 5011.26 && \text{(b)} \\
+3500(1.002)^{180} &\approx 5014.85 && \text{(c)}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Se depositan \$1500 al 6% de interés anual. Halla la cantidad después de 12 años si el interés se capitaliza:
+
+**(a)** anualmente
+
+**(b)** trimestralmente
+
+**(c)** mensualmente
+
+::: {.guiado}
+Las cantidades, en dólares y al centavo:
+
+**(a)** [$1500(1.06)^{12} \approx 3018.29$]{.casilla}
+
+**(b)** [$1500(1.015)^{48} \approx 3065.22$]{.casilla}
+
+**(c)** [$1500(1.005)^{144} \approx 3076.13$]{.casilla}
+
+::: {.paso}
+La tasa anual en forma decimal: $r =$ [$0.06$]{.casilla}
+:::
+
+::: {.paso}
+En (a), $n = 1$ y hay 12 períodos: $A \approx$ [$1500(1.06)^{12} \approx 3018.29$]{.casilla}
+:::
+
+::: {.paso}
+En (b), cada trimestre multiplica la cantidad por $1 + \frac{r}{4} =$ [$1.015$]{.casilla}, y en 12 años hay
+[$48$]{.casilla} trimestres
+:::
+
+::: {.paso}
+En (c), cada mes multiplica la cantidad por $1 + \frac{r}{12} =$ [$1.005$]{.casilla}, y en 12 años hay
+[$144$]{.casilla} meses
+:::
+
+::: {.paso}
+Con esos factores y exponentes, las otras dos cantidades:
+
+**(b)** [$1500(1.015)^{48} \approx 3065.22$]{.casilla}
+
+**(c)** [$1500(1.005)^{144} \approx 3076.13$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) \$3018.29; (b) \$3065.22; (c) \$3076.13.
+
+Aquí $P = 1500$, $r = 0.06$ y $t = 12$; solo cambia $n$:
+
+$$
+\begin{aligned}
+\frac{6}{100} &= 0.06 && r \\[6pt]
+1 + \frac{0.06}{4} &= 1.015 && \text{por trimestre} \\[6pt]
+4 \cdot 12 &= 48 && \text{trimestres} \\
+1 + \frac{0.06}{12} &= 1.005 && \text{por mes} \\[6pt]
+12 \cdot 12 &= 144 && \text{meses}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+1500(1.06)^{12} &\approx 3018.29 && \text{(a)} \\
+1500(1.015)^{48} &\approx 3065.22 && \text{(b)} \\
+1500(1.005)^{144} &\approx 3076.13 && \text{(c)}
+\end{aligned}
+$$
+:::
+::::
+:::::
 
 #### Ejercicio 15 (Intermedio)
 
