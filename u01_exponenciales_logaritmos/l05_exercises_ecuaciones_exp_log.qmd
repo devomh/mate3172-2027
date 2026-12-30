@@ -1,0 +1,2199 @@
+---
+title: "Ecuaciones exponenciales y logarítmicas: resolver, comprobar y calcular tiempos: ejercicios"
+unit: "A"
+lesson: 5
+type: exercises
+tags: [ecuaciones exponenciales, ecuaciones logarítmicas, solución extraña, factorización, interés compuesto, tiempo de una inversión]
+difficulty: introductory
+---
+
+# Ecuaciones exponenciales y logarítmicas: resolver, comprobar y calcular tiempos: ejercicios
+
+> **Página de conceptos:** [Ecuaciones exponenciales y logarítmicas: resolver, comprobar y calcular tiempos](l05_concept_ecuaciones_exp_log.qmd). Léela primero.
+
+En esta página, un **candidato** es un número que da el álgebra, antes de comprobarlo en la ecuación original. Un valor
+de calculadora se da con 4 cifras significativas, y los valores intermedios no se redondean. Intenta cada ejercicio antes
+de abrir la solución.
+
+## Ecuaciones exponenciales {#sec-exponenciales}
+
+La [sección 1 de la página de conceptos](l05_concept_ecuaciones_exp_log.qmd#c1-bajar) explica cómo bajar el exponente,
+cómo [dejar sola la potencia](l05_concept_ecuaciones_exp_log.qmd#c1-aislar) y qué hacer con
+[la incógnita en dos exponentes](l05_concept_ecuaciones_exp_log.qmd#c1-dos-lados).
+
+#### Ejercicio 1 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Resuelve $6^{2x - 1} = 50$. Da la solución exacta y su valor con 4 cifras significativas.
+
+::: {.guiado}
+$x \approx$ [$\frac{1}{2}\left(1 + \frac{\ln 50}{\ln 6}\right) \approx 1.592$]{.casilla}
+
+::: {.paso}
+Antes de calcular, estima. El exponente $2x - 1$ está entre dos números enteros consecutivos: [$2$]{.casilla} y
+[$3$]{.casilla}
+:::
+
+::: {.paso}
+Al tomar $\ln$ de ambos lados, la ecuación queda
+
+- $2x\ln 6 - 1 = \ln 50$
+
+  El logaritmo multiplica a todo el exponente, también al $-1$. Por eso el exponente baja entre paréntesis.
+- [$(2x - 1)\ln 6 = \ln 50$]{.correcta}
+- $\ln\left(6(2x - 1)\right) = \ln 50$
+
+  El 6 y el exponente no se multiplican entre sí. El exponente baja multiplicando a $\ln 6$.
+:::
+
+::: {.paso}
+El exponente vale $2x - 1 \approx$ [$\frac{\ln 50}{\ln 6} \approx 2.183$]{.casilla}
+:::
+
+::: {.paso}
+Con el exponente sin redondear, $x \approx$ [$\frac{1}{2}\left(1 + \frac{\ln 50}{\ln 6}\right) \approx 1.592$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $x = \frac{1}{2}\left(1 + \frac{\ln 50}{\ln 6}\right) \approx 1.592$; el exponente está entre $2$ y $3$.
+
+Primero, la estimación: $6^2 = 36$ y $6^3 = 216$, y 50 está entre esos dos números.
+
+$$
+\begin{aligned}
+6^{2x - 1} &= 50 \\
+(2x - 1)\ln 6 &= \ln 50 && \text{tomar } \ln \text{ de ambos lados y bajar el exponente} \\
+2x - 1 &= \frac{\ln 50}{\ln 6} && \text{dividir entre } \ln 6 \\[6pt]
+2x &= 1 + \frac{\ln 50}{\ln 6} && \text{sumar 1} \\[6pt]
+x &= \frac{1}{2}\left(1 + \frac{\ln 50}{\ln 6}\right) && \text{dividir entre 2} \\[6pt]
+&\approx 1.592
+\end{aligned}
+$$
+
+El exponente quedó entre 2 y 3, como en la estimación:
+
+$$
+\begin{aligned}
+\frac{\ln 50}{\ln 6} &\approx 2.183
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+$$
+\begin{aligned}
+2x - 1 &= \ln\left(\frac{50}{6}\right) && \text{Incorrecto: un cociente de logaritmos no es el logaritmo del cociente}
+\end{aligned}
+$$
+
+Ese paso da $x \approx 1.560$. Al dividir $\ln 50$ entre $\ln 6$ quedan dos logaritmos, uno sobre otro:
+
+$$
+\begin{aligned}
+(2x - 1)\ln 6 &= \ln 50 \\
+2x - 1 &= \frac{\ln 50}{\ln 6}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Resuelve $2^{3x + 4} = 90$. Da la solución exacta y su valor con 4 cifras significativas.
+
+::: {.guiado}
+$x \approx$ [$\frac{1}{3}\left(\frac{\ln 90}{\ln 2} - 4\right) \approx 0.8306$]{.casilla}
+
+::: {.paso}
+Antes de calcular, estima. El exponente $3x + 4$ está entre dos números enteros consecutivos: [$6$]{.casilla} y
+[$7$]{.casilla}
+:::
+
+::: {.paso}
+Al tomar $\ln$ de ambos lados, la ecuación queda
+
+- $3x\ln 2 + 4 = \ln 90$
+
+  El logaritmo multiplica a todo el exponente, también al 4. Por eso el exponente baja entre paréntesis.
+- $\ln\left(2(3x + 4)\right) = \ln 90$
+
+  El 2 y el exponente no se multiplican entre sí. El exponente baja multiplicando a $\ln 2$.
+- [$(3x + 4)\ln 2 = \ln 90$]{.correcta}
+:::
+
+::: {.paso}
+El exponente vale $3x + 4 \approx$ [$\frac{\ln 90}{\ln 2} \approx 6.492$]{.casilla}
+:::
+
+::: {.paso}
+Con el exponente sin redondear, $x \approx$ [$\frac{1}{3}\left(\frac{\ln 90}{\ln 2} - 4\right) \approx 0.8306$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $x = \frac{1}{3}\left(\frac{\ln 90}{\ln 2} - 4\right) \approx 0.8306$; el exponente está entre $6$ y $7$.
+
+Primero, la estimación: $2^6 = 64$ y $2^7 = 128$, y 90 está entre esos dos números.
+
+$$
+\begin{aligned}
+2^{3x + 4} &= 90 \\
+(3x + 4)\ln 2 &= \ln 90 && \text{tomar } \ln \text{ de ambos lados y bajar el exponente} \\
+3x + 4 &= \frac{\ln 90}{\ln 2} && \text{dividir entre } \ln 2 \\[6pt]
+3x &= \frac{\ln 90}{\ln 2} - 4 && \text{restar 4} \\[6pt]
+x &= \frac{1}{3}\left(\frac{\ln 90}{\ln 2} - 4\right) && \text{dividir entre 3} \\[6pt]
+&\approx 0.8306
+\end{aligned}
+$$
+
+El exponente quedó entre 6 y 7, como en la estimación:
+
+$$
+\begin{aligned}
+\frac{\ln 90}{\ln 2} &\approx 6.492
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Resuelve $3^{4x - 5} = 20$. Da la solución exacta y su valor con 4 cifras significativas.
+
+::: {.guiado}
+$x \approx$ [$\frac{1}{4}\left(5 + \frac{\ln 20}{\ln 3}\right) \approx 1.932$]{.casilla}
+
+::: {.paso}
+Antes de calcular, estima. El exponente $4x - 5$ está entre dos números enteros consecutivos: [$2$]{.casilla} y
+[$3$]{.casilla}
+:::
+
+::: {.paso}
+Al tomar $\ln$ de ambos lados, la ecuación queda
+
+- [$(4x - 5)\ln 3 = \ln 20$]{.correcta}
+- $4x\ln 3 - 5 = \ln 20$
+
+  El logaritmo multiplica a todo el exponente, también al $-5$. Por eso el exponente baja entre paréntesis.
+- $\ln\left(3(4x - 5)\right) = \ln 20$
+
+  El 3 y el exponente no se multiplican entre sí. El exponente baja multiplicando a $\ln 3$.
+:::
+
+::: {.paso}
+El exponente vale $4x - 5 \approx$ [$\frac{\ln 20}{\ln 3} \approx 2.727$]{.casilla}
+:::
+
+::: {.paso}
+Con el exponente sin redondear, $x \approx$ [$\frac{1}{4}\left(5 + \frac{\ln 20}{\ln 3}\right) \approx 1.932$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $x = \frac{1}{4}\left(5 + \frac{\ln 20}{\ln 3}\right) \approx 1.932$; el exponente está entre $2$ y $3$.
+
+Primero, la estimación: $3^2 = 9$ y $3^3 = 27$, y 20 está entre esos dos números.
+
+$$
+\begin{aligned}
+3^{4x - 5} &= 20 \\
+(4x - 5)\ln 3 &= \ln 20 && \text{tomar } \ln \text{ de ambos lados y bajar el exponente} \\
+4x - 5 &= \frac{\ln 20}{\ln 3} && \text{dividir entre } \ln 3 \\[6pt]
+4x &= 5 + \frac{\ln 20}{\ln 3} && \text{sumar 5} \\[6pt]
+x &= \frac{1}{4}\left(5 + \frac{\ln 20}{\ln 3}\right) && \text{dividir entre 4} \\[6pt]
+&\approx 1.932
+\end{aligned}
+$$
+
+El exponente quedó entre 2 y 3, como en la estimación:
+
+$$
+\begin{aligned}
+\frac{\ln 20}{\ln 3} &\approx 2.727
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 2 (Básico)
+
+Resuelve cada ecuación. Da la solución exacta y su valor con 4 cifras significativas.
+
+**(a)** $4e^{5x} = 28$
+
+**(b)** $25 - 10^{3x} = 6$
+
+**(c)** $5\left(2^x + 3\right) = 10$
+
+**(d)** $300(1.02)^{4x} = 450$
+
+::: {.solucion}
+**Respuesta:** (a) $x = \frac{\ln 7}{5} \approx 0.3892$; (b) $x = \frac{\log 19}{3} \approx 0.4263$; (c) no tiene
+solución; (d) $x = \frac{\ln 1.5}{4\ln 1.02} \approx 5.119$.
+
+En las cuatro, lo primero es dejar sola la potencia.
+
+**(a)** La potencia tiene base $e$, así que conviene $\ln$.
+
+$$
+\begin{aligned}
+4e^{5x} &= 28 \\
+e^{5x} &= 7 && \text{dividir entre 4} \\
+5x &= \ln 7 && \text{tomar } \ln \text{ de ambos lados} \\
+x &= \frac{\ln 7}{5} && \text{dividir entre 5}
+\end{aligned}
+$$
+
+**(b)** La potencia tiene base 10, así que conviene $\log$.
+
+$$
+\begin{aligned}
+25 - 10^{3x} &= 6 \\
+10^{3x} &= 19 && \text{restar 25 y cambiar el signo} \\
+3x &= \log 19 && \text{tomar } \log \text{ de ambos lados} \\
+x &= \frac{\log 19}{3} && \text{dividir entre 3}
+\end{aligned}
+$$
+
+**(c)**
+
+$$
+\begin{aligned}
+5\left(2^x + 3\right) &= 10 \\
+2^x + 3 &= 2 && \text{dividir entre 5} \\
+2^x &= -1 && \text{restar 3}
+\end{aligned}
+$$
+
+No tiene solución: $2^x$ es positivo para todo $x$, y aquí tendría que ser negativo.
+
+**(d)**
+
+$$
+\begin{aligned}
+300(1.02)^{4x} &= 450 \\
+(1.02)^{4x} &= 1.5 && \text{dividir entre 300} \\
+4x \cdot \ln 1.02 &= \ln 1.5 && \text{tomar } \ln \text{ de ambos lados y bajar el exponente} \\
+x &= \frac{\ln 1.5}{4\ln 1.02} && \text{dividir entre } 4\ln 1.02
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (d), multiplicar el coeficiente por la base:
+
+$$
+\begin{aligned}
+306^{4x} &= 450 && \text{Incorrecto: el exponente es solo de } 1.02
+\end{aligned}
+$$
+
+En $300(1.02)^{4x}$ la potencia se calcula antes que el producto. El 300 se quita dividiendo:
+
+$$
+\begin{aligned}
+300(1.02)^{4x} &= 450 \\
+(1.02)^{4x} &= 1.5
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 3 (Intermedio)
+
+Resuelve sin calculadora.
+
+**(a)** $4^{x + 1} = 32$
+
+**(b)** $27^x = 9^{2x - 3}$
+
+**(c)** $\left(\frac{1}{8}\right)^x = 2^{x - 12}$
+
+**(d)** $e^{x^2} = e^{7x - 10}$
+
+::: {.solucion}
+**Respuesta:** (a) $x = \frac{3}{2}$; (b) $x = 6$; (c) $x = 3$; (d) $x = 2$ y $x = 5$.
+
+Los dos lados se escriben como potencias de una misma base. Dos potencias iguales de la misma base tienen el mismo
+exponente, porque la función exponencial es uno a uno.
+
+**(a)** Con base 2, $4 = 2^2$ y $32 = 2^5$.
+
+$$
+\begin{aligned}
+4^{x + 1} &= 32 \\
+2^{2x + 2} &= 2^5 && \text{el 2 multiplica a todo el exponente} \\
+2x + 2 &= 5 && \text{igualar los exponentes} \\
+x &= \frac{3}{2}
+\end{aligned}
+$$
+
+**(b)** Con base 3, $27 = 3^3$ y $9 = 3^2$.
+
+$$
+\begin{aligned}
+27^x &= 9^{2x - 3} \\
+3^{3x} &= 3^{4x - 6} && \text{porque } 2(2x - 3) = 4x - 6 \\
+3x &= 4x - 6 && \text{igualar los exponentes} \\
+x &= 6
+\end{aligned}
+$$
+
+**(c)** Con base 2, $\frac{1}{8} = 2^{-3}$.
+
+$$
+\begin{aligned}
+\left(\frac{1}{8}\right)^x &= 2^{x - 12} \\
+2^{-3x} &= 2^{x - 12} \\
+-3x &= x - 12 && \text{igualar los exponentes} \\
+x &= 3
+\end{aligned}
+$$
+
+**(d)** La base ya es la misma.
+
+$$
+\begin{aligned}
+e^{x^2} &= e^{7x - 10} \\
+x^2 &= 7x - 10 && \text{igualar los exponentes} \\
+x^2 - 7x + 10 &= 0 \\
+(x - 2)(x - 5) &= 0 \\
+x = 2 \quad &\text{o} \quad x = 5
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (b), multiplicar por 2 solo el primer término del exponente:
+
+$$
+\begin{aligned}
+3x &= 2(2x) - 3 && \text{Incorrecto: el 2 multiplica también al } {-3}
+\end{aligned}
+$$
+
+El exponente completo se multiplica por 2:
+
+$$
+\begin{aligned}
+3x &= 2(2x - 3) \\
+3x &= 4x - 6
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 4 (Intermedio)
+
+Resuelve (a), (b) y (c). Da la solución exacta y su valor con 4 cifras significativas.
+
+**(a)** $5^x = 2^{x + 3}$
+
+**(b)** $4^{2x - 1} = 7^x$
+
+**(c)** $3 \cdot 2^x = 7 \cdot 5^{-x}$
+
+**(d)** Resuelve (a) por otro camino: divide primero ambos lados entre $2^x$. ¿Por qué se permite esa división?
+
+::: {.solucion title="Pista"}
+Para (c): ¿cuánto es $2^x \cdot 5^x$?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $x = \frac{3\ln 2}{\ln 5 - \ln 2} \approx 2.269$; (b) $x = \frac{\ln 4}{2\ln 4 - \ln 7} \approx
+1.677$; (c) $x = \log\left(\frac{7}{3}\right) \approx 0.3680$; (d) $x = \frac{\ln 8}{\ln\left(\frac{5}{2}\right)}$, el mismo
+número que en (a); la división se permite porque $2^x$ nunca es 0.
+
+**(a)** Los exponentes bajan, los términos con $x$ se juntan en un lado y $x$ se saca de factor común.
+
+$$
+\begin{aligned}
+5^x &= 2^{x + 3} \\
+x\ln 5 &= (x + 3)\ln 2 && \text{tomar } \ln \text{ de ambos lados} \\
+x\ln 5 &= x\ln 2 + 3\ln 2 && \text{quitar el paréntesis} \\
+x\ln 5 - x\ln 2 &= 3\ln 2 \\
+x(\ln 5 - \ln 2) &= 3\ln 2 && \text{factor común } x \\
+x &= \frac{3\ln 2}{\ln 5 - \ln 2}
+\end{aligned}
+$$
+
+**(b)**
+
+$$
+\begin{aligned}
+4^{2x - 1} &= 7^x \\
+(2x - 1)\ln 4 &= x\ln 7 && \text{tomar } \ln \text{ de ambos lados} \\
+2x \cdot \ln 4 - x\ln 7 &= \ln 4 \\
+x(2\ln 4 - \ln 7) &= \ln 4 && \text{factor común } x \\
+x &= \frac{\ln 4}{2\ln 4 - \ln 7}
+\end{aligned}
+$$
+
+**(c)** Al multiplicar por $5^x$, las dos potencias se juntan en una.
+
+$$
+\begin{aligned}
+3 \cdot 2^x &= 7 \cdot 5^{-x} \\
+3 \cdot 2^x \cdot 5^x &= 7 && \text{multiplicar por } 5^x \\
+3 \cdot 10^x &= 7 && \text{porque } 2^x \cdot 5^x = 10^x \\
+10^x &= \frac{7}{3} \\[6pt]
+x &= \log\left(\frac{7}{3}\right) && \text{tomar } \log \text{ de ambos lados}
+\end{aligned}
+$$
+
+También se puede tomar $\ln$ de ambos lados desde el principio. Se llega a $x = \frac{\ln 7 - \ln 3}{\ln 2 + \ln 5}$, que
+es el mismo número.
+
+**(d)** Como $2^{x + 3} = 2^x \cdot 2^3$, al dividir entre $2^x$ el lado derecho queda en 8.
+
+$$
+\begin{aligned}
+5^x &= 2^{x + 3} \\
+\left(\frac{5}{2}\right)^x &= 8 && \text{dividir entre } 2^x \\[6pt]
+x\ln\left(\frac{5}{2}\right) &= \ln 8 && \text{tomar } \ln \text{ de ambos lados} \\[6pt]
+x &= \frac{\ln 8}{\ln\left(\frac{5}{2}\right)}
+\end{aligned}
+$$
+
+La base es $\frac{5}{2} = 2.5$. Es la solución de (a), porque $\ln 8 = 3\ln 2$ y
+$\ln\left(\frac{5}{2}\right) = \ln 5 - \ln 2$.
+:::
+
+::: {.error-comun}
+En (a), restar los números en vez de los logaritmos:
+
+$$
+\begin{aligned}
+\frac{3\ln 2}{\ln 5 - \ln 2} &= \frac{3\ln 2}{\ln 3} && \text{Incorrecto: } \ln 5 - \ln 2 \text{ no es } \ln(5 - 2)
+\end{aligned}
+$$
+
+Una resta de logaritmos es el logaritmo de un cociente:
+
+$$
+\begin{aligned}
+\ln 5 - \ln 2 &= \ln\left(\frac{5}{2}\right)
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 5 (Intermedio)
+
+Resuelve (a), (b) y (c). Da la solución exacta y su valor con 4 cifras significativas.
+
+**(a)** $\frac{80}{1 + 3e^{-x}} = 50$
+
+**(b)** $\frac{90}{2 + e^{2x}} = 10$
+
+**(c)** $\frac{80}{1 + 3e^{-x}} = 100$
+
+**(d)** ¿Qué valores puede tomar el lado izquierdo de (c)? Relaciónalo con lo que obtuviste en (c).
+
+::: {.solucion}
+**Respuesta:** (a) $x = \ln 5 \approx 1.609$; (b) $x = \frac{\ln 7}{2} \approx 0.9730$; (c) no tiene solución; (d) los números
+de $(0, 80)$, y 100 no es uno de ellos.
+
+**(a)** El denominador es positivo, así que se puede multiplicar por él.
+
+$$
+\begin{aligned}
+\frac{80}{1 + 3e^{-x}} &= 50 \\[6pt]
+80 &= 50\left(1 + 3e^{-x}\right) && \text{multiplicar por el denominador} \\
+1 + 3e^{-x} &= \frac{8}{5} && \text{dividir entre 50} \\[6pt]
+e^{-x} &= \frac{1}{5} && \text{restar 1 y dividir entre 3} \\[6pt]
+-x &= \ln\left(\frac{1}{5}\right) && \text{tomar } \ln \text{ de ambos lados} \\[6pt]
+x &= \ln 5 && \text{porque } \ln\left(\frac{1}{5}\right) = -\ln 5
+\end{aligned}
+$$
+
+La potencia sola vale $\frac{1}{5} = 0.2$.
+
+**(b)**
+
+$$
+\begin{aligned}
+\frac{90}{2 + e^{2x}} &= 10 \\[6pt]
+2 + e^{2x} &= 9 && \text{multiplicar por el denominador y dividir entre 10} \\
+e^{2x} &= 7 \\
+2x &= \ln 7 \\
+x &= \frac{\ln 7}{2}
+\end{aligned}
+$$
+
+**(c)**
+
+$$
+\begin{aligned}
+\frac{80}{1 + 3e^{-x}} &= 100 \\[6pt]
+1 + 3e^{-x} &= \frac{4}{5} && \text{multiplicar por el denominador y dividir entre 100} \\[6pt]
+e^{-x} &= -\frac{1}{15} && \text{restar 1 y dividir entre 3}
+\end{aligned}
+$$
+
+No tiene solución, porque $e^{-x}$ es positivo para todo $x$.
+
+**(d)** Como $3e^{-x} > 0$, el denominador $1 + 3e^{-x}$ es mayor que 1, y toma todos los valores mayores que 1. Entonces
+el cociente es positivo y siempre menor que 80: toma los valores de $(0, 80)$. Nunca es 100, y por eso (c) no tiene
+solución. Es la forma logística de la L02, que
+[crece hasta un tope sin alcanzarlo](l02_concept_exponencial_natural.qmd#c4-logistico).
+:::
+
+::: {.error-comun}
+En (a), invertir el cociente:
+
+$$
+\begin{aligned}
+1 + 3e^{-x} &= \frac{50}{80} && \text{Incorrecto: el cociente está al revés}
+\end{aligned}
+$$
+
+Después de multiplicar por el denominador, se divide entre 50, no entre 80:
+
+$$
+\begin{aligned}
+80 &= 50\left(1 + 3e^{-x}\right) \\
+\frac{80}{50} &= 1 + 3e^{-x}
+\end{aligned}
+$$
+:::
+
+## Factorizar {#sec-factorizar}
+
+En la sección 2 de la página de conceptos están las ecuaciones
+[de tipo cuadrático](l05_concept_ecuaciones_exp_log.qmd#c2-cuadratica) y las que se resuelven con
+[un factor común](l05_concept_ecuaciones_exp_log.qmd#c2-factor).
+
+#### Ejercicio 6 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Resuelve $e^{2x} - 3e^x - 28 = 0$. Da la solución exacta y su valor con 4 cifras significativas.
+
+::: {.guiado}
+$x \approx$ [$\ln 7 \approx 1.946$]{.casilla}
+
+::: {.paso}
+Con $u = e^x$, la ecuación es
+
+- $2u - 3u - 28 = 0$
+
+  $e^{2x}$ es $\left(e^x\right)^2$, el cuadrado de $u$. No es el doble de $u$.
+- $u^2 - 9u - 28 = 0$
+
+  Al cuadrado está la potencia, no el coeficiente de $e^x$, que sigue siendo 3.
+- [$u^2 - 3u - 28 = 0$]{.correcta}
+:::
+
+::: {.paso}
+Los dos valores de $u$ son, primero el positivo, $u =$ [$7$]{.casilla} y $u =$ [$-4$]{.casilla}
+:::
+
+::: {.paso}
+¿Qué se hace con el valor negativo de $u$?
+
+- [No da ningún $x$.]{.correcta}
+- Da $x = \ln(-4)$.
+
+  Un número negativo no tiene logaritmo natural.
+- Da $x = -\ln 4$.
+
+  $e^{-\ln 4}$ es $\frac{1}{4}$, no $-4$. El signo del exponente no hace negativa a la potencia.
+:::
+
+::: {.paso}
+Del valor positivo de $u$ sale $x \approx$ [$\ln 7 \approx 1.946$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $x = \ln 7 \approx 1.946$
+
+Como $e^{2x} = \left(e^x\right)^2$, con $u = e^x$ la ecuación es cuadrática.
+
+$$
+\begin{aligned}
+e^{2x} - 3e^x - 28 &= 0 \\
+u^2 - 3u - 28 &= 0 && \text{con } u = e^x \\
+(u - 7)(u + 4) &= 0 && \text{factorizar} \\
+u = 7 \quad &\text{o} \quad u = -4
+\end{aligned}
+$$
+
+Falta volver a $x$, con cada valor de $u$:
+
+- $e^x = 7$ da $x = \ln 7$.
+- $e^x = -4$ no tiene solución, porque $e^x > 0$ para todo $x$.
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+\ln 7 &\approx 1.946
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Incorrecto:** contestar "$7$ y $-4$". Esos son los valores de $u$, y la ecuación pregunta por $x$.
+
+Después de resolver la cuadrática, cada valor de $u$ se iguala a $e^x$. Aquí solo uno de los dos da un valor de $x$, que es
+$\ln 7$.
+:::
+::::
+
+:::: {.variante}
+Resuelve $e^{2x} + 4e^x - 12 = 0$. Da la solución exacta y su valor con 4 cifras significativas.
+
+::: {.guiado}
+$x \approx$ [$\ln 2 \approx 0.6931$]{.casilla}
+
+::: {.paso}
+Con $u = e^x$, la ecuación es
+
+- $2u + 4u - 12 = 0$
+
+  $e^{2x}$ es $\left(e^x\right)^2$, el cuadrado de $u$. No es el doble de $u$.
+- [$u^2 + 4u - 12 = 0$]{.correcta}
+- $u^2 + 16u - 12 = 0$
+
+  Al cuadrado está la potencia, no el coeficiente de $e^x$, que sigue siendo 4.
+:::
+
+::: {.paso}
+Los dos valores de $u$ son, primero el positivo, $u =$ [$2$]{.casilla} y $u =$ [$-6$]{.casilla}
+:::
+
+::: {.paso}
+¿Qué se hace con el valor negativo de $u$?
+
+- Da $x = \ln(-6)$.
+
+  Un número negativo no tiene logaritmo natural.
+- Da $x = -\ln 6$.
+
+  $e^{-\ln 6}$ es $\frac{1}{6}$, no $-6$. El signo del exponente no hace negativa a la potencia.
+- [No da ningún $x$.]{.correcta}
+:::
+
+::: {.paso}
+Del valor positivo de $u$ sale $x \approx$ [$\ln 2 \approx 0.6931$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $x = \ln 2 \approx 0.6931$
+
+$$
+\begin{aligned}
+e^{2x} + 4e^x - 12 &= 0 \\
+u^2 + 4u - 12 &= 0 && \text{con } u = e^x \\
+(u - 2)(u + 6) &= 0 && \text{factorizar} \\
+u = 2 \quad &\text{o} \quad u = -6
+\end{aligned}
+$$
+
+De $e^x = 2$ sale $x = \ln 2$. En cambio, $e^x = -6$ no tiene solución, porque $e^x > 0$ para todo $x$. El valor de
+calculadora:
+
+$$
+\begin{aligned}
+\ln 2 &\approx 0.6931
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Resuelve $e^{2x} - 3e^x - 40 = 0$. Da la solución exacta y su valor con 4 cifras significativas.
+
+::: {.guiado}
+$x \approx$ [$\ln 8 \approx 2.079$]{.casilla}
+
+::: {.paso}
+Con $u = e^x$, la ecuación es
+
+- [$u^2 - 3u - 40 = 0$]{.correcta}
+- $2u - 3u - 40 = 0$
+
+  $e^{2x}$ es $\left(e^x\right)^2$, el cuadrado de $u$. No es el doble de $u$.
+- $u^2 - 9u - 40 = 0$
+
+  Al cuadrado está la potencia, no el coeficiente de $e^x$, que sigue siendo 3.
+:::
+
+::: {.paso}
+Los dos valores de $u$ son, primero el positivo, $u =$ [$8$]{.casilla} y $u =$ [$-5$]{.casilla}
+:::
+
+::: {.paso}
+¿Qué se hace con el valor negativo de $u$?
+
+- Da $x = \ln(-5)$.
+
+  Un número negativo no tiene logaritmo natural.
+- [No da ningún $x$.]{.correcta}
+- Da $x = -\ln 5$.
+
+  $e^{-\ln 5}$ es $\frac{1}{5}$, no $-5$. El signo del exponente no hace negativa a la potencia.
+:::
+
+::: {.paso}
+Del valor positivo de $u$ sale $x \approx$ [$\ln 8 \approx 2.079$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $x = \ln 8 \approx 2.079$
+
+$$
+\begin{aligned}
+e^{2x} - 3e^x - 40 &= 0 \\
+u^2 - 3u - 40 &= 0 && \text{con } u = e^x \\
+(u - 8)(u + 5) &= 0 && \text{factorizar} \\
+u = 8 \quad &\text{o} \quad u = -5
+\end{aligned}
+$$
+
+De $e^x = 8$ sale $x = \ln 8$. En cambio, $e^x = -5$ no tiene solución, porque $e^x > 0$ para todo $x$. El valor de
+calculadora:
+
+$$
+\begin{aligned}
+\ln 8 &\approx 2.079
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 7 (Intermedio)
+
+Resuelve (a), (b) y (c).
+
+**(a)** $4^x - 12 \cdot 2^x + 32 = 0$
+
+**(b)** $e^x + 18e^{-x} = 11$
+
+**(c)** $25^x + 5^x = 0$
+
+**(d)** ¿Qué signo tiene cada término del lado izquierdo de (c)? ¿Qué se deduce de eso?
+
+::: {.solucion title="Pista"}
+Para (b): multiplica ambos lados por $e^x$.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $x = 2$ y $x = 3$; (b) $x = \ln 2 \approx 0.6931$ y $x = \ln 9 \approx 2.197$; (c) no tiene
+solución; (d) los dos son positivos, así que su suma nunca es 0.
+
+**(a)** Como $4^x = \left(2^2\right)^x = \left(2^x\right)^2$, la incógnita auxiliar es $u = 2^x$.
+
+$$
+\begin{aligned}
+4^x - 12 \cdot 2^x + 32 &= 0 \\
+u^2 - 12u + 32 &= 0 && \text{con } u = 2^x \\
+(u - 4)(u - 8) &= 0 \\
+u = 4 \quad &\text{o} \quad u = 8
+\end{aligned}
+$$
+
+De $2^x = 4$ sale $x = 2$, y de $2^x = 8$ sale $x = 3$.
+
+**(b)** Al multiplicar por $e^x$, el término $18e^{-x}$ se convierte en 18, porque $e^{-x} \cdot e^x = 1$.
+
+$$
+\begin{aligned}
+e^x + 18e^{-x} &= 11 \\
+e^{2x} + 18 &= 11e^x && \text{multiplicar por } e^x \\
+e^{2x} - 11e^x + 18 &= 0
+\end{aligned}
+$$
+
+Con $u = e^x$:
+
+$$
+\begin{aligned}
+u^2 - 11u + 18 &= 0 \\
+(u - 2)(u - 9) &= 0 \\
+u = 2 \quad &\text{o} \quad u = 9
+\end{aligned}
+$$
+
+Los dos valores son positivos, y cada uno da una solución: $x = \ln 2$ y $x = \ln 9$.
+
+**(c)** Como $25^x = \left(5^x\right)^2$, la incógnita auxiliar es $u = 5^x$.
+
+$$
+\begin{aligned}
+25^x + 5^x &= 0 \\
+u^2 + u &= 0 && \text{con } u = 5^x \\
+u(u + 1) &= 0 \\
+u = 0 \quad &\text{o} \quad u = -1
+\end{aligned}
+$$
+
+Ninguno de los dos es positivo, y $5^x$ siempre lo es. No tiene solución.
+
+**(d)** $25^x$ y $5^x$ son positivos para todo $x$, y la suma de dos números positivos nunca es 0. Eso explica (c) sin
+resolver nada.
+:::
+
+::: {.error-comun}
+En (a), leer $4^x$ como el doble de $2^x$:
+
+$$
+\begin{aligned}
+4^x &= 2 \cdot 2^x && \text{Incorrecto: } 4 \text{ es } 2^2 \text{, y el cuadrado pasa a la potencia}
+\end{aligned}
+$$
+
+La base 4 es el cuadrado de la base 2, y con el mismo exponente la potencia también es un cuadrado:
+
+$$
+\begin{aligned}
+4^x &= \left(2^x\right)^2
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 8 (Intermedio)
+
+Resuelve (a), (b) y (c).
+
+**(a)** $x^2 \cdot 5^x - 4x \cdot 5^x = 0$
+
+**(b)** $xe^{2x} = -3e^{2x}$
+
+**(c)** $x \cdot 2^x = 8x$
+
+**(d)** Un estudiante divide ambos lados de (b) entre $e^{2x}$, y otro divide ambos lados de (c) entre $x$. ¿Alguno de los
+dos pierde una solución? ¿Por qué?
+
+::: {.solucion}
+**Respuesta:** (a) $x = 0$ y $x = 4$; (b) $x = -3$; (c) $x = 0$ y $x = 3$; (d) el segundo pierde una solución, el 0.
+
+**(a)** El factor común es $x \cdot 5^x$.
+
+$$
+\begin{aligned}
+x^2 \cdot 5^x - 4x \cdot 5^x &= 0 \\
+x(x - 4)5^x &= 0 && \text{sacar el factor común} \\
+x = 0 \quad &\text{o} \quad x = 4 && \text{porque } 5^x \text{ nunca es 0}
+\end{aligned}
+$$
+
+Buscar un $x$ con $5^x = 0$ no lleva a nada: ese factor no da ninguna solución.
+
+**(b)**
+
+$$
+\begin{aligned}
+xe^{2x} &= -3e^{2x} \\
+xe^{2x} + 3e^{2x} &= 0 && \text{pasar todo a un lado} \\
+(x + 3)e^{2x} &= 0 && \text{sacar el factor común} \\
+x &= -3 && \text{porque } e^{2x} \text{ nunca es 0}
+\end{aligned}
+$$
+
+**(c)**
+
+$$
+\begin{aligned}
+x \cdot 2^x &= 8x \\
+x \cdot 2^x - 8x &= 0 && \text{pasar todo a un lado} \\
+x\left(2^x - 8\right) &= 0 && \text{sacar el factor común} \\
+x = 0 \quad &\text{o} \quad x = 3 && \text{porque } 2^3 = 8
+\end{aligned}
+$$
+
+**(d)** El primero no pierde nada: $e^{2x}$ nunca es 0, y al dividir le queda $x = -3$. El segundo pierde $x = 0$. Dividir
+entre $x$ supone que $x \neq 0$, y aquí $x$ sí puede ser 0: en (c), los dos lados valen 0 cuando $x = 0$. A ese estudiante le
+queda $2^x = 8$, que solo da $x = 3$.
+:::
+
+#### Ejercicio 9 (Avanzado)
+
+En $e^{2x} - 4e^x + k = 0$, $k$ es un número fijo.
+
+**(a)** Resuelve la ecuación con $k = 3$.
+
+**(b)** Resuélvela con $k = -12$.
+
+**(c)** ¿Para qué valores de $k$ tiene dos soluciones, una o ninguna?
+
+**(d)** ¿Qué soluciones tiene con el mayor $k$ de (c) que da alguna?
+
+::: {.solucion title="Pista"}
+Para (c): despeja $u$ con la fórmula cuadrática. ¿Cuántos de sus valores son positivos?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $x = 0$ y $x = \ln 3 \approx 1.099$; (b) $x = \ln 6 \approx 1.792$; (c) ninguna si $k > 4$, una si $k = 4$,
+dos si $0 < k < 4$ y una si $k \le 0$; (d) el mayor es 4, y con él hay una sola, $x = \ln 2 \approx 0.6931$.
+
+**(a)** Con $k = 3$:
+
+$$
+\begin{aligned}
+e^{2x} - 4e^x + 3 &= 0 \\
+u^2 - 4u + 3 &= 0 && \text{con } u = e^x \\
+(u - 1)(u - 3) &= 0 \\
+u = 1 \quad &\text{o} \quad u = 3
+\end{aligned}
+$$
+
+De $e^x = 1$ sale $x = 0$, y de $e^x = 3$ sale $x = \ln 3$.
+
+**(b)** Con $k = -12$:
+
+$$
+\begin{aligned}
+e^{2x} - 4e^x - 12 &= 0 \\
+u^2 - 4u - 12 &= 0 && \text{con } u = e^x \\
+(u - 6)(u + 2) &= 0 \\
+u = 6 \quad &\text{o} \quad u = -2
+\end{aligned}
+$$
+
+De $e^x = 6$ sale $x = \ln 6$. El valor $u = -2$ no da ninguna solución.
+
+**(c)** La fórmula cuadrática, aplicada a $u^2 - 4u + k = 0$, da
+
+$$
+u = \frac{4 \pm \sqrt{16 - 4k}}{2} = 2 \pm \sqrt{4 - k}
+$$
+
+Cada $u$ positivo da un $x$, que es $\ln u$. Un $u$ que es 0 o negativo no da ninguno. Hay que contar los valores positivos
+de $u$:
+
+| $k$ | Valores de $u$ | Soluciones $x$ |
+|:---|:---|:---|
+| $k>4$ | ninguno: la raíz no es un número real | ninguna |
+| $k=4$ | uno, $u=2$ | una |
+| $0<k<4$ | dos, y los dos son positivos, porque $\sqrt{4-k}<2$ | dos |
+| $k\le 0$ | dos, pero el menor es 0 o negativo, porque $\sqrt{4-k}\ge 2$ | una |
+
+La figura lo muestra. La ecuación se puede leer como $4e^x - e^{2x} = k$, y sus soluciones son las $x$ de los puntos donde
+la recta $y = k$ corta o toca la curva $y = 4e^x - e^{2x}$.
+
+![La curva $y = 4e^x - e^{2x}$ y cuatro rectas $y = k$. Las $x$ de los puntos están redondeadas.](assets/l05_exercises_ej9.svg){#fig-ej9 width="100%" fig-alt="En azul, la curva y = 4e^x menos e^(2x), para x de -4 a 2. A la izquierda está casi pegada al eje x, por encima; sube hasta su punto más alto, en x aproximadamente 0.6931 y y = 4, y después baja con rapidez y sale por abajo de la ventana. Cuatro rectas horizontales grises discontinuas: y = 5 no corta la curva; y = 4 la toca solo en el punto más alto; y = 2 la corta en dos puntos, con x aproximadamente -0.5348 y 1.228; y = -3 la corta en un punto, con x aproximadamente 1.536."}
+
+**(d)** El mayor $k$ que da alguna solución es $4$.
+
+$$
+\begin{aligned}
+e^{2x} - 4e^x + 4 &= 0 \\
+u^2 - 4u + 4 &= 0 && \text{con } u = e^x \\
+(u - 2)^2 &= 0 \\
+u &= 2
+\end{aligned}
+$$
+
+La única solución es $x = \ln 2$. En la figura, es la $x$ del punto más alto de la curva.
+:::
+
+::: {.error-comun}
+**Incorrecto:** en (c), contestar "dos soluciones para todo $k < 4$". Así se cuentan los valores de $u$, no los de $x$.
+
+Con $k = -12$ hay dos valores de $u$, 6 y $-2$, pero una sola solución, $x = \ln 6$. Hay dos soluciones solo si los dos
+valores de $u$ son positivos, es decir, si $0 < k < 4$.
+:::
+
+## Ecuaciones logarítmicas {#sec-logaritmicas}
+
+La sección 3 de la página de conceptos trata las ecuaciones con
+[un solo logaritmo](l05_concept_ecuaciones_exp_log.qmd#c3-forma), con
+[varios](l05_concept_ecuaciones_exp_log.qmd#c3-combinar) y con
+[uno en cada lado](l05_concept_ecuaciones_exp_log.qmd#c3-dos-lados). También explica
+[de dónde sale un candidato falso](l05_concept_ecuaciones_exp_log.qmd#c3-extrana), que se llama solución extraña.
+
+#### Ejercicio 10 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Resuelve $3\log_{2}(x - 5) + 1 = 10$ y comprueba.
+
+::: {.guiado}
+$x =$ [$13$]{.casilla}
+
+::: {.paso}
+Con el logaritmo solo, $\log_{2}(x - 5) =$ [$3$]{.casilla}
+:::
+
+::: {.paso}
+Con cualquier base, pasar a la forma exponencial es decir que lo que está dentro del logaritmo es igual a
+
+- ese valor, elevado a la base
+
+  La que se eleva es la base, y el valor del logaritmo es el exponente. Aquí es $2^3$, no $3^2$.
+- la base por ese valor
+
+  El logaritmo es un exponente, no un factor: la base se eleva a ese valor.
+- [la base, elevada a ese valor]{.correcta}
+:::
+
+::: {.paso}
+Dentro del logaritmo está el número $x - 5 =$ [$8$]{.casilla}
+:::
+
+::: {.paso}
+Entonces $x =$ [$13$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $x = 13$
+
+$$
+\begin{aligned}
+3\log_{2}(x - 5) + 1 &= 10 \\
+3\log_{2}(x - 5) &= 9 && \text{restar 1} \\
+\log_{2}(x - 5) &= 3 && \text{dividir entre 3} \\
+x - 5 &= 2^3 && \text{pasar a la forma exponencial} \\
+x - 5 &= 8 \\
+x &= 13 && \text{sumar 5}
+\end{aligned}
+$$
+
+Comprobación en la ecuación original. Dentro del logaritmo queda $13 - 5 = 8$, que es positivo:
+
+$$
+\begin{aligned}
+3\log_{2}(13 - 5) + 1 &= 3\log_{2} 8 + 1 \\
+&= 3 \cdot 3 + 1 \\
+&= 10
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+$$
+\begin{aligned}
+3\log_{2}(x - 5) &= \log_{2}(3x - 15) && \text{Incorrecto: el coeficiente no multiplica lo que está dentro}
+\end{aligned}
+$$
+
+Un coeficiente entra en el logaritmo como exponente: $3\log_{2}(x - 5)$ es $\log_{2}\left((x - 5)^3\right)$. En esta
+ecuación no hace falta, porque basta con dividir entre 3.
+:::
+::::
+
+:::: {.variante}
+Resuelve $2\log_{5}(x + 3) - 1 = 3$ y comprueba.
+
+::: {.guiado}
+$x =$ [$22$]{.casilla}
+
+::: {.paso}
+Con el logaritmo solo, $\log_{5}(x + 3) =$ [$2$]{.casilla}
+:::
+
+::: {.paso}
+Con cualquier base, pasar a la forma exponencial es decir que lo que está dentro del logaritmo es igual a
+
+- [la base, elevada a ese valor]{.correcta}
+- ese valor, elevado a la base
+
+  La que se eleva es la base, y el valor del logaritmo es el exponente. Aquí es $5^2$, no $2^5$.
+- la base por ese valor
+
+  El logaritmo es un exponente, no un factor: la base se eleva a ese valor.
+:::
+
+::: {.paso}
+Dentro del logaritmo está el número $x + 3 =$ [$25$]{.casilla}
+:::
+
+::: {.paso}
+Entonces $x =$ [$22$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $x = 22$
+
+$$
+\begin{aligned}
+2\log_{5}(x + 3) - 1 &= 3 \\
+2\log_{5}(x + 3) &= 4 && \text{sumar 1} \\
+\log_{5}(x + 3) &= 2 && \text{dividir entre 2} \\
+x + 3 &= 5^2 && \text{pasar a la forma exponencial} \\
+x + 3 &= 25 \\
+x &= 22 && \text{restar 3}
+\end{aligned}
+$$
+
+Comprobación en la ecuación original. Dentro del logaritmo queda $22 + 3 = 25$, que es positivo:
+
+$$
+\begin{aligned}
+2\log_{5}(22 + 3) - 1 &= 2\log_{5} 25 - 1 \\
+&= 2 \cdot 2 - 1 \\
+&= 3
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Resuelve $4\log_{3}(x - 8) + 2 = 10$ y comprueba.
+
+::: {.guiado}
+$x =$ [$17$]{.casilla}
+
+::: {.paso}
+Con el logaritmo solo, $\log_{3}(x - 8) =$ [$2$]{.casilla}
+:::
+
+::: {.paso}
+Con cualquier base, pasar a la forma exponencial es decir que lo que está dentro del logaritmo es igual a
+
+- ese valor, elevado a la base
+
+  La que se eleva es la base, y el valor del logaritmo es el exponente. Aquí es $3^2$, no $2^3$.
+- [la base, elevada a ese valor]{.correcta}
+- la base por ese valor
+
+  El logaritmo es un exponente, no un factor: la base se eleva a ese valor.
+:::
+
+::: {.paso}
+Dentro del logaritmo está el número $x - 8 =$ [$9$]{.casilla}
+:::
+
+::: {.paso}
+Entonces $x =$ [$17$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $x = 17$
+
+$$
+\begin{aligned}
+4\log_{3}(x - 8) + 2 &= 10 \\
+4\log_{3}(x - 8) &= 8 && \text{restar 2} \\
+\log_{3}(x - 8) &= 2 && \text{dividir entre 4} \\
+x - 8 &= 3^2 && \text{pasar a la forma exponencial} \\
+x - 8 &= 9 \\
+x &= 17 && \text{sumar 8}
+\end{aligned}
+$$
+
+Comprobación en la ecuación original. Dentro del logaritmo queda $17 - 8 = 9$, que es positivo:
+
+$$
+\begin{aligned}
+4\log_{3}(17 - 8) + 2 &= 4\log_{3} 9 + 2 \\
+&= 4 \cdot 2 + 2 \\
+&= 10
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 11 (Intermedio)
+
+Resuelve cada ecuación y comprueba cada candidato en la ecuación original.
+
+**(a)** $3 - \ln(2x) = 1$
+
+**(b)** $\log_{6} x + \log_{6}(x + 5) = 2$
+
+**(c)** $\log_{3}(x + 7) - \log_{3}(x - 1) = 2$
+
+**(d)** $\log_{2}(1 - x) + \log_{2}(3 - x) = 3$
+
+**(e)** $\log_{2}(x - 3) - \log_{2}(x - 1) = 1$
+
+::: {.solucion}
+**Respuesta:** (a) $x = \frac{e^2}{2} \approx 3.695$; (b) $x = 4$; (c) $x = 2$; (d) $x = -1$; (e) no hay solución.
+
+**(a)**
+
+$$
+\begin{aligned}
+3 - \ln(2x) &= 1 \\
+\ln(2x) &= 2 && \text{dejar solo el logaritmo} \\
+2x &= e^2 && \text{pasar a la forma exponencial} \\
+x &= \frac{e^2}{2}
+\end{aligned}
+$$
+
+Comprobación: dentro del logaritmo queda $e^2$, que es positivo, y $3 - \ln\left(e^2\right) = 3 - 2 = 1$.
+
+**(b)**
+
+$$
+\begin{aligned}
+\log_{6} x + \log_{6}(x + 5) &= 2 \\
+\log_{6}\left(x(x + 5)\right) &= 2 && \text{ley del producto} \\
+x(x + 5) &= 36 && \text{pasar a la forma exponencial} \\
+x^2 + 5x - 36 &= 0 \\
+(x - 4)(x + 9) &= 0 \\
+x = 4 \quad &\text{o} \quad x = -9
+\end{aligned}
+$$
+
+- Con $x = 4$, dentro quedan 4 y 9, y $\log_{6} 4 + \log_{6} 9 = \log_{6} 36 = 2$. Es solución.
+- Con $x = -9$, dentro quedan $-9$ y $-4$. Esos logaritmos no existen, y el candidato queda rechazado.
+
+**(c)**
+
+$$
+\begin{aligned}
+\log_{3}(x + 7) - \log_{3}(x - 1) &= 2 \\
+\log_{3}\left(\frac{x + 7}{x - 1}\right) &= 2 && \text{ley del cociente} \\[6pt]
+\frac{x + 7}{x - 1} &= 9 && \text{pasar a la forma exponencial} \\[6pt]
+x + 7 &= 9(x - 1) && \text{multiplicar por } x - 1 \\
+x &= 2
+\end{aligned}
+$$
+
+Comprobación: dentro quedan 9 y 1, y $\log_{3} 9 - \log_{3} 1 = 2 - 0 = 2$. Es solución.
+
+**(d)**
+
+$$
+\begin{aligned}
+\log_{2}(1 - x) + \log_{2}(3 - x) &= 3 \\
+\log_{2}\left((1 - x)(3 - x)\right) &= 3 && \text{ley del producto} \\
+(1 - x)(3 - x) &= 8 && \text{pasar a la forma exponencial} \\
+x^2 - 4x - 5 &= 0 \\
+(x + 1)(x - 5) &= 0 \\
+x = -1 \quad &\text{o} \quad x = 5
+\end{aligned}
+$$
+
+- Con $x = -1$, dentro quedan 2 y 4, y $\log_{2} 2 + \log_{2} 4 = 1 + 2 = 3$. Es solución.
+- Con $x = 5$, dentro quedan $-4$ y $-2$. El candidato queda rechazado.
+
+Aquí el candidato negativo es la solución y el positivo es el rechazado.
+
+**(e)**
+
+$$
+\begin{aligned}
+\log_{2}(x - 3) - \log_{2}(x - 1) &= 1 \\
+\log_{2}\left(\frac{x - 3}{x - 1}\right) &= 1 && \text{ley del cociente} \\[6pt]
+\frac{x - 3}{x - 1} &= 2 && \text{pasar a la forma exponencial} \\[6pt]
+x - 3 &= 2(x - 1) && \text{multiplicar por } x - 1 \\
+x &= -1
+\end{aligned}
+$$
+
+Con $x = -1$, dentro quedan $-4$ y $-2$. El único candidato queda rechazado, y la ecuación no tiene solución.
+:::
+
+::: {.error-comun}
+**Incorrecto:** en (d), rechazar $x = -1$ porque es negativo; en (e), contestar $x = -1$ sin comprobar.
+
+El signo de $x$ no decide. Decide el signo de lo que está dentro de cada logaritmo de la ecuación original. Con $x = -1$, en (d)
+quedan 2 y 4, y en (e) quedan $-4$ y $-2$.
+:::
+
+#### Ejercicio 12 (Intermedio)
+
+Resuelve y comprueba.
+
+**(a)** $\ln(5x - 4) = 2\ln x$
+
+**(b)** $\log x + \log(x - 2) = \log(x + 10)$
+
+**(c)** $\log_{7}(3x + 1) = \log_{7}(x - 5)$
+
+::: {.solucion}
+**Respuesta:** (a) $x = 1$ y $x = 4$; (b) $x = 5$; (c) no hay solución.
+
+Con un solo logaritmo en cada lado y la misma base, se iguala lo que está dentro. Después se comprueba.
+
+**(a)**
+
+$$
+\begin{aligned}
+\ln(5x - 4) &= 2\ln x \\
+\ln(5x - 4) &= \ln\left(x^2\right) && \text{ley de la potencia} \\
+5x - 4 &= x^2 && \text{igualar lo que está dentro} \\
+x^2 - 5x + 4 &= 0 \\
+(x - 1)(x - 4) &= 0 \\
+x = 1 \quad &\text{o} \quad x = 4
+\end{aligned}
+$$
+
+- Con $x = 1$, dentro quedan 1 y 1, y los dos lados valen 0.
+- Con $x = 4$, dentro quedan 16 y 4, y $\ln 16 = 2\ln 4$, porque $4^2 = 16$.
+
+Los dos candidatos son soluciones.
+
+**(b)**
+
+$$
+\begin{aligned}
+\log x + \log(x - 2) &= \log(x + 10) \\
+\log\left(x(x - 2)\right) &= \log(x + 10) && \text{ley del producto} \\
+x(x - 2) &= x + 10 && \text{igualar lo que está dentro} \\
+x^2 - 3x - 10 &= 0 \\
+(x - 5)(x + 2) &= 0 \\
+x = 5 \quad &\text{o} \quad x = -2
+\end{aligned}
+$$
+
+- Con $x = 5$, dentro quedan 5, 3 y 15, y $\log 5 + \log 3 = \log 15$. Es solución.
+- Con $x = -2$, dentro de los dos primeros quedan $-2$ y $-4$. El candidato queda rechazado.
+
+**(c)**
+
+$$
+\begin{aligned}
+\log_{7}(3x + 1) &= \log_{7}(x - 5) \\
+3x + 1 &= x - 5 && \text{igualar lo que está dentro} \\
+2x &= -6 \\
+x &= -3
+\end{aligned}
+$$
+
+Con $x = -3$, dentro de los dos logaritmos queda $-8$. Son iguales, pero negativos, y ninguno de los dos logaritmos existe.
+El único candidato queda rechazado, y la ecuación no tiene solución.
+:::
+
+::: {.error-comun}
+En (b), quitar los logaritmos término por término:
+
+$$
+\begin{aligned}
+x + (x - 2) &= x + 10 && \text{Incorrecto: una suma de logaritmos no es el logaritmo de la suma}
+\end{aligned}
+$$
+
+Primero se juntan los dos logaritmos de la izquierda. Lo que queda dentro es un producto:
+
+$$
+\begin{aligned}
+\log\left(x(x - 2)\right) &= \log(x + 10) \\
+x(x - 2) &= x + 10
+\end{aligned}
+$$
+
+En (c) el error es otro: creer que basta con que lo de dentro sea igual. También tiene que ser positivo.
+:::
+
+#### Ejercicio 13 (Intermedio)
+
+En (a), (b) y (c) está lo que escribió un estudiante para resolver la primera ecuación de cada línea. En cada caso, ¿qué
+está mal en la respuesta, qué paso tiene la culpa y por qué ese paso añade o pierde una solución?
+
+**(a)** $\log_{5}\left(x^2\right) = 4$; $\quad 2\log_{5} x = 4$; $\quad \log_{5} x = 2$; $\quad x = 25$.
+
+**(b)** $\log x + \log(x - 15) = 2$; $\quad x^2 - 15x = 100$; $\quad (x - 20)(x + 5) = 0$; $\quad x = 20$ o $x = -5$.
+
+**(c)** $xe^x = 4x$; $\quad e^x = 4$; $\quad x = \ln 4$.
+
+Contesta también:
+
+**(d)** Para resolver $3^x = 8$ se toma $\ln$ de ambos lados. ¿Por qué ese paso no puede añadir ni perder soluciones?
+
+**(e)** $3^x = -2$ no tiene solución y $\log_{3} x = -2$ tiene una. ¿Por qué?
+
+::: {.solucion}
+**Respuesta:** (a) las soluciones son $x = 25$ y $x = -25$, y la segunda se perdió en el primer paso; (b) la única solución
+es $x = 20$, porque el otro candidato entró al combinar los logaritmos y no se comprobó; (c) las soluciones son $x = \ln 4$ y
+$x = 0$, y la segunda se perdió en el primer paso, al dividir entre $x$; (d) los dos lados son positivos y el logaritmo natural es uno
+a uno; (e) una potencia de 3 es positiva, pero un logaritmo puede ser negativo.
+
+**(a)** El número 25 es una solución, y los dos últimos pasos están bien. La culpa es del primero: $2\log_{5} x$ existe solo
+para $x > 0$, mientras que $\log_{5}\left(x^2\right)$ existe para todo $x \neq 0$. Al cambiar uno por otro, los números
+negativos quedan fuera. Sin ese paso:
+
+$$
+\begin{aligned}
+\log_{5}\left(x^2\right) &= 4 \\
+x^2 &= 625 && \text{pasar a la forma exponencial} \\
+x = 25 \quad &\text{o} \quad x = -25
+\end{aligned}
+$$
+
+**(b)** Las cuentas están bien:
+
+$$
+\begin{aligned}
+\log x + \log(x - 15) &= 2 \\
+x(x - 15) &= 100 && \text{combinar y pasar a la forma exponencial} \\
+x = 20 \quad &\text{o} \quad x = -5
+\end{aligned}
+$$
+
+Pero con $x = -5$, dentro de los logaritmos de la ecuación original quedan $-5$ y $-20$, así que $-5$ es una solución extraña. Es solución de $\log\left(x(x - 15)\right) = 2$, porque $(-5)(-20) = 100$, pero no de la ecuación original. Al
+combinar los dos logaritmos en uno, basta con que el producto sea positivo, y eso deja entrar más números. El candidato
+había que comprobarlo. La única solución es $x = 20$: dentro quedan 20 y 5, y $\log 20 + \log 5 = \log 100 = 2$.
+
+**(c)** El valor $x = \ln 4 \approx 1.386$ es una solución, y el último paso está bien. La culpa es del primero: dividir entre
+$x$ supone que $x \neq 0$, pero aquí $x$ puede ser 0, y esa solución se pierde. Al sacar factor común no se pierde nada:
+
+$$
+\begin{aligned}
+xe^x &= 4x \\
+x\left(e^x - 4\right) &= 0 \\
+x = 0 \quad &\text{o} \quad x = \ln 4
+\end{aligned}
+$$
+
+**(d)** Los dos lados de $3^x = 8$ son positivos para todo $x$, así que los dos logaritmos existen. Y $\ln$ es uno a uno:
+si dos números positivos son iguales, sus logaritmos son iguales, y si los logaritmos son iguales, los números también. Las
+dos ecuaciones tienen las mismas soluciones.
+
+**(e)** En $3^x = -2$, el $-2$ es el valor de una potencia de 3, y esas potencias son positivas. En $\log_{3} x = -2$, el
+$-2$ es un exponente, y un exponente puede ser negativo:
+
+$$
+\begin{aligned}
+\log_{3} x &= -2 \\
+x &= 3^{-2} && \text{pasar a la forma exponencial} \\
+x &= \frac{1}{9}
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 14 (Avanzado)
+
+Resuelve (a) y (b).
+
+**(a)** $\left(\log_{2} x\right)^2 - 3\log_{2} x - 4 = 0$
+
+**(b)** $\log_{5} x + 6\log_{x} 5 = 5$
+
+**(c)** Si $u = \log_{2} x$, ¿se rechaza un valor negativo de $u$? ¿Y si $u = e^x$? Explica.
+
+::: {.solucion title="Pista"}
+Para (b): escribe $\log_{x} 5$ con base 5, con el [cambio de base de la L04](l04_concept_leyes_logaritmos.qmd#c3-cambio).
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $x = 16$ y $x = \frac{1}{2}$; (b) $x = 25$ y $x = 125$; (c) con $u = \log_{2} x$, no; con $u = e^x$, sí.
+
+**(a)** La incógnita auxiliar es un logaritmo, $u = \log_{2} x$.
+
+$$
+\begin{aligned}
+\left(\log_{2} x\right)^2 - 3\log_{2} x - 4 &= 0 \\
+u^2 - 3u - 4 &= 0 && \text{con } u = \log_{2} x \\
+(u - 4)(u + 1) &= 0 \\
+u = 4 \quad &\text{o} \quad u = -1
+\end{aligned}
+$$
+
+De $\log_{2} x = 4$ sale $x = 2^4 = 16$, y de $\log_{2} x = -1$ sale $x = 2^{-1} = \frac{1}{2}$. Los dos son positivos, así
+que $\log_{2} x$ existe. Comprobación: con $x = 16$, $4^2 - 3 \cdot 4 - 4 = 0$; con $x = \frac{1}{2}$,
+$(-1)^2 - 3(-1) - 4 = 0$.
+
+El exponente de $\left(\log_{2} x\right)^2$ es del logaritmo, no de $x$, y no baja como coeficiente: esa potencia no es
+$2\log_{2} x$.
+
+**(b)** En $\log_{x} 5$ la incógnita es la base, así que $x$ tiene que ser positivo y distinto de 1. Con base 5:
+
+$$
+\begin{aligned}
+\log_{x} 5 &= \frac{\log_{5} 5}{\log_{5} x} && \text{cambio de base} \\[6pt]
+&= \frac{1}{\log_{5} x}
+\end{aligned}
+$$
+
+Con $u = \log_{5} x$, que no es 0 porque $x \neq 1$:
+
+$$
+\begin{aligned}
+\log_{5} x + 6\log_{x} 5 &= 5 \\
+u + \frac{6}{u} &= 5 \\[6pt]
+u^2 + 6 &= 5u && \text{multiplicar por } u \\
+u^2 - 5u + 6 &= 0 \\
+(u - 2)(u - 3) &= 0 \\
+u = 2 \quad &\text{o} \quad u = 3
+\end{aligned}
+$$
+
+Entonces $x = 5^2 = 25$ o $x = 5^3 = 125$. Los dos son positivos y distintos de 1. Comprobación: con $x = 25$,
+$2 + \frac{6}{2} = 5$; con $x = 125$, $3 + \frac{6}{3} = 5$.
+
+**(c)** Con $u = \log_{2} x$, no se rechaza: un logaritmo toma todos los valores reales, y $\log_{2} x = -1$ tiene la
+solución $x = \frac{1}{2}$. Con $u = e^x$, sí se rechaza: $e^x$ toma solo valores positivos.
+:::
+
+## Tiempo y tasa {#sec-tiempo}
+
+La sección 4 de la página de conceptos calcula
+[los meses que hacen falta](l05_concept_ecuaciones_exp_log.qmd#c4-duplicar),
+[el tiempo y la tasa cuando se capitaliza continuamente](l05_concept_ecuaciones_exp_log.qmd#c4-continuo) y
+[cuándo cambia la cuenta que va delante](l05_concept_ecuaciones_exp_log.qmd#c4-cruce). La fórmula del interés compuesto
+está en [los conceptos de la L01](l01_concept_funciones_exponenciales.qmd#c5-interes).
+
+#### Ejercicio 15 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Se depositan \$3000 al 3.6% de interés anual, capitalizado cada mes, y se quiere llegar a \$4000. ¿Después de cuántos
+meses completos tiene la cuenta al menos esa cantidad? ¿Cuántos años y meses son?
+
+::: {.guiado}
+La cuenta llega después de [$97$]{.casilla} meses completos.
+
+::: {.paso}
+Cada mes, la cantidad se multiplica por $1 + \frac{r}{n} =$ [$1.003$]{.casilla}
+:::
+
+::: {.paso}
+Sea $j$ el número de meses. Al dividir la ecuación entre el depósito, queda
+
+- [$(1.003)^j = \frac{4000}{3000}$]{.correcta}
+- $(1.003)^j = 4000 - 3000$
+
+  El depósito multiplica a la potencia. Se quita dividiendo, no restando.
+- $(3000 \cdot 1.003)^j = 4000$
+
+  El exponente es solo del factor de un mes. El depósito se cuenta una vez, no $j$ veces.
+:::
+
+::: {.paso}
+El número exacto de meses, con 4 cifras significativas, es $j \approx$
+[$\frac{\ln\left(\frac{4}{3}\right)}{\ln 1.003} \approx 96.04$]{.casilla}
+:::
+
+::: {.paso}
+¿Cómo se redondea ese número?
+
+- Al entero más cercano.
+
+  Aquí daría 96, y al mes 96 la cuenta todavía no ha llegado a \$4000.
+- Hacia abajo, porque el último mes no está completo.
+
+  Precisamente por eso falta un mes: el interés se añade cuando el mes termina.
+- [Hacia arriba, porque con menos meses no se llega.]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** después de 97 meses completos, que son 8 años y 1 mes.
+
+El factor de un mes es
+
+$$
+\begin{aligned}
+1 + \frac{0.036}{12} &= 1.003
+\end{aligned}
+$$
+
+Después de $j$ meses hay $3000(1.003)^j$ dólares. Se busca el $j$ que da \$4000:
+
+$$
+\begin{aligned}
+3000(1.003)^j &= 4000 \\
+(1.003)^j &= \frac{4}{3} && \text{dividir entre el depósito} \\[6pt]
+j\ln 1.003 &= \ln\left(\frac{4}{3}\right) && \text{tomar } \ln \text{ de ambos lados y bajar el exponente} \\[6pt]
+j &= \frac{\ln\left(\frac{4}{3}\right)}{\ln 1.003} && \text{dividir entre } \ln 1.003
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+\frac{\ln\left(\frac{4}{3}\right)}{\ln 1.003} &\approx 96.04
+\end{aligned}
+$$
+
+El interés se añade al final de cada mes, así que se redondea hacia arriba. Las cantidades lo confirman:
+
+$$
+\begin{aligned}
+3000(1.003)^{96} &\approx 3999.55 \\
+3000(1.003)^{97} &\approx 4011.55
+\end{aligned}
+$$
+
+Al mes 96 faltan unos centavos, y al mes 97 ya se pasó de \$4000. Para pasar a años, se divide entre 12:
+
+$$
+\begin{aligned}
+97 &= 8 \cdot 12 + 1
+\end{aligned}
+$$
+
+Son 8 años y 1 mes.
+:::
+
+::: {.error-comun}
+Redondear al entero más cercano, 96:
+
+$$
+\begin{aligned}
+3000(1.003)^{96} &= 4000 && \text{Incorrecto: al mes 96 la cuenta todavía está por debajo}
+\end{aligned}
+$$
+
+La cantidad al mes 96 es \$3999.55, menos de \$4000. Hay que esperar a que termine el mes 97:
+
+$$
+\begin{aligned}
+3000(1.003)^{97} &\approx 4011.55
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Se depositan \$800 al 4% de interés anual, capitalizado cada trimestre, y se quiere llegar a \$1200. ¿Después de cuántos
+trimestres completos tiene la cuenta al menos esa cantidad? ¿Cuántos años y meses son?
+
+::: {.guiado}
+La cuenta llega después de [$41$]{.casilla} trimestres completos.
+
+::: {.paso}
+Cada trimestre, la cantidad se multiplica por $1 + \frac{r}{n} =$ [$1.01$]{.casilla}
+:::
+
+::: {.paso}
+Sea $j$ el número de trimestres. Al dividir la ecuación entre el depósito, queda
+
+- $(1.01)^j = 1200 - 800$
+
+  El depósito multiplica a la potencia. Se quita dividiendo, no restando.
+- [$(1.01)^j = \frac{1200}{800}$]{.correcta}
+- $(800 \cdot 1.01)^j = 1200$
+
+  El exponente es solo del factor de un trimestre. El depósito se cuenta una vez, no $j$ veces.
+:::
+
+::: {.paso}
+El número exacto de trimestres, con 4 cifras significativas, es $j \approx$
+[$\frac{\ln\left(\frac{3}{2}\right)}{\ln 1.01} \approx 40.75$]{.casilla}
+:::
+
+::: {.paso}
+¿Cómo se redondea ese número?
+
+- [Hacia arriba, porque con menos trimestres no se llega.]{.correcta}
+- Al entero más cercano.
+
+  Aquí también daría 41, pero la razón es otra. Cuando el entero más cercano queda por debajo del número exacto, la cuenta
+  todavía no ha llegado.
+- Hacia abajo, porque el último trimestre no está completo.
+
+  Precisamente por eso falta un trimestre: el interés se añade cuando el trimestre termina.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** después de 41 trimestres completos, que son 10 años y 3 meses.
+
+El factor de un trimestre es
+
+$$
+\begin{aligned}
+1 + \frac{0.04}{4} &= 1.01
+\end{aligned}
+$$
+
+Después de $j$ trimestres hay $800(1.01)^j$ dólares. Se busca el $j$ que da \$1200:
+
+$$
+\begin{aligned}
+800(1.01)^j &= 1200 \\
+(1.01)^j &= \frac{3}{2} && \text{dividir entre el depósito} \\[6pt]
+j\ln 1.01 &= \ln\left(\frac{3}{2}\right) && \text{tomar } \ln \text{ de ambos lados y bajar el exponente} \\[6pt]
+j &= \frac{\ln\left(\frac{3}{2}\right)}{\ln 1.01} && \text{dividir entre } \ln 1.01
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+\frac{\ln\left(\frac{3}{2}\right)}{\ln 1.01} &\approx 40.75
+\end{aligned}
+$$
+
+Se redondea hacia arriba. Las cantidades lo confirman:
+
+$$
+\begin{aligned}
+800(1.01)^{40} &\approx 1191.09 \\
+800(1.01)^{41} &\approx 1203.00
+\end{aligned}
+$$
+
+Para pasar a años, se divide entre 4:
+
+$$
+\begin{aligned}
+41 &= 10 \cdot 4 + 1
+\end{aligned}
+$$
+
+Son 10 años y un trimestre, es decir, 10 años y 3 meses.
+:::
+::::
+
+:::: {.variante}
+Se depositan \$2500 al 2.4% de interés anual, capitalizado cada mes, y se quiere llegar a \$4500. ¿Después de cuántos
+meses completos tiene la cuenta al menos esa cantidad? ¿Cuántos años y meses son?
+
+::: {.guiado}
+La cuenta llega después de [$295$]{.casilla} meses completos.
+
+::: {.paso}
+Cada mes, la cantidad se multiplica por $1 + \frac{r}{n} =$ [$1.002$]{.casilla}
+:::
+
+::: {.paso}
+Sea $j$ el número de meses. Al dividir la ecuación entre el depósito, queda
+
+- $(1.002)^j = 4500 - 2500$
+
+  El depósito multiplica a la potencia. Se quita dividiendo, no restando.
+- $(2500 \cdot 1.002)^j = 4500$
+
+  El exponente es solo del factor de un mes. El depósito se cuenta una vez, no $j$ veces.
+- [$(1.002)^j = \frac{4500}{2500}$]{.correcta}
+:::
+
+::: {.paso}
+El número exacto de meses, con 4 cifras significativas, es $j \approx$
+[$\frac{\ln\left(\frac{9}{5}\right)}{\ln 1.002} \approx 294.2$]{.casilla}
+:::
+
+::: {.paso}
+¿Cómo se redondea ese número?
+
+- Al entero más cercano.
+
+  Aquí daría 294, y al mes 294 la cuenta todavía no ha llegado a \$4500.
+- [Hacia arriba, porque con menos meses no se llega.]{.correcta}
+- Hacia abajo, porque el último mes no está completo.
+
+  Precisamente por eso falta un mes: el interés se añade cuando el mes termina.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** después de 295 meses completos, que son 24 años y 7 meses.
+
+El factor de un mes es
+
+$$
+\begin{aligned}
+1 + \frac{0.024}{12} &= 1.002
+\end{aligned}
+$$
+
+Después de $j$ meses hay $2500(1.002)^j$ dólares. Se busca el $j$ que da \$4500:
+
+$$
+\begin{aligned}
+2500(1.002)^j &= 4500 \\
+(1.002)^j &= \frac{9}{5} && \text{dividir entre el depósito} \\[6pt]
+j\ln 1.002 &= \ln\left(\frac{9}{5}\right) && \text{tomar } \ln \text{ de ambos lados y bajar el exponente} \\[6pt]
+j &= \frac{\ln\left(\frac{9}{5}\right)}{\ln 1.002} && \text{dividir entre } \ln 1.002
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+\frac{\ln\left(\frac{9}{5}\right)}{\ln 1.002} &\approx 294.2
+\end{aligned}
+$$
+
+Se redondea hacia arriba. Las cantidades lo confirman:
+
+$$
+\begin{aligned}
+2500(1.002)^{294} &\approx 4498.32 \\
+2500(1.002)^{295} &\approx 4507.31
+\end{aligned}
+$$
+
+Para pasar a años, se divide entre 12:
+
+$$
+\begin{aligned}
+295 &= 24 \cdot 12 + 7
+\end{aligned}
+$$
+
+Son 24 años y 7 meses.
+:::
+::::
+:::::
+
+#### Ejercicio 16 (Intermedio)
+
+Una cuenta capitaliza continuamente al 4.2% de interés anual. Se depositan \$2800.
+
+**(a)** ¿En cuántos años llega a \$4000?
+
+**(b)** ¿En cuántos años se duplica el depósito, y en cuántos se multiplica por 4? Compara los dos tiempos y explica la
+relación con una ley de logaritmos.
+
+**(c)** ¿Con qué tasa se duplicaría en 12 años?
+
+**(d)** ¿Cuánto tarda en triplicarse con la primera tasa? ¿Es tres medios del tiempo que tarda en duplicarse?
+
+::: {.solucion}
+**Respuesta:** (a) $t = \frac{\ln\left(\frac{10}{7}\right)}{0.042} \approx 8.492$ años; (b) unos 16.50 años y unos 33.01 años,
+exactamente el doble, porque $\ln 4 = 2\ln 2$; (c) una tasa de 5.776%, aproximadamente; (d) unos 26.16 años, y no es tres medios.
+
+**(a)**
+
+$$
+\begin{aligned}
+2800e^{0.042t} &= 4000 \\
+e^{0.042t} &= \frac{10}{7} && \text{dividir entre el depósito} \\[6pt]
+0.042t &= \ln\left(\frac{10}{7}\right) && \text{tomar } \ln \text{ de ambos lados} \\[6pt]
+t &= \frac{\ln\left(\frac{10}{7}\right)}{0.042}
+\end{aligned}
+$$
+
+**(b)** Duplicarse es $e^{0.042t} = 2$, y multiplicarse por 4 es $e^{0.042t} = 4$. El depósito no influye.
+
+$$
+\begin{aligned}
+\frac{\ln 2}{0.042} &\approx 16.50 \\[6pt]
+\frac{\ln 4}{0.042} &\approx 33.01
+\end{aligned}
+$$
+
+El segundo tiempo es exactamente el doble del primero. Lo dice la ley de la potencia:
+
+$$
+\begin{aligned}
+\ln 4 &= \ln\left(2^2\right) \\
+&= 2\ln 2
+\end{aligned}
+$$
+
+En los valores de calculadora parece que no, pero es por el redondeo.
+
+**(c)** La incógnita es $r$, con $t = 12$.
+
+$$
+\begin{aligned}
+e^{12r} &= 2 \\
+12r &= \ln 2 \\
+r &= \frac{\ln 2}{12}
+\end{aligned}
+$$
+
+Son aproximadamente 0.05776, es decir, 5.776%.
+
+**(d)** Triplicarse es $e^{0.042t} = 3$.
+
+$$
+\begin{aligned}
+\frac{\ln 3}{0.042} &\approx 26.16
+\end{aligned}
+$$
+
+No es tres medios del tiempo de duplicarse. El cociente de los dos tiempos es $\frac{\ln 3}{\ln 2}$, y sería $\frac{3}{2}$ solo si
+$2^{3/2}$ fuera 3. No lo es: el cuadrado de $2^{3/2}$ es $2^3 = 8$, y el de 3 es 9.
+:::
+
+::: {.error-comun}
+En (a), restar el depósito en vez de dividir:
+
+$$
+\begin{aligned}
+0.042t &= \ln(4000 - 2800) && \text{Incorrecto: el depósito multiplica, así que se quita dividiendo}
+\end{aligned}
+$$
+
+El logaritmo es el del cociente de las dos cantidades:
+
+$$
+\begin{aligned}
+e^{0.042t} &= \frac{4000}{2800} \\[6pt]
+0.042t &= \ln\left(\frac{4000}{2800}\right)
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 17 (Intermedio)
+
+La cuenta 1 añade un bono de \$200 al abrirla y paga 3.1% de interés anual. La cuenta 2 no da bono y paga 4.6%. Las dos
+capitalizan continuamente. Una persona deposita \$4000 y otra deposita \$1000.
+
+**(a)** ¿Cuándo tienen las dos cuentas la misma cantidad, con el depósito de \$4000?
+
+**(b)** ¿Y con el de \$1000?
+
+**(c)** Las dos personas necesitan el dinero en 6 años. ¿Qué cuenta le conviene a cada una?
+
+**(d)** ¿Qué dice la ecuación si la cuenta 2 paga la misma tasa que la cuenta 1?
+
+::: {.solucion}
+**Respuesta:** (a) a los $\frac{\ln 1.05}{0.015} \approx 3.253$ años; (b) a los $\frac{\ln 1.2}{0.015} \approx 12.15$
+años; (c) a la primera persona, la cuenta 2, y a la segunda, la cuenta 1; (d) que las dos cuentas nunca tienen la misma
+cantidad: la cuenta 1 va siempre delante.
+
+**(a)** Con el bono, la cuenta 1 empieza con \$4200.
+
+$$
+\begin{aligned}
+4200e^{0.031t} &= 4000e^{0.046t} \\
+1.05e^{0.031t} &= e^{0.046t} && \text{dividir entre 4000} \\
+1.05 &= e^{0.015t} && \text{dividir entre } e^{0.031t} \\
+0.015t &= \ln 1.05 && \text{tomar } \ln \text{ de ambos lados} \\
+t &= \frac{\ln 1.05}{0.015}
+\end{aligned}
+$$
+
+**(b)** La cuenta 1 empieza con \$1200. Los pasos son los mismos, con otro cociente:
+
+$$
+\begin{aligned}
+1200e^{0.031t} &= 1000e^{0.046t} \\
+1.2 &= e^{0.015t} \\
+t &= \frac{\ln 1.2}{0.015}
+\end{aligned}
+$$
+
+**(c)** Al principio va delante la cuenta 1, por el bono. Después del momento en que se igualan va delante la cuenta 2, que
+tiene la tasa mayor. Para la primera persona, 6 años ya es después del cambio. Para la segunda, todavía es antes. Las
+cantidades a los 6 años:
+
+| Depósito | Cuenta 1 | Cuenta 2 | Conviene |
+|:---|---:|---:|:---|
+| \$4000 | \$5058.57 | \$5271.39 | la cuenta 2 |
+| \$1000 | \$1445.31 | \$1317.85 | la cuenta 1 |
+
+**(d)** Con la misma tasa, los exponentes son iguales. Al dividir queda $1.05 = e^0 = 1$ con el primer depósito, y $1.2 = 1$
+con el segundo. Las dos igualdades son falsas para todo $t$: las cuentas nunca tienen la misma cantidad. La cuenta 1 empieza
+con más y crece al mismo ritmo, así que va siempre delante.
+:::
+
+::: {.error-comun}
+**Incorrecto:** en (c), dar la misma respuesta a las dos personas, "la cuenta 2, porque su tasa es mayor".
+
+La tasa mayor gana al final, pero hay que ver cuándo. El mismo bono es el 5% de \$4000 y el 20% de \$1000, y la cuenta 2
+tarda más en alcanzar una ventaja mayor.
+:::
+
+## Juicio y transferencia {#sec-juicio}
+
+Aquí se juzga con lo de las secciones anteriores. En la página de conceptos, la pregunta
+[¿siempre hay que comprobar?](l05_concept_ecuaciones_exp_log.qmd#pregunta-frecuente) reúne los pasos que pueden añadir o
+perder soluciones.
+
+#### Ejercicio 18 (Intermedio)
+
+Di si cada afirmación es verdadera o falsa, y explica por qué.
+
+**(1)** $2 \cdot 3^x = 18$ y $6^x = 18$ tienen la misma solución.
+
+**(2)** $x = -4$ es una solución de $\log(6 - x) = 1$.
+
+**(3)** $x = -2$ es una solución de $5^x = -25$.
+
+**(4)** La única solución de $\log_{3}\left(x^2\right) = 4$ es 9.
+
+**(5)** Los dos lados de $e^{3x} = 11e^x$ se pueden dividir entre $e^x$ sin perder ninguna solución.
+
+**(6)** Si se capitaliza continuamente, un depósito se duplica al 4% en la mitad del tiempo que necesita al 2%.
+
+**(7)** A una tasa fija, capitalizando continuamente, un depósito tarda el doble en triplicarse que en duplicarse.
+
+**(8)** La única solución de $2^x = 3^x$ es 0.
+
+::: {.solucion}
+**Respuesta:** (1) F; (2) V; (3) F; (4) F; (5) V; (6) V; (7) F; (8) V.
+
+**(1)** Falsa. La solución de $2 \cdot 3^x = 18$ es $x = 2$, porque $3^2 = 9$. Pero $6^2 = 36$, no 18. El coeficiente 2 no se
+multiplica con la base.
+
+**(2)** Verdadera. Dentro del logaritmo queda $6 - (-4) = 10$, y $\log 10 = 1$. Que $-4$ sea negativo no importa: lo que tiene
+que ser positivo es lo que está dentro del logaritmo.
+
+**(3)** Falsa. $5^{-2} = \frac{1}{25}$, no $-25$. Ninguna potencia de 5 es negativa, así que la ecuación no tiene solución.
+
+**(4)** Falsa. La forma exponencial es $x^2 = 81$, y las soluciones son dos: $x = 9$ y $x = -9$.
+
+**(5)** Verdadera. $e^x$ nunca es 0. Queda $e^{2x} = 11$, con la solución $x = \frac{\ln 11}{2} \approx 1.199$.
+
+**(6)** Verdadera. El tiempo para duplicarse es $\frac{\ln 2}{r}$. Con el doble de la tasa, el tiempo es la mitad.
+
+**(7)** Falsa. En el doble del tiempo que tarda en duplicarse, el depósito se duplica dos veces: se multiplica por 4, no por 3.
+Triplicarse toma menos.
+
+**(8)** Verdadera. Como $2^x$ nunca es 0, se puede dividir entre él. Queda $\left(\frac{3}{2}\right)^x = 1$, que solo se cumple con
+$x = 0$.
+:::
+
+#### Ejercicio 19 (Avanzado)
+
+Subir una octava multiplica por 2 la frecuencia de un sonido. Un instrumento divide la octava en pasos iguales: cada paso
+multiplica la frecuencia por el mismo número.
+
+**(a)** Con 12 pasos, ¿cuál es ese número?
+
+**(b)** Para multiplicar la frecuencia por $\frac{3}{2}$ (un intervalo que se llama *quinta*), ¿cuántos de los 12 pasos hacen
+falta? Toma el número entero de pasos más cercano: ¿por cuánto multiplican?
+
+**(c)** Contesta lo mismo con 19 pasos por octava.
+
+**(d)** La *tercera* multiplica por $\frac{5}{4}$. Haz (b) y (c) para ella.
+
+**(e)** ¿Cuántos pasos escogerías para una música que se apoya en las quintas? ¿Y en las terceras? ¿Y si cada paso
+necesita su propia tecla, y cada tecla encarece el instrumento?
+
+::: {.solucion title="Pista"}
+Para (b): 12 pasos multiplican por 2. ¿Por cuánto multiplican $x$ pasos?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $2^{1/12} \approx 1.059$; (b) $x \approx 7.020$, es decir, 7 pasos, que multiplican por 1.498; (c)
+$x \approx 11.11$, es decir, 11 pasos, que multiplican por 1.494; (d) con 12, $x \approx 3.863$, 4 pasos y factor 1.260; con 19,
+$x \approx 6.117$, 6 pasos y factor 1.245; (e) para las quintas, 12; para las terceras, 19, si se acepta el precio de 7 teclas más
+en cada octava.
+
+**(a)** Si cada paso multiplica por un mismo número y 12 pasos multiplican por 2, ese número elevado a la 12 es 2. Es
+$2^{1/12} \approx 1.059$.
+
+**(b)** Entonces $x$ pasos multiplican por $\left(2^{1/12}\right)^x = 2^{x/12}$.
+
+$$
+\begin{aligned}
+2^{x/12} &= \frac{3}{2} \\[6pt]
+\frac{x}{12}\ln 2 &= \ln\left(\frac{3}{2}\right) && \text{tomar } \ln \text{ de ambos lados} \\[6pt]
+x &= \frac{12\ln\left(\frac{3}{2}\right)}{\ln 2}
+\end{aligned}
+$$
+
+El valor es $x \approx 7.020$. Con 7 pasos, el factor es $2^{7/12} \approx 1.498$, muy cerca de $\frac{3}{2}$.
+
+**(c)** Con 19 pasos, $x$ pasos multiplican por $2^{x/19}$. La ecuación $2^{x/19} = \frac{3}{2}$ da $x \approx 11.11$. Con 11
+pasos, el factor es $2^{11/19} \approx 1.494$.
+
+**(d)** Con 12 pasos, $2^{x/12} = \frac{5}{4}$ da $x \approx 3.863$. Con 4 pasos, el factor es $2^{4/12} \approx 1.260$. Con 19 pasos,
+$2^{x/19} = \frac{5}{4}$ da $x \approx 6.117$. Con 6 pasos, el factor es $2^{6/19} \approx 1.245$.
+
+**(e)** La distancia entre cada factor, sin redondear, y el número que se busca:
+
+| Intervalo | Con 12 pasos | Con 19 pasos | Queda más cerca |
+|:---|---:|---:|:---|
+| quinta, $\frac{3}{2}$ | 0.0017 | 0.0062 | 12 pasos |
+| tercera, $\frac{5}{4}$ | 0.0099 | 0.0053 | 19 pasos |
+
+Para las quintas conviene 12, que además tiene menos teclas. Para las terceras, 19 se acerca más, pero cuesta 7 teclas más en
+cada octava. Si el precio pesa más que esa diferencia, 12. Para las terceras, cualquiera de las dos elecciones está bien si se
+razona con las distancias y con el precio.
+:::
+
+::: {.error-comun}
+En (b), contestar 6 pasos porque $\frac{3}{2}$ está a mitad de camino entre 1 y 2:
+
+$$
+\begin{aligned}
+2^{6/12} &= \frac{3}{2} && \text{Incorrecto: cada paso multiplica, no suma}
+\end{aligned}
+$$
+
+Con 6 pasos, dos veces seguidas, se llega a la octava. El factor de 6 pasos es el número que multiplicado por sí mismo da 2:
+
+$$
+\begin{aligned}
+2^{6/12} &= \sqrt{2}
+\end{aligned}
+$$
+:::
+
+## Casos especiales y errores comunes {#sec-casos}
+
+La página de conceptos tiene [otros cuatro errores](l05_concept_ecuaciones_exp_log.qmd#errores-comunes).
+
+::: {.error-comun}
+**Bajar un exponente de dos términos sin paréntesis.** Para resolver $6^x = 3^{x + 2}$:
+
+$$
+\begin{aligned}
+x\ln 6 &= x + 2\ln 3 && \text{Incorrecto: } \ln 3 \text{ multiplica a todo el exponente}
+\end{aligned}
+$$
+
+Así sale $x \approx 2.775$, que no es la solución. El exponente $x + 2$ baja entre paréntesis:
+
+$$
+\begin{aligned}
+x\ln 6 &= (x + 2)\ln 3 \\
+x(\ln 6 - \ln 3) &= 2\ln 3 \\
+x &= \frac{2\ln 3}{\ln 6 - \ln 3}
+\end{aligned}
+$$
+
+La solución es $x \approx 3.170$.
+:::
+
+::: {.error-comun}
+**Bajar el exponente de un logaritmo.** "Por la ley de la potencia, para todo $x > 0$":
+
+$$
+\begin{aligned}
+(\ln x)^2 &= 2\ln x && \text{Incorrecto: el exponente es del logaritmo, no de } x
+\end{aligned}
+$$
+
+La ley de la potencia dice otra cosa, $\ln\left(x^2\right) = 2\ln x$ para $x > 0$. En cambio, $(\ln x)^2 = 2\ln x$ es una
+ecuación, que se cumple solo con algunos números:
+
+$$
+\begin{aligned}
+(\ln x)^2 - 2\ln x &= 0 \\
+(\ln x)(\ln x - 2) &= 0 && \text{factor común } \ln x \\
+\ln x = 0 \quad &\text{o} \quad \ln x = 2
+\end{aligned}
+$$
+
+Tiene dos soluciones: $x = 1$ y $x = e^2 \approx 7.389$.
+:::
+
+::: {.error-comun}
+**Cambiar una resta de logaritmos por un cociente de logaritmos.** Para resolver $\log_{5} x - \log_{5} 4 = 2$:
+
+$$
+\begin{aligned}
+\frac{\log_{5} x}{\log_{5} 4} &= 2 && \text{Incorrecto: el cociente va dentro de un solo logaritmo}
+\end{aligned}
+$$
+
+Así sale $x = 16$, que no es la solución. La resta es el logaritmo del cociente:
+
+$$
+\begin{aligned}
+\log_{5}\left(\frac{x}{4}\right) &= 2 && \text{ley del cociente} \\[6pt]
+\frac{x}{4} &= 25 && \text{pasar a la forma exponencial} \\[6pt]
+x &= 100
+\end{aligned}
+$$
+
+Comprobación: dentro de los logaritmos quedan 100 y 4, y $\log_{5} 100 - \log_{5} 4 = \log_{5} 25 = 2$.
+:::
+
+::: {.error-comun}
+**Redondear un logaritmo demasiado pronto.** Se depositan \$2000 en una cuenta que capitaliza cada mes, con factor mensual
+1.0045. ¿Cuántos meses completos hacen falta para llegar a \$5000? La ecuación es $(1.0045)^j = 2.5$. Con $\ln 1.0045$
+redondeado a 4 decimales, 0.0045:
+
+$$
+\begin{aligned}
+j &= \frac{\ln 2.5}{0.0045} && \text{Incorrecto: el divisor ya está redondeado}
+\end{aligned}
+$$
+
+Ese cociente es aproximadamente 203.6, y se contestaría 204 meses. Pero al mes 204 hay \$4998.25, y todavía no se llega. El
+cociente de logaritmos se calcula de una vez, y solo su resultado se redondea hacia arriba:
+
+$$
+\begin{aligned}
+\frac{\ln 2.5}{\ln 1.0045} &\approx 204.1
+\end{aligned}
+$$
+
+Hacen falta 205 meses, y entonces hay \$5020.74.
+:::

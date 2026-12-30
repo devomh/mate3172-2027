@@ -1,0 +1,560 @@
+---
+title: "Ecuaciones exponenciales y logarítmicas: resolver, comprobar y calcular tiempos"
+unit: "A"
+lesson: 5
+type: concept
+tags: [ecuaciones exponenciales, ecuaciones logarítmicas, solución extraña, interés compuesto]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Objetivos de aprendizaje
+
+Al terminar esta lección podrás:
+
+- **Resolver** ecuaciones exponenciales: (a) dejar sola la potencia y tomar logaritmos; (b) con la incógnita en dos exponentes; (c) por factorización, con una cuadrática en $a^x$ o un factor común. *(Aplicar)*
+- **Resolver** ecuaciones logarítmicas: (a) con un solo logaritmo, que se deja solo y se pasa a la forma exponencial; (b) con varios, combinados en uno o con uno en cada lado. *(Aplicar)*
+- **Explicar** (a) por qué un paso puede traer un candidato que no es solución; (b) por qué un paso puede perder una solución; (c) por qué una ecuación, o uno de sus factores, no tiene ninguna. *(Comprender)*
+- **Hallar**, para una inversión, (a) el tiempo que tarda con $n$ capitalizaciones al año, en períodos completos; (b) el tiempo o la tasa, si se capitaliza continuamente. *(Aplicar)*
+- **Juzgar** (a) afirmaciones sobre cómo se resuelven estas ecuaciones; (b) cuál de dos opciones sirve para un propósito, resolviendo las ecuaciones que las comparan. *(Evaluar)*
+
+> **Dónde encaja:** La [L04](l04_concept_leyes_logaritmos.qmd) dio las leyes de logaritmos y mostró que combinar puede cambiar el dominio. Esta lección usa las dos cosas para resolver ecuaciones.
+> La L06 sigue con modelos de crecimiento y decaimiento.
+
+> **Práctica:** [Ejercicios resueltos](l05_exercises_ecuaciones_exp_log.qmd)
+
+> **En clase y después.** La clase recorre Por qué importa y las secciones de la 1 a la 4. Lo
+> marcado **Para leer después** amplía la lección. Los errores comunes, la pregunta frecuente y los
+> ejercicios son para repasar.
+
+## Por qué importa {#por-que-importa}
+
+**¿Quién duplica primero?** Una persona deposita \$500 y otra deposita \$5000 en cuentas iguales, que pagan 4.8% de interés anual capitalizado mensualmente. Ninguna de las dos añade ni retira dinero. ¿Cuál duplica primero su depósito, y cuándo?
+
+La [fórmula del interés compuesto](l01_concept_funciones_exponenciales.qmd#c5-interes) de la L01 da la cantidad cuando se conoce el tiempo. Aquí es al revés: se conoce la cantidad y se busca el tiempo. Cada mes, el dinero se multiplica por $1 + \frac{0.048}{12} = 1.004$. Para el primer depósito, la ecuación es
+
+$$
+500(1.004)^{12t} = 1000
+$$
+
+y la incógnita $t$ está en el exponente. Las secciones 1 a 3 resuelven ecuaciones como esta y otras con la incógnita dentro de un logaritmo. La sección 4 [responde la pregunta](#c4-duplicar).
+
+## 1. La incógnita en el exponente
+
+[]{#c1-bajar}Una **ecuación exponencial** tiene la incógnita en un exponente. La L03 [resolvió dos](l03_concept_funciones_logaritmicas.qmd#c4-cuando), con bases $e$ y 10: bastaba con pasar a la forma logarítmica. Con otra base se toma el logaritmo natural de ambos lados, y la [ley de la potencia](l04_concept_leyes_logaritmos.qmd#c1-leyes) baja el exponente. La incógnita queda entonces en un producto.
+
+En general, si $a$ es una base, $E$ es un exponente que contiene la incógnita y $c > 0$:
+
+$$
+a^{E} = c \iff E\ln a = \ln c
+$$
+
+La flecha va en las dos direcciones. Los dos lados de $a^{E} = c$ son positivos, y $\ln$ es uno a uno: dos números positivos son iguales exactamente cuando sus logaritmos son iguales. Por eso el paso no añade ni pierde soluciones.
+
+**Ejemplo.** Resolver $7^{x - 3} = 40$.
+
+Primero, una estimación: $7^1 = 7$, $7^2 = 49$ y $7 < 40 < 49$, así que $x - 3$ está entre 1 y 2. Ahora se resuelve:
+
+$$
+\begin{aligned}
+7^{x - 3} &= 40 \\
+\ln\left(7^{x - 3}\right) &= \ln 40 && \text{se toma el logaritmo de ambos lados} \\
+(x - 3)\ln 7 &= \ln 40 && \text{se baja el exponente} \\[6pt]
+x - 3 &= \frac{\ln 40}{\ln 7} && \text{se divide entre } \ln 7 \\[6pt]
+x &= 3 + \frac{\ln 40}{\ln 7} && \text{se suma 3}
+\end{aligned}
+$$
+
+Ese es el valor exacto. Con calculadora (en esta página, sus valores se dan con 4 cifras significativas):
+
+$$
+\frac{\ln 40}{\ln 7} \approx 1.896
+$$
+
+$$
+3 + \frac{\ln 40}{\ln 7} \approx 4.896
+$$
+
+El cociente está entre 1 y 2, como se estimó. Para comprobar, se pone $x = 4.896$ en la ecuación original:
+
+$$
+7^{4.896 - 3} = 7^{1.896} \approx 40.02
+$$
+
+No da exactamente 40 porque $x$ está redondeado. Con $\log$ en lugar de $\ln$ se llega al mismo resultado, por el cambio de base: $\frac{\log 40}{\log 7} = \frac{\ln 40}{\ln 7}$.
+
+### Primero, la potencia sola {#c1-aislar}
+
+En $3e^{2x} - 4 = 11$, la potencia $e^{2x}$ no está sola. Antes de tomar logaritmos se quita lo que está sumado o restado, y después el coeficiente. Hay una razón para cada cosa:
+
+- El logaritmo de una suma o de una resta no tiene ley: $\ln\left(3e^{2x} - 4\right)$ no se puede separar.
+- En $3e^{2x}$, el exponente $2x$ es solo de $e$, no del 3.
+
+**Ejemplo 1.** Resolver $3e^{2x} - 4 = 11$.
+
+$$
+\begin{aligned}
+3e^{2x} - 4 &= 11 \\
+3e^{2x} &= 15 && \text{se suma 4} \\
+e^{2x} &= 5 && \text{se divide entre 3} \\
+2x &= \ln 5 && \text{se toma el logaritmo natural} \\[6pt]
+x &= \frac{\ln 5}{2} && \text{se divide entre 2}
+\end{aligned}
+$$
+
+Con calculadora, $\frac{\ln 5}{2} \approx 0.8047$.
+
+**Ejemplo 2.** Resolver $6 + 2 \cdot 3^x = 4$.
+
+$$
+\begin{aligned}
+6 + 2 \cdot 3^x &= 4 \\
+2 \cdot 3^x &= -2 && \text{se resta 6} \\
+3^x &= -1 && \text{se divide entre 2}
+\end{aligned}
+$$
+
+Pero $3^x > 0$ para todo $x$, así que la ecuación **no tiene solución**. No hizo falta ningún logaritmo para verlo.
+
+::: {.callout-important title="Mira el número antes de tomar logaritmos"}
+Si la potencia sola queda igual a 0 o a un número negativo, la ecuación no tiene solución, porque $a^{E} > 0$.
+:::
+
+### La incógnita en dos exponentes {#c1-dos-lados}
+
+Cuando hay una potencia en cada lado, el primer intento es escribir las dos con la misma base, sin usar logaritmos. Si se puede, se igualan los exponentes, porque una función exponencial es uno a uno.
+
+**Ejemplo 1.** Resolver $8^x = 4^{x + 5}$. Los números 8 y 4 son potencias de 2: $8 = 2^3$ y $4 = 2^2$.
+
+$$
+\begin{aligned}
+8^x &= 4^{x + 5} \\
+2^{3x} &= 2^{2x + 10} && \text{potencias de 2} \\
+3x &= 2x + 10 && \text{se igualan los exponentes} \\
+x &= 10 && \text{se resta } 2x
+\end{aligned}
+$$
+
+Al pasar de $4^{x + 5}$ a base 2, el exponente completo se multiplica por 2: $2(x + 5) = 2x + 10$.
+
+**Ejemplo 2.** Resolver $3^x = 2^{x + 4}$. Aquí no se ve una base común para 3 y 2. Se toma $\ln$ de ambos lados, y cada exponente baja completo, con paréntesis si tiene dos términos:
+
+$$
+\begin{aligned}
+3^x &= 2^{x + 4} \\
+x\ln 3 &= (x + 4)\ln 2 && \text{se toma } \ln \text{ y bajan los exponentes} \\
+x\ln 3 &= x\ln 2 + 4\ln 2 && \text{se distribuye } \ln 2 \\
+x\ln 3 - x\ln 2 &= 4\ln 2 && \text{se juntan los términos con } x \\
+x(\ln 3 - \ln 2) &= 4\ln 2 && \text{se saca el factor común } x \\[6pt]
+x &= \frac{4\ln 2}{\ln 3 - \ln 2} && \text{se divide entre } \ln 3 - \ln 2
+\end{aligned}
+$$
+
+Desde la segunda línea, la ecuación es lineal: $\ln 3$ y $\ln 2$ son números, los coeficientes de $x$. Con calculadora:
+
+$$
+\frac{4\ln 2}{\ln 3 - \ln 2} \approx 6.838
+$$
+
+El denominador es una diferencia de dos logaritmos. No es $\ln (3 - 2)$, que es $\ln 1 = 0$.
+
+## 2. Factorizar
+
+[]{#c2-cuadratica}En $e^{2x} + 2e^x - 15 = 0$ hay dos potencias distintas y un número, y no se ve cómo dejar una potencia sola. Pero una potencia es el cuadrado de la otra: $e^{2x} = \left(e^x\right)^2$. Si $e^x$ se llama $u$, la ecuación es una cuadrática en $u$. Por eso se llama **ecuación de tipo cuadrático**. Lo mismo vale con cualquier base $a$:
+
+$$
+u = a^x \quad \text{y} \quad a^{2x} = \left(a^x\right)^2 = u^2
+$$
+
+Se resuelve en $u$ y después se vuelve a $x$. Cada $u > 0$ da una solución, $x = \log_a u$. Un $u \le 0$ no da ninguna, porque $a^x > 0$.
+
+**Ejemplo 1.** Resolver $e^{2x} + 2e^x - 15 = 0$. Con $u = e^x$:
+
+$$
+\begin{aligned}
+u^2 + 2u - 15 &= 0 \\
+(u - 3)(u + 5) &= 0 && \text{se factoriza} \\
+u &= 3 \text{ o } u = -5 && \text{uno de los factores es 0}
+\end{aligned}
+$$
+
+Falta volver a $x$ con cada valor:
+
+- $e^x = 3$ da $x = \ln 3 \approx 1.099$.
+- $e^x = -5$ no da ninguna solución: $-5$ no es un valor de $e^x$.
+
+La única solución es $x = \ln 3$. Al comprobar, $e^{\ln 3} = 3$ y $3^2 + 2 \cdot 3 - 15 = 0$.
+
+**Ejemplo 2.** Resolver $9^x - 10 \cdot 3^x + 9 = 0$. Como $9 = 3^2$, se cumple que $9^x = 3^{2x} = \left(3^x\right)^2$, y se usa $u = 3^x$:
+
+$$
+\begin{aligned}
+u^2 - 10u + 9 &= 0 \\
+(u - 1)(u - 9) &= 0 && \text{se factoriza} \\
+u &= 1 \text{ o } u = 9 && \text{uno de los factores es 0}
+\end{aligned}
+$$
+
+Los dos valores son positivos, y ambos son potencias de 3: $3^x = 1$ da $x = 0$, y $3^x = 9$ da $x = 2$. La ecuación tiene dos soluciones, 0 y 2, y no hizo falta calculadora.
+
+En una ecuación de tipo cuadrático en $a^x$ hay tantas soluciones como valores positivos distintos de $u$: una en el primer ejemplo y dos en el segundo.
+
+### Un factor común {#c2-factor}
+
+En $x^2 e^{-x} = 6xe^{-x}$, los dos lados comparten factores: la potencia $e^{-x}$ y una $x$. Se pasa todo a un lado y se saca el factor común. Un producto es 0 solo cuando uno de sus factores es 0, así que se iguala a 0 cada factor.
+
+$$
+\begin{aligned}
+x^2 e^{-x} &= 6xe^{-x} \\
+x^2 e^{-x} - 6xe^{-x} &= 0 && \text{se pasa todo a un lado} \\
+x(x - 6)e^{-x} &= 0 && \text{se saca el factor común} \\
+x &= 0 \text{ o } x = 6 && e^{-x} \text{ nunca es 0}
+\end{aligned}
+$$
+
+La ecuación tiene dos soluciones, 0 y 6.
+
+¿Y si se divide en lugar de factorizar? Depende de entre qué se divide:
+
+- **Entre $e^{-x}$** queda $x^2 = 6x$, que conserva las dos soluciones. Es seguro, porque $e^{-x}$ nunca es 0.
+- **También entre $x$** queda $x = 6$, y se pierde la solución 0. Pero en $x = 0$ los dos lados de la ecuación original son 0: es una solución.
+
+::: {.callout-warning title="No dividas entre algo que puede ser 0"}
+Al dividir entre $x$ se supone que $x \neq 0$, y así se puede perder una solución. Saca el factor común e iguala a 0 cada factor.
+:::
+
+## 3. La incógnita dentro del logaritmo
+
+[]{#c3-forma}Una **ecuación logarítmica** tiene la incógnita dentro de un logaritmo. Si hay un solo logaritmo, el plan es como el de la sección 1: dejar solo el logaritmo y pasar a la forma exponencial. Con una base conocida $a$:
+
+$$
+\log_a A = c \iff A = a^c
+$$
+
+El número $c$ puede ser negativo o 0: es el logaritmo, no lo que está dentro. Lo que está dentro es $A$, y al pasar a la forma exponencial queda igual a $a^c$, que es positivo. Por eso este paso, por sí solo, no trae candidatos falsos.
+
+**Ejemplo 1.** Resolver $2\log_3 (x + 4) - 1 = 5$.
+
+$$
+\begin{aligned}
+2\log_3 (x + 4) - 1 &= 5 \\
+2\log_3 (x + 4) &= 6 && \text{se suma 1} \\
+\log_3 (x + 4) &= 3 && \text{se divide entre 2} \\
+x + 4 &= 3^3 && \text{forma exponencial} \\
+x + 4 &= 27 && \text{se calcula la potencia} \\
+x &= 23 && \text{se resta 4}
+\end{aligned}
+$$
+
+En la ecuación original, dentro del logaritmo queda $23 + 4 = 27$, y
+
+$$
+2\log_3 27 - 1 = 2 \cdot 3 - 1 = 5
+$$
+
+**Ejemplo 2.** Resolver $5 - \ln x = 3$.
+
+$$
+\begin{aligned}
+5 - \ln x &= 3 \\
+-\ln x &= -2 && \text{se resta 5} \\
+\ln x &= 2 && \text{se multiplica por } {-1} \\
+x &= e^2 && \text{forma exponencial}
+\end{aligned}
+$$
+
+Con calculadora, $e^2 \approx 7.389$. Al comprobar, dentro del logaritmo queda $e^2$, que es positivo, y $5 - \ln\left(e^2\right) = 5 - 2 = 3$.
+
+### Varios logaritmos: combinar y comprobar {#c3-combinar}
+
+Si se suman o se restan logaritmos de la misma base, primero se combinan en uno solo. Después se sigue como antes: se pasa a la forma exponencial y se resuelve. Los números que salen del álgebra se llaman **candidatos**, porque todavía falta una pregunta: en la ecuación original, ¿es positivo lo que está dentro de cada logaritmo?
+
+**Ejemplo.** Resolver $\log_2 x + \log_2 (x + 6) = 4$.
+
+$$
+\begin{aligned}
+\log_2 x + \log_2 (x + 6) &= 4 \\
+\log_2\left(x(x + 6)\right) &= 4 && \text{ley del producto} \\
+x(x + 6) &= 2^4 && \text{forma exponencial} \\
+x^2 + 6x &= 16 && \text{se distribuye } x \\
+x^2 + 6x - 16 &= 0 && \text{se resta 16} \\
+(x - 2)(x + 8) &= 0 && \text{se factoriza} \\
+x &= 2 \text{ o } x = -8 && \text{candidatos}
+\end{aligned}
+$$
+
+Se comprueba cada candidato en la ecuación original:
+
+- **$x = 2$.** Dentro de los logaritmos quedan 2 y $2 + 6 = 8$, los dos positivos; su producto es 16. Además, $\log_2 2 + \log_2 8 = 1 + 3 = 4$. Es solución.
+- **$x = -8$.** El primer logaritmo sería $\log_2 (-8)$, que no existe. Se rechaza.
+
+La única solución es $x = 2$. Un candidato que no satisface la ecuación original, como $-8$, es una **solución extraña**.
+
+### De dónde sale el candidato falso {#c3-extrana}
+
+En el álgebra del ejemplo no hay ningún error. Lo que cambió fue el dominio, como [advirtió la L04](l04_concept_leyes_logaritmos.qmd#c2-condicion):
+
+- La suma $\log_2 x + \log_2 (x + 6)$ pide $x > 0$ y $x + 6 > 0$. Existe en $(0, \infty)$.
+- El logaritmo combinado, $\log_2\left(x(x + 6)\right)$, pide que el producto sea positivo. Existe en $(-\infty, -6) \cup (0, \infty)$, porque para $x < -6$ los dos factores son negativos y su producto es positivo.
+
+El candidato $-8$ está en la parte que se añadió. Allí $x + 6 = -2$, el producto es $(-8)(-2) = 16$ y $\log_2 16 = 4$. Por eso $-8$ resuelve la ecuación combinada, pero no la original.
+
+![Las dos expresiones, dibujadas, y la altura 4.](assets/l05_extrana.svg){#fig-l05-extrana width="100%" fig-alt="Gráfica con x de -12 a 6 e y de -3 a 7. La curva azul continua, y igual a logaritmo base 2 de x más logaritmo base 2 de x más 6, existe solo a la derecha de x = 0. La curva roja discontinua, y igual a logaritmo base 2 del producto de x por x más 6, coincide con la azul a la derecha de x = 0 y tiene además una rama a la izquierda de x = -6. La recta horizontal y = 4 corta la rama derecha en el punto (2, 4) y la rama izquierda en el punto (-8, 4), rotulado solución extraña. Las asíntotas x = -6 y x = 0 son rectas verticales discontinuas grises."}
+
+A la derecha de $x = 0$, las dos curvas de la @fig-l05-extrana coinciden, y cortan la recta $y = 4$ en $(2, 4)$. A la izquierda de $x = -6$ está solo la curva del logaritmo combinado. Corta la recta en $(-8, 4)$, donde la curva azul no existe.
+
+::: {.callout-important title="Comprobar es parte de la solución"}
+Después de combinar logaritmos, comprobar no es repasar las cuentas: un álgebra correcta puede dar un candidato falso. Cada candidato se comprueba en la ecuación **original**.
+:::
+
+### Un logaritmo en cada lado {#c3-dos-lados}
+
+Cuando queda un logaritmo solo en cada lado, los dos de la misma base, se iguala lo que está dentro, porque el logaritmo es uno a uno:
+
+$$
+\log_a A = \log_a B \Longrightarrow A = B
+$$
+
+La flecha va en una sola dirección. Falta comprobar que $A$ y $B$ sean positivos.
+
+**Ejemplo 1.** Resolver $\log (6 - x) = \log\left(x^2\right)$.
+
+$$
+\begin{aligned}
+\log (6 - x) &= \log\left(x^2\right) \\
+6 - x &= x^2 && \text{se iguala lo que está dentro} \\
+x^2 + x - 6 &= 0 && \text{se pasa todo a un lado} \\
+(x + 3)(x - 2) &= 0 && \text{se factoriza} \\
+x &= -3 \text{ o } x = 2 && \text{candidatos}
+\end{aligned}
+$$
+
+- **$x = -3$.** Dentro quedan $6 - (-3) = 9$ y $(-3)^2 = 9$. Es solución.
+- **$x = 2$.** Dentro quedan $6 - 2 = 4$ y $2^2 = 4$. Es solución.
+
+Hay dos soluciones, y una es negativa. Un candidato no se rechaza por ser negativo: lo que cuenta es lo que queda dentro de cada logaritmo.
+
+**Ejemplo 2.** Resolver $\log (6 - x) = 2\log x$. En el lado derecho, la ley de la potencia da $2\log x = \log\left(x^2\right)$ para $x > 0$. Se llega a la misma ecuación, $6 - x = x^2$, con los mismos candidatos, $-3$ y 2. Pero ahora la ecuación original contiene $\log x$, que pide $x > 0$:
+
+- **$x = -3$.** El lado derecho sería $2\log (-3)$, que no existe. Se rechaza.
+- **$x = 2$.** Dentro quedan $6 - 2 = 4$ y 2, los dos positivos, y $\log 4 = 2\log 2$. Es solución.
+
+La única solución es $x = 2$. Las dos ecuaciones se parecen, pero no tienen las mismas soluciones. Si en el Ejemplo 1 se escribe $2\log x$ en lugar de $\log\left(x^2\right)$, se pierde la solución $-3$.
+
+## 4. ¿Cuánto tiempo hace falta?
+
+[]{#c4-duplicar}Con interés compuesto, la cantidad se multiplica por el mismo factor, $1 + \frac{r}{n}$, al final de cada período. Preguntar cuándo un depósito se multiplica por $q$ es preguntar cuántas veces hay que usar ese factor. Sea $j = nt$ el número de períodos y $q > 1$. La ecuación es $P\left(1 + \frac{r}{n}\right)^j = qP$, y al dividir entre $P$ el principal desaparece:
+
+$$
+\left(1 + \frac{r}{n}\right)^j = q \iff j = \frac{\ln q}{\ln\left(1 + \frac{r}{n}\right)}
+$$
+
+En la pregunta de [Por qué importa](#por-que-importa), la tasa es 0.048, hay 12 capitalizaciones al año y el factor de un mes es 1.004. Las ecuaciones de los dos depósitos son
+
+$$
+500(1.004)^j = 1000
+$$
+
+$$
+5000(1.004)^j = 10000
+$$
+
+Al dividir cada una entre su depósito, las dos se convierten en la misma:
+
+$$
+\begin{aligned}
+(1.004)^j &= 2 \\
+j\ln 1.004 &= \ln 2 && \text{se toma } \ln \text{ y se baja el exponente} \\[6pt]
+j &= \frac{\ln 2}{\ln 1.004} && \text{se divide entre } \ln 1.004
+\end{aligned}
+$$
+
+Con calculadora:
+
+$$
+\frac{\ln 2}{\ln 1.004} \approx 173.6
+$$
+
+El número de meses tiene que ser entero, porque la cantidad cambia solo al final de cada mes. Al final del mes 173 todavía no se ha duplicado; al final del mes 174, ya pasa del doble:
+
+| Depósito | Al final del mes 173 | Al final del mes 174 | El doble |
+|---|---|---|---|
+| \$500 | \$997.48 | \$1001.47 | \$1000 |
+| \$5000 | \$9974.76 | \$10014.66 | \$10000 |
+
+**Ninguna de las dos personas duplica primero.** Las dos duplican su depósito al final del mismo mes, el 174, es decir, a los $\frac{174}{12} = 14.5$ años. El tiempo para duplicar no depende del principal.
+
+::: {.callout-tip title="El número de períodos se redondea hacia arriba"}
+Si el cociente no es entero, se toma el entero siguiente, aunque el más cercano sea el anterior. Con el anterior, la cantidad todavía no llega.
+:::
+
+### A cada instante: el tiempo y la tasa {#c4-continuo}
+
+Si el interés se capitaliza continuamente, no hay períodos que completar, y el tiempo no se redondea a un entero. De $Pe^{rt} = qP$ sale $e^{rt} = q$, y de ahí $rt = \ln q$. Esa ecuación da el tiempo si se conoce la tasa:
+
+$$
+t = \frac{\ln q}{r}
+$$
+
+Y da la tasa si se conoce el tiempo:
+
+$$
+r = \frac{\ln q}{t}
+$$
+
+**Ejemplo 1. Duplicar.** Con la misma tasa de 4.8%, ahora capitalizada continuamente, y $q = 2$:
+
+$$
+\frac{\ln 2}{0.048} \approx 14.44
+$$
+
+Son unos 14.44 años, casi los 14.5 de la cuenta mensual.
+
+**Ejemplo 2. Llegar a una meta.** Se depositan \$2000 al 4.8% capitalizado continuamente. ¿Cuándo habrá \$2600? El depósito se tiene que multiplicar por $q = \frac{2600}{2000} = 1.3$:
+
+$$
+\frac{\ln 1.3}{0.048} \approx 5.466
+$$
+
+Hacen falta unos 5.466 años.
+
+**Ejemplo 3. Hallar la tasa.** ¿Qué tasa, capitalizada continuamente, convierte \$2000 en \$2600 en 5 años? Ahora se conoce $t$, y $q$ es otra vez 1.3:
+
+$$
+\frac{\ln 1.3}{5} \approx 0.05247
+$$
+
+La tasa es de aproximadamente 5.247%. Es mayor que 4.8%, como se esperaba: para llegar antes a la misma meta hace falta una tasa mayor.
+
+### ¿Bono o tasa? {#c4-cruce}
+
+Entre dos cuentas, la mejor puede depender del tiempo que se deje el dinero. El [Ejercicio 17 de la L01](l01_exercises_funciones_exponenciales.qmd#sec-juicio) encontró un cambio así año por año. Una ecuación da el momento.
+
+Si las dos cuentas se capitalizan continuamente y difieren en la cantidad inicial o en la tasa, se igualan las dos cantidades y se resuelve para $t$. Si hay un $t > 0$, antes de ese momento va delante una cuenta y después, la otra. Si no lo hay, la misma va delante para todo $t > 0$.
+
+**Ejemplo.** Una persona tiene \$2000 para depositar, y las dos cuentas se capitalizan continuamente:
+
+- **Cuenta 1:** añade un bono de \$60 al abrirla y paga 3.6% anual. Empieza con \$2060.
+- **Cuenta 2:** no da bono y paga 4.8% anual. Empieza con \$2000.
+
+¿Cuándo tienen la misma cantidad?
+
+$$
+\begin{aligned}
+2060e^{0.036t} &= 2000e^{0.048t} \\
+1.03e^{0.036t} &= e^{0.048t} && \text{se divide entre 2000} \\
+1.03 &= e^{0.012t} && \text{se divide entre } e^{0.036t} \text{, que nunca es 0} \\
+\ln 1.03 &= 0.012t && \text{se toma el logaritmo natural} \\[6pt]
+t &= \frac{\ln 1.03}{0.012} && \text{se divide entre 0.012}
+\end{aligned}
+$$
+
+El número 1.03 es el cociente de las cantidades iniciales, y 0.012 es la diferencia de las tasas. Con calculadora:
+
+$$
+\frac{\ln 1.03}{0.012} \approx 2.463
+$$
+
+A los 2.463 años, aproximadamente, las dos cuentas tienen \$2251.02. Para saber cuál va delante antes y después, se calcula un momento de cada lado:
+
+| Tiempo | Cuenta 1 (bono) | Cuenta 2 (tasa) | Va delante |
+|---|---|---|---|
+| 2 años | \$2213.79 | \$2201.52 | cuenta 1 |
+| 5 años | \$2466.27 | \$2542.50 | cuenta 2 |
+
+![La cantidad en cada cuenta durante los primeros 6 años.](assets/l05_cruce.svg){#fig-l05-cruce width="100%" fig-alt="Gráfica de la cantidad en dólares, de 1900 a 2700, contra el tiempo t, de 0 a 6 años. La curva azul de la cuenta 1 empieza en 2060 dólares y la roja de la cuenta 2 empieza en 2000. Las dos suben, y la roja sube más rápido. Se cruzan en un punto marcado, con t aproximadamente 2.463; antes de ese punto la azul está arriba y después está arriba la roja."}
+
+En la @fig-l05-cruce, la cuenta 1 empieza más arriba por el bono, pero la cuenta 2 crece más rápido y la alcanza en el punto marcado. El eje vertical empieza en \$1900 para que se vea la diferencia.
+
+**La decisión depende de cuándo se necesita el dinero.** A quien lo necesita en 2 años le conviene la cuenta 1. A quien lo necesita en 5 años le conviene la cuenta 2.
+
+## Para leer después {#leer-despues}
+
+**Una ecuación que no se deja despejar.** No todas las ecuaciones ceden con estos pasos. En $2^x = 5 - x$, la incógnita está en un exponente y también fuera de él. Al tomar logaritmos queda
+
+$$
+x\ln 2 = \ln (5 - x)
+$$
+
+y la $x$ de la derecha sigue dentro de un logaritmo: el paso no la despeja. Aun así, la solución se puede aproximar.
+
+El lado izquierdo, $2^x$, crece, y el derecho, $5 - x$, baja. Por eso hay a lo más una solución. Una tabla busca dos números entre los cuales cambia el orden de los lados:
+
+| $x$ | $2^x$ | $5 - x$ | Lado mayor |
+|---|---|---|---|
+| 1 | 2 | 4 | el derecho |
+| 2 | 4 | 3 | el izquierdo |
+| 1.7 | 3.249 | 3.3 | el derecho |
+| 1.8 | 3.482 | 3.2 | el izquierdo |
+
+Los valores 3.249 y 3.482 están redondeados. El orden cambia entre 1 y 2, y después entre 1.7 y 1.8: la solución está en ese intervalo, que es más corto. Si se sigue así, con intervalos cada vez más cortos, se llega a $x \approx 1.716$.
+
+## Errores comunes {#errores-comunes}
+
+1. **Tomar logaritmos término por término.** De $3^x + 4 = 20$ no sale $x\ln 3 + \ln 4 = \ln 20$, que daría $x \approx 1.465$. El logaritmo de una suma no tiene ley. Primero se resta 4: $3^x = 16$ y $x = \frac{\ln 16}{\ln 3} \approx 2.524$.
+
+2. **Meter el coeficiente en la potencia.** $2 \cdot 5^x = 30$ no es $10^x = 30$, que daría $x \approx 1.477$. El exponente es solo del 5. Primero se divide entre 2: $5^x = 15$ y $x = \frac{\ln 15}{\ln 5} \approx 1.683$.
+
+3. **Rechazar un candidato por ser negativo.** De $\log (1 - 3x) = 1$ sale $1 - 3x = 10$ y $x = -3$. No se rechaza: dentro del logaritmo queda $1 - 3(-3) = 10$, que es positivo. La solución es $-3$.
+
+4. **Quitar los logaritmos de una suma.** De $\log_2 x + \log_2 (x - 2) = 3$ no sale $x + (x - 2) = 2^3$, que daría $x = 5$. En 5, el producto de lo que está dentro es $5 \cdot 3 = 15$, y $\log_2 15 \approx 3.907$, no 3. La suma de logaritmos es el logaritmo del **producto**: $x(x - 2) = 8$, con candidatos 4 y $-2$. En 4, dentro quedan 4 y 2, y $2 + 1 = 3$. En $-2$, $\log_2 (-2)$ no existe. La solución es 4.
+
+## Pregunta frecuente {#pregunta-frecuente}
+
+**¿Siempre hay que comprobar?** Comprobar siempre ayuda a encontrar errores de cuentas. La diferencia está en cuándo es, además, parte de la solución.
+
+- **Solo sirve para encontrar errores** si la ecuación es una potencia sola, $a^{E} = c$, o un logaritmo solo, $\log_a A = c$, o llega a serlo con operaciones con números. Aquí $a$ es una base conocida, y $E$ o $A$ es un polinomio en $x$.
+- **Es parte de la solución** después de combinar logaritmos o de igualar lo que está dentro de dos: un álgebra correcta puede dar un candidato falso.
+
+Esta tabla reúne pasos de la lección y lo que cada uno puede hacer:
+
+| Paso | Qué puede hacer | Ejemplo |
+|---|---|---|
+| tomar el logaritmo de dos lados positivos | conserva las soluciones | [sección 1](#c1-bajar) |
+| pasar de ${\log_a A = c}$ a ${A = a^c}$ | conserva las soluciones | [sección 3](#c3-forma) |
+| dividir entre $a^x$ | conserva las soluciones | ${x^2 e^{-x} = 6xe^{-x}}$, [entre $e^{-x}$](#c2-factor) |
+| combinar logaritmos | puede añadir candidatos falsos | ${\log_2 x + \log_2 (x + 6) = 4}$ [añade $-8$](#c3-combinar) |
+| pasar de ${\log_a A = \log_a B}$ a ${A = B}$ | puede añadir candidatos falsos | ${\ln x = \ln (2x + 1)}$ da $-1$, y dentro de los dos logaritmos queda $-1$ |
+| escribir ${2\log_a x}$ en lugar de ${\log_a\left(x^2\right)}$ | puede perder soluciones | ${\log (6 - x) = \log\left(x^2\right)}$ [pierde $-3$](#c3-dos-lados) |
+| dividir entre una expresión que puede ser 0 | puede perder soluciones | ${x^2 e^{-x} = 6xe^{-x}}$, [entre $x$, pierde 0](#c2-factor) |
+
+Lo que un paso añade, la comprobación lo encuentra. Lo que un paso pierde, no: una solución perdida no aparece entre los candidatos.
+
+## Ejercicios
+
+- En la [página de ejercicios](l05_exercises_ecuaciones_exp_log.qmd):
+    - [Ecuaciones exponenciales](l05_exercises_ecuaciones_exp_log.qmd#sec-exponenciales) (Ejercicios 1 a 5): una potencia sola, dejarla sola, una misma base, dos bases distintas y la potencia en el denominador.
+    - [Factorizar](l05_exercises_ecuaciones_exp_log.qmd#sec-factorizar) (Ejercicios 6 a 9): cuadráticas en una potencia, factor común y cuántas soluciones hay.
+    - [Ecuaciones logarítmicas](l05_exercises_ecuaciones_exp_log.qmd#sec-logaritmicas) (Ejercicios 10 a 14): un logaritmo solo, combinar y comprobar, logaritmos en los dos lados, lo que se gana y lo que se pierde, y una cuadrática en un logaritmo.
+    - [Tiempo y tasa](l05_exercises_ecuaciones_exp_log.qmd#sec-tiempo) (Ejercicios 15 a 17): cuántos períodos, el tiempo o la tasa, y el mismo bono con dos depósitos.
+    - [Juicio y transferencia](l05_exercises_ecuaciones_exp_log.qmd#sec-juicio) (Ejercicios 18 y 19): ocho afirmaciones, y en cuántas partes dividir la octava.
+    - [Casos especiales y errores comunes](l05_exercises_ecuaciones_exp_log.qmd#sec-casos).
+- **Ejercicios del texto:** sección 4.5, impares 1-57 y 75-87.
+
+## Resumen
+
+En la tabla, $a$ es una base conocida ($a > 0$, $a \neq 1$) y $q > 1$.
+
+| Idea | Notación | Qué dice |
+|---|---|---|
+| potencia sola | ${a^{E} = c}$ | si ${c > 0}$, equivale a ${E\ln a = \ln c}$; si ${c \le 0}$, no hay solución |
+| incógnita en dos exponentes | ${3^x = 2^{x + 4}}$ | con una misma base, se igualan los exponentes; si no, se toma $\ln$ y los exponentes bajan con paréntesis |
+| tipo cuadrático | ${u = a^x}$ | ${a^{2x} = u^2}$; cada ${u > 0}$ da una solución, ${x = \log_a u}$; un ${u \le 0}$ no da ninguna |
+| factor común | ${x(x - 6)e^{-x} = 0}$ | se iguala a 0 cada factor; $a^x$ nunca es 0; no se divide entre algo que puede ser 0 |
+| un solo logaritmo | ${\log_a A = c}$ | equivale a ${A = a^c}$; $c$ puede ser negativo o 0 |
+| varios logaritmos | ${\log_2 x + \log_2 (x + 6) = 4}$ | se combinan, se pasa a la forma exponencial y se comprueba cada candidato |
+| un logaritmo en cada lado | ${\log_a A = \log_a B}$ | se iguala lo que está dentro, ${A = B}$, y se comprueba que sea positivo |
+| solución extraña | ${x = -8}$, en la ecuación de varios logaritmos | un candidato que no satisface la ecuación original; se rechaza por lo que queda dentro de un logaritmo, no por ser negativo |
+| períodos para multiplicarse por $q$ | ${j = \frac{\ln q}{\ln\left(1 + \frac{r}{n}\right)}}$ | con $n$ capitalizaciones al año, se redondea hacia arriba al entero; no depende del principal |
+| años, si se capitaliza continuamente | ${t = \frac{\ln q}{r}}$ | no se redondea a un entero; si se conoce $t$, la tasa es ${r = \frac{\ln q}{t}}$ |
+
+## Ideas clave
+
+- Si la incógnita está en un exponente $E$, deja sola la potencia: $a^{E} = c$. Si $c > 0$, toma el logaritmo de ambos lados y baja el exponente con la ley de la potencia: $E\ln a = \ln c$. Si $c \le 0$, no hay solución.
+- Una ecuación de tipo cuadrático en $a^x$ se resuelve con $u = a^x$: cada $u$ positivo da una solución, $x = \log_a u$; un $u$ negativo o igual a 0 no da ninguna. Un factor común se saca; no se divide entre algo que puede ser 0.
+- Si se suman o se restan logaritmos de la misma base, combínalos, pasa a la forma exponencial, resuelve y comprueba cada candidato en la ecuación original. Se rechaza el que deja 0 o un número negativo dentro de un logaritmo; un $x$ negativo puede ser solución.
+- El tiempo para que un depósito se multiplique por $q > 1$ no depende del principal. Con la tasa $r$ capitalizada continuamente es $t = \frac{\ln q}{r}$ años; capitalizada $n$ veces al año hacen falta $\frac{\ln q}{\ln\left(1 + \frac{r}{n}\right)}$ períodos, redondeados hacia arriba.
+
+## Lecturas adicionales
+
+- **Texto del curso:** Stewart, Redlin y Watson, *Precálculo*, sexta edición, sección 4.5 (ecuaciones exponenciales y logarítmicas).
