@@ -19,7 +19,7 @@
 - [L06 · Modelado con exp. y logaritmos](https://devomh.github.io/mate3172-2027/u01_exponenciales_logaritmos/l06_concept_modelado_exp_log.md)
 - [L06 · Ejercicios](https://devomh.github.io/mate3172-2027/u01_exponenciales_logaritmos/l06_exercises_modelado_exp_log.md)
 
-## Unidad II — Sucesiones y series (L07–L09)
+## Unidad II — Sucesiones y series (L07–L10)
 
 - [L07 · Sucesiones y notación de suma](https://devomh.github.io/mate3172-2027/u02_sucesiones_series/l07_concept_sucesiones_sumatoria.md)
 - [L07 · Ejercicios](https://devomh.github.io/mate3172-2027/u02_sucesiones_series/l07_exercises_sucesiones_sumatoria.md)
@@ -27,3 +27,5 @@
 - [L08 · Ejercicios](https://devomh.github.io/mate3172-2027/u02_sucesiones_series/l08_exercises_sucesiones_aritmeticas.md)
 - [L09 · Sucesiones geométricas](https://devomh.github.io/mate3172-2027/u02_sucesiones_series/l09_concept_sucesiones_geometricas.md)
 - [L09 · Ejercicios](https://devomh.github.io/mate3172-2027/u02_sucesiones_series/l09_exercises_sucesiones_geometricas.md)
+- [L10 · Teorema del binomio](https://devomh.github.io/mate3172-2027/u02_sucesiones_series/l10_concept_teorema_binomio.md)
+- [L10 · Ejercicios](https://devomh.github.io/mate3172-2027/u02_sucesiones_series/l10_exercises_teorema_binomio.md)

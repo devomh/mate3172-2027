@@ -1,0 +1,2104 @@
+---
+title: "El teorema del binomio: triángulo de Pascal, factoriales y coeficientes binomiales: ejercicios"
+unit: "B"
+lesson: 10
+type: exercises
+tags: [teorema del binomio, triángulo de Pascal, factorial, coeficiente binomial, expansión]
+difficulty: introductory
+---
+
+# El teorema del binomio: triángulo de Pascal, factoriales y coeficientes binomiales: ejercicios
+
+> **Página de conceptos:** [El teorema del binomio: triángulo de Pascal, factoriales y coeficientes binomiales](l10_concept_teorema_binomio.qmd). Léela primero.
+
+En esta página, $a$ y $b$ son las dos partes de un binomio, en el orden en que están escritas y con su signo. Los renglones del
+triángulo de Pascal y la letra $k$ comienzan en 0. Los valores se dan exactos, salvo donde aparece $\approx$. Un valor redondeado
+lleva varias cifras significativas: aquí, 4. El dinero se redondea al centavo. Intenta cada ejercicio antes de abrir la solución.
+
+## El triángulo de Pascal {#sec-triangulo}
+
+La [sección 1 de la página de conceptos](l10_concept_teorema_binomio.qmd#c1-cuadrado) dice qué términos tiene la expansión de
+$(a + b)^n$. También explica [por qué cada renglón sale del anterior](l10_concept_teorema_binomio.qmd#c1-triangulo) y
+[cómo se expande con el triángulo](l10_concept_teorema_binomio.qmd#c1-expandir). El Ejercicio 2 usa también la
+[simetría](l10_concept_teorema_binomio.qmd#c2-simetria), de la sección 2.
+
+#### Ejercicio 1 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Considera la potencia $(x + 3)^4$.
+
+**(a)** Escribe el renglón del triángulo que hace falta.
+
+**(b)** Expande la potencia.
+
+**(c)** ¿Cuál es el coeficiente de $x^2$?
+
+::: {.guiado}
+El coeficiente de $x^2$ es [$54$]{.casilla}
+
+::: {.paso}
+El número del triángulo para ese término es [$6$]{.casilla}
+:::
+
+::: {.paso}
+El término con $x^2$ se halla con
+
+- $6x^2 \cdot 3$
+
+  Da el coeficiente 18. El 3 es una parte completa y su exponente es 2: falta elevarlo al cuadrado.
+
+- [$6x^2 \cdot 3^2$]{.correcta}
+
+  Da el coeficiente 54.
+
+- $x^2 \cdot 3^2$
+
+  Da el coeficiente 9. Falta el número del triángulo, 6.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $1, 4, 6, 4, 1$; (b) $x^4 + 12x^3 + 54x^2 + 108x + 81$; (c) $54$.
+
+**(a)** El exponente es 4, así que hace falta el renglón 4. Sale del renglón 3, que es $1, 3, 3, 1$. Los extremos son 1, y los
+demás son sumas de dos vecinos:
+
+$$
+\begin{aligned}
+1 + 3 &= 4 \\
+3 + 3 &= 6 \\
+3 + 1 &= 4
+\end{aligned}
+$$
+
+**(b)** Aquí $a = x$ y $b = 3$. El exponente de $x$ baja de 4 a 0 y el de 3 sube de 0 a 4:
+
+$$
+\begin{aligned}
+(x + 3)^4 &= x^4 + 4x^3 \cdot 3 + 6x^2 \cdot 3^2 + 4x \cdot 3^3 + 3^4 \\
+&= x^4 + 4x^3 \cdot 3 + 6x^2 \cdot 9 + 4x \cdot 27 + 81 \\
+&= x^4 + 12x^3 + 54x^2 + 108x + 81
+\end{aligned}
+$$
+
+**(c)** El término con $x^2$ es el tercero, $6x^2 \cdot 3^2$. Su coeficiente es lo que multiplica a $x^2$:
+
+$$
+\begin{aligned}
+6 \cdot 3^2 &= 6 \cdot 9 \\
+&= 54
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Dejar el 3 sin su exponente:
+
+$$
+\begin{aligned}
+54x^2 &= 6x^2 \cdot 3 && \text{Incorrecto: el lado derecho es } 18x^2
+\end{aligned}
+$$
+
+En ese término los exponentes suman 4: si el de $x$ es 2, el de 3 también es 2.
+
+$$
+\begin{aligned}
+54x^2 &= 6x^2 \cdot 3^2
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Considera la potencia $(x - 4)^3$.
+
+**(a)** Escribe el renglón del triángulo que hace falta.
+
+**(b)** Expande la potencia.
+
+**(c)** ¿Cuál es el coeficiente de $x$?
+
+::: {.guiado}
+El coeficiente de $x$ es [$48$]{.casilla}
+
+::: {.paso}
+El número del triángulo para ese término es [$3$]{.casilla}
+:::
+
+::: {.paso}
+El término con $x$ se halla con
+
+- $3x(-4)$
+
+  Da el coeficiente $-12$. La segunda parte es $-4$ y su exponente es 2: falta elevarla al cuadrado.
+
+- $x(-4)^2$
+
+  Da el coeficiente 16. Falta el número del triángulo, 3.
+
+- [$3x(-4)^2$]{.correcta}
+
+  Da el coeficiente 48.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $1, 3, 3, 1$; (b) $x^3 - 12x^2 + 48x - 64$; (c) $48$.
+
+**(a)** Hace falta el renglón 3. Sale del renglón 2, que es $1, 2, 1$:
+
+$$
+\begin{aligned}
+1 + 2 &= 3 \\
+2 + 1 &= 3
+\end{aligned}
+$$
+
+**(b)** Aquí $a = x$ y $b = -4$:
+
+$$
+\begin{aligned}
+(x - 4)^3 &= x^3 + 3x^2(-4) + 3x(-4)^2 + (-4)^3 \\
+&= x^3 + 3x^2(-4) + 3x \cdot 16 - 64 \\
+&= x^3 - 12x^2 + 48x - 64
+\end{aligned}
+$$
+
+**(c)** El término con $x$ es el tercero, $3x(-4)^2$. Su coeficiente es lo que multiplica a $x$:
+
+$$
+\begin{aligned}
+3(-4)^2 &= 3 \cdot 16 \\
+&= 48
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Considera la potencia $(2x - 1)^5$.
+
+**(a)** Escribe el renglón del triángulo que hace falta.
+
+**(b)** Expande la potencia.
+
+**(c)** ¿Cuál es el coeficiente de $x^2$?
+
+::: {.guiado}
+El coeficiente de $x^2$ es [$-40$]{.casilla}
+
+::: {.paso}
+El número del triángulo para ese término es [$10$]{.casilla}
+:::
+
+::: {.paso}
+El término con $x^2$ se halla con
+
+- [$10(2x)^2(-1)^3$]{.correcta}
+
+  Da el coeficiente $-40$.
+
+- $10 \cdot 2x^2(-1)^3$
+
+  Da el coeficiente $-20$. La primera parte es $2x$: el 2 también va al cuadrado.
+
+- $(2x)^2(-1)^3$
+
+  Da el coeficiente $-4$. Falta el número del triángulo, 10.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $1, 5, 10, 10, 5, 1$; (b) $32x^5 - 80x^4 + 80x^3 - 40x^2 + 10x - 1$; (c) $-40$.
+
+**(a)** Hace falta el renglón 5. Sale del renglón 4, que es $1, 4, 6, 4, 1$:
+
+$$
+\begin{aligned}
+1 + 4 &= 5 \\
+4 + 6 &= 10 \\
+6 + 4 &= 10 \\
+4 + 1 &= 5
+\end{aligned}
+$$
+
+**(b)** Aquí $a = 2x$ y $b = -1$:
+
+$$
+\begin{aligned}
+&(2x - 1)^5 \\
+&= (2x)^5 + 5(2x)^4(-1) + 10(2x)^3(-1)^2 + 10(2x)^2(-1)^3 + 5(2x)(-1)^4 + (-1)^5 \\
+&= 32x^5 + 5 \cdot 16x^4(-1) + 10 \cdot 8x^3 + 10 \cdot 4x^2(-1) + 5 \cdot 2x - 1 \\
+&= 32x^5 - 80x^4 + 80x^3 - 40x^2 + 10x - 1
+\end{aligned}
+$$
+
+**(c)** El término con $x^2$ es el cuarto, $10(2x)^2(-1)^3$. Su coeficiente es lo que multiplica a $x^2$, con el 2 también al
+cuadrado:
+
+$$
+\begin{aligned}
+10 \cdot 2^2(-1)^3 &= 10 \cdot 4(-1) \\
+&= -40
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 2 (Intermedio)
+
+El renglón 9 del triángulo comienza con $1, 9, 36, 84, 126$.
+
+**(a)** Escribe los números que faltan sin sumar nada. ¿Por qué se puede?
+
+**(b)** Escribe el renglón 10.
+
+**(c)** En la expansión de $(a + b)^{10}$, ¿qué términos tienen el coeficiente 210? ¿Cómo se verifican sus exponentes?
+
+**(d)** $(a + b)^{10} = (a + b)^9(a + b)$. ¿Qué dos términos de $(a + b)^9$ forman el primero de los que hallaste en (c)? ¿Cuál de
+ellos se multiplica por $a$ y cuál por $b$?
+
+::: {.solucion}
+**Respuesta:** (a) $126, 84, 36, 9, 1$; (b) $1, 10, 45, 120, 210, 252, 210, 120, 45, 10, 1$; (c) $210a^6b^4$ y $210a^4b^6$; (d) $126a^5b^4$, que se
+multiplica por $a$, y $84a^6b^3$, que se multiplica por $b$.
+
+**(a)** El renglón 9 tiene diez números, porque $k$ va de 0 a 9, y los cinco dados son la mitad. Si se intercambian $a$ y $b$, la
+potencia $(a + b)^9$ no cambia. Por eso el renglón se lee igual desde los dos extremos, y los otros cinco números son los mismos en el
+orden contrario. El 126 está dos veces, en los dos lugares del medio. Si se escribe una sola vez, el renglón queda con nueve números.
+
+**(b)** Los extremos son 1. Los demás son sumas de dos vecinos del renglón 9:
+
+$$
+\begin{aligned}
+1 + 9 &= 10 \\
+9 + 36 &= 45 \\
+36 + 84 &= 120 \\
+84 + 126 &= 210 \\
+126 + 126 &= 252
+\end{aligned}
+$$
+
+El resto es la misma lista en el orden contrario.
+
+**(c)** El primer 210 está en el lugar de $k = 4$ y el segundo en el de $k = 6$. Los términos son $210a^6b^4$ y $210a^4b^6$. En cada
+uno los exponentes tienen que sumar 10:
+
+$$
+\begin{aligned}
+6 + 4 &= 10 \\
+4 + 6 &= 10
+\end{aligned}
+$$
+
+**(d)** Para llegar a $a^6b^4$ hace falta un factor $a$ más desde $a^5b^4$, o un factor $b$ más desde $a^6b^3$:
+
+$$
+\begin{aligned}
+126a^5b^4 \cdot a + 84a^6b^3 \cdot b &= 126a^6b^4 + 84a^6b^4 \\
+&= (126 + 84)a^6b^4 \\
+&= 210a^6b^4
+\end{aligned}
+$$
+
+La suma $126 + 84$ es la regla del triángulo: cada número que no está en un extremo es la suma de los dos que tiene encima.
+:::
+
+#### Ejercicio 3 (Intermedio)
+
+Usa el triángulo.
+
+**(a)** Expande $(4x - y)^3$.
+
+**(b)** Escribe $\left(1 + \sqrt{3}\right)^4$ en la forma $p + q\sqrt{3}$, con $p$ y $q$ enteros.
+
+**(c)** Simplifica $(x + 1)^5 + (x - 1)^5$. ¿Qué términos quedan, y por qué?
+
+::: {.solucion title="Pista"}
+En (b), $\left(\sqrt{3}\right)^2 = 3$ y $\left(\sqrt{3}\right)^3 = 3\sqrt{3}$.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $64x^3 - 48x^2y + 12xy^2 - y^3$; (b) $28 + 16\sqrt{3}$; (c) $2x^5 + 20x^3 + 10x$.
+
+**(a)** El renglón 3 es $1, 3, 3, 1$, con $a = 4x$ y $b = -y$:
+
+$$
+\begin{aligned}
+(4x - y)^3 &= (4x)^3 + 3(4x)^2(-y) + 3(4x)(-y)^2 + (-y)^3 \\
+&= 64x^3 + 3 \cdot 16x^2(-y) + 12xy^2 - y^3 \\
+&= 64x^3 - 48x^2y + 12xy^2 - y^3
+\end{aligned}
+$$
+
+**(b)** El renglón 4 es $1, 4, 6, 4, 1$. Las potencias de 1 son 1:
+
+$$
+\begin{aligned}
+\left(1 + \sqrt{3}\right)^4 &= 1 + 4\sqrt{3} + 6\left(\sqrt{3}\right)^2 + 4\left(\sqrt{3}\right)^3 + \left(\sqrt{3}\right)^4 \\
+&= 1 + 4\sqrt{3} + 18 + 12\sqrt{3} + 9 \\
+&= 28 + 16\sqrt{3}
+\end{aligned}
+$$
+
+El trabajo no termina con los cinco términos: los tres enteros se suman entre sí, y los dos que tienen $\sqrt{3}$ también.
+
+**(c)** El renglón 5 es $1, 5, 10, 10, 5, 1$. La primera potencia:
+
+$$
+(x + 1)^5 = x^5 + 5x^4 + 10x^3 + 10x^2 + 5x + 1
+$$
+
+En la segunda, $b = -1$. Los términos con un exponente impar de $-1$ cambian de signo:
+
+$$
+(x - 1)^5 = x^5 - 5x^4 + 10x^3 - 10x^2 + 5x - 1
+$$
+
+Al sumar, los que cambiaron de signo se cancelan ($5x^4$, $10x^2$ y 1). Los demás quedan duplicados:
+
+$$
+\begin{aligned}
+(x + 1)^5 + (x - 1)^5 &= 2x^5 + 2 \cdot 10x^3 + 2 \cdot 5x \\
+&= 2x^5 + 20x^3 + 10x
+\end{aligned}
+$$
+:::
+
+## Factoriales y coeficientes binomiales {#sec-coeficientes}
+
+La [sección 2 de la página de conceptos](l10_concept_teorema_binomio.qmd#c2-factorial) define $n!$. También da
+[la fórmula del coeficiente binomial](l10_concept_teorema_binomio.qmd#c2-coeficiente) y
+[dos atajos](l10_concept_teorema_binomio.qmd#c2-simetria): la simetría y la suma de dos vecinos. Las partes (b) y (c) del
+Ejercicio 7 usan también el [teorema del binomio](l10_concept_teorema_binomio.qmd#c3-teorema), de la sección 3.
+
+#### Ejercicio 4 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Halla $\binom{n}{k}$ con $n = 10$ y $k = 3$.
+
+**(a)** Escríbelo con factoriales.
+
+**(b)** Cancela $(n - k)!$ y halla el valor.
+
+::: {.guiado}
+El valor es [$120$]{.casilla}
+
+::: {.paso}
+$n - k =$ [$7$]{.casilla}
+:::
+
+::: {.paso}
+$k! =$ [$6$]{.casilla}
+:::
+
+::: {.paso}
+Después de cancelar $(n - k)!$ queda
+
+- $\dfrac{10 \cdot 9 \cdot 8 \cdot 7}{3 \cdot 2 \cdot 1}$
+
+  Da 840. Sobra el factor 7: es parte de $7!$, que ya se canceló.
+
+- $10 \cdot 9 \cdot 8$
+
+  Da 720. Falta dividir entre $3!$, que sigue abajo.
+
+- [$\dfrac{10 \cdot 9 \cdot 8}{3 \cdot 2 \cdot 1}$]{.correcta}
+
+  Da 120.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $\frac{10!}{3! \cdot 7!}$; (b) $120$.
+
+**(a)** Primero, los números de abajo:
+
+$$
+\begin{aligned}
+10 - 3 &= 7 \\
+3 \cdot 2 \cdot 1 &= 6
+\end{aligned}
+$$
+
+Entonces $n - k = 7$ y $k! = 6$. Con factoriales:
+
+$$
+\begin{aligned}
+\binom{10}{3} &= \frac{10!}{3! \cdot 7!}
+\end{aligned}
+$$
+
+**(b)** Como $10! = 10 \cdot 9 \cdot 8 \cdot 7!$, el factor $7!$ se cancela:
+
+$$
+\begin{aligned}
+\frac{10!}{3! \cdot 7!} &= \frac{10 \cdot 9 \cdot 8 \cdot 7!}{3! \cdot 7!} \\[12pt]
+&= \frac{10 \cdot 9 \cdot 8}{3 \cdot 2 \cdot 1} \\[12pt]
+&= \frac{720}{6} \\[6pt]
+&= 120
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Olvidar el factorial que queda abajo:
+
+$$
+\begin{aligned}
+\binom{10}{3} &= 10 \cdot 9 \cdot 8 && \text{Incorrecto: el lado derecho es 720}
+\end{aligned}
+$$
+
+Se canceló $7!$, pero $3!$ sigue en el denominador:
+
+$$
+\begin{aligned}
+\binom{10}{3} &= \frac{10 \cdot 9 \cdot 8}{3!}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Halla $\binom{n}{k}$ con $n = 11$ y $k = 2$.
+
+**(a)** Escríbelo con factoriales.
+
+**(b)** Cancela $(n - k)!$ y halla el valor.
+
+::: {.guiado}
+El valor es [$55$]{.casilla}
+
+::: {.paso}
+$n - k =$ [$9$]{.casilla}
+:::
+
+::: {.paso}
+$k! =$ [$2$]{.casilla}
+:::
+
+::: {.paso}
+Después de cancelar $(n - k)!$ queda
+
+- [$\dfrac{11 \cdot 10}{2 \cdot 1}$]{.correcta}
+
+  Da 55.
+
+- $\dfrac{11 \cdot 10 \cdot 9}{2 \cdot 1}$
+
+  Da 495. Sobra el factor 9: es parte de $9!$, que ya se canceló.
+
+- $11 \cdot 10$
+
+  Da 110. Falta dividir entre $2!$, que sigue abajo.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $\frac{11!}{2! \cdot 9!}$; (b) $55$.
+
+**(a)** Los números de abajo:
+
+$$
+\begin{aligned}
+11 - 2 &= 9 \\
+2 \cdot 1 &= 2
+\end{aligned}
+$$
+
+Con factoriales:
+
+$$
+\begin{aligned}
+\binom{11}{2} &= \frac{11!}{2! \cdot 9!}
+\end{aligned}
+$$
+
+**(b)** Como $11! = 11 \cdot 10 \cdot 9!$, el factor $9!$ se cancela:
+
+$$
+\begin{aligned}
+\frac{11!}{2! \cdot 9!} &= \frac{11 \cdot 10 \cdot 9!}{2! \cdot 9!} \\[6pt]
+&= \frac{11 \cdot 10}{2 \cdot 1} \\[6pt]
+&= 55
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Halla $\binom{n}{k}$ con $n = 7$ y $k = 5$.
+
+**(a)** Escríbelo con factoriales.
+
+**(b)** Cancela $(n - k)!$ y halla el valor.
+
+::: {.guiado}
+El valor es [$21$]{.casilla}
+
+::: {.paso}
+$n - k =$ [$2$]{.casilla}
+:::
+
+::: {.paso}
+$k! =$ [$120$]{.casilla}
+:::
+
+::: {.paso}
+Después de cancelar $(n - k)!$ queda
+
+- $\dfrac{7 \cdot 6 \cdot 5 \cdot 4 \cdot 3 \cdot 2}{5 \cdot 4 \cdot 3 \cdot 2 \cdot 1}$
+
+  Da 42. Sobra el factor 2 de arriba: es parte de $2!$, que ya se canceló.
+
+- [$\dfrac{7 \cdot 6 \cdot 5 \cdot 4 \cdot 3}{5 \cdot 4 \cdot 3 \cdot 2 \cdot 1}$]{.correcta}
+
+  Da 21.
+
+- $7 \cdot 6 \cdot 5 \cdot 4 \cdot 3$
+
+  Da 2520. Falta dividir entre $5!$, que sigue abajo.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $\frac{7!}{5! \cdot 2!}$; (b) $21$.
+
+**(a)** Los números de abajo:
+
+$$
+\begin{aligned}
+7 - 5 &= 2 \\
+5 \cdot 4 \cdot 3 \cdot 2 \cdot 1 &= 120
+\end{aligned}
+$$
+
+Con factoriales:
+
+$$
+\begin{aligned}
+\binom{7}{5} &= \frac{7!}{5! \cdot 2!}
+\end{aligned}
+$$
+
+**(b)** Como $7! = 7 \cdot 6 \cdot 5 \cdot 4 \cdot 3 \cdot 2!$, el factor $2!$ se cancela:
+
+$$
+\begin{aligned}
+\frac{7!}{5! \cdot 2!} &= \frac{7 \cdot 6 \cdot 5 \cdot 4 \cdot 3}{5 \cdot 4 \cdot 3 \cdot 2 \cdot 1} \\[12pt]
+&= \frac{2520}{120} \\[6pt]
+&= 21
+\end{aligned}
+$$
+
+Por simetría es más rápido, porque $7 - 5 = 2$:
+
+$$
+\begin{aligned}
+\binom{7}{5} &= \binom{7}{2} \\[6pt]
+&= \frac{7 \cdot 6}{2 \cdot 1} \\[6pt]
+&= 21
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 5 (Intermedio)
+
+Trabaja sin calculadora.
+
+**(a)** Halla $\frac{16!}{14!}$.
+
+**(b)** Halla $\frac{6! - 5!}{4!}$.
+
+**(c)** Simplifica $\frac{(n + 2)!}{n!}$, con $n$ natural.
+
+**(d)** ¿Para qué $n$ es $\binom{n}{2}$ igual a 66?
+
+::: {.solucion title="Pista"}
+En (b), escribe $6!$ y $5!$ con $4!$.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $240$; (b) $25$; (c) $(n + 2)(n + 1)$; (d) $n = 12$ (se rechaza $n = -11$).
+
+**(a)** $16! = 16 \cdot 15 \cdot 14!$, así que quedan dos factores:
+
+$$
+\begin{aligned}
+\frac{16!}{14!} &= 16 \cdot 15 \\
+&= 240
+\end{aligned}
+$$
+
+**(b)** $6! = 6 \cdot 5 \cdot 4!$ y $5! = 5 \cdot 4!$. El factor $4!$ sale de los dos y se cancela:
+
+$$
+\begin{aligned}
+\frac{6! - 5!}{4!} &= \frac{4!(6 \cdot 5 - 5)}{4!} \\[6pt]
+&= 30 - 5 \\
+&= 25
+\end{aligned}
+$$
+
+**(c)** Los factores de $(n + 2)!$ bajan de uno en uno: $n + 2$, $n + 1$, y desde ahí está $n!$ completo.
+
+$$
+\begin{aligned}
+\frac{(n + 2)!}{n!} &= \frac{(n + 2)(n + 1) \cdot n!}{n!} \\[6pt]
+&= (n + 2)(n + 1)
+\end{aligned}
+$$
+
+**(d)** Al cancelar $(n - 2)!$ en $\binom{n}{2}$ quedan dos factores arriba y $2!$ abajo:
+
+$$
+\begin{aligned}
+\frac{n(n - 1)}{2} &= 66 \\[6pt]
+n^2 - n &= 132 \\
+n^2 - n - 132 &= 0 \\
+(n - 12)(n + 11) &= 0 \\
+n = 12 \quad &\text{o} \quad n = -11
+\end{aligned}
+$$
+
+Se rechaza $n = -11$, porque $n$ no es negativo. Queda $n = 12$.
+:::
+
+::: {.error-comun}
+Restar los números que llevan el factorial:
+
+$$
+\begin{aligned}
+6! - 5! &= 1! && \text{Incorrecto: el lado izquierdo es 600}
+\end{aligned}
+$$
+
+Un factorial es un producto. Se busca el factor común:
+
+$$
+\begin{aligned}
+6! - 5! &= 6 \cdot 5! - 5! \\
+&= 5 \cdot 5! \\
+&= 600
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 6 (Avanzado)
+
+**(a)** Halla $\binom{40}{38}$ a mano.
+
+**(b)** Halla todos los $k$ con $\binom{25}{k} = \binom{25}{7}$. Explica cómo se sabe que no hay otros.
+
+**(c)** $\binom{19}{8} = 75582$ y $\binom{19}{9} = 92378$. ¿Qué número del triángulo es su suma? Escríbelo como un coeficiente
+binomial y hállalo sin ningún factorial.
+
+::: {.solucion title="Pista"}
+En (b), compara cada número del renglón con el anterior: divide uno entre el otro.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $780$; (b) $k = 7$ y $k = 18$; (c) $\binom{20}{9}$, que vale $167960$.
+
+**(a)** Por simetría, porque $40 - 38 = 2$:
+
+$$
+\begin{aligned}
+\binom{40}{38} &= \binom{40}{2} \\[6pt]
+&= \frac{40 \cdot 39}{2 \cdot 1} \\[6pt]
+&= 780
+\end{aligned}
+$$
+
+**(b)** $k = 7$ es uno. El renglón se lee igual desde los dos extremos, así que $25 - 7 = 18$ da el otro.
+
+Falta ver que no hay más. En la fórmula, $k! = k \cdot (k - 1)!$ y $(26 - k)! = (26 - k)(25 - k)!$. Entonces, para $k \geq 1$:
+
+$$
+\begin{aligned}
+\binom{25}{k} &= \frac{25!}{k!(25 - k)!} \\[12pt]
+&= \frac{26 - k}{k} \cdot \frac{25!}{(k - 1)!(26 - k)!} \\[12pt]
+&= \frac{26 - k}{k} \cdot \binom{25}{k - 1}
+\end{aligned}
+$$
+
+Es decir, cada número es el anterior por $\frac{26 - k}{k}$. Ese factor es mayor que 1 cuando $26 - k > k$, o sea, para $k \leq 12$.
+De $k = 0$ a $k = 12$ los números crecen y ninguno se repite. De $k = 13$ a $k = 25$ son los mismos, leídos en el orden contrario.
+Así, cada número está exactamente dos veces en el renglón 25, y el de $k = 7$ solo vuelve en $k = 18$.
+
+**(c)** Los dos números son vecinos en el renglón 19. Su suma está debajo de los dos, en el renglón 20, y su $k$ es el del que está a
+la derecha, 9:
+
+$$
+\begin{aligned}
+\binom{20}{9} &= \binom{19}{8} + \binom{19}{9} \\[6pt]
+&= 75582 + 92378 \\
+&= 167960
+\end{aligned}
+$$
+
+Por simetría también es $\binom{20}{11}$.
+:::
+
+::: {.error-comun}
+Sumar los renglones y los lugares:
+
+$$
+\begin{aligned}
+75582 + 92378 &= \binom{38}{17} && \text{Incorrecto: ese número está en el renglón 38}
+\end{aligned}
+$$
+
+La suma de dos vecinos está en el renglón siguiente:
+
+$$
+\begin{aligned}
+75582 + 92378 &= \binom{20}{9}
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 7 (Avanzado)
+
+Los números del renglón 7 suman 128.
+
+**(a)** Sin escribir el renglón 8, di cuánto suma. ¿Cuántas veces se usa cada número del renglón 7 para formar el renglón 8?
+
+**(b)** ¿Cuánto suma el renglón $n$, para cada $n$ desde 0, y por qué? ¿Qué clase de sucesión forman las sumas? Después, halla lo mismo
+con el teorema: pon números en el lugar de $a$ y de $b$.
+
+**(c)** ¿Qué dice el teorema con $a = 1$ y $b = 2$? Verifícalo con $n = 3$.
+
+::: {.solucion}
+**Respuesta:** (a) 256: cada número se usa dos veces; (b) $2^n$: las sumas forman una sucesión geométrica con razón común 2; (c) que
+$3^n$ es la suma de los números $\binom{n}{k} \cdot 2^k$, con $k$ de 0 a $n$. Con $n = 3$ los dos lados dan 27.
+
+**(a)** Cada número del renglón 7 se usa una vez para el número que tiene debajo a la izquierda y otra vez para el que tiene debajo a
+la derecha. Los 1 de los extremos también: uno de esos dos usos es la suma con su vecino, y el otro es el 1 nuevo del extremo, que es
+el mismo 1 de arriba. Por eso el renglón 8 suma el doble:
+
+$$
+\begin{aligned}
+2 \cdot 128 &= 256
+\end{aligned}
+$$
+
+**(b)** El renglón 0 es un solo 1, así que suma 1. Ese 1 también se usa dos veces: da los dos 1 del renglón 1. Lo que se vio en (a) no
+depende del renglón, así que cada renglón suma el doble que el anterior. Desde el renglón 0 hasta el renglón $n$ se duplica $n$ veces: la suma es $2^n$. Las sumas $1, 2, 4, 8$ y las que siguen
+forman una [sucesión geométrica](l09_concept_sucesiones_geometricas.qmd#c1-definicion) con razón común 2.
+
+Con el [teorema del binomio](l10_concept_teorema_binomio.qmd#c3-teorema) se ponen $a = 1$ y $b = 1$. Toda potencia de 1 es 1, y de
+cada término queda su coeficiente binomial:
+
+$$
+(1 + 1)^n = \binom{n}{0} + \binom{n}{1} + \cdots + \binom{n}{n}
+$$
+
+El lado izquierdo es $2^n$, y el derecho es la suma del renglón $n$. El teorema se enuncia para $n$ natural, así que esto vale para
+$n \geq 1$. El renglón 0 se ve directamente: $1 = 2^0$.
+
+**(c)** Con $a = 1$ y $b = 2$, el lado izquierdo es $(1 + 2)^n = 3^n$:
+
+$$
+3^n = \sum_{k=0}^{n} \binom{n}{k}2^k
+$$
+
+Con $n = 3$ hay cuatro términos:
+
+$$
+\begin{aligned}
+\binom{3}{0} + \binom{3}{1} \cdot 2 + \binom{3}{2} \cdot 2^2 + \binom{3}{3} \cdot 2^3 &= 1 + 3 \cdot 2 + 3 \cdot 4 + 8 \\
+&= 1 + 6 + 12 + 8 \\
+&= 27
+\end{aligned}
+$$
+
+El otro lado es $3^3 = 27$.
+:::
+
+::: {.error-comun}
+**Contar los 1 de los extremos una sola vez.** En el renglón 7 hay dos, y la suma del renglón 8 quedaría con dos unidades menos:
+
+$$
+\begin{aligned}
+2 \cdot 128 &= 8 + 28 + 56 + 70 + 56 + 28 + 8 && \text{Incorrecto: el lado derecho es 254}
+\end{aligned}
+$$
+
+Cada 1 nuevo de un extremo es el 1 viejo de ese extremo, usado por segunda vez:
+
+$$
+\begin{aligned}
+2 \cdot 128 &= 256
+\end{aligned}
+$$
+:::
+
+## El teorema del binomio {#sec-teorema}
+
+La [sección 3 de la página de conceptos](l10_concept_teorema_binomio.qmd#c3-teorema) enuncia el teorema y muestra cómo se usa cuando
+las partes llevan un signo, un coeficiente, una potencia o una fracción. Cada parte entra completa, entre paréntesis.
+
+#### Ejercicio 8 (Básico)
+
+Expande con el teorema del binomio. Escribe primero cada coeficiente binomial como $\binom{n}{k}$.
+
+**(a)** $(x - y)^6$
+
+**(b)** $(1 - 4x)^4$
+
+::: {.solucion}
+**Respuesta:** (a) $x^6 - 6x^5y + 15x^4y^2 - 20x^3y^3 + 15x^2y^4 - 6xy^5 + y^6$;<br>(b) $1 - 16x + 96x^2 - 256x^3 + 256x^4$.
+
+**(a)** Aquí $a = x$, $b = -y$ y $n = 6$. Hay siete términos:
+
+| $k$ | Coeficiente binomial | Potencias | Término |
+|:---:|:---:|:---:|:---:|
+| 0 | $\binom{6}{0} = 1$ | $x^6$ | $x^6$ |
+| 1 | $\binom{6}{1} = 6$ | $x^5(-y)$ | $-6x^5y$ |
+| 2 | $\binom{6}{2} = 15$ | $x^4(-y)^2$ | $15x^4y^2$ |
+| 3 | $\binom{6}{3} = 20$ | $x^3(-y)^3$ | $-20x^3y^3$ |
+| 4 | $\binom{6}{4} = 15$ | $x^2(-y)^4$ | $15x^2y^4$ |
+| 5 | $\binom{6}{5} = 6$ | $x(-y)^5$ | $-6xy^5$ |
+| 6 | $\binom{6}{6} = 1$ | $(-y)^6$ | $y^6$ |
+
+Los de $k = 2$ y $k = 3$ salen de la fórmula, y los últimos tres, de la simetría:
+
+$$
+\begin{aligned}
+\binom{6}{2} &= \frac{6 \cdot 5}{2 \cdot 1} \\[6pt]
+&= 15
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\binom{6}{3} &= \frac{6 \cdot 5 \cdot 4}{3 \cdot 2 \cdot 1} \\[6pt]
+&= 20
+\end{aligned}
+$$
+
+La expansión es la suma de los siete términos:
+
+$$
+\begin{aligned}
+&(x - y)^6 \\
+&= x^6 + 6x^5(-y) + 15x^4(-y)^2 + 20x^3(-y)^3 + 15x^2(-y)^4 + 6x(-y)^5 + (-y)^6 \\
+&= x^6 - 6x^5y + 15x^4y^2 - 20x^3y^3 + 15x^2y^4 - 6xy^5 + y^6
+\end{aligned}
+$$
+
+**(b)** Aquí $a = 1$, $b = -4x$ y $n = 4$. Toda potencia de 1 es 1, así que no se escribe:
+
+$$
+\begin{aligned}
+(1 - 4x)^4 &= \binom{4}{0} + \binom{4}{1}(-4x) + \binom{4}{2}(-4x)^2 + \binom{4}{3}(-4x)^3 + \binom{4}{4}(-4x)^4 \\[6pt]
+&= 1 + 4(-4x) + 6 \cdot 16x^2 + 4(-64x^3) + 256x^4 \\
+&= 1 - 16x + 96x^2 - 256x^3 + 256x^4
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Elevar solo la $x$:
+
+$$
+\begin{aligned}
+(-4x)^2 &= -4x^2 && \text{Incorrecto: el lado izquierdo es } 16x^2
+\end{aligned}
+$$
+
+El exponente es de la parte completa, con su signo y su número:
+
+$$
+\begin{aligned}
+(-4x)^2 &= (-4)^2x^2 \\
+&= 16x^2
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 9 (Intermedio)
+
+Expande y simplifica.
+
+**(a)** $\left(x^3 + 2\right)^5$
+
+**(b)** $\left(3x - \frac{2}{x}\right)^4$, con $x \neq 0$
+
+**(c)** Solo los primeros tres términos de $(1 + 2x)^{12}$, en potencias crecientes de $x$.
+
+::: {.solucion title="Pista"}
+En (b), $(3x)^3 \cdot \frac{2}{x} = 54x^2$.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $x^{15} + 10x^{12} + 40x^9 + 80x^6 + 80x^3 + 32$;<br>(b) $81x^4 - 216x^2 + 216 - \frac{96}{x^2} + \frac{16}{x^4}$;<br>(c) $1 + 24x + 264x^2$.
+
+**(a)** Aquí $a = x^3$, $b = 2$ y $n = 5$:
+
+$$
+\begin{aligned}
+&\left(x^3 + 2\right)^5 \\
+&= \left(x^3\right)^5 + 5\left(x^3\right)^4 \cdot 2 + 10\left(x^3\right)^3 \cdot 2^2 + 10\left(x^3\right)^2 \cdot 2^3 + 5x^3 \cdot 2^4 + 2^5 \\
+&= x^{15} + 10x^{12} + 40x^9 + 80x^6 + 80x^3 + 32
+\end{aligned}
+$$
+
+En una potencia de una potencia los exponentes se multiplican: $\left(x^3\right)^4 = x^{12}$, no $x^7$.
+
+**(b)** Aquí $a = 3x$, $b = -\frac{2}{x}$ y $n = 4$:
+
+$$
+\begin{aligned}
+&\left(3x - \frac{2}{x}\right)^4 \\[6pt]
+&= (3x)^4 + 4(3x)^3\left(-\frac{2}{x}\right) + 6(3x)^2\left(-\frac{2}{x}\right)^2 + 4(3x)\left(-\frac{2}{x}\right)^3 + \left(-\frac{2}{x}\right)^4 \\[12pt]
+&= 81x^4 - 4 \cdot 27x^3 \cdot \frac{2}{x} + 6 \cdot 9x^2 \cdot \frac{4}{x^2} - 4 \cdot 3x \cdot \frac{8}{x^3} + \frac{16}{x^4} \\[12pt]
+&= 81x^4 - 216x^2 + 216 - \frac{96}{x^2} + \frac{16}{x^4}
+\end{aligned}
+$$
+
+En el término del medio las potencias de $x$ se cancelan, y queda un número.
+
+**(c)** Aquí $a = 1$, $b = 2x$ y $n = 12$. Los tres primeros términos son los de $k = 0$, $1$ y $2$:
+
+$$
+\begin{aligned}
+\binom{12}{0} + \binom{12}{1}(2x) + \binom{12}{2}(2x)^2 &= 1 + 12 \cdot 2x + 66 \cdot 4x^2 \\
+&= 1 + 24x + 264x^2
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 10 (Avanzado)
+
+En este ejercicio, $h \neq 0$.
+
+**(a)** Expande $(2 + h)^5$ y simplifica $\frac{(2 + h)^5 - 32}{h}$.
+
+**(b)** Halla el valor del cociente con $h = 0.1$ y con $h = 0.01$. ¿A qué número se acerca cuando $h$ se acerca a 0?
+
+**(c)** Sin expandir, di a qué número se acerca $\frac{(3 + h)^6 - 729}{h}$. ¿Por qué lo decide un solo término de la expansión?
+
+::: {.solucion title="Pista"}
+Para (c): en (a), ¿de qué término salió el 80?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $80 + 80h + 40h^2 + 10h^3 + h^4$; (b) aproximadamente 88.41 y 80.80: se acerca a 80; (c) $1458$: lo
+decide el segundo término de la expansión.
+
+**(a)** Primero la expansión:
+
+$$
+\begin{aligned}
+(2 + h)^5 &= 2^5 + 5 \cdot 2^4h + 10 \cdot 2^3h^2 + 10 \cdot 2^2h^3 + 5 \cdot 2h^4 + h^5 \\
+&= 32 + 80h + 80h^2 + 40h^3 + 10h^4 + h^5
+\end{aligned}
+$$
+
+Al restar 32 se va el primer término. En los demás hay un factor $h$, que se cancela con el de abajo:
+
+$$
+\begin{aligned}
+\frac{(2 + h)^5 - 32}{h} &= \frac{80h + 80h^2 + 40h^3 + 10h^4 + h^5}{h} \\[6pt]
+&= 80 + 80h + 40h^2 + 10h^3 + h^4
+\end{aligned}
+$$
+
+**(b)** Con $h = 0.1$:
+
+$$
+\begin{aligned}
+80 + 80(0.1) + 40(0.1)^2 + 10(0.1)^3 + (0.1)^4 &\approx 88.41
+\end{aligned}
+$$
+
+Con $h = 0.01$:
+
+$$
+\begin{aligned}
+80 + 80(0.01) + 40(0.01)^2 + 10(0.01)^3 + (0.01)^4 &\approx 80.80
+\end{aligned}
+$$
+
+Cuando $h$ se acerca a 0, cada término con $h$ se acerca a 0. El cociente se acerca a 80.
+
+**(c)** $3^6 = 729$ es el primer término de la expansión, y se resta. El término con $h$ es $\binom{6}{1} \cdot 3^5h$: dividido entre
+$h$, queda un número sin $h$.
+
+$$
+\begin{aligned}
+\binom{6}{1} \cdot 3^5 &= 6 \cdot 3^5 \\
+&= 6 \cdot 243 \\
+&= 1458
+\end{aligned}
+$$
+
+Los términos que siguen tienen $h^2$ o una potencia mayor. Divididos entre $h$ todavía tienen un factor $h$, y se acercan a 0. Por eso
+el cociente se acerca a 1458.
+:::
+
+::: {.error-comun}
+Dividir entre $h$ un solo término:
+
+$$
+\begin{aligned}
+\frac{80h + 80h^2}{h} &= 80 + 80h^2 && \text{Incorrecto: el segundo término quedó sin dividir}
+\end{aligned}
+$$
+
+El denominador divide a cada término de la suma:
+
+$$
+\begin{aligned}
+\frac{80h + 80h^2}{h} &= 80 + 80h
+\end{aligned}
+$$
+:::
+
+## Un término sin los demás {#sec-termino}
+
+El término número $k + 1$ de la expansión de $(a + b)^n$ es $\binom{n}{k}a^{n-k}b^k$. La
+[sección 3 de la página de conceptos](l10_concept_teorema_binomio.qmd#c3-termino) muestra cómo hallarlo por su número o por su
+potencia de $x$.
+
+#### Ejercicio 11 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Considera el término número 4 de la expansión de $(x + 2)^9$.
+
+**(a)** ¿Qué $k$ tiene ese término?
+
+**(b)** Halla el término, sin los demás.
+
+::: {.guiado}
+El coeficiente del término es [$672$]{.casilla}
+
+::: {.paso}
+$k =$ [$3$]{.casilla}
+:::
+
+::: {.paso}
+El coeficiente binomial con ese $k$ es [$84$]{.casilla}
+:::
+
+::: {.paso}
+El término se halla con
+
+- [$\binom{9}{3}x^6 \cdot 2^3$]{.correcta}
+
+  Da el coeficiente 672.
+
+- $\binom{9}{4}x^5 \cdot 2^4$
+
+  Da el coeficiente 2016. Toma el número del término como $k$: ese es el quinto término.
+
+- $\binom{9}{3}x^3 \cdot 2^6$
+
+  Da el coeficiente 5376. Los exponentes están intercambiados: el de la segunda parte es $k$.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $k = 3$; (b) $672x^6$.
+
+**(a)** El primer término tiene $k = 0$, así que $k$ es uno menos que el número del término:
+
+$$
+\begin{aligned}
+4 - 1 &= 3
+\end{aligned}
+$$
+
+**(b)** Aquí $a = x$, $b = 2$ y $n = 9$. El coeficiente binomial con $k = 3$:
+
+$$
+\begin{aligned}
+\binom{9}{3} &= \frac{9 \cdot 8 \cdot 7}{3 \cdot 2 \cdot 1} \\[6pt]
+&= 84
+\end{aligned}
+$$
+
+El exponente de $x$ es $9 - 3 = 6$ y el de 2 es 3. El coeficiente del término es:
+
+$$
+\begin{aligned}
+84 \cdot 2^3 &= 84 \cdot 8 \\
+&= 672
+\end{aligned}
+$$
+
+El término completo:
+
+$$
+\begin{aligned}
+\binom{9}{3}x^6 \cdot 2^3 &= 672x^6
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Tomar el número del término como $k$:
+
+$$
+\begin{aligned}
+672x^6 &= \binom{9}{4}x^5 \cdot 2^4 && \text{Incorrecto: con } k = 4 \text{ sale el quinto término}
+\end{aligned}
+$$
+
+Los números de los términos comienzan en 1 y $k$ comienza en 0. En el cuarto término, $k = 3$:
+
+$$
+\begin{aligned}
+672x^6 &= \binom{9}{3}x^6 \cdot 2^3
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Considera el término número 5 de la expansión de $(x - 3)^7$.
+
+**(a)** ¿Qué $k$ tiene ese término?
+
+**(b)** Halla el término, sin los demás.
+
+::: {.guiado}
+El coeficiente del término es [$2835$]{.casilla}
+
+::: {.paso}
+$k =$ [$4$]{.casilla}
+:::
+
+::: {.paso}
+El coeficiente binomial con ese $k$ es [$35$]{.casilla}
+:::
+
+::: {.paso}
+El término se halla con
+
+- $\binom{7}{5}x^2(-3)^5$
+
+  Da el coeficiente $-5103$. Toma el número del término como $k$: ese es el sexto término.
+
+- $\binom{7}{4}x^4(-3)^3$
+
+  Da el coeficiente $-945$. Los exponentes están intercambiados: el de la segunda parte es $k$.
+
+- [$\binom{7}{4}x^3(-3)^4$]{.correcta}
+
+  Da el coeficiente 2835.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $k = 4$; (b) $2835x^3$.
+
+**(a)** $k$ es uno menos que el número del término:
+
+$$
+\begin{aligned}
+5 - 1 &= 4
+\end{aligned}
+$$
+
+**(b)** Aquí $a = x$, $b = -3$ y $n = 7$. Por simetría, el coeficiente binomial es:
+
+$$
+\begin{aligned}
+\binom{7}{4} &= \binom{7}{3} \\[6pt]
+&= \frac{7 \cdot 6 \cdot 5}{3 \cdot 2 \cdot 1} \\[6pt]
+&= 35
+\end{aligned}
+$$
+
+El exponente de $x$ es $7 - 4 = 3$ y el de $-3$ es 4. El coeficiente del término es:
+
+$$
+\begin{aligned}
+35(-3)^4 &= 35 \cdot 81 \\
+&= 2835
+\end{aligned}
+$$
+
+El término completo:
+
+$$
+\begin{aligned}
+\binom{7}{4}x^3(-3)^4 &= 2835x^3
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Considera el término número 8 de la expansión de $(2x - 1)^{10}$.
+
+**(a)** ¿Qué $k$ tiene ese término?
+
+**(b)** Halla el término, sin los demás.
+
+::: {.guiado}
+El coeficiente del término es [$-960$]{.casilla}
+
+::: {.paso}
+$k =$ [$7$]{.casilla}
+:::
+
+::: {.paso}
+El coeficiente binomial con ese $k$ es [$120$]{.casilla}
+:::
+
+::: {.paso}
+El término se halla con
+
+- $\binom{10}{8}(2x)^2(-1)^8$
+
+  Da el coeficiente 180. Toma el número del término como $k$: ese es el noveno término.
+
+- [$\binom{10}{7}(2x)^3(-1)^7$]{.correcta}
+
+  Da el coeficiente $-960$.
+
+- $\binom{10}{7}(2x)^7(-1)^3$
+
+  Da el coeficiente $-15360$. Los exponentes están intercambiados: el de la segunda parte es $k$.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $k = 7$; (b) $-960x^3$.
+
+**(a)** $k$ es uno menos que el número del término:
+
+$$
+\begin{aligned}
+8 - 1 &= 7
+\end{aligned}
+$$
+
+**(b)** Aquí $a = 2x$, $b = -1$ y $n = 10$. Por simetría, el coeficiente binomial es:
+
+$$
+\begin{aligned}
+\binom{10}{7} &= \binom{10}{3} \\[6pt]
+&= \frac{10 \cdot 9 \cdot 8}{3 \cdot 2 \cdot 1} \\[6pt]
+&= 120
+\end{aligned}
+$$
+
+El exponente de $2x$ es $10 - 7 = 3$ y el de $-1$ es 7. El coeficiente del término es:
+
+$$
+\begin{aligned}
+120 \cdot 2^3(-1)^7 &= 120 \cdot 8(-1) \\
+&= -960
+\end{aligned}
+$$
+
+El término completo:
+
+$$
+\begin{aligned}
+\binom{10}{7}(2x)^3(-1)^7 &= -960x^3
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 12 (Intermedio)
+
+**(a)** En la expansión de $(3x - 2)^7$, halla el término con $x^4$.
+
+**(b)** En la expansión de $\left(x^2 + 5\right)^6$, halla el término con $x^6$. ¿Hay uno con $x^5$?
+
+**(c)** En la expansión de $\left(x^2 + \frac{3}{x}\right)^6$, con $x \neq 0$, halla el término sin $x$.
+
+::: {.solucion title="Pista"}
+En (c), "sin $x$" es con $x^0$.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $-22680x^4$; (b) $2500x^6$, y no hay término con exponente 5; (c) $1215$.
+
+**(a)** El término número $k + 1$ es $\binom{7}{k}(3x)^{7-k}(-2)^k$. El exponente de $x$ es $7 - k$, y tiene que ser 4: de $7 - k = 4$
+sale $k = 3$. Con ese $k$:
+
+$$
+\begin{aligned}
+\binom{7}{3}(3x)^4(-2)^3 &= 35 \cdot 81x^4(-8) \\
+&= -22680x^4
+\end{aligned}
+$$
+
+El coeficiente no es 35: ese es el coeficiente binomial, y faltan los factores $3^4 = 81$ y $(-2)^3 = -8$.
+
+**(b)** El término número $k + 1$ es $\binom{6}{k}\left(x^2\right)^{6-k} \cdot 5^k$. El exponente de $x$ es $2(6 - k) = 12 - 2k$.
+De $12 - 2k = 6$ sale $k = 3$. Con ese $k$:
+
+$$
+\begin{aligned}
+\binom{6}{3}\left(x^2\right)^3 \cdot 5^3 &= 20x^6 \cdot 125 \\
+&= 2500x^6
+\end{aligned}
+$$
+
+Para $x^5$, de $12 - 2k = 5$ sale $k = \frac{7}{2}$. Ese $k$ no es entero, así que no hay término con $x^5$. En esta expansión todos los exponentes de $x$ son pares, porque $12 - 2k$ es
+par con cada $k$ de 0 a 6.
+
+**(c)** El término número $k + 1$ es $\binom{6}{k}\left(x^2\right)^{6-k}\left(\frac{3}{x}\right)^k$. La primera parte pone $12 - 2k$ en
+el exponente de $x$, y la segunda quita $k$. Queda $12 - 3k$, y tiene que ser 0: de $12 - 3k = 0$ sale $k = 4$. Con ese $k$ las potencias de $x$ se cancelan:
+
+$$
+\begin{aligned}
+\binom{6}{4}\left(x^2\right)^2\left(\frac{3}{x}\right)^4 &= 15x^4 \cdot \frac{81}{x^4} \\[6pt]
+&= 1215
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Dar el coeficiente binomial como coeficiente del término:
+
+$$
+\begin{aligned}
+\binom{7}{3}(3x)^4(-2)^3 &= 35x^4 && \text{Incorrecto: faltan los factores 81 y } {-8}
+\end{aligned}
+$$
+
+El 3 y el $-2$ también llevan su exponente:
+
+$$
+\begin{aligned}
+\binom{7}{3}(3x)^4(-2)^3 &= 35 \cdot 81 \cdot (-8)x^4
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 13 (Avanzado)
+
+**(a)** En la expansión de $(x + c)^5$, el coeficiente de $x^3$ es 40. Halla todos los valores posibles de $c$. Si hay más de uno, ¿qué
+otro coeficiente los distingue?
+
+**(b)** La expansión de $(1 + cx)^n$, con $n$ natural, comienza con $1 + 12x + 60x^2 + \cdots$. Halla $c$ y $n$.
+
+**(c)** En la expansión de $(1 + x)^n$, con $n \geq 3$, los coeficientes de $x^2$ y de $x^3$ son iguales. Halla $n$.
+
+::: {.solucion title="Pista"}
+En (b), $n(n - 1)c^2 = (nc)^2 - (nc)c$.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $c = 2$ o $c = -2$; el coeficiente de $x^2$ los distingue; (b) $c = 2$ y $n = 6$; (c) $n = 5$.
+
+**(a)** El término con $x^3$ tiene $k = 2$: es $\binom{5}{2}x^3c^2 = 10c^2x^3$. Entonces:
+
+$$
+\begin{aligned}
+10c^2 &= 40 \\
+c^2 &= 4 \\
+c = 2 \quad &\text{o} \quad c = -2
+\end{aligned}
+$$
+
+Los dos valores sirven, porque $c$ está al cuadrado. El coeficiente de $x^2$ es $\binom{5}{3}c^3 = 10c^3$, con un exponente impar. Con
+$c = 2$ y con $c = -2$ da:
+
+$$
+\begin{aligned}
+10 \cdot 2^3 &= 80 \\
+10(-2)^3 &= -80
+\end{aligned}
+$$
+
+También los distinguen el coeficiente de $x^4$ y el término sin $x$, donde el exponente de $c$ es 1 y 5.
+
+**(b)** El segundo término es $ncx$, así que $nc = 12$. El tercero es el de $k = 2$, y su coeficiente es 60:
+
+$$
+\begin{aligned}
+\frac{n(n - 1)}{2}c^2 &= 60 \\[6pt]
+n(n - 1)c^2 &= 120
+\end{aligned}
+$$
+
+El lado izquierdo es $(nc)^2 - (nc)c$, y ahí se pone 12 en el lugar de $nc$:
+
+$$
+\begin{aligned}
+12^2 - 12c &= 120 \\
+144 - 12c &= 120 \\
+12c &= 24 \\
+c &= 2
+\end{aligned}
+$$
+
+Con $nc = 12$:
+
+$$
+\begin{aligned}
+2n &= 12 \\
+n &= 6
+\end{aligned}
+$$
+
+La expansión de $(1 + 2x)^6$ comienza así:
+
+$$
+\begin{aligned}
+1 + 6 \cdot 2x + 15(2x)^2 &= 1 + 12x + 60x^2
+\end{aligned}
+$$
+
+**(c)** Los coeficientes de $x^2$ y de $x^3$ son los de $k = 2$ y $k = 3$. Se igualan, se escriben con la fórmula y se multiplica
+por 6:
+
+$$
+\begin{aligned}
+\binom{n}{2} &= \binom{n}{3} \\[12pt]
+\frac{n(n - 1)}{2} &= \frac{n(n - 1)(n - 2)}{6} \\[6pt]
+3n(n - 1) &= n(n - 1)(n - 2)
+\end{aligned}
+$$
+
+Como $n \geq 3$, el factor $n(n - 1)$ no es 0, y se puede dividir entre él:
+
+$$
+\begin{aligned}
+n - 2 &= 3 \\
+n &= 5
+\end{aligned}
+$$
+
+Los dos coeficientes son 10:
+
+$$
+\begin{aligned}
+\binom{5}{2} &= 10 \\[6pt]
+\binom{5}{3} &= 10
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Dar solo el valor positivo de $c$.** Con $c = -2$ el coeficiente de $x^3$ no es negativo:
+
+$$
+\begin{aligned}
+10(-2)^2 &= -40 && \text{Incorrecto: el lado izquierdo es 40}
+\end{aligned}
+$$
+
+El cuadrado de $-2$ es 4, así que $-2$ también es una respuesta:
+
+$$
+\begin{aligned}
+10(-2)^2 &= 40
+\end{aligned}
+$$
+:::
+
+## Los primeros términos de una cantidad {#sec-cantidades}
+
+La [sección 4 de la página de conceptos](l10_concept_teorema_binomio.qmd#c4-cuenta) lee cada término de $(1 + r)^n$ como una parte del
+dinero de una cuenta. Después [estima el total con los primeros términos](l10_concept_teorema_binomio.qmd#c4-aproximar).
+
+#### Ejercicio 14 (Intermedio)
+
+Se depositan \$5000 en una cuenta que paga 3% de interés una vez al año, durante 6 años. No se pone ni se saca nada más. En forma
+decimal la tasa es 0.03, y al final hay $5000(1 + 0.03)^6$ dólares.
+
+**(a)** Escribe los primeros cuatro términos de la expansión de esa fórmula, en dólares, y súmalos.
+
+**(b)** ¿Qué es el primer término? ¿Y el segundo?
+
+**(c)** Explica el tercero con parejas de años: ¿cuánto gana el interés de un año en un año posterior, y cuántas parejas así hay?
+
+**(d)** Con una calculadora, halla cuánto hay al final. ¿A qué distancia queda la suma de (a)? ¿Qué por ciento de todo el interés es
+interés sobre interés?
+
+::: {.solucion}
+**Respuesta:** (a) \$5000, \$900, \$67.50 y \$2.70, que suman \$5970.20; (b) el depósito, y el interés de los 6 años sobre el depósito; (c)
+\$4.50 en cada una de 15 parejas; (d) \$5970.26; la suma queda a \$0.06, y aproximadamente 7.241% del interés es interés sobre
+interés.
+
+**(a)** Aquí $a = 1$, $b = 0.03$ y $n = 6$, y cada término se multiplica por 5000. Los números del renglón 6 son $1, 6, 15, 20$ y los
+que siguen. El primer término es 5000, y los otros tres son:
+
+$$
+\begin{aligned}
+5000 \cdot 6(0.03) &= 900 \\
+5000 \cdot 15(0.03)^2 &= 67.50 \\
+5000 \cdot 20(0.03)^3 &= 2.70
+\end{aligned}
+$$
+
+La suma, en dólares:
+
+$$
+\begin{aligned}
+5000 + 900 + 67.50 + 2.70 &= 5970.20
+\end{aligned}
+$$
+
+**(b)** El primer término, \$5000, es el depósito. El segundo, \$900, es el interés de los 6 años sobre el depósito.
+
+**(c)** El interés de un año sobre el depósito, en dólares, y lo que ese interés gana en un año posterior:
+
+$$
+\begin{aligned}
+5000(0.03) &= 150 \\
+150(0.03) &= 4.50
+\end{aligned}
+$$
+
+El interés del año 1 puede ganar en cinco años posteriores; el del año 2, en cuatro; y así hasta el del año 5, en uno. El número de
+parejas de años es:
+
+$$
+\begin{aligned}
+5 + 4 + 3 + 2 + 1 &= 15
+\end{aligned}
+$$
+
+En total, $15 \cdot 4.50 = 67.50$ dólares: el tercer término. Por eso su coeficiente binomial es $\binom{6}{2} = 15$.
+
+**(d)** Al final, en dólares:
+
+$$
+\begin{aligned}
+5000(1 + 0.03)^6 &\approx 5970.26
+\end{aligned}
+$$
+
+A la suma de (a) le faltan \$0.06, que son los tres términos que no se sumaron. Todo el interés es lo que hay por encima del depósito,
+y el interés sobre interés es lo que hay por encima de los primeros dos términos:
+
+$$
+\begin{aligned}
+5970.26 - 5000 &= 970.26 \\
+5970.26 - 5900 &= 70.26
+\end{aligned}
+$$
+
+El por ciento:
+
+$$
+\begin{aligned}
+\frac{70.26}{970.26} \cdot 100 &\approx 7.241
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Dividir entre el depósito:
+
+$$
+\begin{aligned}
+\frac{70.26}{970.26} &= \frac{70.26}{5000} && \text{Incorrecto: el denominador de la derecha no es el interés}
+\end{aligned}
+$$
+
+La pregunta es qué parte **del interés** es interés sobre interés. El total es todo el interés, \$970.26:
+
+$$
+\begin{aligned}
+\frac{70.26}{970.26} \cdot 100 &\approx 7.241
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 15 (Intermedio)
+
+En un cable de fibra óptica, cada empalme (la unión de dos tramos) pierde el 2% de la luz que le llega. Un cable tiene 8 empalmes. En
+forma decimal se pierde 0.02 en cada uno, y la parte de la luz que pasa por todos es $(1 - 0.02)^8$.
+
+**(a)** Sin calculadora, halla los primeros tres términos de la expansión. ¿Cuánta luz habría si uno se detiene en el segundo? ¿Qué
+corrige el tercero?
+
+**(b)** Estima con los tres términos y compara con una calculadora. ¿La estimación es alta o baja? ¿Por qué?
+
+**(c)** Un técnico usa solo $1 - 0.02n$, con $n$ empalmes. ¿Qué dice con 50 empalmes? ¿Y la calculadora? ¿Qué falló?
+
+::: {.solucion}
+**Respuesta:** (a) $1$, $-0.16$ y $0.0112$; con dos términos, 0.84 de la luz; el tercero devuelve lo que se quitó de más; (b)
+0.8512, un poco alta: la calculadora da aproximadamente 0.8508; (c) dice que no pasa luz, y la calculadora da aproximadamente 0.3642:
+con 50 empalmes, los términos que él dejó fuera no son pequeños.
+
+**(a)** Aquí $a = 1$, $b = -0.02$ y $n = 8$. El primer término es 1. Los otros dos:
+
+$$
+\begin{aligned}
+8(-0.02) &= -0.16 \\
+28(-0.02)^2 &= 0.0112
+\end{aligned}
+$$
+
+Con dos términos:
+
+$$
+\begin{aligned}
+1 - 0.16 &= 0.84
+\end{aligned}
+$$
+
+Eso es como si cada empalme quitara el 2% de la luz del comienzo. Pero cada uno quita el 2% de la luz que le llega, que del segundo en
+adelante es menos que la del comienzo. El tercer término devuelve lo que se quitó de más. Es positivo, porque el exponente de $-0.02$
+es par.
+
+**(b)** Con tres términos:
+
+$$
+\begin{aligned}
+1 - 0.16 + 0.0112 &= 0.8512
+\end{aligned}
+$$
+
+La calculadora da:
+
+$$
+\begin{aligned}
+(1 - 0.02)^8 &\approx 0.8508
+\end{aligned}
+$$
+
+La estimación es un poco alta. El término que sigue es negativo:
+
+$$
+\begin{aligned}
+56(-0.02)^3 &= -0.000448 \\
+0.8512 - 0.000448 &= 0.850752
+\end{aligned}
+$$
+
+Los términos que vienen después de ese son mucho más pequeños y no alcanzan a devolver lo que él quita.
+
+**(c)** Con $n = 50$ el técnico obtiene:
+
+$$
+\begin{aligned}
+1 - 0.02 \cdot 50 &= 0
+\end{aligned}
+$$
+
+La calculadora da:
+
+$$
+\begin{aligned}
+(1 - 0.02)^{50} &\approx 0.3642
+\end{aligned}
+$$
+
+El técnico dice que no pasa luz, pero pasa más de un tercio. Con $r = 0.02$ y 50 empalmes, $nr = 1$, que no es pequeño, y los términos
+que él dejó fuera cuentan. Solo el tercero es:
+
+$$
+\begin{aligned}
+\binom{50}{2}(-0.02)^2 &= 1225 \cdot 0.0004 \\
+&= 0.49
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Poner un signo menos en el tercer término:
+
+$$
+\begin{aligned}
+28(-0.02)^2 &= -0.0112 && \text{Incorrecto: el exponente es par, así que el término es positivo}
+\end{aligned}
+$$
+
+El signo es parte de $b$ y se eleva con ella:
+
+$$
+\begin{aligned}
+28(-0.02)^2 &= 0.0112
+\end{aligned}
+$$
+:::
+
+## Juicio y transferencia {#sec-juicio}
+
+Estos ejercicios usan toda la [página de conceptos](l10_concept_teorema_binomio.qmd). Lo que se pide es una decisión y su razón.
+
+#### Ejercicio 16 (Intermedio)
+
+Di si cada afirmación es verdadera o falsa, y da la razón.
+
+**(1)** $(a + b)^2$ nunca es igual a $a^2 + b^2$.
+
+**(2)** Si $a$ y $b$ son positivos, los signos de los términos de $(a - b)^n$ se alternan.
+
+**(3)** $(2n)! = 2 \cdot n!$ para todo $n$ natural.
+
+**(4)** Si $\binom{n}{4} = \binom{n}{9}$, con $n \geq 9$, entonces $n = 13$.
+
+**(5)** El término del medio de la expansión de $(x - 2)^8$ tiene un coeficiente negativo.
+
+**(6)** La expansión de $\left(x^2 + 1\right)^{10}$ tiene 21 términos, porque llega hasta $x^{20}$.
+
+**(7)** Los coeficientes de la expansión de $(3x - 2)^8$ suman 1.
+
+**(8)** En el renglón 7, todos los números menos los 1 son múltiplos de 7. Por eso, en el renglón $n$, todos los números menos los 1
+son múltiplos de $n$, para todo $n \geq 2$.
+
+::: {.solucion}
+**Respuesta:** (1) falsa; (2) verdadera; (3) falsa; (4) verdadera; (5) falsa; (6) falsa; (7) verdadera; (8) falsa.
+
+**(1) Falsa.** $(a + b)^2 = a^2 + 2ab + b^2$. Si $a = 0$ o $b = 0$, entonces $2ab = 0$ y los dos lados son iguales. La fórmula
+$a^2 + b^2$ no sirve en general, pero "nunca" dice más que eso. Lo cierto es que son iguales cuando al menos una de las partes es 0, y solo
+entonces.
+
+**(2) Verdadera.** La segunda parte es $-b$. El término de $k$ tiene el factor $(-b)^k = (-1)^kb^k$, y lo demás es positivo. Su signo
+es el de $(-1)^k$, que cambia de un $k$ al siguiente.
+
+**(3) Falsa.** Con $n = 2$, el lado izquierdo es $(2n)! = 4! = 24$ y el derecho es $2 \cdot n! = 2 \cdot 2! = 4$. Entre los números naturales, la igualdad se cumple solo
+con $n = 1$.
+
+**(4) Verdadera.** Por simetría, $\binom{n}{4} = \binom{n}{n - 4}$, y $n - 4 = 9$ da $n = 13$. Falta ver que no hay otro $n$. El
+segundo dividido entre el primero es:
+
+$$
+\begin{aligned}
+\frac{\dbinom{n}{9}}{\dbinom{n}{4}} &= \frac{4!(n - 4)!}{9!(n - 9)!} \\[12pt]
+&= \frac{(n - 4)(n - 5)(n - 6)(n - 7)(n - 8)}{9 \cdot 8 \cdot 7 \cdot 6 \cdot 5}
+\end{aligned}
+$$
+
+Con $n \geq 9$ los cinco factores de arriba son positivos y crecen con $n$. El cociente crece, así que vale 1 una sola vez: con
+$n = 13$, cuando arriba está $9 \cdot 8 \cdot 7 \cdot 6 \cdot 5$.
+
+**(5) Falsa.** Hay nueve términos, y el del medio tiene $k = 4$. El exponente de $-2$ es par:
+
+$$
+\begin{aligned}
+\binom{8}{4}x^4(-2)^4 &= 70x^4 \cdot 16 \\
+&= 1120x^4
+\end{aligned}
+$$
+
+El coeficiente es 1120, positivo.
+
+**(6) Falsa.** Hay un término para cada $k$ de 0 a 10: son 11. El exponente de $x$ llega a 20, pero baja de dos en dos.
+
+**(7) Verdadera.** Con $x = 1$ toda potencia de $x$ es 1, y la expansión se convierte en la suma de sus coeficientes. El otro lado es:
+
+$$
+\begin{aligned}
+(3 \cdot 1 - 2)^8 &= 1^8 \\
+&= 1
+\end{aligned}
+$$
+
+**(8) Falsa.** La primera oración es cierta: en el renglón 7 esos números son 7, 21, 35, 35, 21 y 7. Pero en el renglón 4 son 4, 6 y 4, y
+6 no es múltiplo de 4. Un patrón visto en un renglón no es una razón para los demás.
+:::
+
+#### Ejercicio 17 (Avanzado)
+
+Tres personas estiman una cantidad con $1 + nr$ en el lugar de $(1 + r)^n$, donde $r$ es el aumento de cada año en forma decimal y
+$n$ es el número de años.
+
+| Caso | Cantidad de hoy | Aumento cada año | Años |
+|:---:|:---|:---:|:---:|
+| A | un salario de \$30000 | 1% | 5 |
+| B | una deuda de \$1000, sin ningún pago | 18% | 10 |
+| C | un pueblo de 20000 habitantes | 2% | 60 |
+
+**(a)** Halla cada estimación, el valor con una calculadora y qué por ciento del valor falta en la estimación.
+
+**(b)** Criterio 1: lo que falta tiene que ser menos de 1% del valor. ¿Qué estimaciones lo cumplen?
+
+**(c)** ¿Cuál es el menor número de términos con que la estimación de B lo cumple?
+
+**(d)** ¿Qué número, si es pequeño, asegura que $1 + nr$ queda cerca del valor: $r$, $n$ u otro? Usa los tres casos.
+
+**(e)** Criterio 2: la estimación tiene que ser un piso, un número al que el valor llega con seguridad. ¿Quién lo cumple? ¿Le sirve a
+quien debe, para saber cuánto dinero le bastará?
+
+::: {.solucion title="Pista"}
+En (a), el por ciento que falta no depende de la cantidad de hoy.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) A: \$31500, \$31530.30 y 0.09610%; B: \$2800, \$5233.84 y 46.50%; C: 44000 personas, 65621 personas y 32.95%; (b)
+solo A; (c) seis; (d) $nr$; (e) los tres, pero a quien debe no le sirve.
+
+**(a)** Las estimaciones:
+
+$$
+\begin{aligned}
+30000(1 + 5 \cdot 0.01) &= 31500 \\
+1000(1 + 10 \cdot 0.18) &= 2800 \\
+20000(1 + 60 \cdot 0.02) &= 44000
+\end{aligned}
+$$
+
+Los valores, los dos primeros al centavo y el tercero a la persona más cercana:
+
+$$
+\begin{aligned}
+30000(1 + 0.01)^5 &\approx 31530.30 \\
+1000(1 + 0.18)^{10} &\approx 5233.84 \\
+20000(1 + 0.02)^{60} &\approx 65621
+\end{aligned}
+$$
+
+Lo que falta, como por ciento del valor:
+
+$$
+\begin{aligned}
+\frac{31530.30 - 31500}{31530.30} \cdot 100 &\approx 0.09610 \\[12pt]
+\frac{5233.84 - 2800}{5233.84} \cdot 100 &\approx 46.50 \\[12pt]
+\frac{65621 - 44000}{65621} \cdot 100 &\approx 32.95
+\end{aligned}
+$$
+
+**(b)** Solo A: le falta 0.09610%, menos de 1%. A B le falta 46.50% y a C, 32.95%. El aumento de C es de 2% al año, que parece poco,
+pero dura 60 años.
+
+**(c)** Los términos de B que siguen a los primeros dos, en dólares:
+
+$$
+\begin{aligned}
+1000 \cdot 45(0.18)^2 &= 1458 \\
+1000 \cdot 120(0.18)^3 &= 699.84 \\
+1000 \cdot 210(0.18)^4 &\approx 220.45 \\
+1000 \cdot 252(0.18)^5 &\approx 47.62
+\end{aligned}
+$$
+
+Se añaden de uno en uno y se compara con \$5233.84:
+
+| Términos | Suma, en dólares | Falta, por ciento |
+|:---:|:---:|:---:|
+| 3 | 4258 | 18.64 |
+| 4 | 4957.84 | 5.273 |
+| 5 | 5178.29 | 1.061 |
+| 6 | 5225.91 | 0.1515 |
+
+Con cinco términos todavía falta más de 1%, y con menos términos falta más, porque cada término que se añade es positivo. Hacen falta
+seis.
+
+**(d)** Los tres valores de $nr$:
+
+$$
+\begin{aligned}
+5 \cdot 0.01 &= 0.05 \\
+10 \cdot 0.18 &= 1.8 \\
+60 \cdot 0.02 &= 1.2
+\end{aligned}
+$$
+
+La estimación queda cerca en A, donde $nr$ es pequeño, y lejos en B y en C, donde no lo es. No basta con que $r$ sea pequeño: el de C lo
+es, pero con tantos años $nr$ no lo es. Tampoco basta con que haya pocos años: B tiene 10, muchos menos que C, y le falta más. Lo que
+asegura que la estimación queda cerca es que $nr$ sea pequeño.
+
+**(e)** Los tres. La estimación es la suma de los primeros dos términos, y todos los que se dejan fuera son positivos, así que el valor
+es mayor que la estimación. Un piso es una promesa para quien recibe: el salario de A llegará por lo menos a \$31500. Quien debe
+necesita lo contrario, un número que no sea menor que la deuda. Ninguna suma de solo los primeros términos se lo da, porque siempre
+queda por debajo. Con otro criterio, el veredicto es otro.
+:::
+
+#### Ejercicio 18 (Avanzado)
+
+Las calles de un pueblo forman una cuadrícula. Se camina desde la esquina A hasta la esquina B, solo hacia el este o hacia el norte. B
+está 4 cuadras al este y 3 al norte de A.
+
+![Las calles entre A y B, con una de las rutas en azul.](assets/l10_exercises_ej18.svg){#fig-l10-ej18 width="100%" fig-alt="Una cuadrícula de calles grises, de 4 cuadras de ancho y 3 de alto. La esquina A está abajo a la izquierda y la esquina B, arriba a la derecha. Dos flechas, fuera de la cuadrícula, dicen este, hacia la derecha, y norte, hacia arriba. Una ruta azul va de A a B: tres cuadras al este, dos al norte, una al este y una al norte."}
+
+**(a)** Escribe en cada esquina de cuántas maneras se llega a ella desde A. Comienza por las esquinas de las dos calles de A: la que va
+hacia el este y la que va hacia el norte. ¿Cuántas rutas llegan a B?
+
+**(b)** ¿Cómo sale el número de una esquina que no está en las dos calles de A de los números de sus vecinas, y por qué? Entonces, ¿dónde
+está el triángulo de Pascal?
+
+**(c)** ¿Cuántas rutas hay si B está más lejos, 10 cuadras al este y 6 al norte?
+
+**(d)** Cierran una esquina: la que está 2 cuadras al este y 1 al norte de A. Una amiga dice: "una esquina menos, una ruta menos".
+¿Tiene razón? Haz la tabla otra vez. ¿En qué esquinas siguen dando el número la regla de (b) y la fórmula?
+
+::: {.solucion title="Pista"}
+En (b), ¿desde qué esquinas se llega a una esquina en una sola cuadra?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) 35 rutas; (b) es la suma del número de su izquierda y el de abajo; las esquinas que están a $n$ cuadras de A son el
+renglón $n$; (c) $8008$; (d) no: quedan 17 rutas y se pierden 18.
+
+**(a)** En las dos calles de A hay una sola manera de llegar a cada esquina: caminar derecho. Las demás se llenan con la suma que explica
+(b). La tabla tiene el norte arriba, como la figura:
+
+| Cuadras al norte | 0 al este | 1 al este | 2 al este | 3 al este | 4 al este |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| 3 | 1 | 4 | 10 | 20 | 35 |
+| 2 | 1 | 3 | 6 | 10 | 15 |
+| 1 | 1 | 2 | 3 | 4 | 5 |
+| 0 | 1 | 1 | 1 | 1 | 1 |
+
+B está arriba a la derecha: 35 rutas.
+
+**(b)** La última cuadra viene desde la esquina de la izquierda o desde la de abajo. Cada ruta termina de una sola de esas dos maneras, nunca
+de las dos a la vez. Por eso el número de la esquina es la suma de los otros dos. Para B:
+
+$$
+\begin{aligned}
+20 + 15 &= 35
+\end{aligned}
+$$
+
+Las esquinas que están a $n$ cuadras de A son el renglón $n$ del triángulo, o los números de ese renglón que caben en la cuadrícula. Son
+los mismos 1 en las orillas y la misma regla. La esquina que está a $n$ cuadras de A, $k$ de ellas hacia el norte, tiene el número
+$\binom{n}{k}$. B está a 7 cuadras, 3 hacia el norte:
+
+$$
+\begin{aligned}
+\binom{7}{3} &= \frac{7 \cdot 6 \cdot 5}{3 \cdot 2 \cdot 1} \\[6pt]
+&= 35
+\end{aligned}
+$$
+
+**(c)** Ahora B está a $10 + 6 = 16$ cuadras, 6 hacia el norte:
+
+$$
+\begin{aligned}
+\binom{16}{6} &= \frac{16 \cdot 15 \cdot 14 \cdot 13 \cdot 12 \cdot 11}{6 \cdot 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1} \\[6pt]
+&= 8008
+\end{aligned}
+$$
+
+**(d)** No tiene razón. A la esquina cerrada no se llega: su número es 0. Las demás se llenan con la misma suma:
+
+| Cuadras al norte | 0 al este | 1 al este | 2 al este | 3 al este | 4 al este |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| 3 | 1 | 4 | 7 | 11 | 17 |
+| 2 | 1 | 3 | 3 | 4 | 6 |
+| 1 | 1 | 2 | 0 | 1 | 2 |
+| 0 | 1 | 1 | 1 | 1 | 1 |
+
+Quedan 17 rutas, no 34. Se pierden todas las que pasaban por la esquina cerrada, vinieran de donde vinieran. Hay 3 maneras de llegar a
+ella y, desde ella, 6 maneras de llegar a B (2 cuadras al este y 2 al norte):
+
+$$
+\begin{aligned}
+3 \cdot 6 &= 18 \\
+35 - 18 &= 17
+\end{aligned}
+$$
+
+**La regla** sigue dando el número en todas las otras esquinas que no están en las dos calles de A: las cuadras que llegan a cada una son
+las mismas de antes.
+
+**La fórmula** sigue dando el número en las esquinas a las que ninguna ruta llegaba por la esquina cerrada. Son las de las dos calles de A
+y las de la calle que va de sur a norte, 1 cuadra al este de A. Falla en la esquina cerrada y en todas las esquinas a las que se llegaba
+por ella, B entre ellas: cuenta también las rutas que pasaban por ahí.
+:::
+
+::: {.error-comun}
+**Quitar solo las rutas que doblan en la esquina cerrada.** Por esa esquina también pasan rutas que siguen derecho. Hay 2 maneras de
+llegar a ella desde la izquierda y 1 desde abajo. Desde ella, 3 rutas salen hacia el este y 3 hacia el norte. Las que doblan son 9:
+
+$$
+\begin{aligned}
+35 - (2 \cdot 3 + 1 \cdot 3) &= 17 && \text{Incorrecto: el lado izquierdo es 26}
+\end{aligned}
+$$
+
+Se cuentan todas las maneras de llegar por todas las maneras de seguir:
+
+$$
+\begin{aligned}
+35 - 3 \cdot 6 &= 17
+\end{aligned}
+$$
+:::
+
+## Casos especiales y errores comunes {#sec-casos}
+
+La página de conceptos tiene [otros cuatro errores](l10_concept_teorema_binomio.qmd#errores-comunes), que aquí no se repiten.
+
+::: {.error-comun}
+**Un cociente de factoriales no es el factorial del cociente.**
+
+$$
+\begin{aligned}
+\frac{8!}{4!} &= 2! && \text{Incorrecto: el lado derecho es 2}
+\end{aligned}
+$$
+
+En $8! = 8 \cdot 7 \cdot 6 \cdot 5 \cdot 4!$ se cancela $4!$, y quedan los otros factores:
+
+$$
+\begin{aligned}
+\frac{8!}{4!} &= 8 \cdot 7 \cdot 6 \cdot 5 \\
+&= 1680
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**$\binom{n}{k}$ no es una fracción.** No lleva barra, y no dice "6 dividido entre 2":
+
+$$
+\begin{aligned}
+\binom{6}{2} &= \frac{6}{2} && \text{Incorrecto: el lado derecho es 3}
+\end{aligned}
+$$
+
+Es un número del triángulo, el de $k = 2$ en el renglón 6:
+
+$$
+\begin{aligned}
+\binom{6}{2} &= \frac{6 \cdot 5}{2 \cdot 1} \\[6pt]
+&= 15
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**En una potencia de una potencia los exponentes no se suman.**
+
+$$
+\begin{aligned}
+\left(x^3\right)^2 &= x^5 && \text{Incorrecto: los exponentes se sumaron}
+\end{aligned}
+$$
+
+El cuadrado repite el factor $x^3$ dos veces, y los exponentes se multiplican:
+
+$$
+\begin{aligned}
+\left(x^3\right)^2 &= x^3 \cdot x^3 \\
+&= x^6
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Un número de afuera no entra en la potencia.**
+
+$$
+\begin{aligned}
+2(x + 1)^3 &= (2x + 2)^3 && \text{Incorrecto: el lado derecho es } 8x^3 + 24x^2 + 24x + 8
+\end{aligned}
+$$
+
+Adentro, el 2 también se eleva al cubo: $(2x + 2)^3 = 8(x + 1)^3$. Primero va la potencia y después el producto:
+
+$$
+\begin{aligned}
+2(x + 1)^3 &= 2\left(x^3 + 3x^2 + 3x + 1\right) \\
+&= 2x^3 + 6x^2 + 6x + 2
+\end{aligned}
+$$
+:::

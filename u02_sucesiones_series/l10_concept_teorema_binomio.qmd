@@ -1,0 +1,536 @@
+---
+title: "El teorema del binomio: triángulo de Pascal, factoriales y coeficientes binomiales"
+unit: "B"
+lesson: 10
+type: concept
+tags: [binomio, expansión, triángulo de Pascal, factorial, coeficiente binomial, teorema del binomio, interés compuesto]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Objetivos de aprendizaje
+
+Al terminar esta lección podrás:
+
+- **Explicar** (a) qué términos tiene la expansión de $(a + b)^n$: cuántos, y con qué exponentes; (b) por qué cada número del triángulo de Pascal que no está en un extremo es la suma de los dos que tiene encima; (c) por qué cada renglón se lee igual desde los dos extremos. *(Comprender)*
+- **Calcular** (a) factoriales y cocientes de factoriales; (b) coeficientes binomiales, con la fórmula y por simetría. *(Aplicar)*
+- **Expandir** una potencia de un binomio (a) con el triángulo de Pascal; (b) con el teorema del binomio, también cuando sus partes llevan un signo, un coeficiente, una potencia o una fracción. *(Aplicar)*
+- **Hallar** un término de una expansión sin los demás: (a) por su número; (b) por su potencia de $x$, o mostrar que no hay tal término. *(Aplicar)*
+- **Usar** la expansión de $(1 + r)^n$ en una situación: (a) decir qué significan sus primeros términos; (b)\ estimar con ellos, y decir a qué distancia del valor queda la estimación. *(Aplicar)*
+- **Juzgar** (a) afirmaciones sobre expansiones, factoriales y los números del triángulo; (b) si una estimación con pocos términos cumple un criterio dado. *(Evaluar)*
+
+> **Dónde encaja:** En la [L09](l09_concept_sucesiones_geometricas.qmd), una cantidad que aumenta cada vez en el mismo por ciento llevó a potencias de una suma, como $(1 + 0.04)^{10}$. Esta lección abre esas potencias y mira lo que tienen dentro.
+> Es la cuarta y última lección del módulo B. La L11 empieza el módulo C, sobre funciones trigonométricas de números reales.
+
+> **Práctica:** [Ejercicios resueltos](l10_exercises_teorema_binomio.qmd)
+
+> **En clase y después.** La clase recorre Por qué importa y las secciones de la 1 a la 4. Lo
+> marcado **Para leer después** amplía la lección. Los errores comunes, la pregunta frecuente y los
+> ejercicios son para repasar.
+
+## Por qué importa {#por-que-importa}
+
+**¿De dónde salen esos dólares?** Una persona deposita \$1000 en una cuenta que paga un 4% de interés una vez al año. Durante 10 años no pone ni saca dinero. Cada año la cantidad se multiplica por $1 + 0.04$, como en la [sección 5 de la L09](l09_concept_sucesiones_geometricas.qmd#c5-modelo). Al final de los 10 años hay, en dólares y al centavo:
+
+$$
+1000(1 + 0.04)^{10} \approx 1480.24
+$$
+
+Miremos ahora solo el interés que gana el depósito. El 4% de \$1000 son \$40 al año, y en 10 años son \$400. El depósito y ese interés suman \$1400. Pero en la cuenta hay \$1480.24: son \$80.24 más.
+
+¿De dónde salen esos \$80.24, y de qué piezas están hechos? Están dentro de $(1 + 0.04)^{10}$, que es una potencia de una suma. Multiplicar los diez factores, uno tras otro, los mostraría. Esta lección busca cómo escribir el resultado sin hacer esa multiplicación, y la [sección 4](#c4-cuenta) contesta la pregunta.
+
+## 1. El patrón de $(a + b)^n$
+
+[]{#c1-cuadrado}Un **binomio** es una suma de dos partes, como $a + b$. Elevarlo a una potencia es multiplicarlo por sí mismo. Con dos factores, se multiplica cada parte del primero por cada parte del segundo:
+
+$$
+\begin{aligned}
+(a + b)^2 &= (a + b)(a + b) \\
+&= a^2 + ab + ba + b^2 \\
+&= a^2 + 2ab + b^2
+\end{aligned}
+$$
+
+Salen cuatro productos. Dos de ellos, $ab$ y $ba$, son iguales, y juntos forman $2ab$. La figura muestra los cuatro como áreas.
+
+![Un cuadrado de lado $a + b$ cortado en cuatro partes, con $a = 5$ y $b = 2$.](assets/l10_cuadrado.svg){#fig-l10-cuadrado width="100%" fig-alt="Un cuadrado grande cortado en cuatro partes por una línea vertical y una horizontal. Cada lado está dividido en un pedazo largo, marcado a, y uno corto, marcado b. Abajo a la izquierda hay un cuadrado azul con la etiqueta a al cuadrado = 25. Arriba a la derecha hay un cuadrado rojo pequeño con la etiqueta b al cuadrado = 4. Los otros dos son rectángulos grises, cada uno con la etiqueta ab = 10."}
+
+Con $a = 5$ y $b = 2$, el cuadrado grande tiene área $(5 + 2)^2 = 49$, que es $25 + 10 + 10 + 4$. En cambio, $5^2 + 2^2 = 29$ cuenta solo el cuadrado azul y el rojo. La diferencia son los dos rectángulos grises.
+
+Para la tercera potencia se multiplica $(a + b)^2$ por un factor más: todo por $a$, y después todo por $b$.
+
+$$
+\begin{aligned}
+(a + b)^3 &= \left(a^2 + 2ab + b^2\right)(a + b) \\
+&= \left(a^3 + 2a^2b + ab^2\right) + \left(a^2b + 2ab^2 + b^3\right) \\
+&= a^3 + 3a^2b + 3ab^2 + b^3
+\end{aligned}
+$$
+
+La suma que queda al multiplicar, con los productos iguales ya juntos, se llama la **expansión** de la potencia. Hallarla es **expandir**. Las dos expansiones siguen el mismo patrón.
+
+::: {.callout-note title="El patrón de una expansión"}
+Con $n$ natural, y con $a$ y $b$ letras, la expansión de $(a + b)^n$:
+
+- tiene $n + 1$ términos: el primero es $a^n$ y el último es $b^n$;
+- de un término al siguiente, el exponente de $a$ baja 1 y el de $b$ sube 1;
+- en cada término, los dos exponentes suman $n$.
+:::
+
+Los exponentes suman $n$ porque cada producto toma una letra de cada uno de los $n$ factores. Si toma $b$ de $k$ de ellos, toma $a$ de los otros $n - k$, y sale $a^{n-k}b^k$. Como $k$ puede ser $0, 1, 2, \ldots, n$, hay $n + 1$ términos distintos.
+
+El patrón da las letras y sus exponentes. Faltan los **coeficientes**, los números que van delante de las letras: $1, 2, 1$ en la segunda potencia, y $1, 3, 3, 1$ en la tercera.
+
+### Cada renglón sale del anterior {#c1-triangulo}
+
+Multipliquemos $(a + b)^3$ por $a + b$ y sigamos un solo término, el que tiene $a^2b^2$. Se forma dos veces: $3a^2b$ por $b$, y $3ab^2$ por $a$.
+
+$$
+3a^2b \cdot b + 3ab^2 \cdot a = 3a^2b^2 + 3a^2b^2 = 6a^2b^2
+$$
+
+Su coeficiente es $3 + 3 = 6$. Así se forma cada término, menos el primero y el último: dos términos vecinos de la potencia anterior se juntan, y sus coeficientes se suman. El primero sale solo de $a^3 \cdot a$ y el último solo de $b^3 \cdot b$, y los dos conservan el coeficiente 1.
+
+$$
+\begin{aligned}
+(a + b)^4 &= a^4 + (1 + 3)a^3b + (3 + 3)a^2b^2 + (3 + 1)ab^3 + b^4 \\
+&= a^4 + 4a^3b + 6a^2b^2 + 4ab^3 + b^4
+\end{aligned}
+$$
+
+Los coeficientes solos, puestos en renglones, forman el **triángulo de Pascal**. Cada renglón empieza y termina en 1, y cada otro número es la suma de los dos que tiene encima.
+
+![El triángulo de Pascal, del renglón 0 al renglón 6, con dos de sus sumas marcadas.](assets/l10_triangulo.svg){#fig-l10-triangulo width="100%" fig-alt="Siete renglones de números centrados, uno debajo del otro, con los nombres renglón 0 a renglón 6 a la izquierda. Son: 1; 1 1; 1 2 1; 1 3 3 1; 1 4 6 4 1; 1 5 10 10 5 1; 1 6 15 20 15 6 1. En azul, dos flechas van de los dos 3 del renglón 3 al 6 del renglón 4. En rojo, dos flechas van de los dos 10 del renglón 5 al 20 del renglón 6. Los seis números están dentro de círculos."}
+
+En azul está la suma que acabamos de hacer, $3 + 3 = 6$; en rojo, $10 + 10 = 20$.
+
+Las sucesiones de la L07 a la L09 empezaban en el lugar 1. Aquí se cuenta desde 0, los renglones y también los números de cada renglón. El renglón 0 es un 1 solo, y el renglón $n$ tiene los coeficientes de $(a + b)^n$. Si $n \geq 1$, el número que sigue al primer 1 es $n$: con él se reconoce el renglón.
+
+Esta es una regla recursiva, como las de la [sección 2 de la L07](l07_concept_sucesiones_sumatoria.qmd#c2-recursiva): cada renglón necesita el anterior. El renglón 6 sale del renglón 5, suma por suma:
+
+| vecinos en el renglón 5 | 1 y 5 | 5 y 10 | 10 y 10 | 10 y 5 | 5 y 1 |
+|---|:-:|:-:|:-:|:-:|:-:|
+| su suma, en el renglón 6 | 6 | 15 | 20 | 15 | 6 |
+
+Con un 1 en cada extremo, el renglón 6 es $1, 6, 15, 20, 15, 6, 1$.
+
+### Expandir con el triángulo {#c1-expandir}
+
+Para expandir una potencia de un binomio:
+
+1. Se escribe el renglón que corresponde al exponente.
+2. En el lugar de $a$ y de $b$ se pone cada parte del binomio **completa, entre paréntesis**, con su signo y su coeficiente.
+3. Se calculan las potencias, y al final los productos.
+
+**Con una resta.** En $(2x - 5)^4$, el signo menos es de la segunda parte: $a = 2x$ y $b = -5$. El renglón 4 es $1, 4, 6, 4, 1$.
+
+$$
+\begin{aligned}
+(2x - 5)^4 &= (2x)^4 + 4(2x)^3(-5) + 6(2x)^2(-5)^2 + 4(2x)(-5)^3 + (-5)^4 \\
+&= 16x^4 + 4\left(8x^3\right)(-5) + 6\left(4x^2\right)(25) + 4(2x)(-125) + 625 \\
+&= 16x^4 - 160x^3 + 600x^2 - 1000x + 625
+\end{aligned}
+$$
+
+El 2 también se eleva: $(2x)^3 = 8x^3$. Y el signo de $-5$ se queda si el exponente es impar, y se va si es par. Por eso los signos se alternan cuando el coeficiente de la primera parte es positivo y la segunda parte lleva un menos.
+
+Una comprobación rápida es dar un valor a $x$ en los dos lados. Con $x = 1$, la potencia es $(2 - 5)^4 = (-3)^4 = 81$, y la expansión es $16 - 160 + 600 - 1000 + 625 = 81$. Esta prueba descubre muchos errores, pero no todos.
+
+**Con dos letras.** En $(x + 3y)^3$ las partes son $a = x$ y $b = 3y$. El renglón 3 es $1, 3, 3, 1$.
+
+$$
+\begin{aligned}
+(x + 3y)^3 &= x^3 + 3x^2(3y) + 3x(3y)^2 + (3y)^3 \\
+&= x^3 + 3x^2(3y) + 3x\left(9y^2\right) + 27y^3 \\
+&= x^3 + 9x^2y + 27xy^2 + 27y^3
+\end{aligned}
+$$
+
+## 2. Los coeficientes sin el triángulo
+
+[]{#c2-factorial}Para escribir el renglón 30, el triángulo pide los 30 renglones anteriores. Una fórmula los evita, y esa fórmula necesita un producto: el de los primeros $n$ números naturales. Se llama el **factorial** de $n$, se escribe $n!$ y se lee "$n$ factorial".
+
+::: {.callout-note title="Factorial"}
+Si $n$ es un número natural, $n!$ es el producto de los primeros $n$ números naturales:
+
+$$
+n! = n(n - 1)(n - 2) \cdots 2 \cdot 1
+$$
+
+Además, por definición, $0! = 1$.
+:::
+
+La [pregunta frecuente](#pregunta-frecuente) explica por qué $0!$ se define así. Los siguientes son:
+
+| $n$ | 1 | 2 | 3 | 4 | 5 |
+|---|:-:|:-:|:-:|:-:|:-:|
+| $n!$ | 1 | 2 | 6 | 24 | 120 |
+
+Cada factorial sale del anterior con una multiplicación. Para $n \geq 1$:
+
+$$
+n! = n \cdot (n - 1)!
+$$
+
+Por ejemplo, $6! = 6 \cdot 5! = 6 \cdot 120 = 720$. Los factoriales crecen muy rápido: $20! \approx 2.433 \times 10^{18}$ (un valor redondeado lleva aquí 4 cifras significativas). Por eso, en un cociente de factoriales primero se cancela. El más grande se escribe hasta llegar al más pequeño:
+
+$$
+\frac{9!}{6!} = \frac{9 \cdot 8 \cdot 7 \cdot 6!}{6!} = 9 \cdot 8 \cdot 7 = 504
+$$
+
+$$
+\frac{20!}{18!} = \frac{20 \cdot 19 \cdot 18!}{18!} = 20 \cdot 19 = 380
+$$
+
+En el segundo cociente no hizo falta calcular $20!$ ni $18!$.
+
+### Un número del triángulo con una fórmula {#c2-coeficiente}
+
+El número $k$ del renglón $n$, los dos contados desde 0, se llama un **coeficiente binomial**. Se escribe $\binom{n}{k}$ y se lee "$n$ sobre $k$". Se calcula con tres factoriales.
+
+::: {.callout-important title="Coeficiente binomial"}
+Si $n$ y $k$ son enteros y $0 \leq k \leq n$:
+
+$$
+\binom{n}{k} = \frac{n!}{k!\,(n - k)!}
+$$
+:::
+
+El símbolo $\binom{n}{k}$ no es una fracción, y no lleva barra. Su valor siempre es un número entero, porque está en el triángulo. Por ejemplo, el número 2 del renglón 5 es:
+
+$$
+\binom{5}{2} = \frac{5!}{2! \cdot 3!} = \frac{120}{2 \cdot 6} = 10
+$$
+
+La misma fórmula, con $k$ de 0 a 5, da los seis números del renglón 5:
+
+| $k$ | 0 | 1 | 2 | 3 | 4 | 5 |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|
+| $\binom{5}{k}$ | 1 | 5 | 10 | 10 | 5 | 1 |
+
+Son los de la [figura del triángulo](#fig-l10-triangulo). En los extremos entra $0!$: $\binom{5}{0} = \frac{5!}{0! \cdot 5!} = 1$. La fórmula da todos los renglones, no solo este; [Para leer después](#leer-despues) explica por qué.
+
+A mano se cancela $(n - k)!$ antes de multiplicar. Si $k \geq 1$, arriba quedan $k$ factores, de $n$ hacia abajo, y abajo queda $k!$. Así se halla el número 3 del renglón 12 sin escribir el triángulo:
+
+$$
+\binom{12}{3} = \frac{12!}{3! \cdot 9!} = \frac{12 \cdot 11 \cdot 10}{3 \cdot 2 \cdot 1} = 220
+$$
+
+### Dos atajos {#c2-simetria}
+
+**Un renglón se lee igual desde los dos extremos.** Como $a + b = b + a$, cambiar una letra por la otra no cambia la expansión. Entonces el coeficiente de $a^{n-k}b^k$ es igual al de $a^kb^{n-k}$. Para $0 \leq k \leq n$:
+
+$$
+\binom{n}{k} = \binom{n}{n - k}
+$$
+
+En la fórmula se ve lo mismo: $k!$ y $(n - k)!$ solo cambian de lugar. Este atajo ahorra trabajo cuando $k$ es más de la mitad de $n$:
+
+$$
+\binom{30}{28} = \binom{30}{2} = \frac{30 \cdot 29}{2 \cdot 1} = 435
+$$
+
+Arriba hay dos factores, no 28.
+
+**Dos vecinos suman el número que está debajo.** Es la regla del triángulo, escrita con el símbolo nuevo. Los números $k - 1$ y $k$ del renglón $n$ son vecinos, y su suma es el número $k$ del renglón $n + 1$. Para $1 \leq k \leq n$:
+
+$$
+\binom{n}{k - 1} + \binom{n}{k} = \binom{n + 1}{k}
+$$
+
+Por ejemplo, con $n = 5$ y $k = 2$:
+
+$$
+\binom{5}{1} + \binom{5}{2} = 5 + 10 = 15 = \binom{6}{2}
+$$
+
+## 3. El teorema del binomio
+
+[]{#c3-teorema}La sección 1 dio las potencias de $a$ y de $b$, y la sección 2 dio los coeficientes. Juntas dicen cómo escribir todos los términos.
+
+::: {.callout-important title="Teorema del binomio"}
+Para todo número natural $n$:
+
+$$
+(a + b)^n = a^n + \binom{n}{1}a^{n-1}b + \binom{n}{2}a^{n-2}b^2 + \cdots + \binom{n}{n - 1}ab^{n-1} + b^n
+$$
+
+En notación de suma:
+
+$$
+(a + b)^n = \sum_{k=0}^{n} \binom{n}{k}a^{n-k}b^k
+$$
+:::
+
+La suma se lee como en la [sección 4 de la L07](l07_concept_sucesiones_sumatoria.qmd#c4-leer), con un índice que empieza en 0: hay un término por cada $k$, de 0 a $n$. En ella, una potencia con exponente 0 cuenta como 1, también si esa parte del binomio es 0. Así, $k = 0$ da $a^n$ y $k = n$ da $b^n$, porque $\binom{n}{0} = \binom{n}{n} = 1$.
+
+Las partes $a$ y $b$ pueden ser cualquier expresión.
+
+**Una parte con potencia.** En $\left(x^2 - 3\right)^5$ las partes son $a = x^2$ y $b = -3$. Los coeficientes $\binom{5}{0}, \binom{5}{1}, \ldots, \binom{5}{5}$ son los del renglón\ 5: $1, 5, 10, 10, 5, 1$. En $\left(x^2\right)^4 = x^8$ los exponentes se multiplican, por las [leyes de exponentes de la L01](../u01_exponenciales_logaritmos/l01_concept_funciones_exponenciales.qmd#c1-evaluar).
+
+$$
+\begin{aligned}
+\left(x^2 - 3\right)^5 &= \left(x^2\right)^5 + 5\left(x^2\right)^4(-3) + 10\left(x^2\right)^3(-3)^2 \\
+&\quad + 10\left(x^2\right)^2(-3)^3 + 5\left(x^2\right)(-3)^4 + (-3)^5 \\[4pt]
+&= x^{10} + 5x^8(-3) + 10x^6(9) + 10x^4(-27) + 5x^2(81) - 243 \\
+&= x^{10} - 15x^8 + 90x^6 - 270x^4 + 405x^2 - 243
+\end{aligned}
+$$
+
+**Una parte con fracción.** En $\left(x + \frac{4}{x}\right)^3$, con $x \neq 0$, las partes son $a = x$ y $b = \frac{4}{x}$. En cada término se cancelan las potencias de $x$ que están arriba y abajo. En el segundo, por ejemplo, $3x^2 \cdot \frac{4}{x} = 12x$.
+
+$$
+\begin{aligned}
+\left(x + \frac{4}{x}\right)^3 &= x^3 + 3x^2\left(\frac{4}{x}\right) + 3x\left(\frac{4}{x}\right)^2 + \left(\frac{4}{x}\right)^3 \\[12pt]
+&= x^3 + 3x^2 \cdot \frac{4}{x} + 3x \cdot \frac{16}{x^2} + \frac{64}{x^3} \\[12pt]
+&= x^3 + 12x + \frac{48}{x} + \frac{64}{x^3}
+\end{aligned}
+$$
+
+### Un término sin los demás {#c3-termino}
+
+A veces hace falta un solo término. No hay que escribir los otros: cada $k$ da el suyo.
+
+::: {.callout-note title="Un solo término"}
+En la expansión de $(a + b)^n$, con $k$ entero de 0 a $n$, el término que tiene $b^k$ es:
+
+$$
+\binom{n}{k}a^{n-k}b^k
+$$
+
+Como $k$ empieza en 0, es el **término número $k + 1$**.
+:::
+
+**Por su número.** ¿Cuál es el término número 5 de $(x - 3)^8$? Aquí $a = x$ y $b = -3$. El número es $k + 1 = 5$, así que $k = 4$. El coeficiente binomial es $\binom{8}{4} = 70$, y $(-3)^4 = 81$.
+
+$$
+\binom{8}{4}x^{8-4}(-3)^4 = 70x^4 \cdot 81 = 5670x^4
+$$
+
+El coeficiente del término es 5670; el coeficiente binomial es 70. No son el mismo número.
+
+**Por su potencia de $x$.** ¿Cuál es el término de $(x + 5y)^{12}$ que tiene $x^9$? El exponente de $x$ es $12 - k$, y tiene que ser 9: $k = 12 - 9 = 3$. Con $\binom{12}{3} = 220$ y $5^3 = 125$:
+
+$$
+\binom{12}{3}x^9(5y)^3 = 220x^9 \cdot 125y^3 = 27500x^9y^3
+$$
+
+**Con $x$ en las dos partes.** ¿Cuál es el término de $\left(x^3 + \frac{2}{x}\right)^7$, con $x \neq 0$, que tiene $x^9$? Las dos partes aportan potencias de $x$. La primera da $x^{3(7-k)}$, y la segunda, que tiene la $x$ abajo, da $x^{-k}$:
+
+$$
+x^{3(7-k)} \cdot x^{-k} = x^{21-3k-k} = x^{21-4k}
+$$
+
+El exponente $21 - 4k$ tiene que ser 9:
+
+$$
+\begin{aligned}
+21 - 4k &= 9 \\
+-4k &= -12 \\
+k &= 3
+\end{aligned}
+$$
+
+El término es el que tiene $k = 3$:
+
+$$
+\binom{7}{3}\left(x^3\right)^4\left(\frac{2}{x}\right)^3 = 35x^{12} \cdot \frac{8}{x^3} = 280x^9
+$$
+
+¿Y el que tiene $x^{10}$? Ahora $21 - 4k = 10$, y $k = \frac{11}{4}$. Pasa lo mismo que al buscar [el lugar de un número en una sucesión](l07_concept_sucesiones_sumatoria.qmd#c1-lugar): la solución sirve solo si es un número entero, aquí de 0 a $n$. Como $\frac{11}{4}$ no es entero, esta expansión no tiene un término con $x^{10}$.
+
+## 4. Dentro de una cuenta de ahorros
+
+[]{#c4-cuenta}Volvamos a los \$1000 al 4% durante 10 años. En $1000(1 + 0.04)^{10}$ las partes son $a = 1$ y $b = 0.04$. Todas las potencias de 1 son 1, así que el término con $0.04^k$ es:
+
+$$
+1000\binom{10}{k}0.04^k
+$$
+
+Estos son los primeros, en dólares:
+
+| $k$ | Término | Dólares | Qué es |
+|:--:|---------|:-----:|----------------|
+| 0 | ${1000}$ | 1000 | el depósito |
+| 1 | ${1000 \cdot 10 \cdot 0.04}$ | 400 | 10 años de interés sobre el depósito |
+| 2 | ${1000 \cdot 45 \cdot 0.04^2}$ | 72 | el interés que ganaron esos intereses |
+| 3 | ${1000 \cdot 120 \cdot 0.04^3}$ | 7.68 | el interés que ganó el de la fila anterior |
+
+Los otros siete términos juntos, los de $k = 4$ a $k = 10$, suman \$0.56, redondeado al centavo.
+
+¿Por qué hay un 45 en la tercera fila? El depósito gana \$40 cada año, y esos \$40 se quedan en la cuenta. En cada año posterior ganan un 4%, que son \$1.60. Los \$40 del primer año ganan interés en los 9 años que siguen; los del segundo, en 8; y así hasta los del noveno, que ganan en un solo año. En total:
+
+$$
+9 + 8 + \cdots + 1 = 45
+$$
+
+Esta suma se halla [por parejas, como en la L08](l08_concept_sucesiones_aritmeticas.qmd#c3-parejas). Cada una de las 45 veces es una pareja de años: uno en que el depósito ganó \$40, y otro posterior en que esos \$40 ganaron \$1.60. Son $45 \cdot 1.60 = 72$ dólares, y 45 es $\binom{10}{2}$, un número del triángulo.
+
+Con $k = 3$ se cuentan grupos de tres años: en el tercero, los \$1.60 ganan a su vez un 4%, que son 0.064 dólares. Cada año es un factor $1 + 0.04$, y escoger tres años es escoger los tres factores de los que se toma el $0.04$. Por eso hay $\binom{10}{3} = 120$ grupos, y $120 \cdot 0.064 = 7.68$ dólares.
+
+Esta es la respuesta a la pregunta del principio. Esos \$80.24 son todos **interés sobre interés**, en tres piezas:
+
+$$
+72 + 7.68 + 0.56 = 80.24
+$$
+
+### ¿Cuántos términos bastan? {#c4-aproximar}
+
+Los primeros términos ya dan casi todo el dinero. ¿Sirven para estimar el total, \$1480.24?
+
+| Términos que se suman | Estimación | Lo que falta |
+|:-:|:-:|:-:|
+| 2 | \$1400.00 | \$80.24 |
+| 3 | \$1472.00 | \$8.24 |
+| 4 | \$1479.68 | \$0.56 |
+
+Con cinco términos la estimación es \$1480.22. Todas quedan por debajo del total, porque todos los términos son positivos y a cada estimación le faltan algunos.
+
+Cuántos términos bastan depende del criterio. Si se pide el total correcto al dólar más cercano, que es \$1480, tres términos no bastan: dan \$1472. Cuatro sí bastan: \$1479.68 se redondea a \$1480.
+
+Llamemos ahora $r$ a la tasa de interés en forma decimal, aquí 0.04. (En la L09, $r$ era la razón, que en esta cuenta es $1 + 0.04$.) Los primeros dos términos de $(1 + r)^n$ son $1 + nr$: lo que había, y el interés sobre lo que había. Con $r > 0$, el resto es interés sobre interés.
+
+¿Cuándo queda $1 + nr$ cerca de $(1 + r)^n$? Dejemos el mismo depósito, a la misma tasa, durante 40 años. Los primeros dos términos dan:
+
+$$
+1000(1 + 40 \cdot 0.04) = 1000(2.6) = 2600
+$$
+
+Pero el total es $1000(1 + 0.04)^{40} \approx 4801.02$ dólares: la estimación pierde casi la mitad. La tasa no cambió. Lo que cambió es $nr$: con 10 años era $10 \cdot 0.04 = 0.4$, y con 40 es $40 \cdot 0.04 = 1.6$.
+
+¿Por qué decide $nr$? El término con $r^k$ no pasa de $(nr)^k$: al cancelar, arriba en $\binom{n}{k}$ quedan $k$ factores, ninguno pasa de $n$, y abajo queda $k!$, que no es menor que 1. Si $nr$ es pequeño, $(nr)^2$, $(nr)^3$ y las demás potencias son mucho más pequeñas, y lo que falta es poco.
+
+::: {.callout-tip title="Lo que decide es el producto"}
+Con $r > 0$, la suma $1 + nr$ queda cerca de $(1 + r)^n$ si el producto $nr$ es pequeño. No basta con que $r$ sea pequeño.
+:::
+
+## Para leer después {#leer-despues}
+
+### La pirámide de la L07, otra vez
+
+En la [pirámide de chinas de la L07](l07_concept_sucesiones_sumatoria.qmd#c1-definicion), los niveles tienen 1, 3, 6, 10, 15 chinas, y así sucesivamente. Esa lista está en el triángulo de Pascal: es el tercer número de cada renglón, desde el renglón 2. El nivel $n$ está en el renglón $n + 1$:
+
+$$
+\binom{n + 1}{2} = \frac{(n + 1)n}{2}
+$$
+
+En la L07 también se sumaron los niveles, con las [sumas parciales](l07_concept_sucesiones_sumatoria.qmd#c3-sumas) $S_n$. Esas sumas son el número que sigue en el renglón de abajo, $\binom{n + 2}{3}$. La primera es $\binom{3}{3} = 1$, el nivel 1. Y para $n \geq 2$, la regla del triángulo dice:
+
+$$
+\binom{n + 1}{3} + \binom{n + 1}{2} = \binom{n + 2}{3}
+$$
+
+Es la misma regla que cumplen las sumas parciales, $S_n = S_{n-1} + a_n$: la suma hasta el nivel anterior, más el nivel $n$. Con $n = 12$, los primeros 11 niveles tienen $\binom{13}{3} = 286$ chinas, y el nivel 12 tiene $\binom{13}{2} = 78$:
+
+$$
+\binom{13}{3} + \binom{13}{2} = 286 + 78 = 364 = \binom{14}{3}
+$$
+
+Es el total que la L07 halló sumando nivel por nivel.
+
+### Por qué la fórmula da el triángulo
+
+La sección 2 comprobó la fórmula del coeficiente binomial en un renglón. Para saber que da todos los renglones, basta ver que cumple las dos reglas del triángulo.
+
+**Los extremos.** La fórmula da 1 al principio y al final de cada renglón, también en el renglón 0:
+
+$$
+\binom{n}{0} = \frac{n!}{0! \cdot n!} = 1
+$$
+
+$$
+\binom{n}{n} = \frac{n!}{n! \cdot 0!} = 1
+$$
+
+**La suma de dos vecinos.** Sea $1 \leq k \leq n$. Para sumar las dos fracciones hace falta el mismo denominador, $k!\,(n - k + 1)!$. La primera se multiplica arriba y abajo por $k$, porque $k \cdot (k - 1)! = k!$. La segunda se multiplica arriba y abajo por $n - k + 1$, porque $(n - k + 1) \cdot (n - k)! = (n - k + 1)!$.
+
+$$
+\begin{aligned}
+\binom{n}{k - 1} + \binom{n}{k} &= \frac{n!}{(k - 1)!\,(n - k + 1)!} + \frac{n!}{k!\,(n - k)!} \\[12pt]
+&= \frac{n!\,k + n!\,(n - k + 1)}{k!\,(n - k + 1)!} \\[12pt]
+&= \frac{n!\,(n + 1)}{k!\,(n - k + 1)!} \\[12pt]
+&= \frac{(n + 1)!}{k!\,(n + 1 - k)!}
+\end{aligned}
+$$
+
+En el tercer paso se sacó el factor común $n!$, y $k + (n - k + 1) = n + 1$. Lo que queda es la fórmula de $\binom{n + 1}{k}$. Con $n = 5$ y $k = 2$, los mismos pasos son:
+
+$$
+\begin{aligned}
+\binom{5}{1} + \binom{5}{2} &= \frac{5!}{1! \cdot 4!} + \frac{5!}{2! \cdot 3!} \\[12pt]
+&= \frac{5! \cdot 2 + 5! \cdot 4}{2! \cdot 4!} \\[12pt]
+&= \frac{5! \cdot 6}{2! \cdot 4!} \\[12pt]
+&= \frac{6!}{2! \cdot 4!} \\[12pt]
+&= 15
+\end{aligned}
+$$
+
+El triángulo y la fórmula empiezan igual, con el 1 del renglón 0, tienen los mismos extremos y pasan de un renglón al siguiente con la misma regla. Por eso dan los mismos números, como [la fórmula y la regla recursiva de la L07](l07_concept_sucesiones_sumatoria.qmd#c2-dos-formulas).
+
+## Errores comunes {#errores-comunes}
+
+1. **Elevar cada parte por separado: $(x + 1)^3 = x^3 + 1$.** Con $x = 2$, la potencia es $(2 + 1)^3 = 27$, y $2^3 + 1 = 9$. Faltan los términos del medio, $3x^2$ y $3x$.
+
+2. **Poner el exponente solo en la letra.** En $(2x)^3$ la parte es $2x$, y se eleva completa: $(2x)^3 = 8x^3$, no $2x^3$. Los paréntesis lo recuerdan.
+
+3. **Dejar el signo fuera de la potencia.** Con $b = -5$ y $k = 2$, la potencia es $(-5)^2 = 25$. Sin los paréntesis se escribe $-5^2$, que es $-25$, y el término sale con el signo equivocado.
+
+4. **Usar el número del término como $k$.** El término número 5 de $(x - 3)^8$ tiene $k = 4$, y es $5670x^4$. Con $k = 5$ sale $\binom{8}{5}x^3(-3)^5 = -13608x^3$, que es el término número 6.
+
+## Pregunta frecuente {#pregunta-frecuente}
+
+**¿Por qué $0!$ es 1?** La duda es razonable: si no hay nada que multiplicar, ¿no debería ser 0? Es una definición, y se escogió para que las reglas sigan funcionando.
+
+La primera regla es la que pasa de un factorial a otro. Leída hacia abajo, dice que $(n - 1)! = \frac{n!}{n}$. Desde $4! = 24$, se divide entre 4 y sale $3! = 6$; entre 3, y sale $2! = 2$; entre 2, y sale $1! = 1$. Un paso más es dividir entre 1:
+
+$$
+0! = \frac{1!}{1} = 1
+$$
+
+La segunda es la fórmula del coeficiente binomial. El último número de cada renglón es 1, y la fórmula lo escribe así:
+
+$$
+\binom{n}{n} = \frac{n!}{n! \cdot 0!}
+$$
+
+Con $0! = 1$ da 1, como debe ser. Con $0! = 0$ habría una división entre 0.
+
+La regla de bajar se detiene ahí. El paso siguiente sería $\frac{0!}{0}$, que no existe, así que no hay $(-1)!$.
+
+## Ejercicios
+
+- En la [página de ejercicios](l10_exercises_teorema_binomio.qmd):
+    - [El triángulo de Pascal](l10_exercises_teorema_binomio.qmd#sec-triangulo) (Ejercicios 1 a 3): expandir con un renglón, completar medio renglón, y potencias con letras y con raíces.
+    - [Factoriales y coeficientes binomiales](l10_exercises_teorema_binomio.qmd#sec-coeficientes) (Ejercicios 4 a 7): cancelar antes de multiplicar, usar los dos atajos, y cuánto suma un renglón.
+    - [El teorema del binomio](l10_exercises_teorema_binomio.qmd#sec-teorema) (Ejercicios 8 a 10): expandir término por término, con potencias y fracciones por dentro, y lo que queda al dividir entre $h$.
+    - [Un término sin los demás](l10_exercises_teorema_binomio.qmd#sec-termino) (Ejercicios 11 a 13): hallar un término por su número o por su potencia, y un binomio desde un coeficiente.
+    - [Los primeros términos de una cantidad](l10_exercises_teorema_binomio.qmd#sec-cantidades) (Ejercicios 14 y 15): el interés sobre interés y la luz que llega.
+    - [Juicio y transferencia](l10_exercises_teorema_binomio.qmd#sec-juicio) (Ejercicios 16 a 18): ocho afirmaciones, si basta con dos términos, y cuántas rutas hay.
+    - [Casos especiales y errores comunes](l10_exercises_teorema_binomio.qmd#sec-casos).
+- **Ejercicios del texto:** sección 12.6, impares 1-53.
+
+## Resumen
+
+| Idea | Notación | Qué dice |
+|---|---|---|
+| expansión de ${(a + b)^n}$ | ${a^n, \ldots, b^n}$ | con letras tiene ${n + 1}$ términos; el exponente de $a$ baja 1, el de $b$ sube 1, y suman $n$ |
+| triángulo de Pascal | renglón $n$, desde 0 | tiene los coeficientes de ${(a + b)^n}$: 1 en los extremos, y cada otro número es la suma de los dos que tiene encima |
+| factorial | ${n!}$ | el producto de los primeros $n$ números naturales; ${0! = 1}$ |
+| coeficiente binomial, ${0 \leq k \leq n}$ | ${\dbinom{n}{k} = \dfrac{n!}{k!\,(n-k)!}}$ | el número $k$ del renglón $n$, contando desde 0 |
+| simetría, ${0 \leq k \leq n}$ | ${\dbinom{n}{k} = \dbinom{n}{n-k}}$ | un renglón se lee igual desde los dos extremos |
+| regla del triángulo, ${1 \leq k \leq n}$ | ${\dbinom{n}{k-1} + \dbinom{n}{k} = \dbinom{n+1}{k}}$ | dos vecinos suman el número que está debajo |
+| teorema del binomio, $n$ natural | ${(a + b)^n = \displaystyle\sum_{k=0}^{n} \dbinom{n}{k}a^{n-k}b^k}$ | un término por cada $k$ de 0 a $n$; una potencia con exponente 0 cuenta como 1 |
+| un término | ${\dbinom{n}{k}a^{n-k}b^k}$ | el que tiene ${b^k}$, el número ${k + 1}$ |
+| primeros términos de ${(1 + r)^n}$, ${r > 0}$ | ${1 + nr}$ | lo que había y el interés sobre lo que había; cerca del valor si $nr$ es pequeño |
+
+## Ideas clave
+
+- La expansión de $(a + b)^n$, con letras, tiene $n + 1$ términos: de uno al siguiente el exponente de $a$ baja 1 y el de $b$ sube 1, y siempre suman $n$. Sus coeficientes son el renglón $n$ del triángulo de Pascal: 1 en los extremos, y cada otro número es la suma de los dos que tiene encima, porque multiplicar por $a + b$ junta dos términos vecinos.
+- $\binom{n}{k} = \frac{n!}{k!\,(n - k)!}$, con $0 \leq k \leq n$ y $0! = 1$, es el número $k$ del renglón $n$, contando desde 0. Antes de multiplicar se cancela, y si $k$ es más de la mitad de $n$ conviene usar $\binom{n}{k} = \binom{n}{n - k}$.
+- En el teorema del binomio, $(a + b)^n = \sum_{k=0}^{n} \binom{n}{k}a^{n-k}b^k$ con $n$ natural, cada parte del binomio entra completa, con su signo y su coeficiente, entre paréntesis: el exponente es de toda la parte. En la suma, una potencia con exponente 0 cuenta como 1.
+- El término con $b^k$ es $\binom{n}{k}a^{n-k}b^k$, el número $k + 1$. Para hallar el término con cierta potencia de $x$ se escribe su exponente con $k$ y se resuelve: si $k$ no es un entero de 0 a $n$, la expansión no tiene ese término.
+
+## Lecturas adicionales
+
+- **Texto del curso:** Stewart, Redlin y Watson, *Precálculo*, sexta edición, sección 12.6 (el teorema del binomio).
