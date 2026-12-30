@@ -1,0 +1,2510 @@
+---
+title: "Sucesiones geométricas: razón común, suma y serie infinita: ejercicios"
+unit: "B"
+lesson: 9
+type: exercises
+tags: [sucesión geométrica, razón común, suma parcial, serie infinita, serie geométrica]
+difficulty: introductory
+---
+
+# Sucesiones geométricas: razón común, suma y serie infinita: ejercicios
+
+> **Página de conceptos:** [Sucesiones geométricas: razón común, suma y serie infinita](l09_concept_sucesiones_geometricas.qmd). Léela primero.
+
+En esta página, $n$ es un lugar o un número de términos: un número natural, desde 1. Los valores se dan exactos, salvo donde
+aparece $\approx$. Un valor redondeado lleva varias cifras significativas: aquí, 4. Si la solución de una ecuación no es entera, se
+redondea a dos decimales, porque solo se usa para ver entre qué números cae. El dinero se redondea al centavo. Intenta cada
+ejercicio antes de abrir la solución.
+
+## La razón común {#sec-razon}
+
+La [sección 1 de la página de conceptos](l09_concept_sucesiones_geometricas.qmd#c1-definicion) dice qué es una sucesión
+geométrica y qué es su razón común. También explica
+[cómo reconocer una](l09_concept_sucesiones_geometricas.qmd#c1-reconocer), desde una lista o desde una fórmula.
+
+#### Ejercicio 1 (Básico)
+
+Cada lista sigue el patrón que muestra. ¿Es geométrica? Si lo es, da $r$ y el término que sigue.
+
+**(a)** $45, 15, 5, \frac{5}{3}, \ldots$
+
+**(b)** $2, 4, 6, 8, \ldots$
+
+**(c)** $-5, 10, -20, 40, \ldots$
+
+**(d)** $0.6, 0.06, 0.006, 0.0006, \ldots$
+
+::: {.solucion}
+**Respuesta:** (a) sí, $r = \frac{1}{3}$ y sigue $\frac{5}{9}$; (b) no; (c) sí, $r = -2$ y sigue $-80$; (d) sí, $r = 0.1$ y sigue
+$0.00006$.
+
+En cada lista se divide cada término entre el término anterior, en ese orden. Si todos los cocientes son iguales, la sucesión es
+geométrica, y ese número es $r$.
+
+**(a)** Los tres cocientes:
+
+$$
+\begin{aligned}
+\frac{15}{45} &= \frac{1}{3} \\[6pt]
+\frac{5}{15} &= \frac{1}{3} \\[6pt]
+\frac{5}{3} \div 5 &= \frac{1}{3}
+\end{aligned}
+$$
+
+Son iguales: es geométrica, con $r = \frac{1}{3}$. El término que sigue es el último por $r$:
+
+$$
+\begin{aligned}
+\frac{5}{3} \cdot \frac{1}{3} &= \frac{5}{9}
+\end{aligned}
+$$
+
+**(b)** Los tres cocientes:
+
+$$
+\begin{aligned}
+\frac{4}{2} &= 2 \\[6pt]
+\frac{6}{4} &= \frac{3}{2} \\[6pt]
+\frac{8}{6} &= \frac{4}{3}
+\end{aligned}
+$$
+
+No son iguales: no es geométrica. Esta lista suma 2 en cada paso, así que es aritmética.
+
+**(c)** Los tres cocientes:
+
+$$
+\begin{aligned}
+\frac{10}{-5} &= -2 \\[6pt]
+\frac{-20}{10} &= -2 \\[6pt]
+\frac{40}{-20} &= -2
+\end{aligned}
+$$
+
+Es geométrica, con $r = -2$. El término que sigue:
+
+$$
+\begin{aligned}
+40 \cdot (-2) &= -80
+\end{aligned}
+$$
+
+**(d)** Los tres cocientes:
+
+$$
+\begin{aligned}
+\frac{0.06}{0.6} &= 0.1 \\[6pt]
+\frac{0.006}{0.06} &= 0.1 \\[6pt]
+\frac{0.0006}{0.006} &= 0.1
+\end{aligned}
+$$
+
+Es geométrica, con $r = 0.1$. El término que sigue:
+
+$$
+\begin{aligned}
+0.0006 \cdot 0.1 &= 0.00006
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Dividir en el orden contrario. En (a), $45 \div 15 = 3$ no es $r$. Si $r$ fuera 3, el segundo término sería el primero por 3:
+
+$$
+\begin{aligned}
+15 &= 45 \cdot 3 && \text{Incorrecto: } 45 \cdot 3 \text{ es } 135
+\end{aligned}
+$$
+
+La razón común es un término dividido entre el anterior:
+
+$$
+\begin{aligned}
+15 &= 45 \cdot \frac{1}{3}
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 2 (Intermedio)
+
+Para cada fórmula, decide si la sucesión es geométrica, aritmética o ninguna de las dos, para todo $n$. Si es geométrica, da $a_1$ y
+$r$. Si es aritmética, da $a_1$ y $d$.
+
+**(a)** $a_n = \dfrac{6}{5^n}$
+
+**(b)** $a_n = 7n$
+
+**(c)** $a_n = 2^{3n - 1}$
+
+**(d)** $a_n = 3^n + 1$
+
+::: {.solucion title="Pista"}
+En (c), el cociente de dos potencias de 2 se halla restando los exponentes: $(3n - 1) - (3n - 4)$.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) geométrica, $a_1 = \frac{6}{5}$ y $r = \frac{1}{5}$; (b) aritmética, $a_1 = 7$ y $d = 7$; (c) geométrica,
+$a_1 = 4$ y $r = 8$; (d) ninguna de las dos.
+
+Una lista muestra unos pocos cocientes. La fórmula permite hallar el cociente de cualquier paso: se divide $a_n$ entre $a_{n-1}$,
+que es la misma fórmula con $n - 1$ en el lugar de $n$.
+
+**(a)** El cociente, para $n \geq 2$:
+
+$$
+\begin{aligned}
+\frac{6}{5^n} \div \frac{6}{5^{n-1}} &= \frac{6}{5^n} \cdot \frac{5^{n-1}}{6} \\[6pt]
+&= \frac{5^{n-1}}{5^n} \\[6pt]
+&= \frac{1}{5}
+\end{aligned}
+$$
+
+No depende de $n$: es geométrica, con $r = \frac{1}{5}$. El primer término es $a_1 = \frac{6}{5}$.
+
+**(b)** El cociente, para $n \geq 2$:
+
+$$
+\begin{aligned}
+\frac{7n}{7(n - 1)} &= \frac{n}{n - 1}
+\end{aligned}
+$$
+
+Cambia con $n$: con $n = 2$ es 2, y con $n = 3$ es $\frac{3}{2}$. No es geométrica. La diferencia sí es siempre la misma:
+
+$$
+\begin{aligned}
+7n - 7(n - 1) &= 7
+\end{aligned}
+$$
+
+Es aritmética, con $a_1 = 7$ y $d = 7$.
+
+**(c)** El término anterior es $2^{3(n-1) - 1} = 2^{3n - 4}$. El cociente, para $n \geq 2$:
+
+$$
+\begin{aligned}
+\frac{2^{3n - 1}}{2^{3n - 4}} &= 2^{(3n - 1) - (3n - 4)} && \text{se restan los exponentes} \\[6pt]
+&= 2^3 \\
+&= 8
+\end{aligned}
+$$
+
+Es geométrica, con $r = 8$. El primer término es $a_1 = 2^2 = 4$.
+
+**(d)** Los primeros tres términos son $4, 10, 28$. Los dos cocientes son diferentes:
+
+$$
+\begin{aligned}
+\frac{10}{4} &= \frac{5}{2} \\[6pt]
+\frac{28}{10} &= \frac{14}{5}
+\end{aligned}
+$$
+
+Las dos diferencias también:
+
+$$
+\begin{aligned}
+10 - 4 &= 6 \\
+28 - 10 &= 18
+\end{aligned}
+$$
+
+Con dos cocientes diferentes ya no es geométrica, y con dos diferencias diferentes ya no es aritmética. No es ninguna de las dos.
+:::
+
+::: {.error-comun}
+Ver $3^n$ en (d) y contestar $r = 3$:
+
+$$
+\begin{aligned}
+\frac{3^2 + 1}{3^1 + 1} &= 3 && \text{Incorrecto: es 10 entre 4}
+\end{aligned}
+$$
+
+De un término al siguiente, la parte $3^n$ se multiplica por 3, pero el 1 no se multiplica. El cociente que cuenta es el de los
+términos completos:
+
+$$
+\begin{aligned}
+\frac{3^2 + 1}{3^1 + 1} &= \frac{5}{2}
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 3 (Avanzado)
+
+**(a)** ¿Para qué valores de $x$ son $4$, $x$ y $x + 3$, en este orden, tres términos consecutivos de una sucesión geométrica?
+Escribe los términos y $r$.
+
+**(b)** Demuestra que en toda sucesión geométrica $a_n^2 = a_{n-1}a_{n+1}$ para $n \geq 2$.
+
+**(c)** Ahora al revés: si ningún término de una sucesión es 0 y esa igualdad se cumple para todo $n \geq 2$, ¿es geométrica la
+sucesión? ¿Qué pasa con la lista $1, 0, 0, 0, \ldots$, con ceros de ahí en adelante?
+
+::: {.solucion}
+**Respuesta:** (a) $x = 6$ o $x = -2$; (b) se demuestra abajo; (c) sí es geométrica; la lista con ceros cumple la igualdad y no es
+geométrica.
+
+**(a)** Los dos cocientes tienen que ser iguales:
+
+$$
+\begin{aligned}
+\frac{x}{4} &= \frac{x + 3}{x} \\[6pt]
+x^2 &= 4x + 12 && \text{se multiplican los dos lados por } 4x \\
+x^2 - 4x - 12 &= 0 \\
+(x - 6)(x + 2) &= 0 \\
+x = 6 \quad &\text{o} \quad x = -2
+\end{aligned}
+$$
+
+Las dos soluciones sirven:
+
+- Con $x = 6$, los términos son $4, 6, 9$ y $r = \frac{3}{2}$.
+
+- Con $x = -2$, los términos son $4, -2, 1$ y $r = -\frac{1}{2}$.
+
+Una razón común puede ser negativa. Por eso $x = -2$ no es una solución rechazada.
+
+**(b)** En una sucesión geométrica, $a_n = ra_{n-1}$ para $n \geq 2$, y $r$ no es 0. Se puede dividir entre $r$:
+$a_{n-1} = \frac{a_n}{r}$. La misma regla, un lugar después, dice $a_{n+1} = ra_n$. El producto de los dos vecinos de $a_n$ es
+entonces
+
+$$
+\begin{aligned}
+\frac{a_n}{r} \cdot ra_n &= a_n^2
+\end{aligned}
+$$
+
+Es decir, $a_{n-1}a_{n+1} = a_n^2$.
+
+**(c)** Sí. Como ningún término es 0, los dos lados se pueden dividir entre $a_{n-1}a_n$:
+
+$$
+\begin{aligned}
+a_n^2 &= a_{n-1}a_{n+1} \\
+\frac{a_n}{a_{n-1}} &= \frac{a_{n+1}}{a_n}
+\end{aligned}
+$$
+
+Cada cociente es igual al siguiente, y esto vale para todo $n \geq 2$. Por eso todos los cocientes son iguales al primero, y la
+sucesión es geométrica.
+
+La lista $1, 0, 0, 0, \ldots$ cumple la igualdad: en cada lugar desde el segundo, los dos lados son 0. Pero no es geométrica, porque
+tiene ceros. Con un 0 en la lista no se puede hacer la división de arriba, así que la condición "ningún término es 0" hace falta.
+:::
+
+## El n-ésimo término {#sec-termino}
+
+La [sección 2 de la página de conceptos](l09_concept_sucesiones_geometricas.qmd#c2-formula) explica por qué $a_n = a_1r^{n-1}$.
+También muestra [qué hace $r$ en la gráfica](l09_concept_sucesiones_geometricas.qmd#c2-grafica),
+[cómo se halla la sucesión desde dos términos](l09_concept_sucesiones_geometricas.qmd#c2-dos-terminos) y
+[cómo se halla el lugar de un término](l09_concept_sucesiones_geometricas.qmd#c2-lugar). Para despejar un exponente se deja primero
+la potencia sola, como en la [sección 1 de la L05](../u01_exponenciales_logaritmos/l05_concept_ecuaciones_exp_log.qmd#c1-aislar).
+
+#### Ejercicio 4 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Una sucesión geométrica comienza con $6, 12$.
+
+**(a)** Escribe los primeros cuatro términos.
+
+**(b)** Halla una fórmula para $a_n$.
+
+**(c)** Halla $a_{11}$.
+
+**(d)** Para llegar de $a_1$ a $a_{11}$, ¿cuántas veces se multiplica por $r$? ¿Por qué?
+
+::: {.guiado}
+El término es $a_{11} =$ [$6144$]{.casilla}
+
+::: {.paso}
+La razón común es $r =$ [$2$]{.casilla}
+:::
+
+::: {.paso}
+El término $a_{11}$ se halla con
+
+- [$a_1r^{10}$]{.correcta}
+
+  Da 6144.
+
+- $a_1r^{11}$
+
+  Da 12288. Tiene un factor $r$ de más: ese es el término del lugar 12.
+
+- $a_1 \cdot 10r$
+
+  Da 120. Eso multiplica una sola vez, por $10r$. Los 10 pasos son 10 factores $r$: una potencia.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $a_1 = 6$, $a_2 = 12$, $a_3 = 24$ y $a_4 = 48$; (b) $a_n = 6 \cdot 2^{n-1}$; (c) $a_{11} = 6144$; (d) 10 veces.
+
+**(a)** La razón común es el segundo término dividido entre el primero:
+
+$$
+\begin{aligned}
+r &= \frac{12}{6} \\[6pt]
+&= 2
+\end{aligned}
+$$
+
+Cada término es el anterior por 2:
+
+$$
+\begin{aligned}
+12 \cdot 2 &= 24 \\
+24 \cdot 2 &= 48
+\end{aligned}
+$$
+
+**(b)** En $a_n = a_1r^{n-1}$ se ponen $a_1 = 6$ y $r = 2$: $a_n = 6 \cdot 2^{n-1}$.
+
+**(c)** Con $n = 11$, el exponente es 10:
+
+$$
+\begin{aligned}
+a_{11} &= 6 \cdot 2^{10} \\
+&= 6 \cdot 1024 \\
+&= 6144
+\end{aligned}
+$$
+
+**(d)** Se multiplica 10 veces, una menos que el lugar. El primer término ya está ahí antes de cualquier producto.
+:::
+
+::: {.error-comun}
+Usar el lugar como exponente:
+
+$$
+\begin{aligned}
+6144 &= 6 \cdot 2^{11} && \text{Incorrecto: el lado derecho es 12288}
+\end{aligned}
+$$
+
+Del lugar 1 al lugar 11 hay 10 pasos, y cada paso es un factor 2:
+
+$$
+\begin{aligned}
+6144 &= 6 \cdot 2^{10}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Una sucesión geométrica comienza con $64, 32$.
+
+**(a)** Escribe los primeros cuatro términos.
+
+**(b)** Halla una fórmula para $a_n$.
+
+**(c)** Halla $a_{10}$.
+
+**(d)** Para llegar de $a_1$ a $a_{10}$, ¿cuántas veces se multiplica por $r$? ¿Por qué?
+
+::: {.guiado}
+El término, en decimales, es $a_{10} =$ [$0.125$]{.casilla}
+
+::: {.paso}
+La razón común, en decimales, es $r =$ [$0.5$]{.casilla}
+:::
+
+::: {.paso}
+El término $a_{10}$ se halla con
+
+- $a_1r^{10}$
+
+  Da 0.0625. Tiene un factor $r$ de más: ese es el término del lugar 11.
+
+- [$a_1r^9$]{.correcta}
+
+  Da 0.125.
+
+- $a_1 \cdot 9r$
+
+  Da 288. Eso multiplica una sola vez, por $9r$. Los 9 pasos son 9 factores $r$: una potencia.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $a_1 = 64$, $a_2 = 32$, $a_3 = 16$ y $a_4 = 8$; (b) $a_n = 64\left(\frac{1}{2}\right)^{n-1}$; (c) $a_{10} = 0.125$; (d) 9 veces.
+
+**(a)** La razón común:
+
+$$
+\begin{aligned}
+r &= \frac{32}{64} \\[6pt]
+&= \frac{1}{2} \\[6pt]
+&= 0.5
+\end{aligned}
+$$
+
+Los dos términos que faltan:
+
+$$
+\begin{aligned}
+32 \cdot \frac{1}{2} &= 16 \\[6pt]
+16 \cdot \frac{1}{2} &= 8
+\end{aligned}
+$$
+
+**(b)** Con $a_1 = 64$ y $r = \frac{1}{2}$: $a_n = 64\left(\frac{1}{2}\right)^{n-1}$.
+
+**(c)** Con $n = 10$, el exponente es 9:
+
+$$
+\begin{aligned}
+a_{10} &= 64\left(\frac{1}{2}\right)^{9} \\[6pt]
+&= \frac{64}{512} \\[6pt]
+&= \frac{1}{8} \\[6pt]
+&= 0.125
+\end{aligned}
+$$
+
+**(d)** Se multiplica 9 veces, una menos que el lugar. El primer término ya está ahí antes de cualquier producto.
+:::
+::::
+
+:::: {.variante}
+Una sucesión geométrica comienza con $2, -8$.
+
+**(a)** Escribe los primeros cuatro términos.
+
+**(b)** Halla una fórmula para $a_n$.
+
+**(c)** Halla $a_7$.
+
+**(d)** Para llegar de $a_1$ a $a_7$, ¿cuántas veces se multiplica por $r$? ¿Por qué?
+
+::: {.guiado}
+El término es $a_7 =$ [$8192$]{.casilla}
+
+::: {.paso}
+La razón común es $r =$ [$-4$]{.casilla}
+:::
+
+::: {.paso}
+El término $a_7$ se halla con
+
+- $a_1r^7$
+
+  Da $-32768$. Tiene un factor $r$ de más: ese es el término del lugar 8.
+
+- $a_1 \cdot 6r$
+
+  Da $-48$. Eso multiplica una sola vez, por $6r$. Los 6 pasos son 6 factores $r$: una potencia.
+
+- [$a_1r^6$]{.correcta}
+
+  Da 8192.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $a_1 = 2$, $a_2 = -8$, $a_3 = 32$ y $a_4 = -128$; (b) $a_n = 2(-4)^{n-1}$; (c) $a_7 = 8192$; (d) 6 veces.
+
+**(a)** La razón común:
+
+$$
+\begin{aligned}
+r &= \frac{-8}{2} \\[6pt]
+&= -4
+\end{aligned}
+$$
+
+Los dos términos que faltan:
+
+$$
+\begin{aligned}
+-8 \cdot (-4) &= 32 \\
+32 \cdot (-4) &= -128
+\end{aligned}
+$$
+
+**(b)** Con $a_1 = 2$ y $r = -4$: $a_n = 2(-4)^{n-1}$. El paréntesis hace falta: el exponente es de $-4$, con su signo.
+
+**(c)** Con $n = 7$, el exponente es 6:
+
+$$
+\begin{aligned}
+a_7 &= 2(-4)^6 \\
+&= 2 \cdot 4096 \\
+&= 8192
+\end{aligned}
+$$
+
+**(d)** Se multiplica 6 veces, una menos que el lugar. El primer término ya está ahí antes de cualquier producto.
+:::
+::::
+:::::
+
+#### Ejercicio 5 (Intermedio)
+
+La figura muestra los primeros cinco términos de tres sucesiones, A, B y C.
+
+![Los primeros cinco términos de las sucesiones A, B y C.](assets/l09_exercises_ej5.svg){#fig-l09-ej5 width="100%" fig-alt="Tres gráficas de puntos azules sueltos, tituladas A, B y C, con n de 0 a 6 en el eje horizontal y valores de -9 a 11 en el vertical. Cada una tiene cinco puntos, en n = 1 a 5. En A, las alturas son 0.5, 1, 2, 4 y 8. En B, las alturas son -8, 4, -2, 1 y -0.5. En C, las alturas son 10, 8, 6, 4 y 2."}
+
+**(a)** Una de las tres no es geométrica. ¿Cuál es, y cómo se sabe?
+
+**(b)** Da $r$ y una fórmula para cada una de las otras dos. ¿Qué hacen el signo y el tamaño de $r$ en su gráfica?
+
+**(c)** Para cada una de esas dos, ¿hay una curva exponencial con base $r$ que pase por sus puntos? ¿Cuál es, o por qué no la hay?
+
+**(d)** ¿En cuál de esas dos los términos se acercan a un número, y a qué número?
+
+::: {.solucion}
+**Respuesta:** (a) C; (b) en A, $r = 2$ y $a_n = \frac{1}{2} \cdot 2^{n-1}$; en B, $r = -\frac{1}{2}$ y
+$a_n = -8\left(-\frac{1}{2}\right)^{n-1}$; (c) para A, $y = \frac{1}{4} \cdot 2^x$; para B no hay; (d) en B, a 0.
+
+**(a)** Los términos de C son $10, 8, 6, 4, 2$. Sus primeros dos cocientes son diferentes:
+
+$$
+\begin{aligned}
+\frac{8}{10} &= \frac{4}{5} \\[6pt]
+\frac{6}{8} &= \frac{3}{4}
+\end{aligned}
+$$
+
+Esa es la prueba de que C no es geométrica. La gráfica da una señal: sus puntos están sobre una recta que no es horizontal.
+
+B no es la que se busca, aunque suba y baje. Sus términos son $-8, 4, -2, 1, -\frac{1}{2}$, y cada uno es el anterior por
+$-\frac{1}{2}$.
+
+**(b)** En A, los términos son $\frac{1}{2}, 1, 2, 4, 8$. El primero es $\frac{1}{2}$ y cada uno es el doble del anterior: $r = 2$.
+
+En B, el primero es $-8$ y $r = -\frac{1}{2}$.
+
+- En A, $r$ es positiva: los puntos quedan todos al mismo lado del eje. Además $r$ es mayor que 1: cada punto está más lejos del eje
+  que el anterior.
+
+- En B, $r$ es negativa: los puntos cambian de lado en cada paso. Su tamaño, $\frac{1}{2}$, es menor que 1: cada punto está más cerca
+  del eje que el anterior.
+
+**(c)** En A, se cambia $n$ por $x$ en la fórmula:
+
+$$
+\begin{aligned}
+\frac{1}{2} \cdot 2^{x-1} &= \frac{1}{2} \cdot \frac{2^x}{2} \\[6pt]
+&= \frac{1}{4} \cdot 2^x
+\end{aligned}
+$$
+
+La curva $y = \frac{1}{4} \cdot 2^x$ pasa por los puntos de A. En B no la hay: la base sería $-\frac{1}{2}$, y
+[la base de una función exponencial no puede ser negativa](../u01_exponenciales_logaritmos/l01_concept_funciones_exponenciales.qmd#c1-definicion).
+
+**(d)** En B, los términos se acercan a 0, porque en cada paso el tamaño queda en la mitad. En A, los términos se duplican en cada
+paso y pasan de cualquier número.
+:::
+
+#### Ejercicio 6 (Intermedio)
+
+Cada parte trata de una sucesión geométrica.
+
+**(a)** $a_3 = 24$ y $a_8 = -\frac{256}{81}$. Halla $r$, $a_1$ y $a_5$.
+
+**(b)** $a_2 = 4$ y $a_6 = 324$. Halla todos los valores posibles de $a_4$ y de $a_5$.
+
+**(c)** ¿Puede tener $a_1 = 8$ y $a_3 = -2$?
+
+::: {.solucion title="Pista"}
+En (a), $243 = 3^5$.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $r = -\frac{2}{3}$, $a_1 = 54$ y $a_5 = \frac{32}{3}$; (b) $a_4 = 36$, y $a_5 = 108$ o $a_5 = -108$; (c) no.
+
+**(a)** Del lugar 3 al lugar 8 hay 5 pasos, y cada uno multiplica por $r$:
+
+$$
+\begin{aligned}
+24r^5 &= -\frac{256}{81} \\[6pt]
+r^5 &= -\frac{32}{243} && \text{se divide entre 24} \\[6pt]
+r &= -\frac{2}{3} && \text{porque } 2^5 = 32 \text{ y } 3^5 = 243
+\end{aligned}
+$$
+
+El exponente es impar, así que $r$ tiene el signo de $r^5$ y hay una sola razón. Del lugar 1 al lugar 3 hay 2 pasos:
+
+$$
+\begin{aligned}
+a_1 \cdot \left(-\frac{2}{3}\right)^2 &= 24 \\[6pt]
+\frac{4}{9}a_1 &= 24 \\[6pt]
+a_1 &= 54
+\end{aligned}
+$$
+
+Del lugar 1 al lugar 5 hay 4 pasos:
+
+$$
+\begin{aligned}
+a_5 &= 54\left(-\frac{2}{3}\right)^4 \\[6pt]
+&= 54 \cdot \frac{16}{81} \\[6pt]
+&= \frac{32}{3}
+\end{aligned}
+$$
+
+**(b)** Del lugar 2 al lugar 6 hay 4 pasos:
+
+$$
+\begin{aligned}
+4r^4 &= 324 \\
+r^4 &= 81 \\
+r = 3 \quad &\text{o} \quad r = -3
+\end{aligned}
+$$
+
+El exponente es par, y las dos razones sirven: hay dos sucesiones.
+
+- Con $r = 3$, el primer término es $a_1 = \frac{4}{3}$, el cuarto es $a_4 = 4 \cdot 3^2 = 36$ y el quinto es
+  $a_5 = 36 \cdot 3 = 108$.
+
+- Con $r = -3$, el primer término es $a_1 = -\frac{4}{3}$, el cuarto es $a_4 = 4(-3)^2 = 36$ y el quinto es
+  $a_5 = 36(-3) = -108$.
+
+El valor de $a_4$ es el mismo en las dos: del lugar 2 al lugar 4 hay dos pasos, y $r^2$ es 9 con las dos razones. Dar solo la razón
+positiva deja fuera una de las dos sucesiones, y con ella el valor $-108$.
+
+**(c)** Del lugar 1 al lugar 3 hay 2 pasos:
+
+$$
+\begin{aligned}
+8r^2 &= -2 \\
+r^2 &= -\frac{1}{4}
+\end{aligned}
+$$
+
+Ningún número real tiene un cuadrado negativo, así que no puede. En una sucesión geométrica, los términos de los lugares 1 y 3 tienen
+el mismo signo.
+:::
+
+#### Ejercicio 7 (Intermedio)
+
+Cada parte trata de una sucesión geométrica.
+
+**(a)** $a_n$ comienza con $\frac{2}{27}, \frac{2}{9}, \frac{2}{3}$. ¿Es 1458 uno de sus términos? ¿En qué lugar está?
+
+**(b)** $b_n$ comienza con $3, -6, 12$. ¿Es 384 uno de sus términos? ¿En qué lugar está?
+
+**(c)** $c_n$ comienza con $500, 400, 320$. ¿Cuál es su primer término menor que 1?
+
+::: {.solucion title="Pista"}
+En (b), resuelve primero la ecuación sin el signo.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) sí, en el lugar 10; (b) no; (c) el del lugar 29.
+
+**(a)** La razón común es $\frac{2}{9} \div \frac{2}{27} = 3$. El lugar se halla con la fórmula igual a 1458:
+
+$$
+\begin{aligned}
+\frac{2}{27} \cdot 3^{n-1} &= 1458 \\[6pt]
+3^{n-1} &= 19683 && \text{se multiplica por } \frac{27}{2} \\[6pt]
+3^{n-1} &= 3^9 \\
+n - 1 &= 9 \\
+n &= 10
+\end{aligned}
+$$
+
+El número 10 es natural, así que 1458 está en el lugar 10.
+
+**(b)** La razón común es $-6 \div 3 = -2$. Si 384 fuera un término,
+
+$$
+\begin{aligned}
+3(-2)^{n-1} &= 384 \\
+(-2)^{n-1} &= 128
+\end{aligned}
+$$
+
+Sin el signo, $2^{n-1} = 128$ pide $n - 1 = 7$. Ese es el único exponente posible, pero con él el signo no es el que se busca:
+
+$$
+\begin{aligned}
+(-2)^7 &= -128
+\end{aligned}
+$$
+
+Entonces 384 no es un término. El que está en el lugar 8 es
+
+$$
+\begin{aligned}
+b_8 &= 3(-2)^7 \\
+&= -384
+\end{aligned}
+$$
+
+**(c)** La razón común es $400 \div 500 = 0.8$. Los términos bajan, así que se busca dónde pasan por 1:
+
+$$
+\begin{aligned}
+500 \cdot 0.8^{n-1} &= 1 \\
+0.8^{n-1} &= 0.002 && \text{se divide entre 500} \\
+(n - 1)\ln 0.8 &= \ln 0.002 && \text{logaritmo de los dos lados} \\
+n - 1 &= \frac{\ln 0.002}{\ln 0.8}
+\end{aligned}
+$$
+
+El exponente es
+
+$$
+\begin{aligned}
+\frac{\ln 0.002}{\ln 0.8} &\approx 27.85
+\end{aligned}
+$$
+
+Está entre 27 y 28, así que $n$ está entre 28 y 29. Se prueban esos dos lugares. En el lugar 28:
+
+$$
+\begin{aligned}
+c_{28} &= 500 \cdot 0.8^{27} \\
+&\approx 1.209
+\end{aligned}
+$$
+
+En el lugar 29:
+
+$$
+\begin{aligned}
+c_{29} &= 500 \cdot 0.8^{28} \\
+&\approx 0.9671
+\end{aligned}
+$$
+
+El del lugar 28 todavía es mayor que 1. El primero menor que 1 es el del lugar 29, aproximadamente 0.9671.
+:::
+
+::: {.error-comun}
+Redondear 27.85 y dar 28 como el lugar en (c). Ese número es $n - 1$, el exponente, y no el lugar:
+
+$$
+\begin{aligned}
+500 \cdot 0.8^{28 - 1} &\approx 0.9671 && \text{Incorrecto: ese valor es el del lugar 29}
+\end{aligned}
+$$
+
+El término del lugar 28 lleva el exponente 27, y no es menor que 1:
+
+$$
+\begin{aligned}
+500 \cdot 0.8^{27} &\approx 1.209
+\end{aligned}
+$$
+:::
+
+## La suma de los primeros $n$ {#sec-suma}
+
+La [sección 3 de la página de conceptos](l09_concept_sucesiones_geometricas.qmd#c3-restar) demuestra que
+$S_n = \frac{a_1\left(1 - r^n\right)}{1 - r}$ si $r \neq 1$. También muestra
+[cómo contar los términos antes de sumarlos](l09_concept_sucesiones_geometricas.qmd#c3-contar).
+
+#### Ejercicio 8 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+En una sucesión geométrica, $a_1 = 2$ y $r = 4$. Se suman los primeros 5 términos.
+
+**(a)** Halla $r^5$.
+
+**(b)** Halla $S_5$.
+
+**(c)** Comprueba la suma sumando los términos.
+
+::: {.guiado}
+La suma es $S_5 =$ [$682$]{.casilla}
+
+::: {.paso}
+La potencia es $r^5 =$ [$1024$]{.casilla}
+:::
+
+::: {.paso}
+La suma se halla con
+
+- $\dfrac{a_1\left(1 - r^4\right)}{1 - r}$
+
+  Da 170. El 4 es el exponente del último término. Con él se suman solo 4 términos.
+
+- [$\dfrac{a_1\left(1 - r^5\right)}{1 - r}$]{.correcta}
+
+  Da 682.
+
+- $a_1\left(1 - r^5\right)$
+
+  Da $-2046$. Eso es $S_5 - rS_5$, no $S_5$. Falta dividir entre $1 - r$.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $r^5 = 1024$; (b) $S_5 = 682$; (c) la suma de los cinco términos también da 682.
+
+**(a)** La potencia:
+
+$$
+\begin{aligned}
+r^5 &= 4^5 \\
+&= 1024
+\end{aligned}
+$$
+
+**(b)** Se usa la fórmula de $S_n$, con $n = 5$:
+
+$$
+\begin{aligned}
+S_5 &= \frac{2(1 - 1024)}{1 - 4} \\[6pt]
+&= \frac{-2046}{-3} \\[6pt]
+&= 682
+\end{aligned}
+$$
+
+**(c)** Los términos son $2, 8, 32, 128, 512$:
+
+$$
+\begin{aligned}
+2 + 8 + 32 + 128 + 512 &= 682
+\end{aligned}
+$$
+
+Da lo mismo.
+:::
+
+::: {.error-comun}
+Usar $r^4$ en lugar de $r^5$, porque el último término es $2 \cdot 4^4$:
+
+$$
+\begin{aligned}
+2 + 8 + 32 + 128 + 512 &= \frac{2\left(1 - 4^4\right)}{1 - 4} && \text{Incorrecto: el lado derecho es 170}
+\end{aligned}
+$$
+
+Con $r^4$ se suma un término menos: falta el 512. En la fórmula de la suma, el exponente es el número de términos:
+
+$$
+\begin{aligned}
+2 + 8 + 32 + 128 + 512 &= \frac{2\left(1 - 4^5\right)}{1 - 4}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+En una sucesión geométrica, $a_1 = 96$ y $r = 0.5$. Se suman los primeros 6 términos.
+
+**(a)** Halla $r^6$.
+
+**(b)** Halla $S_6$.
+
+**(c)** Comprueba la suma sumando los términos.
+
+::: {.guiado}
+La suma es $S_6 =$ [$189$]{.casilla}
+
+::: {.paso}
+La potencia, en decimales, es $r^6 =$ [$0.015625$]{.casilla}
+:::
+
+::: {.paso}
+La suma se halla con
+
+- $\dfrac{a_1\left(1 - r^5\right)}{1 - r}$
+
+  Da 186. El 5 es el exponente del último término. Con él se suman solo 5 términos.
+
+- $a_1\left(1 - r^6\right)$
+
+  Da 94.5. Eso es $S_6 - rS_6$, no $S_6$. Falta dividir entre $1 - r$.
+
+- [$\dfrac{a_1\left(1 - r^6\right)}{1 - r}$]{.correcta}
+
+  Da 189.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $r^6 = 0.015625$; (b) $S_6 = 189$; (c) la suma de los seis términos también da 189.
+
+**(a)** La potencia:
+
+$$
+\begin{aligned}
+r^6 &= \left(\frac{1}{2}\right)^{6} \\[6pt]
+&= \frac{1}{64} \\[6pt]
+&= 0.015625
+\end{aligned}
+$$
+
+**(b)** Con $n = 6$:
+
+$$
+\begin{aligned}
+S_6 &= \frac{96(1 - 0.015625)}{1 - 0.5} \\[6pt]
+&= \frac{94.5}{0.5} \\[6pt]
+&= 189
+\end{aligned}
+$$
+
+**(c)** Los términos son $96, 48, 24, 12, 6, 3$:
+
+$$
+\begin{aligned}
+96 + 48 + 24 + 12 + 6 + 3 &= 189
+\end{aligned}
+$$
+
+Da lo mismo.
+:::
+::::
+
+:::: {.variante}
+En una sucesión geométrica, $a_1 = 4$ y $r = -2$. Se suman los primeros 7 términos.
+
+**(a)** Halla $r^7$.
+
+**(b)** Halla $S_7$.
+
+**(c)** Comprueba la suma sumando los términos.
+
+::: {.guiado}
+La suma es $S_7 =$ [$172$]{.casilla}
+
+::: {.paso}
+La potencia es $r^7 =$ [$-128$]{.casilla}
+:::
+
+::: {.paso}
+La suma se halla con
+
+- [$\dfrac{a_1\left(1 - r^7\right)}{1 - r}$]{.correcta}
+
+  Da 172.
+
+- $\dfrac{a_1\left(1 - r^6\right)}{1 - r}$
+
+  Da $-84$. El 6 es el exponente del último término. Con él se suman solo 6 términos.
+
+- $a_1\left(1 - r^7\right)$
+
+  Da 516. Eso es $S_7 - rS_7$, no $S_7$. Falta dividir entre $1 - r$.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $r^7 = -128$; (b) $S_7 = 172$; (c) la suma de los siete términos también da 172.
+
+**(a)** La potencia:
+
+$$
+\begin{aligned}
+r^7 &= (-2)^7 \\
+&= -128
+\end{aligned}
+$$
+
+**(b)** Con $n = 7$:
+
+$$
+\begin{aligned}
+S_7 &= \frac{4(1 - (-128))}{1 - (-2)} \\[6pt]
+&= \frac{4 \cdot 129}{3} \\[6pt]
+&= 172
+\end{aligned}
+$$
+
+**(c)** Los términos son $4, -8, 16, -32, 64, -128, 256$:
+
+$$
+\begin{aligned}
+4 - 8 + 16 - 32 + 64 - 128 + 256 &= 172
+\end{aligned}
+$$
+
+Da lo mismo.
+:::
+::::
+:::::
+
+#### Ejercicio 9 (Intermedio)
+
+Halla cada suma. En (a) y en (b), los términos forman una sucesión geométrica.
+
+**(a)** $4 + 20 + 100 + \cdots + 62500$
+
+**(b)** $243 - 162 + 108 - \cdots + \dfrac{64}{3}$
+
+**(c)** $\displaystyle\sum_{k=4}^{12} 3 \cdot 2^{k-2}$
+
+::: {.solucion title="Pista"}
+En (b), $729 = 3^6$ y $64 = 2^6$.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) 7 términos, que suman 78124; (b) $n = 7$ términos, y la suma es $S_7 = \frac{463}{3}$; (c) 9 términos, que suman
+6132.
+
+En cada parte hacen falta tres datos: el primer término, $r$ y cuántos términos hay. Lo tercero se cuenta antes de sumar.
+
+**(a)** La razón común es $20 \div 4 = 5$. El lugar del último término dice cuántos hay:
+
+$$
+\begin{aligned}
+4 \cdot 5^{n-1} &= 62500 \\
+5^{n-1} &= 15625 \\
+5^{n-1} &= 5^6 \\
+n - 1 &= 6 \\
+n &= 7
+\end{aligned}
+$$
+
+Son 6 pasos y 7 términos:
+
+$$
+\begin{aligned}
+S_7 &= \frac{4\left(1 - 5^7\right)}{1 - 5} \\[6pt]
+&= \frac{4(-78124)}{-4} \\[6pt]
+&= 78124
+\end{aligned}
+$$
+
+**(b)** Los signos alternan, así que $r$ es negativa:
+
+$$
+\begin{aligned}
+r &= \frac{-162}{243} \\[6pt]
+&= -\frac{2}{3}
+\end{aligned}
+$$
+
+El lugar del último término:
+
+$$
+\begin{aligned}
+243\left(-\frac{2}{3}\right)^{n-1} &= \frac{64}{3} \\[6pt]
+\left(-\frac{2}{3}\right)^{n-1} &= \frac{64}{729} && \text{se divide entre 243}
+\end{aligned}
+$$
+
+El tamaño, $\frac{64}{729} = \frac{2^6}{3^6}$, pide el exponente 6. Como 6 es par, el signo también es el correcto. Entonces $n - 1 = 6$
+y $n = 7$.
+
+El denominador de la fórmula es $1 - \left(-\frac{2}{3}\right) = \frac{5}{3}$, y dividir entre $\frac{5}{3}$ es multiplicar por $\frac{3}{5}$:
+
+$$
+\begin{aligned}
+S_7 &= \frac{243\left(1 - \left(-\frac{2}{3}\right)^7\right)}{1 - \left(-\frac{2}{3}\right)} \\[10pt]
+&= 243\left(1 + \frac{128}{2187}\right) \cdot \frac{3}{5} \\[10pt]
+&= \frac{2315}{9} \cdot \frac{3}{5} \\[10pt]
+&= \frac{463}{3}
+\end{aligned}
+$$
+
+**(c)** De $k = 4$ a $k = 12$ hay $12 - 4 + 1 = 9$ términos. El primero que se suma es el de $k = 4$, que es $3 \cdot 2^2 = 12$. Al
+subir $k$ en 1, el término se multiplica por 2, así que $r = 2$:
+
+$$
+\begin{aligned}
+S_9 &= \frac{12\left(1 - 2^9\right)}{1 - 2} \\[6pt]
+&= \frac{12(-511)}{-1} \\[6pt]
+&= 6132
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Usar los 6 pasos de (a) como si fueran los términos:
+
+$$
+\begin{aligned}
+\frac{4\left(1 - 5^6\right)}{1 - 5} &= 78124 && \text{Incorrecto: el lado izquierdo es 15624}
+\end{aligned}
+$$
+
+Con 6 términos, la suma se queda sin el último, 62500. Los términos son uno más que los pasos:
+
+$$
+\begin{aligned}
+\frac{4\left(1 - 5^7\right)}{1 - 5} &= 78124
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 10 (Intermedio)
+
+Cada parte trata de una sucesión geométrica.
+
+**(a)** Su razón común es $r = 3$, y la suma de sus primeros 5 términos es 847. Halla $a_1$ y el último término que se suma.
+
+**(b)** $a_1 = 10$ y $r = 4$. ¿Cuántos términos, desde el primero, suman 13650?
+
+**(c)** Comienza con $1, 1.2, 1.44$. ¿Cuántos términos hacen falta, desde el primero, para que la suma pase de 100?
+
+::: {.solucion}
+**Respuesta:** (a) $a_1 = 7$, y el último que se suma es $a_5 = 567$; (b) 6 términos; (c) 17 términos.
+
+**(a)** En la fórmula de $S_5$, lo que no se conoce es $a_1$:
+
+$$
+\begin{aligned}
+a_1 \cdot \frac{1 - 3^5}{1 - 3} &= 847 \\[6pt]
+121a_1 &= 847 \\
+a_1 &= 7
+\end{aligned}
+$$
+
+El último término que se suma es el quinto:
+
+$$
+\begin{aligned}
+a_5 &= 7 \cdot 3^4 \\
+&= 567
+\end{aligned}
+$$
+
+**(b)** Aquí lo que no se conoce es $n$. Al multiplicar arriba y abajo por $-1$, la fórmula queda con números positivos:
+
+$$
+\begin{aligned}
+\frac{10\left(1 - 4^n\right)}{1 - 4} &= \frac{10\left(4^n - 1\right)}{3}
+\end{aligned}
+$$
+
+La suma tiene que ser 13650:
+
+$$
+\begin{aligned}
+\frac{10\left(4^n - 1\right)}{3} &= 13650 \\[6pt]
+4^n - 1 &= 4095 && \text{se multiplica por } \frac{3}{10} \\[6pt]
+4^n &= 4096 \\
+4^n &= 4^6 \\
+n &= 6
+\end{aligned}
+$$
+
+**(c)** La razón común es 1.2. Primero se busca dónde la suma sería 100:
+
+$$
+\begin{aligned}
+\frac{1.2^n - 1}{0.2} &= 100 \\[6pt]
+1.2^n - 1 &= 20 \\
+1.2^n &= 21 \\
+n &= \frac{\ln 21}{\ln 1.2}
+\end{aligned}
+$$
+
+Ese número es
+
+$$
+\begin{aligned}
+\frac{\ln 21}{\ln 1.2} &\approx 16.70
+\end{aligned}
+$$
+
+Se prueban los dos enteros que lo rodean. Con 16 términos:
+
+$$
+\begin{aligned}
+S_{16} &= \frac{1.2^{16} - 1}{0.2} \\[6pt]
+&\approx 87.44
+\end{aligned}
+$$
+
+Con 17 términos:
+
+$$
+\begin{aligned}
+S_{17} &= \frac{1.2^{17} - 1}{0.2} \\[6pt]
+&\approx 105.9
+\end{aligned}
+$$
+
+Los términos son positivos, así que las sumas suben. La primera que pasa de 100 es la de 17 términos.
+:::
+
+::: {.error-comun}
+Escribir $10 \cdot 4^n$ como $40^n$ en (b). Con $n = 2$ ya se ve:
+
+$$
+\begin{aligned}
+10 \cdot 4^2 &= 40^2 && \text{Incorrecto: 160 no es 1600}
+\end{aligned}
+$$
+
+El exponente es solo de $r$. El 10 se multiplica una vez, después de la potencia:
+
+$$
+\begin{aligned}
+10 \cdot 4^2 &= 10 \cdot 16 \\
+&= 160
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 11 (Avanzado)
+
+**(a)** $S_4$ es la suma de $1, 7, 49, 343$. Escribe $S_4$ y $7S_4$, una debajo de la otra, resta, y halla $S_4$ sin sumar. ¿Qué
+términos se cancelan y cuáles quedan?
+
+**(b)** Haz lo mismo con $S_n = a_1 + a_1 + \cdots + a_1$, la suma de $n$ términos con $r = 1$. ¿Qué dice la resta? ¿Cuánto es $S_n$?
+
+**(c)** $T = 1 + 2 \cdot 2 + 3 \cdot 2^2 + \cdots + 10 \cdot 2^9$. Muestra que sus términos no forman una sucesión geométrica.
+Después halla $T - 2T$, y $T$.
+
+::: {.solucion title="Pista"}
+En (c), pon en una misma columna los términos de las dos filas que tienen la misma potencia de 2.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $S_4 = 400$; (b) la resta dice $0 = 0$, y $S_n = na_1$; (c) $T - 2T = -9217$ y $T = 9217$.
+
+**(a)** Cada término de la segunda fila es 7 por uno de la primera. Se escribe debajo de su igual:
+
+$$
+\begin{array}{rcrcrcrcrcr}
+S_4 &=& 1 &+& 7 &+& 49 &+& 343 & & \\
+7S_4 &=& & & 7 &+& 49 &+& 343 &+& 2401
+\end{array}
+$$
+
+Al restar se cancelan los tres que están en las dos filas: 7, 49 y 343. Quedan el primero, 1, y el último de la segunda fila,
+$7^4 = 2401$:
+
+$$
+\begin{aligned}
+S_4 - 7S_4 &= 1 - 2401 \\
+-6S_4 &= -2400 \\
+S_4 &= 400
+\end{aligned}
+$$
+
+**(b)** Con $r = 1$, la segunda fila es $1 \cdot S_n$, igual a la primera. Al restar se cancelan todos los términos:
+
+$$
+\begin{aligned}
+S_n - 1 \cdot S_n &= 0
+\end{aligned}
+$$
+
+El lado izquierdo también es 0. Queda $0 = 0$, que es cierto y no dice nada de $S_n$. Pero esta suma no necesita la resta: son $n$
+términos iguales a $a_1$, así que $S_n = na_1$.
+
+**(c)** Los primeros tres términos son $1, 4, 12$. Los dos cocientes son diferentes:
+
+$$
+\begin{aligned}
+\frac{4}{1} &= 4 \\[6pt]
+\frac{12}{4} &= 3
+\end{aligned}
+$$
+
+No forman una sucesión geométrica. Aun así, la resta sirve. En $2T$, cada potencia de 2 sube en uno, y cada término se escribe debajo
+del que tiene su misma potencia:
+
+$$
+\begin{array}{rcrcrcrcrcrcr}
+T &=& 1 &+& 2 \cdot 2 &+& 3 \cdot 2^2 &+& \cdots &+& 10 \cdot 2^9 & & \\
+2T &=& & & 1 \cdot 2 &+& 2 \cdot 2^2 &+& \cdots &+& 9 \cdot 2^9 &+& 10 \cdot 2^{10}
+\end{array}
+$$
+
+En la columna de $2^{k-1}$, la primera fila tiene $k$ de esas potencias y la segunda tiene $k - 1$. Queda una:
+
+$$
+\begin{aligned}
+k \cdot 2^{k-1} - (k - 1) \cdot 2^{k-1} &= 2^{k-1}
+\end{aligned}
+$$
+
+Entonces, de las primeras diez columnas queda $1 + 2 + 2^2 + \cdots + 2^9$. De la última queda $10 \cdot 2^{10}$, que se resta. Lo primero
+es una suma geométrica de 10 términos, con primer término 1 y $r = 2$:
+
+$$
+\begin{aligned}
+\frac{1 - 2^{10}}{1 - 2} &= 1023
+\end{aligned}
+$$
+
+Ahora se resta el último:
+
+$$
+\begin{aligned}
+T - 2T &= 1023 - 10 \cdot 2^{10} \\
+-T &= 1023 - 10240 \\
+-T &= -9217 \\
+T &= 9217
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Perder el signo al restar en (a):
+
+$$
+\begin{aligned}
+S_4 - 7S_4 &= 6S_4 && \text{Incorrecto: 1 menos 7 es negativo}
+\end{aligned}
+$$
+
+A una $S_4$ se le quitan siete:
+
+$$
+\begin{aligned}
+S_4 - 7S_4 &= -6S_4
+\end{aligned}
+$$
+:::
+
+## Series infinitas {#sec-series}
+
+La [sección 4 de la página de conceptos](l09_concept_sucesiones_geometricas.qmd#c4-acercarse) dice cuándo una serie infinita converge
+y cuándo diverge. También explica
+[cuándo una serie geométrica tiene suma, y cuál es](l09_concept_sucesiones_geometricas.qmd#c4-formula), y
+[cómo se escribe un decimal periódico como fracción](l09_concept_sucesiones_geometricas.qmd#c4-periodico).
+
+#### Ejercicio 12 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Estas dos series son geométricas.
+
+Serie A: $10 + 6 + 3.6 + \cdots$
+
+Serie B: $2 + 2.8 + 3.92 + \cdots$
+
+**(a)** Halla $r$ en cada una.
+
+**(b)** ¿Cuál de las dos converge? ¿Por qué?
+
+**(c)** Halla la suma de la que converge.
+
+**(d)** ¿Qué da $\frac{a_1}{1 - r}$ en la otra, y por qué ese número no es su suma?
+
+::: {.guiado}
+La suma de la serie que converge es $S =$ [$25$]{.casilla}
+
+::: {.paso}
+La razón común de la serie que converge es $r =$ [$0.6$]{.casilla}
+:::
+
+::: {.paso}
+Las dos razones son 0.6 y 1.4, y solo 0.6 cumple $|r| < 1$. Con el $a_1$ y la $r$ de la que converge, su suma se halla con
+
+- $\dfrac{a_1}{1 + r}$
+
+  Da 6.25. La fórmula resta $r$: el denominador es $1 - r$, no $1 + r$.
+
+- $\dfrac{a_1}{r}$
+
+  Da aproximadamente 16.67. Se divide entre $1 - r$, no entre $r$.
+
+- [$\dfrac{a_1}{1 - r}$]{.correcta}
+
+  Da 25.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $r = 0.6$ en A y $r = 1.4$ en B; (b) converge A, porque ahí $|r| < 1$; (c) $S = 25$; (d) da $-5$, que no es la suma
+de B: la serie B diverge.
+
+**(a)** En la serie A:
+
+$$
+\begin{aligned}
+\frac{6}{10} &= 0.6
+\end{aligned}
+$$
+
+En la serie B:
+
+$$
+\begin{aligned}
+\frac{2.8}{2} &= 1.4
+\end{aligned}
+$$
+
+**(b)** Converge A. El tamaño de 0.6 es menor que 1, así que $0.6^n$ se acerca a 0, y la suma parcial
+$S_n = \frac{10\left(1 - 0.6^n\right)}{1 - 0.6}$ se acerca a $\frac{10}{1 - 0.6}$. El tamaño de 1.4 no es menor que 1, así que B
+diverge.
+
+**(c)** La suma de la serie A:
+
+$$
+\begin{aligned}
+S &= \frac{10}{1 - 0.6} \\[6pt]
+&= \frac{10}{0.4} \\[6pt]
+&= 25
+\end{aligned}
+$$
+
+**(d)** En la serie B:
+
+$$
+\begin{aligned}
+\frac{2}{1 - 1.4} &= \frac{2}{-0.4} \\[6pt]
+&= -5
+\end{aligned}
+$$
+
+La fórmula da la suma solo si $|r| < 1$, y en B no es así. Los términos se alejan de 0, las sumas parciales no se acercan a un número y
+la serie diverge.
+:::
+
+::: {.error-comun}
+Dar $-5$ como la suma de B:
+
+$$
+\begin{aligned}
+S &= \frac{2}{1 - 1.4} && \text{Incorrecto: B diverge, y no tiene suma}
+\end{aligned}
+$$
+
+Los primeros tres términos ya suman más que 0:
+
+$$
+\begin{aligned}
+2 + 2.8 + 3.92 &= 8.72
+\end{aligned}
+$$
+
+Los que siguen también son positivos, así que las sumas parciales solo suben, y no pueden acercarse a $-5$. Antes de usar la fórmula se
+mira si $|r| < 1$. En A sí se cumple:
+
+$$
+\begin{aligned}
+\frac{10}{1 - 0.6} &= 25
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Estas dos series son geométricas.
+
+Serie A: $5 - 20 + 80 - \cdots$
+
+Serie B: $20 - 5 + 1.25 - \cdots$
+
+**(a)** Halla $r$ en cada una.
+
+**(b)** ¿Cuál de las dos converge? ¿Por qué?
+
+**(c)** Halla la suma de la que converge.
+
+**(d)** ¿Qué da $\frac{a_1}{1 - r}$ en la otra, y por qué ese número no es su suma?
+
+::: {.guiado}
+La suma de la serie que converge es $S =$ [$16$]{.casilla}
+
+::: {.paso}
+La razón común de la serie que converge, en decimales, es $r =$ [$-0.25$]{.casilla}
+:::
+
+::: {.paso}
+Las dos razones son $-4$ y $-0.25$, y solo $-0.25$ cumple $|r| < 1$. Con el $a_1$ y la $r$ de la que converge, su suma se halla con
+
+- [$\dfrac{a_1}{1 - r}$]{.correcta}
+
+  Da 16.
+
+- $\dfrac{a_1}{1 + r}$
+
+  Da aproximadamente 26.67. Aquí se perdió el signo de $r$: la fórmula resta $r$, no la suma.
+
+- $\dfrac{a_1}{r}$
+
+  Da $-80$. Se divide entre $1 - r$, no entre $r$.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $r = -4$ en A y $r = -0.25$ en B; (b) converge B, porque ahí $|r| < 1$; (c) $S = 16$; (d) da $1$, que no es la suma
+de A: la serie A diverge.
+
+**(a)** En la serie A:
+
+$$
+\begin{aligned}
+\frac{-20}{5} &= -4
+\end{aligned}
+$$
+
+En la serie B:
+
+$$
+\begin{aligned}
+\frac{-5}{20} &= -0.25
+\end{aligned}
+$$
+
+**(b)** Converge B. El tamaño de $-0.25$ es menor que 1, así que $(-0.25)^n$ se acerca a 0, y la suma parcial
+$S_n = \frac{20\left(1 - (-0.25)^n\right)}{1 - (-0.25)}$ se acerca a $\frac{20}{1 - (-0.25)}$. El tamaño de $-4$ no es menor que 1, así
+que A diverge.
+
+**(c)** La suma de la serie B:
+
+$$
+\begin{aligned}
+S &= \frac{20}{1 - (-0.25)} \\[6pt]
+&= \frac{20}{1.25} \\[6pt]
+&= 16
+\end{aligned}
+$$
+
+**(d)** En la serie A:
+
+$$
+\begin{aligned}
+\frac{5}{1 - (-4)} &= \frac{5}{5} \\[6pt]
+&= 1
+\end{aligned}
+$$
+
+La fórmula da la suma solo si $|r| < 1$, y en A no es así. Los términos se alejan de 0, las sumas parciales no se acercan a un número y
+la serie diverge.
+:::
+::::
+
+:::: {.variante}
+Estas dos series son geométricas.
+
+Serie A: $6 + 4.8 + 3.84 + \cdots$
+
+Serie B: $8 + 10 + 12.5 + \cdots$
+
+**(a)** Halla $r$ en cada una.
+
+**(b)** ¿Cuál de las dos converge? ¿Por qué?
+
+**(c)** Halla la suma de la que converge.
+
+**(d)** ¿Qué da $\frac{a_1}{1 - r}$ en la otra, y por qué ese número no es su suma?
+
+::: {.guiado}
+La suma de la serie que converge es $S =$ [$30$]{.casilla}
+
+::: {.paso}
+La razón común de la serie que converge es $r =$ [$0.8$]{.casilla}
+:::
+
+::: {.paso}
+Las dos razones son 0.8 y 1.25, y solo 0.8 cumple $|r| < 1$. Con el $a_1$ y la $r$ de la que converge, su suma se halla con
+
+- $\dfrac{a_1}{r}$
+
+  Da 7.5. Se divide entre $1 - r$, no entre $r$.
+
+- [$\dfrac{a_1}{1 - r}$]{.correcta}
+
+  Da 30.
+
+- $\dfrac{a_1}{1 + r}$
+
+  Da aproximadamente 3.333. La fórmula resta $r$: el denominador es $1 - r$, no $1 + r$.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $r = 0.8$ en A y $r = 1.25$ en B; (b) converge A, porque ahí $|r| < 1$; (c) $S = 30$; (d) da $-32$, que no es la suma
+de B: la serie B diverge.
+
+**(a)** En la serie A:
+
+$$
+\begin{aligned}
+\frac{4.8}{6} &= 0.8
+\end{aligned}
+$$
+
+En la serie B:
+
+$$
+\begin{aligned}
+\frac{10}{8} &= 1.25
+\end{aligned}
+$$
+
+**(b)** Converge A. El tamaño de 0.8 es menor que 1, así que $0.8^n$ se acerca a 0, y la suma parcial
+$S_n = \frac{6\left(1 - 0.8^n\right)}{1 - 0.8}$ se acerca a $\frac{6}{1 - 0.8}$. El tamaño de 1.25 no es menor que 1, así que B
+diverge.
+
+**(c)** La suma de la serie A:
+
+$$
+\begin{aligned}
+S &= \frac{6}{1 - 0.8} \\[6pt]
+&= \frac{6}{0.2} \\[6pt]
+&= 30
+\end{aligned}
+$$
+
+**(d)** En la serie B:
+
+$$
+\begin{aligned}
+\frac{8}{1 - 1.25} &= \frac{8}{-0.25} \\[6pt]
+&= -32
+\end{aligned}
+$$
+
+La fórmula da la suma solo si $|r| < 1$, y en B no es así. Los términos se alejan de 0, las sumas parciales no se acercan a un número y
+la serie diverge.
+:::
+::::
+:::::
+
+#### Ejercicio 13 (Intermedio)
+
+La barra marca las cifras que se repiten sin terminar: $0.\overline{72}$ es $0.727272\ldots$ Escribe cada número como una serie, y
+después como una fracción en su forma más simple.
+
+**(a)** $0.\overline{4}$
+
+**(b)** $0.\overline{135}$
+
+**(c)** $3.2\overline{6}$
+
+**(d)** $0.24\overline{9}$. ¿Qué tiene de sorprendente este resultado?
+
+::: {.solucion title="Pista"}
+En (c) y en (d), separa la parte que no se repite. ¿En qué lugar decimal comienza la parte que se repite?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $\frac{4}{9}$; (b) $\frac{5}{37}$; (c) $\frac{49}{15}$; (d) $\frac{1}{4}$, un número que también se escribe con un
+decimal que termina, 0.25.
+
+**(a)** Cada cifra 4 está un lugar decimal más a la derecha que la anterior:
+
+$$
+0.\overline{4} = 0.4 + 0.04 + 0.004 + \cdots
+$$
+
+Es una serie geométrica con $a_1 = 0.4$ y $r = 0.1$. Como $|r| < 1$, tiene suma:
+
+$$
+\begin{aligned}
+\frac{0.4}{1 - 0.1} &= \frac{0.4}{0.9} \\[6pt]
+&= \frac{4}{9}
+\end{aligned}
+$$
+
+**(b)** Se repiten tres cifras, y de un grupo al siguiente hay tres lugares decimales:
+
+$$
+0.\overline{135} = 0.135 + 0.000135 + \cdots
+$$
+
+El primer término es $a_1 = 0.135$ y $r = 0.001$:
+
+$$
+\begin{aligned}
+\frac{0.135}{1 - 0.001} &= \frac{0.135}{0.999} \\[6pt]
+&= \frac{135}{999} \\[6pt]
+&= \frac{5}{37} && \text{se dividen los dos entre 27}
+\end{aligned}
+$$
+
+**(c)** El 3.2 no se repite, y queda aparte:
+
+$$
+3.2\overline{6} = 3.2 + 0.06 + 0.006 + \cdots
+$$
+
+La serie comienza en 0.06. Tiene $a_1 = 0.06$ y $r = 0.1$:
+
+$$
+\begin{aligned}
+\frac{0.06}{1 - 0.1} &= \frac{0.06}{0.9} \\[6pt]
+&= \frac{1}{15}
+\end{aligned}
+$$
+
+A esa suma se le añade la parte que no se repite:
+
+$$
+\begin{aligned}
+3.2 + \frac{1}{15} &= \frac{48}{15} + \frac{1}{15} \\[6pt]
+&= \frac{49}{15}
+\end{aligned}
+$$
+
+**(d)** El 0.24 queda aparte:
+
+$$
+0.24\overline{9} = 0.24 + 0.009 + 0.0009 + \cdots
+$$
+
+La serie tiene $a_1 = 0.009$ y $r = 0.1$:
+
+$$
+\begin{aligned}
+\frac{0.009}{1 - 0.1} &= \frac{0.009}{0.9} \\[6pt]
+&= 0.01
+\end{aligned}
+$$
+
+El número es
+
+$$
+\begin{aligned}
+0.24 + 0.01 &= 0.25 \\
+&= \frac{1}{4}
+\end{aligned}
+$$
+
+Lo sorprendente es que $0.24\overline{9}$ y 0.25 son el mismo número. Se escribe en forma decimal de dos maneras: una que no termina y otra
+que termina. La [pregunta frecuente de la página de conceptos](l09_concept_sucesiones_geometricas.qmd#pregunta-frecuente) trata de otro caso así.
+:::
+
+::: {.error-comun}
+Sumar $\frac{6}{9}$ a la parte que no se repite, en (c):
+
+$$
+\begin{aligned}
+3.2 + \frac{6}{9} &= \frac{49}{15} && \text{Incorrecto: el 6 no comienza en el primer lugar decimal}
+\end{aligned}
+$$
+
+La fracción $\frac{6}{9}$ es $0.\overline{6}$, donde el 6 comienza en el primer lugar decimal. Aquí comienza en el segundo, y el primer
+término es 0.06:
+
+$$
+\begin{aligned}
+3.2 + \frac{0.06}{1 - 0.1} &= \frac{49}{15}
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 14 (Avanzado)
+
+**(a)** El primer término de una serie geométrica es 15, y su suma es 12. Halla $r$.
+
+**(b)** ¿Hay una serie geométrica con primer término 6 y suma 2? Explica.
+
+**(c)** Toda serie geométrica que converge y comienza con 6 tiene una suma mayor que cierto número. ¿Cuál es el mayor número con el que
+eso es cierto? Explica.
+
+**(d)** En $1 + \frac{x}{5} + \frac{x^2}{25} + \cdots$, con $x \neq 0$, ¿para qué valores de $x$ converge la serie, y cuál es su suma?
+¿Qué pasa si $x = 5$, y si $x = -5$?
+
+::: {.solucion title="Pista"}
+En (c), ¿entre qué números está $1 - r$?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $r = -\frac{1}{4}$; (b) no; (c) el 3; (d) converge si $|x| < 5$, y su suma es $\frac{5}{5 - x}$; con $x = 5$ y con
+$x = -5$ diverge.
+
+**(a)** En la fórmula de la suma, lo que no se conoce es $r$:
+
+$$
+\begin{aligned}
+\frac{15}{1 - r} &= 12 \\[6pt]
+15 &= 12(1 - r) \\
+\frac{5}{4} &= 1 - r && \text{se divide entre 12} \\[6pt]
+r &= -\frac{1}{4}
+\end{aligned}
+$$
+
+El tamaño de $-\frac{1}{4}$ es menor que 1. La serie converge, y la solución sirve.
+
+**(b)** La misma ecuación, con estos datos:
+
+$$
+\begin{aligned}
+\frac{6}{1 - r} &= 2 \\[6pt]
+6 &= 2(1 - r) \\
+3 &= 1 - r \\
+r &= -2
+\end{aligned}
+$$
+
+La única solución es $r = -2$, y queda rechazada: su tamaño no es menor que 1, la serie diverge y no tiene suma. No hay una serie así. No
+basta con resolver la ecuación: al final hay que mirar $|r|$.
+
+**(c)** Si la serie converge, $r$ está entre $-1$ y $1$. Entonces $1 - r$ es positivo y menor que 2. La suma es 6 dividido entre ese
+número. Al dividir 6 entre algo positivo y menor que 2, da más de
+
+$$
+\begin{aligned}
+\frac{6}{2} &= 3
+\end{aligned}
+$$
+
+Toda suma es mayor que 3. Ningún número mayor que 3 sirve: con $r$ cerca de $-1$, el número $1 - r$ está cerca de 2, y la suma está tan
+cerca de 3 como se quiera. El mayor número es 3.
+
+**(d)** Cada término es el anterior por $\frac{x}{5}$, así que $r = \frac{x}{5}$. La serie converge si $\left|\frac{x}{5}\right| < 1$, es
+decir, si $|x| < 5$, y si no, diverge. Cuando converge, su suma es
+
+$$
+\begin{aligned}
+\frac{1}{1 - \frac{x}{5}} &= \frac{5}{5 - x} && \text{se multiplica arriba y abajo por 5}
+\end{aligned}
+$$
+
+- Con $x = 5$, la serie es $1 + 1 + 1 + \cdots$. Sus sumas parciales son $S_n = n$ y pasan de cualquier número: diverge.
+
+- Con $x = -5$, la serie es $1 - 1 + 1 - \cdots$. Sus sumas parciales son $1, 0, 1, 0$, y así siguen. No se acercan a un solo número:
+  diverge.
+:::
+
+## Situaciones {#sec-situaciones}
+
+La [sección 5 de la página de conceptos](l09_concept_sucesiones_geometricas.qmd#c5-modelo) muestra cómo un por ciento de cambio se
+convierte en $r$. Antes de calcular, di qué es el lugar 1, y si la pregunta pide un término, una suma o la suma de una serie.
+
+#### Ejercicio 15 (Intermedio)
+
+El agua pasa por un filtro de capas iguales de arena. Antes del filtro, cada litro de agua tiene 500 miligramos de sedimento. Cada capa
+retiene el 40% del sedimento que le llega. $a_n$ es el número de miligramos por litro que quedan después de la capa $n$.
+
+**(a)** ¿Cuáles son $a_1$ y $r$? Escribe una fórmula para $a_n$.
+
+**(b)** ¿Cuánto sedimento queda después de 4 capas?
+
+**(c)** ¿Cuántas capas hacen falta para que queden menos de 5 miligramos por litro?
+
+**(d)** ¿Cuánto retiene la capa 1, y cuánto retienen en total las primeras 4 capas? Hállalo con una suma, y compruébalo con (b).
+
+::: {.solucion}
+**Respuesta:** (a) $a_1 = 300$, $r = 0.6$ y $a_n = 300 \cdot 0.6^{n-1}$; (b) quedan 64.8 miligramos por litro; (c) 10 capas; (d) la
+capa 1 retiene 200 miligramos de cada litro, y las primeras 4 retienen 435.2 en total.
+
+**(a)** Si la capa retiene el 40%, pasa el 60%. Por eso $r = 0.6$. El lugar 1 es después de la primera capa, y ahí ya pasó solo el 60%
+de los 500:
+
+$$
+\begin{aligned}
+a_1 &= 500 \cdot 0.6 \\
+&= 300
+\end{aligned}
+$$
+
+La fórmula es $a_n = 300 \cdot 0.6^{n-1}$. También se puede contar desde los 500 de antes del filtro:
+
+$$
+\begin{aligned}
+300 \cdot 0.6^{n-1} &= 500 \cdot 0.6 \cdot 0.6^{n-1} \\
+&= 500 \cdot 0.6^n
+\end{aligned}
+$$
+
+**(b)** Es un término, $a_4$:
+
+$$
+\begin{aligned}
+a_4 &= 500 \cdot 0.6^4 \\
+&= 64.8
+\end{aligned}
+$$
+
+Después de 4 capas quedan 64.8 miligramos por litro.
+
+**(c)** Se busca dónde la fórmula da 5:
+
+$$
+\begin{aligned}
+500 \cdot 0.6^n &= 5 \\
+0.6^n &= 0.01 \\
+n &= \frac{\ln 0.01}{\ln 0.6}
+\end{aligned}
+$$
+
+Ese número es
+
+$$
+\begin{aligned}
+\frac{\ln 0.01}{\ln 0.6} &\approx 9.02
+\end{aligned}
+$$
+
+Se prueban 9 y 10 capas. Con 9:
+
+$$
+\begin{aligned}
+a_9 &= 500 \cdot 0.6^9 \\
+&\approx 5.039
+\end{aligned}
+$$
+
+Con 10:
+
+$$
+\begin{aligned}
+a_{10} &= 500 \cdot 0.6^{10} \\
+&\approx 3.023
+\end{aligned}
+$$
+
+Hacen falta 10 capas. Redondear 9.02 a 9 no sirve: con 9 capas todavía quedan más de 5 miligramos por litro.
+
+**(d)** La capa 1 retiene el 40% de 500:
+
+$$
+\begin{aligned}
+500 \cdot 0.4 &= 200
+\end{aligned}
+$$
+
+Cada capa retiene el 40% de lo que le llega, y lo que llega se multiplica por 0.6 de una capa a la siguiente. Entonces lo retenido
+también forma una sucesión geométrica, con primer término 200 y razón 0.6. Se suman 4 términos:
+
+$$
+\begin{aligned}
+S_4 &= \frac{200\left(1 - 0.6^4\right)}{1 - 0.6} \\[6pt]
+&= \frac{200 \cdot 0.8704}{0.4} \\[6pt]
+&= 435.2
+\end{aligned}
+$$
+
+Con (b): lo retenido es lo que había menos lo que queda.
+
+$$
+\begin{aligned}
+500 - 64.8 &= 435.2
+\end{aligned}
+$$
+
+Las primeras 4 capas retienen 435.2 miligramos de cada litro.
+:::
+
+::: {.error-comun}
+Tomar $r = 0.4$ en (a):
+
+$$
+\begin{aligned}
+500 - 200 &= 500 \cdot 0.4 && \text{Incorrecto: el lado izquierdo es 300}
+\end{aligned}
+$$
+
+El 40% es lo que se queda en la capa. A la capa siguiente llega lo que pasa, el 60%:
+
+$$
+\begin{aligned}
+500 - 200 &= 500 \cdot 0.6
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 16 (Intermedio)
+
+Un pueblo prueba una cadena de mensajes para avisar de una inundación. La oficina les escribe a 5 personas: esa es la ronda 1. En cada
+ronda siguiente, cada persona de la ronda anterior les escribe a 4 personas que no habían recibido el mensaje. En el pueblo hay 50000
+personas.
+
+**(a)** Escribe una fórmula para el número de personas que reciben el mensaje en la ronda $n$.
+
+**(b)** ¿Cuántas personas lo reciben en la ronda 6?
+
+**(c)** ¿Cuántas personas tienen el mensaje después de 6 rondas, sin contar la oficina?
+
+**(d)** ¿Hasta qué ronda puede seguir la cadena como se planificó?
+
+::: {.solucion}
+**Respuesta:** (a) $a_n = 5 \cdot 4^{n-1}$; (b) 5120 personas; (c) 6825 personas; (d) a lo más, hasta la ronda 7.
+
+**(a)** El lugar 1 es la ronda 1, con 5 personas. En cada ronda hay 4 personas nuevas por cada una de la anterior: $r = 4$. La fórmula
+es $a_n = 5 \cdot 4^{n-1}$.
+
+**(b)** Es un término:
+
+$$
+\begin{aligned}
+a_6 &= 5 \cdot 4^5 \\
+&= 5120
+\end{aligned}
+$$
+
+En la ronda 6 lo reciben 5120 personas.
+
+**(c)** Es una suma, la de las 6 rondas:
+
+$$
+\begin{aligned}
+S_6 &= \frac{5\left(1 - 4^6\right)}{1 - 4} \\[6pt]
+&= \frac{5(-4095)}{-3} \\[6pt]
+&= 6825
+\end{aligned}
+$$
+
+Después de 6 rondas, 6825 personas tienen el mensaje. Contestar 5120 sería dar solo las de la ronda 6 y olvidar las cinco rondas de
+antes.
+
+**(d)** La cadena necesita personas que no tengan el mensaje. El total no puede pasar de 50000:
+
+$$
+\begin{aligned}
+\frac{5\left(4^n - 1\right)}{3} &= 50000 \\[6pt]
+4^n - 1 &= 30000 \\
+4^n &= 30001 \\
+n &= \frac{\ln 30001}{\ln 4}
+\end{aligned}
+$$
+
+Ese número es
+
+$$
+\begin{aligned}
+\frac{\ln 30001}{\ln 4} &\approx 7.44
+\end{aligned}
+$$
+
+Se prueban 7 y 8 rondas. Con 7:
+
+$$
+\begin{aligned}
+S_7 &= \frac{5\left(4^7 - 1\right)}{3} \\[6pt]
+&= 27305
+\end{aligned}
+$$
+
+Con 8:
+
+$$
+\begin{aligned}
+S_8 &= \frac{5\left(4^8 - 1\right)}{3} \\[6pt]
+&= 109225
+\end{aligned}
+$$
+
+La cadena puede seguir, a lo más, hasta la ronda 7. Para completar la ronda 8 harían falta más personas de las que hay en el pueblo. La
+fórmula sigue; el pueblo no.
+:::
+
+## Juicio y transferencia {#sec-juicio}
+
+Aquí hay que decidir y explicar. Sirven las secciones [1](l09_concept_sucesiones_geometricas.qmd#c1-definicion) a
+[5](l09_concept_sucesiones_geometricas.qmd#c5-comparar) de la página de conceptos.
+
+#### Ejercicio 17 (Intermedio)
+
+¿Verdadero o falso? Explica por qué.
+
+**(1)** Si $0 < r < 1$, los términos de una sucesión geométrica bajan.
+
+**(2)** Una sucesión puede ser aritmética y geométrica a la vez.
+
+**(3)** Si $a_n$ y $b_n$ son geométricas, la sucesión de los productos $a_nb_n$ es geométrica.
+
+**(4)** Si $a_n$ y $b_n$ son geométricas, la sucesión de las sumas $a_n + b_n$ también es siempre geométrica.
+
+**(5)** Dos sucesiones geométricas con el mismo $a_2$ y el mismo $a_6$ son la misma.
+
+**(6)** Si los términos de una sucesión geométrica se acercan a 0, su serie converge.
+
+**(7)** Con $r = -1$ los términos se cancelan en parejas, así que la suma de la serie es 0.
+
+**(8)** Si $a_1$ se duplica y $r$ queda igual, cada suma parcial se duplica.
+
+::: {.solucion}
+**Respuesta:** (1) falso; (2) verdadero; (3) verdadero; (4) falso; (5) falso; (6) verdadero; (7) falso; (8) verdadero.
+
+**(1) Falso.** Depende del signo de $a_1$. La sucesión $-8, -4, -2, \ldots$ tiene $r = \frac{1}{2}$, y sus términos suben. Lo que sí es
+cierto: si $0 < r < 1$, los términos se acercan a 0. Bajan si $a_1$ es positivo y suben si $a_1$ es negativo.
+
+**(2) Verdadero.** Sirve cualquier lista de términos todos iguales, si no son 0. En cada paso se suma 0 y se multiplica por 1: $d = 0$ y
+$r = 1$.
+
+**(3) Verdadero.** El cociente de un producto entre el anterior es
+
+$$
+\frac{a_nb_n}{a_{n-1}b_{n-1}} = \frac{a_n}{a_{n-1}} \cdot \frac{b_n}{b_{n-1}}
+$$
+
+Los dos cocientes de la derecha son las dos razones, que no cambian con $n$. La razón común de los productos es el producto de las dos.
+
+**(4) Falso.** Con $a_n = 2^{n-1}$ y $b_n = 3^{n-1}$, las sumas son $2, 5, 13, \ldots$ y los cocientes son diferentes:
+
+$$
+\begin{aligned}
+5 \div 2 &= \frac{5}{2} \\[6pt]
+13 \div 5 &= \frac{13}{5}
+\end{aligned}
+$$
+
+Lo cierto es que la sucesión de las sumas puede no ser geométrica.
+
+**(5) Falso.** Del lugar 2 al lugar 6 hay 4 pasos, y $r^4$ no distingue a $r$ de $-r$. Las sucesiones $a_n = 1^n$ y $b_n = (-1)^n$ son
+diferentes, y las dos tienen 1 en el lugar 2 y en el lugar 6. Lo cierto es que esos dos términos dejan dos sucesiones posibles, una con
+cada signo de $r$.
+
+**(6) Verdadero.** Los términos de una sucesión geométrica se acercan a 0 solo si $|r| < 1$. Y si $|r| < 1$, la serie converge.
+
+**(7) Falso.** Con $a_1 = 6$, las sumas parciales son $6, 0, 6, 0$, y así siguen. No se acercan a un solo número, así que la serie diverge
+y no tiene suma. Tampoco sirve la fórmula:
+
+$$
+\begin{aligned}
+\frac{6}{1 - (-1)} &= 3
+\end{aligned}
+$$
+
+Ese 3 no es la suma, porque la fórmula pide $|r| < 1$.
+
+**(8) Verdadero.** En $S_n = \frac{a_1\left(1 - r^n\right)}{1 - r}$, $a_1$ es un factor: si se duplica, se duplica todo. Con $r = 1$ pasa lo
+mismo, porque ahí $S_n = na_1$.
+:::
+
+#### Ejercicio 18 (Avanzado)
+
+Una comunidad usa agua de una reserva que no se vuelve a llenar. La reserva tiene 5200 miles de galones, y en el año 1 se usan 600 miles.
+Hay dos planes para los años siguientes:
+
+- Plan A: cada año el uso baja 10%.
+
+- Plan B: cada año el uso baja 40 miles de galones. Cuando el uso llega a 0, se queda en 0.
+
+**(a)** Escribe una fórmula para el uso del año $n$ en cada plan. ¿Hasta qué año tiene sentido la de B?
+
+**(b)** Una fuente nueva estará lista al final del año 10. ¿Con qué plan queda más agua en la reserva en ese momento?
+
+**(c)** Supón ahora que no habrá otra fuente. La comunidad decide que la reserva no debe vaciarse nunca, por muchos años que pasen. ¿Qué
+plan cumple eso?
+
+**(d)** Otro plan también comienza en 600 y baja el uso en un por ciento fijo cada año, no necesariamente el de A. ¿Desde qué por ciento
+la reserva no se vacía nunca?
+
+::: {.solucion title="Pista"}
+En (c), suma lo que usaría cada plan si siguiera para siempre, y compáralo con la reserva.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $a_n = 600 \cdot 0.9^{n-1}$ en A y $b_n = 640 - 40n$ en B, hasta el año 16; (b) con A; (c) B; (d) desde
+aproximadamente 11.54%.
+
+Todas las cantidades están en miles de galones.
+
+**(a)** En A, cada año se usa el 90% de lo del año anterior: $a_n = 600 \cdot 0.9^{n-1}$. En B, se resta 40 en cada paso:
+
+$$
+\begin{aligned}
+600 - 40(n - 1) &= 640 - 40n
+\end{aligned}
+$$
+
+En el año 15 la fórmula de B da 40, y en el año 16 da 0. Después da números negativos, y un uso negativo no tiene sentido. La fórmula
+sirve hasta el año 16. De ahí en adelante el uso es 0.
+
+**(b)** La pregunta pide una suma: lo usado en 10 años. Con A:
+
+$$
+\begin{aligned}
+S_{10} &= \frac{600\left(1 - 0.9^{10}\right)}{1 - 0.9} \\[6pt]
+&\approx 3908
+\end{aligned}
+$$
+
+Con B, el uso del año 10 es $640 - 400 = 240$, y la suma es la de una
+[sucesión aritmética](l08_concept_sucesiones_aritmeticas.qmd#c3-parejas):
+
+$$
+\begin{aligned}
+S_{10} &= \frac{10(600 + 240)}{2} \\[6pt]
+&= 4200
+\end{aligned}
+$$
+
+A usa menos en esos 10 años, así que deja más agua en la reserva.
+
+**(c)** Ahora se suma sin terminar. Con A es una serie geométrica con $r = 0.9$, y converge:
+
+$$
+\begin{aligned}
+S &= \frac{600}{1 - 0.9} \\[6pt]
+&= 6000
+\end{aligned}
+$$
+
+Con B solo hay uso en 15 años, el último de 40:
+
+$$
+\begin{aligned}
+S_{15} &= \frac{15(600 + 40)}{2} \\[6pt]
+&= 4800
+\end{aligned}
+$$
+
+B usa 4800 en total, menos que los 5200 de la reserva, y deja para siempre
+
+$$
+\begin{aligned}
+5200 - 4800 &= 400
+\end{aligned}
+$$
+
+B cumple lo que pide la comunidad. A no lo cumple: la suma de su serie es mayor que la reserva, así que las sumas parciales pasan de 5200
+en algún año. Con 19 años:
+
+$$
+\begin{aligned}
+S_{19} &= \frac{600\left(1 - 0.9^{19}\right)}{1 - 0.9} \\[6pt]
+&\approx 5189
+\end{aligned}
+$$
+
+Con 20 años:
+
+$$
+\begin{aligned}
+S_{20} &= \frac{600\left(1 - 0.9^{20}\right)}{1 - 0.9} \\[6pt]
+&\approx 5271
+\end{aligned}
+$$
+
+Con A, la reserva se vacía en el año 20. El uso de A baja siempre y se acerca a 0, pero eso no basta: lo que cuenta es el total, y pasa de
+la reserva. Tampoco basta que A fuera mejor en (b). Cambió el criterio, y con él cambió el plan.
+
+**(d)** Con razón $r$, el total sin terminar es $\frac{600}{1 - r}$. En el caso justo, ese total es la reserva:
+
+$$
+\begin{aligned}
+\frac{600}{1 - r} &= 5200 \\[6pt]
+600 &= 5200(1 - r) \\
+1 - r &= \frac{3}{26} \\[6pt]
+r &= \frac{23}{26}
+\end{aligned}
+$$
+
+En decimales, $r \approx 0.8846$. Lo que baja cada año es $1 - r$:
+
+$$
+\begin{aligned}
+\frac{3}{26} \cdot 100 &\approx 11.54
+\end{aligned}
+$$
+
+La reserva no se vacía nunca desde aproximadamente 11.54% en adelante:
+
+- Con exactamente $\frac{3}{26}$, el total se acerca a 5200 y nunca llega.
+
+- Con un por ciento mayor, la suma es menor que la reserva, y sobra agua.
+
+- Con un por ciento menor, la suma es mayor que la reserva, y la reserva se vacía en algún año.
+:::
+
+#### Ejercicio 19 (Avanzado)
+
+Durante un festival, los visitantes gastan \$40000 en un pueblo. Las personas que reciben ese dinero gastan el 70% de él en el mismo pueblo.
+Quienes reciben ese 70% gastan también el 70% de lo que les llega, y así sigue.
+
+**(a)** ¿Cuánto se gasta en las rondas 1, 2 y 3, si la ronda 1 es la de los visitantes?
+
+**(b)** ¿Cuánto se gasta en el pueblo en total, si esto sigue sin terminar?
+
+**(c)** ¿Después de cuántas rondas se ha gastado al menos el 99% de ese total?
+
+**(d)** Un amigo dice: "si aquí gastaran el 80%, y no el 70%, el total subiría 10%". ¿Es cierto lo que dice?
+
+**(e)** Una campaña dice que cada dólar de un visitante se convierte en 4 dólares de ventas. ¿Qué por ciento hace falta para eso? ¿Es
+cierto aquí?
+
+::: {.solucion title="Pista"}
+En (c), ¿qué parte del total es $S_n$?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) \$40000, \$28000 y \$19600; (b) \$133333.33; (c) después de 13 rondas; (d) no: subiría 50%; (e) hace falta el 75%;
+aquí no es cierto.
+
+**(a)** El lugar 1 es la ronda de los visitantes: $a_1 = 40000$. En cada ronda se gasta el 70% de lo de la anterior: $r = 0.7$.
+
+$$
+\begin{aligned}
+40000 \cdot 0.7 &= 28000 \\
+28000 \cdot 0.7 &= 19600
+\end{aligned}
+$$
+
+**(b)** Es la suma de una serie geométrica, y converge porque $|0.7| < 1$:
+
+$$
+\begin{aligned}
+S &= \frac{40000}{1 - 0.7} \\[6pt]
+&= \frac{400000}{3} \\[6pt]
+&\approx 133333.33
+\end{aligned}
+$$
+
+En total se gastan \$133333.33. La serie comienza en la ronda 1, no en la 2: el dinero de los visitantes también se gasta en el pueblo.
+
+**(c)** La suma de las primeras $n$ rondas es el total por $1 - 0.7^n$:
+
+$$
+\begin{aligned}
+\frac{40000\left(1 - 0.7^n\right)}{1 - 0.7} &= \frac{400000}{3}\left(1 - 0.7^n\right)
+\end{aligned}
+$$
+
+La parte del total que ya se gastó es $1 - 0.7^n$. Se busca dónde es el 99%:
+
+$$
+\begin{aligned}
+1 - 0.7^n &= 0.99 \\
+0.7^n &= 0.01 \\
+n &= \frac{\ln 0.01}{\ln 0.7}
+\end{aligned}
+$$
+
+Ese número es
+
+$$
+\begin{aligned}
+\frac{\ln 0.01}{\ln 0.7} &\approx 12.91
+\end{aligned}
+$$
+
+Se prueban 12 y 13 rondas, en por ciento. Con 12:
+
+$$
+\begin{aligned}
+100\left(1 - 0.7^{12}\right) &\approx 98.62
+\end{aligned}
+$$
+
+Con 13:
+
+$$
+\begin{aligned}
+100\left(1 - 0.7^{13}\right) &\approx 99.03
+\end{aligned}
+$$
+
+Después de 13 rondas se ha gastado al menos el 99% del total.
+
+**(d)** No. Con el 80%, el total sería
+
+$$
+\begin{aligned}
+\frac{40000}{1 - 0.8} &= 200000
+\end{aligned}
+$$
+
+Se compara con el total de antes:
+
+$$
+\begin{aligned}
+200000 \div \frac{400000}{3} &= \frac{3}{2}
+\end{aligned}
+$$
+
+El total nuevo es una vez y media el de antes: sube 50%, no 10%. El total se divide entre $1 - r$, y ese número baja de 0.3 a 0.2.
+
+**(e)** Cada dólar de un visitante se convierte en $\frac{1}{1 - r}$ dólares:
+
+$$
+\begin{aligned}
+\frac{1}{1 - r} &= 4 \\[6pt]
+1 &= 4(1 - r) \\
+0.25 &= 1 - r \\
+r &= 0.75
+\end{aligned}
+$$
+
+Hace falta que en cada ronda se gaste el 75%. Aquí se gasta el 70%, y cada dólar se convierte en
+
+$$
+\begin{aligned}
+\frac{1}{1 - 0.7} &\approx 3.33
+\end{aligned}
+$$
+
+Son \$3.33, no \$4. Lo que dice la campaña no es cierto aquí.
+:::
+
+## Casos especiales y errores comunes {#sec-casos}
+
+La página de conceptos tiene [otros cuatro errores](l09_concept_sucesiones_geometricas.qmd#errores-comunes), que aquí no se repiten.
+
+::: {.error-comun}
+**El índice comienza en 0.** En esta suma, $k$ va de 0 a 5:
+
+$$
+\sum_{k=0}^{5} 9\left(\frac{1}{3}\right)^k
+$$
+
+El error es contar 5 términos:
+
+$$
+\begin{aligned}
+9 + 3 + 1 + \frac{1}{3} + \frac{1}{9} + \frac{1}{27} &= \frac{9\left(1 - \left(\frac{1}{3}\right)^5\right)}{1 - \frac{1}{3}} && \text{Incorrecto: el lado derecho es } \frac{121}{9}
+\end{aligned}
+$$
+
+Con $k = 0$ también hay un término, y es el primero: 9. De 0 a 5 hay 6 términos:
+
+$$
+\begin{aligned}
+\frac{9\left(1 - \left(\frac{1}{3}\right)^6\right)}{1 - \frac{1}{3}} &= \frac{364}{27}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**El por ciento de aumento no es $r$.** Este año hay \$800, y cada año hay 3% más. El error es multiplicar por 0.03 para hallar lo del año
+que viene:
+
+$$
+\begin{aligned}
+800 + 24 &= 800 \cdot 0.03 && \text{Incorrecto: el lado derecho es 24}
+\end{aligned}
+$$
+
+Con $r = 0.03$ queda solo el aumento, \$24. Lo que había sigue ahí, así que $r = 1.03$:
+
+$$
+\begin{aligned}
+800 \cdot 1.03 &= 824
+\end{aligned}
+$$
+
+El año que viene hay \$824.
+:::
+
+::: {.error-comun}
+**El signo de $r$ en $1 - r$.** La serie $12 - 6 + 3 - \cdots$ tiene $r = -\frac{1}{2}$. El error es perder el signo al restar:
+
+$$
+\begin{aligned}
+\frac{12}{1 - \left(-\frac{1}{2}\right)} &= \frac{12}{1 - \frac{1}{2}} && \text{Incorrecto: el lado derecho es 24}
+\end{aligned}
+$$
+
+Restar un número negativo es sumar:
+
+$$
+\begin{aligned}
+1 - \left(-\frac{1}{2}\right) &= \frac{3}{2}
+\end{aligned}
+$$
+
+La suma es
+
+$$
+\begin{aligned}
+\frac{12}{1 - \left(-\frac{1}{2}\right)} &= 12 \cdot \frac{2}{3} \\[6pt]
+&= 8
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Dos cifras que se repiten.** En $0.\overline{18}$, el primer término es 0.18. El error es usar $r = \frac{1}{10}$:
+
+$$
+\begin{aligned}
+\frac{2}{11} &= \frac{0.18}{1 - 0.1} && \text{Incorrecto: el lado derecho es 0.2}
+\end{aligned}
+$$
+
+El segundo grupo es 0.0018. De un grupo al siguiente hay dos lugares decimales, así que $r = \frac{1}{100}$:
+
+$$
+\begin{aligned}
+\frac{0.18}{1 - 0.01} &= \frac{0.18}{0.99} \\[6pt]
+&= \frac{2}{11}
+\end{aligned}
+$$
+:::

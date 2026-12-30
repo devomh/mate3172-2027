@@ -1,0 +1,740 @@
+---
+title: "Sucesiones geométricas: razón común, suma y serie infinita"
+unit: "B"
+lesson: 9
+type: concept
+tags: [sucesión geométrica, razón común, n-ésimo término, suma parcial, serie infinita, serie geométrica, decimal periódico]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Objetivos de aprendizaje
+
+Al terminar esta lección podrás:
+
+- **Determinar** si una sucesión es geométrica, y cuál es su razón común: (a) desde sus primeros términos; (b) desde su fórmula. *(Analizar)*
+- **Explicar** (a) por qué $a_n = a_1r^{n-1}$; (b) qué les hacen el signo y el tamaño de $r$ a los términos y a la gráfica; (c) por qué $S_n = \frac{a_1\left(1 - r^n\right)}{1 - r}$ si $r \neq 1$; (d) por qué una serie geométrica tiene suma si $|r| < 1$, y no la tiene si $|r| \geq 1$. *(Comprender)*
+- **Usar** el n-ésimo término: (a) hallar una fórmula y términos lejanos desde $a_1$ y $r$, o desde una lista; (b) hallar la sucesión, o las dos sucesiones, desde dos términos; (c) hallar el lugar de un término, o mostrar que un número no es un término. *(Aplicar)*
+- **Trabajar** con sumas: (a) hallar $S_n$; (b) contar los términos de una suma, escrita con "$\cdots$" o con $\sum$, y sumarlos; (c) decidir si una serie geométrica converge, y hallar su suma; (d) escribir un decimal periódico como una fracción. *(Aplicar)*
+- **Modelar** una situación con una sucesión geométrica: (a) decir qué es el lugar 1, hallar $a_1$, y $r$ desde un por ciento, y decir hasta dónde tiene sentido el modelo; (b) contestar con un término, con una suma o con la suma de una serie, según la pregunta. *(Aplicar)*
+- **Juzgar** (a) afirmaciones sobre sucesiones y series geométricas; (b) cuál de dos planes cumple un criterio dado, por sus términos y sus totales. *(Evaluar)*
+
+> **Dónde encaja:** En la [L08](l08_concept_sucesiones_aritmeticas.qmd) cada término era el anterior más un mismo número. Esta lección estudia las sucesiones en que cada término es el anterior multiplicado por un mismo número.
+> Es la tercera lección del módulo B. La L10 sigue con el teorema del binomio.
+
+> **Práctica:** [Ejercicios resueltos](l09_exercises_sucesiones_geometricas.qmd)
+
+> **En clase y después.** La clase recorre Por qué importa y las secciones de la 1 a la 5. Lo
+> marcado **Para leer después** amplía la lección. Los errores comunes, la pregunta frecuente y los
+> ejercicios son para repasar.
+
+## Por qué importa {#por-que-importa}
+
+**El columpio.** Alguien empuja un columpio una sola vez y lo deja ir. En la primera pasada, de un lado al otro, el columpio recorre 2 metros. Después nadie lo vuelve a empujar, y cada pasada mide el 90% de la anterior. Surgen tres preguntas:
+
+- ¿Cuántos metros recorre en la pasada 10?
+- ¿Cuántos metros recorre en total en las primeras 10 pasadas?
+- Y si el columpio no se detuviera nunca, ¿podría el total llegar a ser tan grande como se quiera?
+
+La primera pregunta pide un término; la segunda, una suma; la tercera, una suma que no termina. Las contestan, en ese orden, la [sección 2](#c2-formula), la [sección 3](#c3-restar) y la [sección 4](#c4-formula).
+
+## 1. Multiplicar siempre por lo mismo
+
+[]{#c1-definicion}En la L08, para pasar de un término al siguiente se sumaba siempre el mismo número. En el columpio se multiplica siempre por el mismo número: el 90% de una cantidad es 0.9 por esa cantidad. Llamemos $a_n$ a los metros de la pasada $n$. Estas son las primeras cinco:
+
+| pasada $n$ | 1 | 2 | 3 | 4 | 5 |
+|---|:-:|:-:|:-:|:-:|:-:|
+| metros $a_n$ | 2 | 1.8 | 1.62 | 1.458 | 1.3122 |
+
+Cada una sale de la anterior: $2(0.9) = 1.8$, después $1.8(0.9) = 1.62$, y así sucesivamente.
+
+:::: {.callout-note title="Sucesión geométrica"}
+Una sucesión es **geométrica** si su primer término no es 0 y cada término, desde el segundo, es el anterior multiplicado por un mismo número $r$, que tampoco es 0:
+
+$$
+a_n = ra_{n-1} \quad \text{para } n \geq 2, \qquad \text{con } a_1 \neq 0 \text{ y } r \neq 0
+$$
+
+El número $r$ es la **razón común** de la sucesión.
+::::
+
+Es una regla recursiva, como las de la [sección 2 de la L07](l07_concept_sucesiones_sumatoria.qmd#c2-recursiva). La del columpio dice dónde se empieza y por cuánto se multiplica:
+
+$$
+a_1 = 2, \qquad a_n = 0.9a_{n-1} \quad \text{para } n \geq 2
+$$
+
+Si lo que se conoce es la lista, la razón se halla con una división: un término entre el anterior, en ese orden.
+
+$$
+r = \frac{a_n}{a_{n-1}} \quad \text{para } n \geq 2
+$$
+
+Esa división siempre se puede hacer, porque ningún término es 0: se empieza en un número que no es 0 y se multiplica cada vez por otro que tampoco lo es.
+
+Veamos una lista en la que los signos se alternan, y que sigue de la misma manera: $48, -24, 12, -6, 3, \ldots$ Su razón es el segundo término dividido entre el primero:
+
+$$
+r = \frac{-24}{48} = -\frac{1}{2}
+$$
+
+Los demás términos lo confirman:
+
+$$
+-24\left(-\frac{1}{2}\right) = 12, \qquad 12\left(-\frac{1}{2}\right) = -6, \qquad -6\left(-\frac{1}{2}\right) = 3
+$$
+
+Los signos se alternan porque $r$ es negativa: multiplicar por un número negativo cambia el signo.
+
+Con $r = 1$, todos los términos son iguales, como en $5, 5, 5, 5, \ldots$ Esa sucesión es geométrica, y también es aritmética, con $d = 0$.
+
+El primer término y $r$ fijan todos los términos: con la regla, cada uno sale del anterior.
+
+### ¿Es geométrica? {#c1-reconocer}
+
+Se decide como en la [sección 1 de la L08](l08_concept_sucesiones_aritmeticas.qmd#c1-reconocer), con un cociente en lugar de una resta.
+
+- **Con una lista,** dos cocientes distintos bastan para decir que no. Si los cocientes son iguales, la respuesta es sí solo si el patrón sigue, porque unos pocos términos no deciden una sucesión.
+- **Con una fórmula** se decide para todo $n \geq 2$: la sucesión es geométrica si el cociente $\frac{a_n}{a_{n-1}}$ da un número que no depende de $n$.
+
+**1.** La lista $8, 12, 18, 27, \ldots$ Los tres cocientes son iguales:
+
+$$
+\frac{12}{8} = \frac{18}{12} = \frac{27}{18} = \frac{3}{2}
+$$
+
+Si la lista sigue así, es geométrica, con $r = \frac{3}{2}$.
+
+**2.** La lista $5, 10, 20, 30, \ldots$ Sus cocientes son $\frac{10}{5} = 2$, $\frac{20}{10} = 2$ y $\frac{30}{20} = \frac{3}{2}$. Los dos primeros coinciden, pero el tercero es distinto. La sucesión no es geométrica, siga como siga.
+
+**3.** La fórmula $a_n = \frac{5^n}{2}$. El término anterior tiene $n - 1$ en el lugar de $n$, y el 2 de los denominadores se cancela al dividir:
+
+$$
+\frac{5^n}{2} \div \frac{5^{n-1}}{2} = \frac{5^n}{5^{n-1}} = 5
+$$
+
+El cociente es 5 para todo $n \geq 2$. La sucesión es geométrica, con $a_1 = \frac{5}{2}$ y $r = 5$.
+
+**4.** La fórmula $b_n = n \cdot 2^n$. Como $2^n = 2 \cdot 2^{n-1}$, el cociente es:
+
+$$
+\frac{n \cdot 2^n}{(n-1) \cdot 2^{n-1}} = \frac{2n}{n-1}
+$$
+
+Este cociente cambia con $n$, así que la sucesión no es geométrica. Se ve también en los primeros términos: $2, 8, 24, 64$ tienen cocientes $4$, $3$ y $\frac{8}{3}$. Una potencia en la fórmula no basta: aquí la $n$ que multiplica también cambia.
+
+## 2. El n-ésimo término
+
+[]{#c2-formula}Con la regla, para llegar a la pasada 10 hay que pasar por las nueve anteriores. Es más corto contar los pasos. Como en la [sección 2 de la L08](l08_concept_sucesiones_aritmeticas.qmd#c2-formula), un paso va de un lugar al siguiente:
+
+| lugar | pasos desde el lugar 1 | término |
+|:-:|:-:|:-:|
+| 1 | 0 | $a_1$ |
+| 2 | 1 | $a_1r$ |
+| 3 | 2 | $a_1r^2$ |
+| 4 | 3 | $a_1r^3$ |
+
+Para llegar al lugar $n$ se multiplica por $r$ un total de $n - 1$ veces. En una sucesión aritmética los pasos sumaban $(n-1)d$; aquí forman una potencia.
+
+:::: {.callout-important title="El n-ésimo término de una sucesión geométrica"}
+$$
+a_n = a_1r^{n-1}
+$$
+
+El exponente es solo de $r$: primero se halla la potencia y después se multiplica por $a_1$.
+::::
+
+La fórmula se comprueba con las dos preguntas de la [sección 2 de la L07](l07_concept_sucesiones_sumatoria.qmd#c2-dos-formulas). En $n = 1$ el exponente es 0, y como $r^0 = 1$, da $a_1$. Y para $n \geq 2$ cumple la regla, porque $r$ por el término anterior es el término $n$:
+
+$$
+r \cdot a_1r^{n-2} = a_1r^{n-1}
+$$
+
+**El columpio.** Con $a_1 = 2$ y $r = 0.9$, la fórmula es $a_n = 2 \cdot 0.9^{n-1}$. En la pasada 10 se han dado 9 pasos:
+
+$$
+a_{10} = 2 \cdot 0.9^9 \approx 0.7748
+$$
+
+En la pasada 10 el columpio recorre aproximadamente 0.7748 metros. Esa es la respuesta a la primera pregunta. Los valores redondeados se escriben aquí con 4 cifras significativas; el dinero, al centavo.
+
+**La lista de signos alternos.** Para $48, -24, 12, \ldots$ la fórmula es $a_n = 48\left(-\frac{1}{2}\right)^{n-1}$. La razón va entre paréntesis porque el exponente también es de su signo. El término del lugar 9 es:
+
+$$
+a_9 = 48\left(-\frac{1}{2}\right)^8 = \frac{48}{256} = \frac{3}{16}
+$$
+
+Es positivo porque el exponente, 8, es par.
+
+### Tres clases de razón {#c2-grafica}
+
+¿Dónde quedan los puntos $(n, a_n)$ en una gráfica? Como $r^{n-1}$ es $r^n$ dividido entre $r$, la fórmula se puede escribir con exponente $n$:
+
+$$
+a_1r^{n-1} = \frac{a_1}{r}r^n
+$$
+
+Si $r > 0$ y $r \neq 1$, al poner $x$ en el lugar de $n$ queda una curva exponencial de base $r$, como las de la [sección 2 de la L01](../u01_exponenciales_logaritmos/l01_concept_funciones_exponenciales.qmd#c2-grafica). Los puntos de la sucesión están sobre ella:
+
+$$
+y = \frac{a_1}{r}r^x
+$$
+
+![La lista que crece, el columpio y la lista de signos alternos. La curva gris no es parte de la sucesión.](assets/l09_razones.svg){#fig-l09-razones width="100%" fig-alt="Tres gráficas de puntos azules sueltos. A la izquierda, con r = 3/2, seis puntos suben cada vez más rápido, de (1, 8) a (6, 60.75), sobre una curva gris creciente. En el centro, con r = 0.9, veinte puntos bajan de (1, 2) a (20, 0.2702) sobre una curva gris que se acerca al eje horizontal. A la derecha, con r = -1/2, siete puntos saltan de un lado al otro del eje horizontal, 48, -24, 12, -6, 3, -1.5 y 0.75, cada vez más cerca de él; no hay curva."}
+
+Para leer la gráfica se hacen dos preguntas sobre $r$.
+
+- **¿Qué tamaño tiene?** Si $|r| > 1$, los términos se alejan de 0, como en la gráfica de la izquierda. Si $|r| < 1$, se acercan a 0, pero nunca son 0, como en las otras dos. Si $|r| = 1$, conservan su tamaño.
+- **¿Qué signo tiene?** Si $r > 0$, todos los términos están del mismo lado del eje. Si $r < 0$, saltan de un lado al otro, como a la derecha, y no hay tal curva, porque la base de una función exponencial es positiva.
+
+En las tres gráficas $a_1$ es positivo. Si $a_1 < 0$, cada signo es el contrario. Por ejemplo, con $0 < r < 1$ los términos son negativos y suben hacia 0.
+
+### Dos términos, ¿una sucesión? {#c2-dos-terminos}
+
+A veces se conocen dos términos, y ninguno es el primero. Entre ellos también se cuentan pasos: del lugar $m$ al lugar $p$, con $m < p$, hay $p - m$ pasos, y cada uno multiplica por $r$.
+
+$$
+a_p = a_mr^{p-m}
+$$
+
+Al dividir entre $a_m$ queda sola la potencia, y una raíz da $r$:
+
+$$
+r^{p-m} = \frac{a_p}{a_m}
+$$
+
+Cuántas razones salen depende del número de pasos:
+
+- Si los pasos son impares, hay una sola $r$, porque una raíz impar tiene un solo valor.
+- Si los pasos son pares, $r$ y $-r$ dan la misma potencia. Cuando los dos términos tienen el mismo signo, hay dos sucesiones; cuando tienen signos contrarios, no hay ninguna, porque una potencia par de un número real no es negativa.
+
+Es una diferencia con la [sección 2 de la L08](l08_concept_sucesiones_aritmeticas.qmd#c2-dos-terminos): en las aritméticas, dos términos de lugares distintos siempre bastaban.
+
+**1.** Una sucesión geométrica tiene $a_2 = 54$ y $a_5 = 16$. Del lugar 2 al lugar 5 hay 3 pasos, un número impar:
+
+$$
+\begin{aligned}
+54r^3 &= 16 && \text{tres pasos desde } a_2 \\[6pt]
+r^3 &= \frac{8}{27} && \text{se divide entre 54 y se simplifica} \\[6pt]
+r &= \frac{2}{3} && \text{raíz cúbica}
+\end{aligned}
+$$
+
+El primer término está un paso antes de $a_2$, así que se divide entre $r$:
+
+$$
+a_1 = 54 \div \frac{2}{3} = 81
+$$
+
+Y el lugar 7 está dos pasos después del 5:
+
+$$
+a_7 = 16\left(\frac{2}{3}\right)^2 = \frac{64}{9}
+$$
+
+**2.** Una sucesión geométrica tiene $a_3 = 5$ y $a_5 = 45$. Ahora hay 2 pasos, un número par, y los dos términos son positivos:
+
+$$
+\begin{aligned}
+5r^2 &= 45 && \text{dos pasos desde } a_3 \\
+r^2 &= 9 && \text{se divide entre 5} \\
+r &= 3 \text{ o } r = -3 && \text{las dos raíces}
+\end{aligned}
+$$
+
+Hay dos sucesiones. En una, $a_4 = 5(3) = 15$; en la otra, $a_4 = 5(-3) = -15$. Las dos llegan a 45 en el lugar 5. Para saber cuál es, haría falta otro dato: el signo de $a_4$ decidiría.
+
+### ¿En qué lugar está? {#c2-lugar}
+
+Para saber si un número está en la sucesión se resuelve "fórmula = número", como en la [sección 1 de la L07](l07_concept_sucesiones_sumatoria.qmd#c1-lugar): el número es un término si $n$ es natural. Ahora la incógnita está en el exponente. Primero se deja sola la potencia, como en la [sección 1 de la L05](../u01_exponenciales_logaritmos/l05_concept_ecuaciones_exp_log.qmd#c1-aislar). Después se busca la misma base en los dos lados, o se toman logaritmos. Si $r$ no es 1 ni $-1$, hay como mucho un lugar.
+
+**1. Con la misma base.** ¿Está $\frac{729}{8}$ en la sucesión $8, 12, 18, 27, \ldots$ de razón $\frac{3}{2}$?
+
+$$
+\begin{aligned}
+8\left(\frac{3}{2}\right)^{n-1} &= \frac{729}{8} && \text{fórmula = número} \\[6pt]
+\left(\frac{3}{2}\right)^{n-1} &= \frac{729}{64} && \text{se divide entre 8} \\[6pt]
+\left(\frac{3}{2}\right)^{n-1} &= \left(\frac{3}{2}\right)^6 && 729 = 3^6 \text{ y } 64 = 2^6 \\[6pt]
+n - 1 &= 6 && \text{misma base, mismo exponente} \\
+n &= 7
+\end{aligned}
+$$
+
+Sí: es el término del lugar 7.
+
+**2. Con logaritmos.** ¿Cuál es la primera pasada del columpio de menos de medio metro? Se busca dónde la fórmula da 0.5:
+
+$$
+\begin{aligned}
+2 \cdot 0.9^{n-1} &= 0.5 && \text{fórmula = número} \\
+0.9^{n-1} &= 0.25 && \text{se divide entre 2} \\
+(n-1)\ln 0.9 &= \ln 0.25 && \text{logaritmo de los dos lados} \\[6pt]
+n - 1 &= \frac{\ln 0.25}{\ln 0.9} \approx 13.16 && \text{se divide entre } {\ln 0.9}
+\end{aligned}
+$$
+
+El exponente no es entero, así que ninguna pasada mide exactamente medio metro. Como $n - 1$ está entre 13 y 14, $n$ está entre 14 y 15. Se prueban los dos lugares:
+
+$$
+a_{14} = 2 \cdot 0.9^{13} \approx 0.5084
+$$
+
+$$
+a_{15} = 2 \cdot 0.9^{14} \approx 0.4575
+$$
+
+Las pasadas son cada vez más cortas, así que la primera de menos de medio metro es la 15.
+
+**3. Con $r$ negativa.** ¿Está $\frac{3}{8}$ en la sucesión $48, -24, 12, \ldots$ de razón $-\frac{1}{2}$? Se deja sola la potencia:
+
+$$
+\begin{aligned}
+48\left(-\frac{1}{2}\right)^{n-1} &= \frac{3}{8} && \text{fórmula = número} \\[6pt]
+\left(-\frac{1}{2}\right)^{n-1} &= \frac{1}{128} && \text{se divide entre 48}
+\end{aligned}
+$$
+
+El logaritmo de $-\frac{1}{2}$ no es un número real. Por eso se miran por separado el tamaño y el signo. El tamaño, $\frac{1}{128}$, pide exponente 7, porque $128 = 2^7$. Pero con ese exponente el signo es negativo:
+
+$$
+\left(-\frac{1}{2}\right)^7 = -\frac{1}{128}
+$$
+
+En el lugar 8 está $a_8 = -\frac{3}{8}$: aparece el tamaño, con el signo contrario. Ningún otro lugar tiene ese tamaño, así que $\frac{3}{8}$ no es un término.
+
+## 3. La suma de los primeros $n$
+
+[]{#c3-restar}La segunda pregunta del columpio pide sumar 10 términos. Para ver cómo se hace sin sumarlos uno por uno, empecemos con una suma corta, de razón 3:
+
+$$
+S_5 = 4 + 12 + 36 + 108 + 324
+$$
+
+Se escribe la suma y, debajo, la misma suma multiplicada por 3, corrida una columna a la derecha:
+
+$$
+\begin{array}{rcccccccccccc}
+S_5 & = & 4 & + & 12 & + & 36 & + & 108 & + & 324 & & \\
+3S_5 & = & & & 12 & + & 36 & + & 108 & + & 324 & + & 972
+\end{array}
+$$
+
+Los términos de $S_5$ desde el segundo hasta el último están en las dos filas. Al restar se cancelan, y solo quedan el primero de arriba y el último de abajo:
+
+$$
+\begin{aligned}
+S_5 - 3S_5 &= 4 - 972 && \text{lo demás se cancela} \\
+(1 - 3)S_5 &= -968 && \text{factor común } S_5 \\
+S_5 &= 484 && \text{se divide entre } 1 - 3
+\end{aligned}
+$$
+
+Con cualquier $a_1$ y cualquier $r$ pasa lo mismo. El último término de $S_n$ es $a_1r^{n-1}$, y al multiplicarlo por $r$ queda $a_1r^n$:
+
+$$
+\begin{array}{rcccccccccccc}
+S_n & = & a_1 & + & a_1r & + & a_1r^2 & + & \cdots & + & a_1r^{n-1} & & \\
+rS_n & = & & & a_1r & + & a_1r^2 & + & \cdots & + & a_1r^{n-1} & + & a_1r^n
+\end{array}
+$$
+
+Se restan las dos filas y se despeja $S_n$:
+
+$$
+\begin{aligned}
+S_n - rS_n &= a_1 - a_1r^n && \text{lo demás se cancela} \\
+S_n(1 - r) &= a_1\left(1 - r^n\right) && \text{factor común en cada lado} \\[6pt]
+S_n &= \frac{a_1\left(1 - r^n\right)}{1 - r} && \text{se divide entre } 1 - r \text{, si } r \neq 1
+\end{aligned}
+$$
+
+:::: {.callout-important title="La suma de los primeros términos de una sucesión geométrica"}
+$$
+S_n = \frac{a_1\left(1 - r^n\right)}{1 - r} \quad \text{si } r \neq 1
+$$
+
+El exponente es $n$, el número de términos que se suman, no $n - 1$.
+::::
+
+Si $r = 1$ no se puede dividir entre $1 - r$, pero tampoco hace falta: los $n$ términos son iguales a $a_1$, y $S_n = na_1$.
+
+Si $r > 1$, las dos restas de la fórmula son negativas. Se pueden escribir al revés las dos, y el número es el mismo:
+
+$$
+\frac{a_1\left(1 - r^n\right)}{1 - r} = \frac{a_1\left(r^n - 1\right)}{r - 1}
+$$
+
+**El columpio.** Con $a_1 = 2$, $r = 0.9$ y $n = 10$:
+
+$$
+\begin{aligned}
+S_{10} &= \frac{2\left(1 - 0.9^{10}\right)}{1 - 0.9} \\[6pt]
+&= 20\left(1 - 0.9^{10}\right) \\
+&\approx 13.03
+\end{aligned}
+$$
+
+En las primeras 10 pasadas el columpio recorre en total aproximadamente 13.03 metros. Esa es la respuesta a la segunda pregunta.
+
+### Contar antes de sumar {#c3-contar}
+
+La fórmula pide $n$, y muchas sumas no lo dicen. Como en la [sección 3 de la L08](l08_concept_sucesiones_aritmeticas.qmd#c3-contar), los términos son los pasos más 1. Lo que cambia es cómo se hallan los pasos: son el exponente de $r$ que lleva del primer término al último.
+
+**1.** Hallar la suma, que es de una sucesión geométrica:
+
+$$
+7 + 14 + 28 + \cdots + 3584
+$$
+
+La razón es $\frac{14}{7} = 2$. Se busca el lugar del último término:
+
+$$
+\begin{aligned}
+7 \cdot 2^{n-1} &= 3584 && \text{el último término} \\
+2^{n-1} &= 512 && \text{se divide entre 7} \\
+2^{n-1} &= 2^9 && \text{misma base} \\
+n - 1 &= 9 && \text{los pasos} \\
+n &= 10 && \text{los términos}
+\end{aligned}
+$$
+
+Son 9 pasos y 10 términos. Ahora se suma:
+
+$$
+S_{10} = \frac{7\left(1 - 2^{10}\right)}{1 - 2} = \frac{-7161}{-1} = 7161
+$$
+
+**2.** Hallar esta suma:
+
+$$
+\sum_{k=3}^{9} 5(-2)^k
+$$
+
+En $\sum_{k=m}^{n}$ hay $n - m + 1$ términos ([sección 4 de la L07](l07_concept_sucesiones_sumatoria.qmd#c4-leer)). Aquí son $9 - 3 + 1 = 7$. De un valor de $k$ al siguiente, el exponente sube 1 y el término se multiplica por $-2$: esa es la razón. Y el "$a_1$" de la fórmula es el primer término que se suma, el que tiene $k = 3$:
+
+$$
+5(-2)^3 = -40
+$$
+
+Con primer término $-40$, razón $-2$ y 7 términos:
+
+$$
+S_7 = \frac{-40\left(1 - (-2)^7\right)}{1 - (-2)} = \frac{-40(129)}{3} = -1720
+$$
+
+En esta suma el $a_1$ no es 5, aunque el 5 esté delante de la potencia.
+
+## 4. Sumas que no terminan
+
+[]{#c4-acercarse}La tercera pregunta del columpio pide un total sin última pasada. Nadie puede sumar números sin terminar. Lo que sí se puede es mirar las sumas parciales, una tras otra, y ver si se acercan a algo.
+
+Tomemos un cuadrado de área 1. Pintamos tres cuartas partes; después, tres cuartas partes de lo que queda sin pintar; después, tres cuartas partes de lo que queda, y así sucesivamente. Las áreas pintadas son los términos de esta suma:
+
+$$
+\frac{3}{4} + \frac{3}{16} + \frac{3}{64} + \frac{3}{256} + \cdots
+$$
+
+![Las primeras cuatro veces que se pinta. Cada número es el área de los tres cuadrados del mismo tono, juntos.](assets/l09_cuadrado.svg){#fig-l09-cuadrado width="100%" fig-alt="Un cuadrado de área 1 dividido en cuatro cuadrados iguales. Tres están pintados de azul oscuro, con la etiqueta 3/4. El cuarto, arriba a la derecha, está dividido de la misma manera: tres pintados de un azul más claro, con la etiqueta 3/16, y el de arriba a la derecha dividido otra vez, con la etiqueta 3/64. La división se repite una vez más, sin etiqueta. Queda sin pintar un cuadrado blanco muy pequeño en la esquina de arriba a la derecha."}
+
+Lo pintado hasta cada momento es una suma parcial. Las primeras cuatro son:
+
+$$
+\frac{3}{4}, \quad \frac{15}{16}, \quad \frac{63}{64}, \quad \frac{255}{256}
+$$
+
+La [sección 3 de la L07](l07_concept_sucesiones_sumatoria.qmd#c3-patron) halló la fórmula de estas sumas, $S_n = 1 - \frac{1}{4^n}$. Lo que falta para llegar a 1 es $\frac{1}{4^n}$, el área del cuadrado blanco. En la figura, después de pintar 4 veces, mide $\frac{1}{256}$. Cada vez es más pequeño y se acerca a 0. Por eso las sumas parciales se acercan a 1 tanto como se quiera, aunque ninguna es 1. Ese 1 es lo que se llama la suma.
+
+:::: {.callout-note title="Serie infinita"}
+Una **serie infinita** es una suma de términos que no termina:
+
+$$
+\sum_{k=1}^{\infty} a_k = a_1 + a_2 + a_3 + \cdots
+$$
+
+La serie **converge** si sus sumas parciales $S_n$ se acercan a un número $S$ tanto como se quiera, y se quedan cerca. Ese número $S$ es la **suma de la serie**. Si no hay tal número, la serie **diverge**.
+::::
+
+Que las sumas parciales se acercan a $S$ se escribe con una flecha:
+
+$$
+S_n \to S \quad \text{cuando } n \to \infty
+$$
+
+La serie del cuadrado converge, y su suma es 1. Estas dos divergen:
+
+- $5 + 5 + 5 + \cdots$ Las sumas parciales son $5, 10, 15, \ldots$ y pasan de cualquier número.
+- $4 - 4 + 4 - 4 + \cdots$ Las sumas parciales son $4, 0, 4, 0, \ldots$ No crecen, pero tampoco se quedan cerca de un solo número.
+
+### La suma de una serie geométrica {#c4-formula}
+
+Una **serie geométrica** suma los términos de una sucesión geométrica. Para saber si converge se miran sus sumas parciales, que ya tienen fórmula si $r \neq 1$:
+
+$$
+S_n = \frac{a_1\left(1 - r^n\right)}{1 - r}
+$$
+
+En ella, solo $r^n$ depende de $n$. En el columpio, $r = 0.9$ y $S_n = 20\left(1 - 0.9^n\right)$. Estos son algunos valores, redondeados:
+
+| $n$ | $0.9^n$ | $S_n$, en metros |
+|:-:|:-:|:-:|
+| 10 | 0.3487 | 13.03 |
+| 20 | 0.1216 | 17.57 |
+| 50 | 0.005154 | 19.90 |
+
+La potencia se acerca a 0. Lo mismo pasa con $r^n$ siempre que $|r| < 1$; aquí se afirma y se ve en los valores, sin demostrarlo. Entonces $1 - r^n$ se acerca a 1, y $S_n$ se acerca a $\frac{a_1}{1 - r}$.
+
+Si $|r| \geq 1$, en cambio, los términos no se acercan a 0. De una suma parcial a la siguiente se suma $a_n$, y su tamaño, $|a_1||r|^{n-1}$, es $|a_1|$ o mayor. Con saltos así, las sumas no se quedan cerca de ningún número.
+
+:::: {.callout-important title="La suma de una serie geométrica"}
+Si $|r| < 1$, la serie converge y su suma es
+
+$$
+\sum_{k=1}^{\infty} a_1r^{k-1} = \frac{a_1}{1 - r}
+$$
+
+Si $|r| \geq 1$, la serie diverge y esa fórmula no da su suma. Primero se mira $r$.
+::::
+
+**El columpio.** Como $|0.9| < 1$, la serie converge:
+
+$$
+S = \frac{2}{1 - 0.9} = 20
+$$
+
+Si el columpio no se detuviera nunca, el total crecería en cada pasada, pero no pasaría de 20 metros. Esa es la respuesta a la tercera pregunta: no, aunque cada pasada añada algo.
+
+**La lista de signos alternos.** En $48 - 24 + 12 - 6 + \cdots$ la razón es $-\frac{1}{2}$, y su tamaño, $\frac{1}{2}$, es menor que 1. La serie converge:
+
+$$
+S = \frac{48}{1 - \left(-\frac{1}{2}\right)} = 48 \div \frac{3}{2} = 32
+$$
+
+![Las sumas parciales del columpio y de la lista de signos alternos. La línea de rayas marca la suma de cada serie.](assets/l09_sumas.svg){#fig-l09-sumas width="100%" fig-alt="Dos gráficas de sumas parciales, en puntos rojos sueltos. A la izquierda, las del columpio: cuarenta puntos que suben desde (1, 2), cada vez menos, y se acercan por debajo a una línea horizontal de rayas a la altura 20. A la derecha, las de la lista de signos alternos: ocho puntos, 48, 24, 36, 30, 33, 31.5, 32.25 y 31.875, que saltan de un lado al otro de una línea horizontal de rayas a la altura 32, cada vez más cerca de ella."}
+
+Las sumas del columpio suben hacia 20 y quedan siempre por debajo. Las de la otra lista saltan de un lado al otro de 32, cada vez más cerca. Las dos maneras de acercarse son convergencia.
+
+**Una que diverge.** En $3 + 4.5 + 6.75 + \cdots$ la razón es $\frac{4.5}{3} = 1.5$, y $|1.5| \geq 1$: la serie diverge. Si no se mira $r$ y se usa la fórmula, sale un número de todos modos:
+
+$$
+\frac{3}{1 - 1.5} = -6
+$$
+
+Un total negativo de números positivos es absurdo. La fórmula no avisa; hay que mirar $r$ primero.
+
+### Un decimal que se repite {#c4-periodico}
+
+En un **decimal periódico** un grupo de cifras se repite sin terminar. Una barra cubre lo que se repite: $0.\overline{72}$ es $0.727272\ldots$ Es una serie, porque cada grupo se puede escribir aparte:
+
+$$
+0.\overline{72} = 0.72 + 0.0072 + 0.000072 + \cdots
+$$
+
+Cada grupo es el anterior corrido dos lugares a la derecha, uno por cada cifra que se repite. Correr dos lugares es multiplicar por $\frac{1}{100}$. Es una serie geométrica con $a_1 = 0.72$ y $r = \frac{1}{100} = 0.01$, y converge:
+
+$$
+S = \frac{0.72}{1 - 0.01} = \frac{0.72}{0.99} = \frac{72}{99} = \frac{8}{11}
+$$
+
+Al dividir 8 entre 11 sale otra vez $0.727272\ldots$ Si se repiten $c$ cifras, la razón es $r = \frac{1}{10^c}$.
+
+**Con una parte que no se repite.** En $1.5363636\ldots = 1.5\overline{36}$, el $1.5$ no se repite. Se deja aparte y la serie empieza después:
+
+$$
+1.5\overline{36} = 1.5 + 0.036 + 0.00036 + \cdots
+$$
+
+La serie tiene $a_1 = 0.036$ y $r = 0.01$:
+
+$$
+S = \frac{0.036}{1 - 0.01} = \frac{0.036}{0.99} = \frac{36}{990} = \frac{2}{55}
+$$
+
+Al final se suma la parte que se dejó aparte:
+
+$$
+1.5 + \frac{2}{55} = \frac{165}{110} + \frac{4}{110} = \frac{169}{110}
+$$
+
+## 5. En una situación
+
+[]{#c5-modelo}Cambiar siempre en el mismo por ciento es multiplicar siempre por el mismo número. Si una cantidad aumenta un 5%, queda el 100% más el 5%, que es el 105%: se multiplica por 1.05. Si baja un 10%, queda el 90%: se multiplica por 0.9, como en el columpio. La razón es lo que queda, no lo que se quita. Con $i$ como el por ciento en forma decimal:
+
+$$
+r = 1 + i \quad \text{si aumenta}, \qquad r = 1 - i \quad \text{si baja, con } i < 1
+$$
+
+Después se toman las decisiones de la [sección 4 de la L08](l08_concept_sucesiones_aritmeticas.qmd#c4-modelo): qué es el lugar 1 y hasta dónde tiene sentido el modelo. En el columpio, el lugar 1 es la primera pasada. En la pasada 100, la fórmula da aproximadamente 0.05903 milímetros, menos de una décima de milímetro. Un columpio real ya se ha detenido; la fórmula sigue.
+
+**Una cuenta de ahorros.** Se depositan \$2000 en una cuenta que paga un 5% de interés al final de cada año. No se retira ni se añade dinero. Llamemos $a_n$ a los dólares que hay al final del año $n$. El lugar 1 es el final del primer año, así que el primer término no es 2000:
+
+$$
+a_1 = 2000(1.05) = 2100
+$$
+
+Con $r = 1.05$, la fórmula se puede escribir de dos maneras:
+
+$$
+a_n = 2100 \cdot 1.05^{n-1} = 2000 \cdot 1.05^n
+$$
+
+La segunda es la fórmula del interés compuesto de la [sección 5 de la L01](../u01_exponenciales_logaritmos/l01_concept_funciones_exponenciales.qmd#c5-interes), una vez al año. Allí $r$ es la tasa de interés, que en esta cuenta es 0.05; aquí $r$ es la razón, 1.05. También cambia $n$: allí es el número de veces que se capitaliza al año, y los años son $t$; aquí $n$ es el año. Al final del año 10:
+
+$$
+a_{10} = 2100 \cdot 1.05^9 \approx 3257.79
+$$
+
+Hay \$3257.79. ¿Cuánto de eso es interés? El interés de cada año es el 5% de lo que había al empezarlo: \$100 el primer año, \$105 el segundo y \$110.25 el tercero. Como lo que hay se multiplica cada año por 1.05, su 5% también. Los intereses forman otra sucesión geométrica, con primer término 100 y la misma razón. El total de 10 años es una suma:
+
+$$
+S_{10} = \frac{100\left(1.05^{10} - 1\right)}{1.05 - 1} = \frac{100\left(1.05^{10} - 1\right)}{0.05} \approx 1257.79
+$$
+
+En 10 años la cuenta gana \$1257.79 de interés. Es lo que tiene por encima de los \$2000 del principio.
+
+La pregunta decide qué se calcula:
+
+- "¿Cuánto hay en el lugar $n$?" pide un término.
+- "¿Cuánto en total hasta el lugar $n$?" pide una suma.
+- "¿Cuánto en total, si no termina?" pide la suma de una serie, que existe solo si $|r| < 1$.
+
+### Una cantidad fija o un por ciento {#c5-comparar}
+
+Dos empresas prometen donativos a una escuela. Las dos dan \$500 el primer año. La empresa A dará cada año \$50 más que el anterior; la empresa B, un 8% más que el anterior. Una cantidad fija de más cada año forma una sucesión aritmética; un por ciento fijo de más, una geométrica. Con $a_n$ para A y $b_n$ para B:
+
+$$
+a_n = 500 + 50(n-1), \qquad b_n = 500 \cdot 1.08^{n-1}
+$$
+
+**Por año.** ¿Cuándo da B más que A en un año? En la ecuación $a_n = b_n$, la $n$ está dentro y fuera del exponente, y no se despeja con lo que sabemos. Una tabla lo contesta:
+
+| año | A da | B da |
+|:-:|:-:|:-:|
+| 2 | \$550.00 | \$540.00 |
+| 7 | \$800.00 | \$793.44 |
+| 8 | \$850.00 | \$856.91 |
+
+Del año 2 al 7, A da más cada año. En el año 8, B la pasa por primera vez.
+
+**En total.** Si la escuela pregunta cuánto recibe en varios años, se comparan sumas. En 6 años, la de A se halla con la fórmula de la L08 y la de B, con la de esta lección:
+
+$$
+\frac{6(500 + 750)}{2} = 3750
+$$
+
+$$
+\frac{500\left(1.08^6 - 1\right)}{0.08} \approx 3667.96
+$$
+
+De la misma manera se hallan los otros totales:
+
+| años | total de A | total de B |
+|:-:|:-:|:-:|
+| 6 | \$3750.00 | \$3667.96 |
+| 10 | \$7250.00 | \$7243.28 |
+| 11 | \$8250.00 | \$8322.74 |
+| 20 | \$19500.00 | \$22880.98 |
+
+A una escuela que necesita el dinero en 6 años le conviene A. Para un programa de 20 años, conviene B. El orden de los totales cambia en el año 11, después que el de los donativos de cada año. B da más desde el año 8, pero primero tiene que compensar lo que llevaba de atraso.
+
+## Para leer después {#leer-despues}
+
+### La medicina de la L07, otra vez
+
+En la [sección 2 de la L07](l07_concept_sucesiones_sumatoria.qmd#c2-situacion), una persona toma 120 miligramos de una medicina cada 24 horas, y en ese tiempo queda en su cuerpo una cuarta parte de lo que había. (Los números son inventados; no son un consejo médico.) Aquella lección siguió el total con una regla recursiva. Ahora sigamos cada dosis por separado.
+
+Justo después de la dosis 4 están los 120 miligramos de esa dosis, una cuarta parte de la dosis 3, una cuarta parte de una cuarta parte de la dosis 2, y lo que queda de la primera:
+
+$$
+120 + 30 + 7.5 + 1.875 = 159.375
+$$
+
+Es una suma parcial de una serie geométrica con $a_1 = 120$ y $r = \frac{1}{4}$. Lo que hay justo después de la dosis $n$ es $S_n$. Como $\left|\frac{1}{4}\right| < 1$, la serie converge:
+
+$$
+S = \frac{120}{1 - \frac{1}{4}} = 120 \div \frac{3}{4} = 160
+$$
+
+Si se siguen tomando dosis, lo que hay justo después de cada una se acerca a 160 miligramos. Es el número que la L07 halló con la ecuación $x = \frac{x}{4} + 120$.
+
+### Sumar sin contar
+
+Si se desarrolla el paréntesis de la fórmula de la suma, aparece otra lectura. Para $r \neq 1$:
+
+$$
+S_n = \frac{a_1 - a_1r^n}{1 - r}
+$$
+
+El número $a_1r^n$ es el término que seguiría al último. Así que la suma es el primer término menos el que seguiría, dividido entre $1 - r$, y no hace falta saber cuántos términos son.
+
+En $7 + 14 + 28 + \cdots + 3584$, de razón 2, el término que seguiría es $3584(2) = 7168$:
+
+$$
+\frac{7 - 7168}{1 - 2} = \frac{-7161}{-1} = 7161
+$$
+
+Es la suma que se halló en la [sección 3](#c3-contar), donde primero se contaron 10 términos.
+
+## Errores comunes {#errores-comunes}
+
+1. **Dar un paso de más: $a_1r^n$.** En el columpio, de la pasada 1 a la 10 hay 9 pasos, no 10. La pasada 10 mide $2 \cdot 0.9^9 \approx 0.7748$ metros. Con 10 pasos sale $2 \cdot 0.9^{10} \approx 0.6974$, que es la medida de la pasada 11.
+
+2. **Poner el exponente también en $a_1$: $\left(a_1r\right)^{n-1}$.** En $4, 12, 36, 108, 324$, el término del lugar 5 es $4 \cdot 3^4 = 324$. Si se multiplica primero, sale $(4 \cdot 3)^4 = 20736$. El exponente cuenta las veces que se multiplica por $r$; el $a_1$ entra una sola vez.
+
+3. **Dividir al revés para hallar $r$.** En $48, -24, 12, \ldots$, el primero entre el segundo es $48 \div (-24) = -2$. Con $r = -2$, el segundo término sería $48(-2) = -96$, y es $-24$. La razón es $\frac{-24}{48} = -\frac{1}{2}$: un término entre el anterior.
+
+4. **Usar en la suma el exponente del último término, $r^{n-1}$.** La suma $4 + 12 + 36 + 108 + 324$ tiene 5 términos, y es $\frac{4\left(1 - 3^5\right)}{1 - 3} = 484$. Con exponente 4 sale $\frac{4\left(1 - 3^4\right)}{1 - 3} = 160$, que es la suma de los primeros cuatro.
+
+## Pregunta frecuente {#pregunta-frecuente}
+
+**¿$0.999\ldots$ es igual a 1?** Sí, exactamente. $0.\overline{9}$ es una serie geométrica:
+
+$$
+0.\overline{9} = \frac{9}{10} + \frac{9}{100} + \frac{9}{1000} + \cdots
+$$
+
+Su primer término es $\frac{9}{10} = 0.9$ y su razón es $\frac{1}{10} = 0.1$, así que converge, y su suma es:
+
+$$
+S = \frac{0.9}{1 - 0.1} = \frac{0.9}{0.9} = 1
+$$
+
+La duda suele ser esta: "pero nunca llega a 1". Lo que nunca llega a 1 son las sumas parciales: $0.9$, $0.99$, $0.999$ y las que siguen son todas menores que 1. Pero $0.\overline{9}$ no es ninguna de ellas. Es el número al que se acercan, la suma de la serie, y ese número es 1. Es un solo número escrito de dos maneras, como una fracción y su decimal.
+
+## Ejercicios
+
+- En la [página de ejercicios](l09_exercises_sucesiones_geometricas.qmd):
+    - [La razón común](l09_exercises_sucesiones_geometricas.qmd#sec-razon) (Ejercicios 1 a 3): decidir si una lista o una fórmula es de una sucesión geométrica, y qué pasa con el término del medio.
+    - [El n-ésimo término](l09_exercises_sucesiones_geometricas.qmd#sec-termino) (Ejercicios 4 a 7): términos lejanos, tres gráficas, la sucesión desde dos términos y el lugar de un número.
+    - [La suma de los primeros $n$](l09_exercises_sucesiones_geometricas.qmd#sec-suma) (Ejercicios 8 a 11): sumar los primeros términos, contar antes de sumar, de la suma a la sucesión, y la misma resta en otra suma.
+    - [Series infinitas](l09_exercises_sucesiones_geometricas.qmd#sec-series) (Ejercicios 12 a 14): decidir si una serie tiene suma, decimales que se repiten, y de la suma a la razón.
+    - [Situaciones](l09_exercises_sucesiones_geometricas.qmd#sec-situaciones) (Ejercicios 15 y 16): un filtro por capas y una cadena de mensajes.
+    - [Juicio y transferencia](l09_exercises_sucesiones_geometricas.qmd#sec-juicio) (Ejercicios 17 a 19): ocho afirmaciones, dos planes para una reserva y el dinero que da vueltas.
+    - [Casos especiales y errores comunes](l09_exercises_sucesiones_geometricas.qmd#sec-casos).
+- **Ejercicios del texto:** sección 12.3, impares 1-61 y 71-83.
+
+## Resumen
+
+| Idea | Notación | Qué dice |
+|---|---|---|
+| sucesión geométrica | ${a_n = ra_{n-1}}$ para ${n \geq 2}$ | el primer término no es 0, y cada término, desde el segundo, es el anterior por un mismo número ${r \neq 0}$ |
+| razón común | ${r = \dfrac{a_n}{a_{n-1}}}$ | un término dividido entre el anterior; puede ser positiva o negativa, nunca 0 |
+| n-ésimo término | ${a_n = a_1r^{n-1}}$ | del lugar 1 al lugar $n$ hay ${n - 1}$ pasos, y cada uno multiplica por $r$ |
+| gráfica, si ${r > 0}$ y ${r \neq 1}$ | ${y = \dfrac{a_1}{r}r^x}$ | los puntos ${(n, a_n)}$, sin unir, están sobre esta curva exponencial |
+| desde dos términos | ${r^{p-m} = \dfrac{a_p}{a_m}}$ | con pasos impares hay una sola $r$; con pasos pares hay dos si los términos tienen el mismo signo, y ninguna si no |
+| lugar de un término, si $r$ no es 1 ni $-1$ | ${a_1r^{n-1} = \text{el número}}$ | se resuelve ${a_n = \text{el número}}$; $n$ tiene que ser natural |
+| suma de los primeros $n$ términos, si ${r \neq 1}$ | ${S_n = \dfrac{a_1\left(1 - r^n\right)}{1 - r}}$ | el exponente es el número de términos |
+| serie infinita | ${a_1 + a_2 + a_3 + \cdots}$ | converge si sus sumas parciales se acercan a un número tanto como se quiera, y se quedan cerca; si no, diverge |
+| serie geométrica, si ${\lvert r \rvert < 1}$ | ${S = \dfrac{a_1}{1 - r}}$ | converge, y esta es su suma; si ${\lvert r \rvert \geq 1}$, diverge |
+| decimal periódico | ${r = \dfrac{1}{10^c}}$ | se repiten $c$ cifras; la fracción es la suma de la serie, más la parte que no se repite |
+| un por ciento de cambio | ${r = 1 + i}$ o ${r = 1 - i}$ | ${1 + i}$ si aumenta; ${1 - i}$ si baja, con ${i < 1}$ |
+
+## Ideas clave
+
+- Una sucesión es geométrica si su primer término no es 0 y cada término, desde el segundo, es el anterior multiplicado por un mismo número $r \neq 0$, la razón común. Para saberlo se mira el cociente $\frac{a_n}{a_{n-1}}$: tiene que dar el mismo número para todo $n \geq 2$.
+- Del lugar 1 al lugar $n$ hay $n - 1$ pasos, y cada uno multiplica por $r$: $a_n = a_1r^{n-1}$. Dos términos dan una potencia de $r$, con los pasos de exponente. Si los pasos son impares hay una sola razón; si son pares y los dos términos tienen el mismo signo, hay dos, $r$ y $-r$.
+- La suma de los primeros $n$ términos de una sucesión geométrica es $S_n = \frac{a_1\left(1 - r^n\right)}{1 - r}$, si $r \neq 1$. El exponente es el número de términos: se cuentan antes de usarla.
+- Una serie infinita converge si sus sumas parciales se acercan a un número tanto como se quiera, y se quedan cerca: ese número es su suma. Una serie geométrica converge si $|r| < 1$, y su suma es $\frac{a_1}{1 - r}$. Si $|r| \geq 1$ diverge: primero se mira $r$ y después se usa la fórmula.
+
+## Lecturas adicionales
+
+- **Texto del curso:** Stewart, Redlin y Watson, *Precálculo*, sexta edición, sección 12.3 (sucesiones geométricas).

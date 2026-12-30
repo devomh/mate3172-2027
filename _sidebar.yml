@@ -30,7 +30,7 @@ website:
         href: u01_exponenciales_logaritmos/l06_concept_modelado_exp_log.qmd
       - text: <span class="nav-lnum">L06 · </span>Ejercicios
         href: u01_exponenciales_logaritmos/l06_exercises_modelado_exp_log.qmd
-    - section: Unidad II — Sucesiones y series (L07–L08)
+    - section: Unidad II — Sucesiones y series (L07–L09)
       contents:
       - text: L07 · Sucesiones y notación de suma
         href: u02_sucesiones_series/l07_concept_sucesiones_sumatoria.qmd
@@ -40,3 +40,7 @@ website:
         href: u02_sucesiones_series/l08_concept_sucesiones_aritmeticas.qmd
       - text: <span class="nav-lnum">L08 · </span>Ejercicios
         href: u02_sucesiones_series/l08_exercises_sucesiones_aritmeticas.qmd
+      - text: L09 · Sucesiones geométricas
+        href: u02_sucesiones_series/l09_concept_sucesiones_geometricas.qmd
+      - text: <span class="nav-lnum">L09 · </span>Ejercicios
+        href: u02_sucesiones_series/l09_exercises_sucesiones_geometricas.qmd
