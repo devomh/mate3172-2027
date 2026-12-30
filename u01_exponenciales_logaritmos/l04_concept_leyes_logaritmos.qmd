@@ -1,0 +1,588 @@
+---
+title: "Leyes de logaritmos: evaluar, expandir, combinar y cambiar de base"
+unit: "A"
+lesson: 4
+type: concept
+tags: [leyes de logaritmos, expandir, combinar, cambio de base, decibeles]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Objetivos de aprendizaje
+
+Al terminar esta lección podrás:
+
+- **Explicar** (a) cómo sale cada una de las tres leyes de logaritmos de una ley de exponentes; (b) por qué el logaritmo de una suma, un cociente de logaritmos y una potencia de un logaritmo no tienen ley, con un caso numérico; (c) cuándo una expresión y su forma expandida o combinada no tienen el mismo dominio. *(Comprender)*
+- **Usar** las leyes: (a) evaluar de forma exacta sumas, restas y múltiplos de logaritmos; (b) expandir un logaritmo; (c) combinar varios en uno solo. *(Aplicar)*
+- **Cambiar** de base: (a) a base 10 o $e$, para evaluar cualquier logaritmo con calculadora; (b) a una base que convenga, para hallar un valor exacto o relacionar dos logaritmos. *(Aplicar)*
+- **Usar** las leyes en una fórmula: (a) comparar niveles en decibeles, de fuentes iguales o de dos intensidades; (b) escribir como potencia una fórmula dada con logaritmos, y usarla. *(Aplicar)*
+- **Juzgar** (a) afirmaciones sobre las leyes y el cambio de base; (b) cuál de dos reglas, comparadas por medio de logaritmos o de potencias, sirve para un propósito. *(Evaluar)*
+
+> **Dónde encaja:** La [L03](l03_concept_funciones_logaritmicas.qmd) definió el logaritmo como un exponente. Esta lección aprovecha esa idea: lo que las leyes de exponentes dicen de las potencias, las leyes de logaritmos lo dicen de los exponentes.
+> La L05 sigue con las ecuaciones exponenciales y logarítmicas.
+
+> **Práctica:** [Ejercicios resueltos](l04_exercises_leyes_logaritmos.qmd)
+
+> **En clase y después.** La clase recorre Por qué importa y las secciones de la 1 a la 4. Lo
+> marcado **Para leer después** amplía la lección. Los errores comunes, la pregunta frecuente y los
+> ejercicios son para repasar.
+
+## Por qué importa {#por-que-importa}
+
+**¿Cuánto es el logaritmo de 100 con base 7?** La L03 [dejó abierta esta pregunta](l03_concept_funciones_logaritmicas.qmd#pregunta-frecuente). Como $7^2 = 49$ y $7^3 = 343$, el valor de $\log_7 100$ está entre 2 y 3. Para obtener más cifras se usa una calculadora, y muchas no tienen una tecla para la base 7.
+
+Con la tecla $\ln$, que sí tienen, se obtienen dos números (en esta página, los valores de calculadora se dan con 4 cifras significativas):
+
+$$
+\ln 100 \approx 4.605
+$$
+
+$$
+\ln 7 \approx 1.946
+$$
+
+¿Qué se hace con ellos para llegar a $\log_7 100$? ¿Se restan o se dividen? Adivinar no basta: lo deciden las leyes de logaritmos, que presenta la sección 1. La sección 3 [responde la pregunta](#c3-cambio).
+
+## 1. Las tres leyes
+
+[]{#c1-tabla}Un logaritmo es un exponente. Por eso, lo que hacen los exponentes cuando se multiplican dos potencias de una misma base, lo hacen los logaritmos. Esta tabla permite verlo con la base 2:
+
+| $x$ | 1 | 2 | 4 | 8 | 16 | 32 | 64 | 128 |
+|---|---|---|---|---|---|---|---|---|
+| $\log_2 x$ | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+
+Con la tabla se puede multiplicar sumando. Para calcular $8 \cdot 16$ se buscan los dos logaritmos, 3 y 4, y se suman: $3 + 4 = 7$. El número de la tabla que tiene logaritmo 7 es 128, y ese es el producto. La razón está en los exponentes:
+
+$$
+8 \cdot 16 = 2^3 \cdot 2^4 = 2^{3 + 4} = 2^7 = 128
+$$
+
+Con un cociente y con una potencia pasa algo parecido:
+
+- **Dividir restando.** En $\frac{128}{32}$, los logaritmos son 7 y 5, y $7 - 5 = 2$. El número con logaritmo 2 es 4, así que $\frac{128}{32} = 4$.
+
+- **Elevar multiplicando.** En $4^3$, el logaritmo de 4 es 2 y el exponente es 3, y $3 \cdot 2 = 6$. El número con logaritmo 6 es 64, así que $4^3 = 64$.
+
+La tabla tiene solo ocho números. Las leyes que siguen valen para todos los números positivos.
+
+### Producto, cociente y potencia {#c1-leyes}
+
+Cada cuenta de la tabla es un caso de una ley. Sean $a > 0$, $a \neq 1$, $A > 0$, $B > 0$ y $C$ cualquier número real.
+
+**Ley del producto.** El logaritmo de un producto es la suma de los logaritmos:
+
+$$
+\log_a (AB) = \log_a A + \log_a B
+$$
+
+**Ley del cociente.** El logaritmo de un cociente es la diferencia de los logaritmos:
+
+$$
+\log_a\left(\frac{A}{B}\right) = \log_a A - \log_a B
+$$
+
+**Ley de la potencia.** El logaritmo de una potencia es el exponente por el logaritmo:
+
+$$
+\log_a\left(A^C\right) = C\log_a A
+$$
+
+Las tres valen para toda base, así que valen también para $\log$ y para $\ln$. Por ejemplo, $\ln (AB) = \ln A + \ln B$.
+
+De aquí en adelante, las letras $x$, $y$ y $z$ dentro de un logaritmo representan números positivos, salvo que se diga otra cosa.
+
+La ley del producto se puede ver en una gráfica. Si $x > 0$,
+
+$$
+\log_2 (4x) = \log_2 4 + \log_2 x = 2 + \log_2 x
+$$
+
+Multiplicar por 4 dentro del logaritmo sube toda la gráfica 2 unidades:
+
+![Las gráficas de $y = \log_2 x$ y $y = \log_2 (4x)$.](assets/l04_producto.svg){#fig-producto width="100%" fig-alt="Dos curvas crecientes con x de -1 a 9 y y de -3 a 6. En azul, y = logaritmo con base 2 de x, que pasa por (1, 0) y (4, 2). En rojo, y = logaritmo con base 2 de 4x, que pasa por (1, 2) y (4, 4). En x = 1 y en x = 4, una flecha vertical doble une la curva azul con la roja; las dos flechas tienen longitud 2. Las dos curvas salen de la ventana por abajo, cerca del eje y."}
+
+El punto $(1, 0)$ de la gráfica azul queda debajo del punto $(1, 2)$ de la roja, y el punto $(4, 2)$, debajo de $(4, 4)$. La distancia vertical es la misma, $\log_2 4 = 2$, en cada $x > 0$.
+
+### De dónde salen {#c1-prueba}
+
+Las leyes de logaritmos son las leyes de exponentes escritas en forma logarítmica. Para demostrarlas, se les da nombre a los dos logaritmos:
+
+$$
+u = \log_a A
+$$
+
+$$
+v = \log_a B
+$$
+
+Aquí se usa que $A > 0$ y $B > 0$: solo entonces existen $u$ y $v$. En forma exponencial, las dos igualdades dicen que $a^u = A$ y $a^v = B$. Cada ley sale en dos pasos: se usa una ley de exponentes y se pasa el resultado a la forma logarítmica.
+
+**Producto.** Al multiplicar potencias de la misma base se suman los exponentes:
+
+$$
+a^{u + v} = a^u a^v
+$$
+
+Como $a^u = A$ y $a^v = B$, eso dice que $a^{u + v} = AB$. Así, $u + v$ es el exponente al que se eleva $a$ para obtener $AB$. Es decir, $\log_a (AB) = u + v = \log_a A + \log_a B$.
+
+**Cociente.** Al dividir se restan:
+
+$$
+a^{u - v} = \frac{a^u}{a^v}
+$$
+
+El lado derecho es $\frac{A}{B}$, así que $a^{u - v} = \frac{A}{B}$. Por tanto, $\log_a\left(\frac{A}{B}\right) = u - v = \log_a A - \log_a B$.
+
+**Potencia.** Al elevar una potencia a un exponente, los exponentes se multiplican:
+
+$$
+a^{Cu} = \left(a^u\right)^C
+$$
+
+El lado derecho es $A^C$, así que $a^{Cu} = A^C$. Por tanto, $\log_a\left(A^C\right) = Cu = C\log_a A$.
+
+Las [leyes de exponentes](l01_concept_funciones_exponenciales.qmd#c1-evaluar) valen para todo exponente real, así que $C$ puede ser negativo, fraccionario o irracional.
+
+En la cuenta $8 \cdot 16$ de la tabla, $a = 2$, $A = 8$ y $B = 16$. Entonces $u = 3$ y $v = 4$, y la demostración dice que $2^{3 + 4} = 8 \cdot 16$, o sea, $\log_2 (8 \cdot 16) = 3 + 4$.
+
+### Juntar para evaluar {#c1-evaluar}
+
+En $\log_6 4$ no se ve un exponente conocido, y en $\log_6 54$ tampoco: son aproximadamente $0.7737$ y $2.226$. Pero juntos dan un valor exacto. Para juntar logaritmos de una misma base, primero los coeficientes pasan a exponentes; después la suma pasa a producto, o la diferencia a cociente. (El *coeficiente* es el número que multiplica a un logaritmo.)
+
+**(1)** Una suma:
+
+$$
+\begin{aligned}
+\log_6 4 + \log_6 54 &= \log_6 (4 \cdot 54) && \text{ley del producto} \\
+&= \log_6 216 \\
+&= 3 && \text{porque } 6^3 = 216
+\end{aligned}
+$$
+
+**(2)** Una diferencia:
+
+$$
+\begin{aligned}
+\log_5 50 - \log_5 2 &= \log_5\left(\frac{50}{2}\right) && \text{ley del cociente} \\[6pt]
+&= \log_5 25 \\
+&= 2 && \text{porque } 5^2 = 25
+\end{aligned}
+$$
+
+**(3)** Con un coeficiente, que pasa a exponente antes de juntar:
+
+$$
+\begin{aligned}
+2\log_{18} 3 + \log_{18} 2 &= \log_{18}\left(3^2\right) + \log_{18} 2 && \text{ley de la potencia} \\
+&= \log_{18} (9 \cdot 2) && \text{ley del producto} \\
+&= \log_{18} 18 \\
+&= 1 && \text{porque } 18^1 = 18
+\end{aligned}
+$$
+
+**(4)** Aquí la ley de la potencia se usa en el otro sentido, y el exponente sale. La raíz quinta es el exponente $\frac{1}{5}$, y $49 = 7^2$:
+
+$$
+\begin{aligned}
+\log_7 \sqrt[5]{49} &= \log_7\left(7^{2/5}\right) && \text{la raíz, como potencia de 7} \\
+&= \frac{2}{5}\log_7 7 && \text{ley de la potencia} \\[6pt]
+&= \frac{2}{5} && \text{porque } {\log_7 7} = 1
+\end{aligned}
+$$
+
+## 2. Expandir y combinar
+
+[]{#c2-expandir}Las leyes se leen en los dos sentidos. **Expandir** una expresión logarítmica es escribir un logaritmo como suma, resta y múltiplos de logaritmos más sencillos. Se trabaja de afuera hacia adentro. Si toda la expresión está dentro de una raíz o de una potencia, ese exponente sale primero, como en $\log\sqrt{xy} = \frac{1}{2}\log (xy)$. Después se separa el cociente, luego los productos y, al final, salen los exponentes de cada factor. Cada factor del denominador queda restando.
+
+**(1)** En $\log_3\left(5x^7\right)$, el exponente 7 es solo de $x$. Por eso el producto se separa primero:
+
+$$
+\begin{aligned}
+\log_3\left(5x^7\right) &= \log_3 5 + \log_3\left(x^7\right) && \text{ley del producto} \\
+&= \log_3 5 + 7\log_3 x && \text{ley de la potencia}
+\end{aligned}
+$$
+
+**(2)** Una raíz es una potencia de exponente fraccionario, $\sqrt{y} = y^{1/2}$:
+
+$$
+\begin{aligned}
+\ln\left(\frac{x^5}{\sqrt{y}}\right) &= \ln\left(x^5\right) - \ln \sqrt{y} && \text{ley del cociente} \\[6pt]
+&= \ln\left(x^5\right) - \ln\left(y^{1/2}\right) && \text{la raíz, como potencia} \\
+&= 5\ln x - \frac{1}{2}\ln y && \text{ley de la potencia}
+\end{aligned}
+$$
+
+**(3)** Con dos factores en el denominador, los paréntesis importan:
+
+$$
+\begin{aligned}
+\log\left(\frac{100x}{y^2z}\right) &= \log (100x) - \log\left(y^2z\right) && \text{ley del cociente} \\[6pt]
+&= \log (100x) - \left(\log\left(y^2\right) + \log z\right) && \text{ley del producto, abajo} \\
+&= \log 100 + \log x - \left(\log\left(y^2\right) + \log z\right) && \text{ley del producto, arriba} \\
+&= 2 + \log x - \log\left(y^2\right) - \log z && {\log 100} = 2 \text{; cambian los dos signos} \\
+&= 2 + \log x - 2\log y - \log z && \text{ley de la potencia}
+\end{aligned}
+$$
+
+El signo menos afecta a todo el paréntesis: $y^2$ y $z$ son factores del denominador, y los logaritmos de los dos se restan.
+
+**(4)** En $\ln\left(x^4\sqrt{x^2 + 9}\right)$ hay un producto, y dentro de la raíz, una suma:
+
+$$
+\begin{aligned}
+\ln\left(x^4\sqrt{x^2 + 9}\right) &= \ln\left(x^4\right) + \ln \sqrt{x^2 + 9} && \text{ley del producto} \\
+&= \ln\left(x^4\right) + \ln\left(\left(x^2 + 9\right)^{1/2}\right) && \text{la raíz, como potencia} \\
+&= 4\ln x + \frac{1}{2}\ln\left(x^2 + 9\right) && \text{ley de la potencia}
+\end{aligned}
+$$
+
+Ahí termina: la suma $x^2 + 9$ no se separa en dos logaritmos. Más abajo se ve [por qué](#c2-no-hay).
+
+### Combinar {#c2-combinar}
+
+**Combinar** es el camino de vuelta: escribir una suma o resta de múltiplos de logaritmos como un solo logaritmo. Todos tienen que ser de la misma base. Los coeficientes pasan a exponentes; después, las sumas pasan a productos y las restas a cocientes. Si hay corchetes, se trabaja de adentro hacia afuera.
+
+**(1)** Tres logaritmos con coeficientes:
+
+$$
+\begin{aligned}
+2\log x + 3\log y - \frac{1}{2}\log z &= \log\left(x^2\right) + \log\left(y^3\right) - \log\left(z^{1/2}\right) && \text{ley de la potencia} \\[6pt]
+&= \log\left(x^2y^3\right) - \log\left(z^{1/2}\right) && \text{ley del producto} \\
+&= \log\left(\frac{x^2y^3}{\sqrt{z}}\right) && \text{ley del cociente}
+\end{aligned}
+$$
+
+**(2)** Con un corchete. Primero se combina lo de adentro. Después el $\frac{1}{3}$ pasa a exponente de todo ese producto, y da una raíz cúbica:
+
+$$
+\begin{aligned}
+\frac{1}{3}\left[\ln x + 2\ln (x + 5)\right] - \ln 4 &= \frac{1}{3}\left[\ln x + \ln\left((x + 5)^2\right)\right] - \ln 4 && \text{ley de la potencia} \\[6pt]
+&= \frac{1}{3}\ln\left(x(x + 5)^2\right) - \ln 4 && \text{ley del producto} \\[6pt]
+&= \ln\left(\left(x(x + 5)^2\right)^{1/3}\right) - \ln 4 && \text{ley de la potencia} \\[6pt]
+&= \ln\left(\frac{\sqrt[3]{x(x + 5)^2}}{4}\right) && \text{ley del cociente}
+\end{aligned}
+$$
+
+**(3)** Con un número suelto. Todo número $r$ se puede escribir como un logaritmo de la base que haga falta: $r = \log_a\left(a^r\right)$. Aquí, $2 = \log_5\left(5^2\right) = \log_5 25$:
+
+$$
+\begin{aligned}
+2 + \log_5 x &= \log_5 25 + \log_5 x && \text{el 2, como logaritmo} \\
+&= \log_5 (25x) && \text{ley del producto}
+\end{aligned}
+$$
+
+::: {.callout-tip title="Una comprobación que cuesta poco"}
+Expande el resultado: debe salir la expresión del principio. En (3), $\log_5 (25x) = \log_5 25 + \log_5 x = 2 + \log_5 x$.
+:::
+
+### Lo que no tiene ley {#c2-no-hay}
+
+Las leyes hablan del logaritmo de un producto, de un cociente y de una potencia. Hay tres igualdades que se les parecen y que no son leyes:
+
+- el logaritmo de una suma, $\log_a (A + B)$, no es en general $\log_a A + \log_a B$, que es $\log_a (AB)$;
+
+- un cociente de logaritmos, $\frac{\log_a A}{\log_a B}$, no es en general $\log_a\left(\frac{A}{B}\right)$, que es $\log_a A - \log_a B$;
+
+- una potencia de un logaritmo, $\left(\log_a A\right)^C$, no es en general $\log_a\left(A^C\right)$, que es $C\log_a A$.
+
+Para mostrar que una igualdad no es una ley basta un caso en que los dos lados sean distintos. La tabla de la sección 1 da uno para cada una:
+
+| Lado izquierdo | Lado derecho |
+|---|---|
+| ${\log_2 (4 + 4) = \log_2 8 = 3}$ | ${\log_2 4 + \log_2 4 = 2 + 2 = 4}$ |
+| ${\frac{\log_2 64}{\log_2 4} = \frac{6}{2} = 3}$ | ${\log_2\left(\frac{64}{4}\right) = \log_2 16 = 4}$ |
+| ${\left(\log_2 8\right)^2 = 3^2 = 9}$ | ${\log_2\left(8^2\right) = 2 \cdot 3 = 6}$ |
+
+Tampoco se separa el logaritmo de una diferencia: $\log_2 (8 - 4) = \log_2 4 = 2$, pero $\log_2 8 - \log_2 4 = 3 - 2 = 1$.
+
+::: {.callout-warning title="Que salga una vez no la hace ley"}
+Una igualdad falsa como ley puede cumplirse con algunos números. Una ley se cumple con todos los números que cumplen sus condiciones. El [Ejercicio 10 de la página de ejercicios](l04_exercises_leyes_logaritmos.qmd#ejercicio-10-intermedio) trabaja esa diferencia.
+:::
+
+Un cociente de logaritmos de la misma base sí significa algo, aunque no sea el logaritmo del cociente. La [sección 3](#c3-cambio) dice qué.
+
+### Dónde vale la igualdad {#c2-condicion}
+
+Las leyes piden $A > 0$ y $B > 0$. Si las letras pueden ser negativas, una expresión y su forma expandida pueden tener dominios distintos. En esta subsección, $x$ puede ser cualquier número real.
+
+**Al expandir.** Se comparan $\ln\left(x^2\right)$ y $2\ln x$ en $x = -3$. La primera existe:
+
+$$
+\ln\left((-3)^2\right) = \ln 9 \approx 2.197
+$$
+
+La segunda no existe, porque $-3$ no tiene logaritmo. El dominio de $\ln\left(x^2\right)$ es $(-\infty, 0) \cup (0, \infty)$, y el de $2\ln x$ es $(0, \infty)$. Las dos expresiones son iguales donde las dos existen, es decir, para $x > 0$. Con un valor absoluto, la igualdad vale para todo $x \neq 0$, porque $x^2 = |x|^2$ y $|x| > 0$:
+
+$$
+\ln\left(x^2\right) = 2\ln|x|
+$$
+
+**Al combinar.** Para que exista $\log x + \log (x - 3)$ se necesitan $x > 0$ y $x > 3$, o sea, $x > 3$. Al combinar queda $\log\left(x^2 - 3x\right)$, que existe también en otros números. En $x = -2$, lo que está dentro es $(-2)^2 - 3(-2) = 10$, y $\log 10 = 1$; pero $\log (-2)$ no existe. Las dos expresiones son iguales para $x > 3$.
+
+La L05 usará esto al resolver ecuaciones con logaritmos.
+
+## 3. Cambio de base
+
+[]{#c3-cambio}Un logaritmo de cualquier base se puede calcular con logaritmos de otra: se divide el logaritmo del número entre el logaritmo de la base. Con $a$ y $b$ bases (positivas y distintas de 1) y $x > 0$, la **fórmula de cambio de base** es:
+
+$$
+\log_b x = \frac{\log_a x}{\log_a b}
+$$
+
+La demostración usa la ley de la potencia. Sea $y = \log_b x$. En forma exponencial,
+
+$$
+b^y = x
+$$
+
+Los dos lados son el mismo número positivo, así que tienen el mismo logaritmo con base $a$:
+
+$$
+\log_a\left(b^y\right) = \log_a x
+$$
+
+Por la ley de la potencia, el exponente sale:
+
+$$
+y\log_a b = \log_a x
+$$
+
+Como $b \neq 1$, $\log_a b \neq 0$, y se puede dividir entre $\log_a b$. Queda $y = \frac{\log_a x}{\log_a b}$, que es la fórmula.
+
+Con ella se responde la pregunta del principio. Los dos números de la calculadora **se dividen**, con el logaritmo de la base en el denominador:
+
+$$
+\log_7 100 = \frac{\ln 100}{\ln 7} \approx 2.367
+$$
+
+Con la tecla $\log$ sale el mismo valor:
+
+$$
+\log_7 100 = \frac{\log 100}{\log 7} = \frac{2}{\log 7} \approx 2.367
+$$
+
+El valor está entre 2 y 3, como se esperaba. Al comprobarlo, $7^{2.367} \approx 100.1$. No sale exactamente 100 porque el exponente está redondeado.
+
+::: {.callout-important title="Divide primero, redondea al final"}
+El cociente se calcula entero en la calculadora. Si se dividen los dos valores ya redondeados, $\frac{4.605}{1.946} \approx 2.366$, y la última cifra está mal.
+:::
+
+¿Y si se hubieran restado? Por la ley del cociente, la resta es otro logaritmo:
+
+$$
+\ln 100 - \ln 7 = \ln\left(\frac{100}{7}\right) \approx 2.659
+$$
+
+Ese número también está entre 2 y 3, así que la estimación no lo descarta. Lo descarta la demostración de la fórmula, que dice que se divide.
+
+Lo mismo sirve para el $\log_4 10$ que [apareció en la L03](l03_concept_funciones_logaritmicas.qmd#c1-definicion):
+
+$$
+\log_4 10 = \frac{\log 10}{\log 4} = \frac{1}{\log 4} \approx 1.661
+$$
+
+### La base que convenga {#c3-exacto}
+
+La base nueva no tiene que ser 10 ni $e$: puede ser cualquiera. Si la base y el número son potencias de un mismo número positivo, con exponentes enteros o fraccionarios, ese número es la base que conviene, y da un valor exacto sin calculadora.
+
+En [$\log_8 32$, que la L03 halló con exponentes](l03_concept_funciones_logaritmicas.qmd#c1-evaluar), los dos números son potencias de 2:
+
+$$
+\log_8 32 = \frac{\log_2 32}{\log_2 8} = \frac{5}{3}
+$$
+
+En $\log_{1/9} 27$ son potencias de 3, porque $27 = 3^3$ y $\frac{1}{9} = 3^{-2}$:
+
+$$
+\log_{1/9} 27 = \frac{\log_3 27}{\rule{0pt}{2.8ex}\log_3\left(\frac{1}{9}\right)} = \frac{3}{-2} = -\frac{3}{2}
+$$
+
+La fórmula también se lee de derecha a izquierda: un cociente de dos logaritmos de la misma base es un solo logaritmo, y su base es el número de abajo.
+
+$$
+\frac{\log 125}{\log 5} = \log_5 125 = 3
+$$
+
+Si en la fórmula se pone $x = a$, el numerador es $\log_a a = 1$. Al intercambiar la base y el número, el logaritmo pasa a su recíproco:
+
+$$
+\log_b a = \frac{1}{\log_a b}
+$$
+
+Con una letra dentro, el cambio de base relaciona dos logaritmos:
+
+$$
+\log_{100} x = \frac{\log x}{\log 100} = \frac{1}{2}\log x
+$$
+
+El logaritmo con base 100 de un número positivo es la mitad de su logaritmo común. En general, los logaritmos de dos bases son múltiplos uno del otro, porque en $\log_b x = \frac{1}{\log_a b} \cdot \log_a x$ el factor $\frac{1}{\log_a b}$ no depende de $x$.
+
+## 4. Fórmulas con logaritmos
+
+[]{#c4-decibeles}Las leyes también simplifican fórmulas. La L03 dio el nivel de un sonido de intensidad $I$, en decibeles (dB): $10\log\left(\frac{I}{I_0}\right)$. Para comparar dos sonidos, de intensidades $I_1$ e $I_2$ y niveles $B_1$ y $B_2$, se restan los niveles:
+
+$$
+B_2 - B_1 = 10\log\left(\frac{I_2}{I_0}\right) - 10\log\left(\frac{I_1}{I_0}\right)
+$$
+
+Se saca el factor común 10, la ley del cociente junta los dos logaritmos, y la intensidad $I_0$ desaparece, porque al dividir $\frac{I_2}{I_0}$ entre $\frac{I_1}{I_0}$ se cancela:
+
+$$
+B_2 - B_1 = 10\log\left(\frac{I_2}{I_1}\right)
+$$
+
+La diferencia de niveles depende solo de cuántas veces una intensidad es la otra.
+
+Si suenan $n$ fuentes iguales y sus intensidades se suman (se supone, como en la L03), entonces $I_2 = nI_1$ y $\frac{I_2}{I_1} = n$. El nivel sube $10\log n$ decibeles, sea cual sea el nivel de una sola.
+
+**Cinco bocinas.** Para [la bocina de la L03](l03_concept_funciones_logaritmicas.qmd#c5-dos-bocinas), $\frac{I}{I_0} = 2.5 \cdot 10^9$. Una sola tiene este nivel, en decibeles:
+
+$$
+B_1 = 10\log\left(2.5 \cdot 10^9\right) \approx 93.98
+$$
+
+Con 5 bocinas iguales, el nivel sube, en decibeles:
+
+$$
+10\log 5 \approx 6.990
+$$
+
+Y el nivel de todas juntas, también en decibeles, es:
+
+$$
+B_2 = 10\log\left(2.5 \cdot 10^9\right) + 10\log 5 \approx 101.0
+$$
+
+**Al revés.** ¿Cuántas bocinas iguales hacen falta para subir 20 dB? Se busca $n$ con $10\log n = 20$. Entonces $\log n = 2$, y en forma exponencial $n = 10^2 = 100$. Hacen falta 100 bocinas.
+
+### De logaritmos a potencias {#c4-potencias}
+
+Algunas fórmulas se dan con logaritmos en los dos lados. Al combinarlas aparece una potencia, y el coeficiente del logaritmo es su exponente. Con $x$, $y$ y $c$ positivos:
+
+$$
+\log y = \log c + k\log x \iff y = cx^k
+$$
+
+Para pasar de los logaritmos a la potencia, se combina el lado derecho de la primera igualdad:
+
+$$
+\begin{aligned}
+\log c + k\log x &= \log c + \log\left(x^k\right) && \text{ley de la potencia} \\
+&= \log\left(cx^k\right) && \text{ley del producto}
+\end{aligned}
+$$
+
+Entonces $\log y = \log\left(cx^k\right)$. Se eleva 10 a los dos lados y, como $10^{\log y} = y$, queda $y = cx^k$. Para el regreso, se toma el logaritmo de los dos lados de $y = cx^k$ y se expande.
+
+En la forma de potencia se ve qué pasa cuando $x$ se multiplica por un número $q > 0$: $y$ se multiplica por $q^k$.
+
+$$
+c(qx)^k = q^k \cdot cx^k
+$$
+
+**Alimento para animales.** Un modelo inventado da los gramos de alimento al día, $F$, para un animal de $m$ kilogramos:
+
+$$
+\log F = \log 50 + \frac{3}{4}\log m
+$$
+
+Al combinar, $\log F = \log\left(50m^{3/4}\right)$, y de ahí:
+
+$$
+F = 50m^{3/4}
+$$
+
+Otra manera de calcular el alimento es una regla sencilla: 50 gramos por cada kilogramo. Se comparan en tres animales. Por ejemplo, $16^{3/4} = \left(\sqrt[4]{16}\right)^3 = 2^3 = 8$, y el modelo da $50 \cdot 8 = 400$ gramos.
+
+| Masa $m$ (kg) | Modelo (gramos) | Regla (gramos) |
+|---|---|---|
+| 1 | 50 | 50 |
+| 16 | 400 | 800 |
+| 81 | 1350 | 4050 |
+
+Según el modelo, un animal con 16 veces la masa de otro necesita 8 veces su alimento, porque $16^{3/4} = 8$. La regla, en cambio, multiplica el alimento por 16. Como las dos dan 50 gramos a 1 kg, a los 16 kg la regla da 2 veces lo que da el modelo, y a los 81 kg, 3 veces.
+
+¿Cuál conviene usar? Depende del propósito. Si el modelo es correcto, para animales de cerca de 1 kg la regla es más sencilla y casi coincide con él. Para uno de 16 kg o más, la regla da por lo menos el doble, y conviene el modelo.
+
+## Para leer después {#leer-despues}
+
+**Todos los logaritmos son múltiplos de $\ln x$.** El cambio de base a $e$ se puede escribir así:
+
+$$
+\log_a x = \frac{1}{\ln a} \cdot \ln x
+$$
+
+El factor $\frac{1}{\ln a}$ no depende de $x$. Así que la gráfica de cualquier logaritmo es la de $\ln x$ con todas las alturas multiplicadas por un mismo número. Si $0 < a < 1$, ese número es negativo, y la gráfica además se refleja en el eje $x$. Todas cortan el eje $x$ en 1, porque ahí la altura es 0 y sigue siendo 0 al multiplicarla.
+
+Los factores explican el orden de las bases que se vio en la L03. Para $\log_2 x$ el factor es $\frac{1}{\ln 2} \approx 1.443$; para $\log x$ es $\frac{1}{\ln 10} \approx 0.4343$. Para $x > 1$, donde $\ln x$ es positivo, la gráfica de $\log_2 x$ va por encima de la de $\ln x$, y esta, por encima de la de $\log x$. Entre 0 y 1 el orden es el contrario.
+
+**¿Cuántas cifras tiene $7^{500}$?** El número es enorme, pero su logaritmo no lo es. Por la ley de la potencia,
+
+$$
+\log\left(7^{500}\right) = 500\log 7 \approx 422.5
+$$
+
+Ese logaritmo está entre 422 y 423, así que $7^{500}$ está entre $10^{422}$ y $10^{423}$. Un número entero desde $10^n$ hasta justo antes de $10^{n + 1}$ tiene $n + 1$ cifras: por ejemplo, los que van de $10^2 = 100$ a 999 tienen 3. Por tanto, $7^{500}$ tiene 423 cifras.
+
+## Errores comunes {#errores-comunes}
+
+- **Convertir una resta de logaritmos en un cociente de logaritmos.** $\log_2 48 - \log_2 3$ no es $\frac{\log_2 48}{\log_2 3}$, que es aproximadamente $3.524$. El cociente va dentro: $\log_2 48 - \log_2 3 = \log_2\left(\frac{48}{3}\right) = \log_2 16 = 4$.
+
+- **Sacar un exponente que no es de todo.** $\log\left(5x^2\right)$ no es $2\log (5x)$: el exponente 2 es solo de $x$. En $x = 2$, el primero es $\log 20 \approx 1.301$ y el segundo es $2\log 10 = 2$. La forma correcta es $\log\left(5x^2\right) = \log 5 + 2\log x$.
+
+- **Olvidar que cada factor del denominador resta.** $\ln\left(\frac{x}{yz}\right)$ no es $\ln x - \ln y + \ln z$, porque $z$ también divide. Con $x = 12$, $y = 2$ y $z = 3$, el valor correcto es $\ln 2 \approx 0.6931$, y con el signo equivocado sale aproximadamente $2.890$. La forma correcta es $\ln\left(\frac{x}{yz}\right) = \ln x - \ln y - \ln z$.
+
+- **Dividir al revés en el cambio de base.** $\log_7 100$ no es $\frac{\ln 7}{\ln 100} \approx 0.4225$. La estimación lo descubre: como 100 es mayor que 7, $\log_7 100$ tiene que ser mayor que 1. El logaritmo de la base va en el denominador: $\log_7 100 = \frac{\ln 100}{\ln 7}$.
+
+## Pregunta frecuente {#pregunta-frecuente}
+
+**¿Para qué las leyes, si hay calculadora?** Por tres razones:
+
+- **Muchas calculadoras no llegan solas a todas las bases.** Con solo las teclas $\log$ y $\ln$, las demás bases se alcanzan con el [cambio de base](#c3-cambio), que sale de la ley de la potencia.
+
+- **Con letras no hay un valor que calcular.** Una fórmula como la [del alimento](#c4-potencias) se entiende mejor después de combinarla: ahí se ve la potencia.
+
+- **Hay números que no caben.** $7^{500}$ es demasiado grande para muchas calculadoras, pero su logaritmo no lo es, y con él [se cuentan sus cifras](#leer-despues).
+
+Además, la L05 usa las leyes para resolver ecuaciones.
+
+## Ejercicios
+
+- En la [página de ejercicios](l04_exercises_leyes_logaritmos.qmd):
+    - [Evaluar con las leyes](l04_exercises_leyes_logaritmos.qmd#sec-evaluar) (Ejercicios 1 a 4): un solo logaritmo con valor exacto, raíces y potencias, dos logaritmos conocidos, y una ley que sale de otra.
+    - [Expandir](l04_exercises_leyes_logaritmos.qmd#sec-expandir) (Ejercicios 5 y 6): cocientes, productos y potencias, y después raíces y sumas.
+    - [Combinar, y con qué cuidado](l04_exercises_leyes_logaritmos.qmd#sec-combinar) (Ejercicios 7 a 10): de varios logaritmos a uno, corchetes y números sueltos, dominios, y pruebas con números.
+    - [Cambio de base](l04_exercises_leyes_logaritmos.qmd#sec-cambio) (Ejercicios 11 a 14): con dos teclas, sin calculadora, en gráficas, y con la base y el número intercambiados.
+    - [Fórmulas con logaritmos](l04_exercises_leyes_logaritmos.qmd#sec-formulas) (Ejercicios 15 y 16): impresoras en una oficina y horas de trabajo.
+    - [Juicio y transferencia](l04_exercises_leyes_logaritmos.qmd#sec-juicio) (Ejercicios 17 y 18): ocho afirmaciones y dos reglas para contraseñas.
+    - [Casos especiales y errores comunes](l04_exercises_leyes_logaritmos.qmd#sec-casos).
+- **Ejercicios del texto:** sección 4.4, impares 1-61, 69 y 71.
+
+## Resumen
+
+En las tres leyes, $a > 0$, $a \neq 1$, $A > 0$, $B > 0$ y $C$ es cualquier número real.
+
+| Idea | Notación | Qué dice |
+|---|---|---|
+| ley del producto | ${\log_a (AB) = \log_a A + \log_a B}$ | el logaritmo de un producto es la suma de los logaritmos |
+| ley del cociente | ${\log_a\left(\frac{A}{B}\right) = \log_a A - \log_a B}$ | el de un cociente es la diferencia |
+| ley de la potencia | ${\log_a\left(A^C\right) = C\log_a A}$ | el de una potencia es el exponente por el logaritmo |
+| expandir | ${\log_3\left(5x^7\right) = \log_3 5 + 7\log_3 x}$ | un logaritmo pasa a suma, resta y múltiplos de otros más sencillos, de afuera hacia adentro |
+| combinar | ${2 + \log_5 x = \log_5 (25x)}$ | varios logaritmos de la misma base pasan a uno: los coeficientes, a exponentes; después, las sumas a productos y las restas a cocientes; con corchetes, de adentro hacia afuera |
+| lo que no tiene ley | ${\log_a (A + B)}$, ${\log_a (A - B)}$, ${\frac{\log_a A}{\log_a B}}$, ${\left(\log_a A\right)^C}$ | en general no son ${\log_a A + \log_a B}$, ${\log_a A - \log_a B}$, ${\log_a\left(\frac{A}{B}\right)}$ ni ${C\log_a A}$ |
+| cambio de base | ${\log_b x = \frac{\log_a x}{\log_a b}}$ | con $a$ y $b$ bases y $x > 0$: el logaritmo de la base $b$ va en el denominador |
+| diferencia de dos niveles | ${B_2 - B_1 = 10\log\left(\frac{I_2}{I_1}\right)}$ | en decibeles; $n$ fuentes iguales tienen ${10\log n}$ dB más que una |
+| de logaritmos a potencias | ${\log y = \log c + k\log x}$ | equivale a ${y = cx^k}$, con $x$, $y$ y $c$ positivos |
+
+## Ideas clave
+
+- Con $a > 0$, $a \neq 1$, $A > 0$, $B > 0$ y $C$ cualquier número real: $\log_a (AB) = \log_a A + \log_a B$, $\log_a\left(\frac{A}{B}\right) = \log_a A - \log_a B$ y $\log_a\left(A^C\right) = C\log_a A$. Son las leyes de exponentes, leídas en los exponentes.
+- Expandir es separar un logaritmo de afuera hacia adentro: los productos pasan a sumas, los cocientes a restas y los exponentes a coeficientes. Combinar es el camino contrario. En general, $\log_a (A + B)$ no es $\log_a A + \log_a B$, ni $\log_a (A - B)$ es $\log_a A - \log_a B$.
+- Cambio de base, con $a$ y $b$ bases y $x > 0$: $\log_b x = \frac{\log_a x}{\log_a b}$, con el logaritmo de la base $b$ en el denominador. Con $\ln$ o con $\log$ arriba y abajo sale el mismo valor.
+- Con $x$, $y$ y $c$ positivos, $\log y = \log c + k\log x$ equivale a $y = cx^k$: el coeficiente del logaritmo es el exponente de la potencia. Al multiplicar $x$ por $q > 0$, $y$ se multiplica por $q^k$.
+
+## Lecturas adicionales
+
+- **Texto del curso:** Stewart, Redlin y Watson, *Precálculo*, sexta edición, sección 4.4 (las leyes de logaritmos).

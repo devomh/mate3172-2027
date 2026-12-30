@@ -4,7 +4,7 @@ website:
     contents:
     - text: Inicio
       href: index.qmd
-    - section: Unidad I — Funciones exponenciales y logarítmicas (L01–L03)
+    - section: Unidad I — Funciones exponenciales y logarítmicas (L01–L04)
       contents:
       - text: L01 · Funciones exponenciales
         href: u01_exponenciales_logaritmos/l01_concept_funciones_exponenciales.qmd
@@ -18,3 +18,7 @@ website:
         href: u01_exponenciales_logaritmos/l03_concept_funciones_logaritmicas.qmd
       - text: <span class="nav-lnum">L03 · </span>Ejercicios
         href: u01_exponenciales_logaritmos/l03_exercises_funciones_logaritmicas.qmd
+      - text: L04 · Leyes de logaritmos
+        href: u01_exponenciales_logaritmos/l04_concept_leyes_logaritmos.qmd
+      - text: <span class="nav-lnum">L04 · </span>Ejercicios
+        href: u01_exponenciales_logaritmos/l04_exercises_leyes_logaritmos.qmd

@@ -1,0 +1,2099 @@
+---
+title: "Leyes de logaritmos: evaluar, expandir, combinar y cambiar de base: ejercicios"
+unit: "A"
+lesson: 4
+type: exercises
+tags: [leyes de logaritmos, expandir, combinar, cambio de base, decibeles, dominio]
+difficulty: introductory
+---
+
+# Leyes de logaritmos: evaluar, expandir, combinar y cambiar de base: ejercicios
+
+> **Página de conceptos:** [Leyes de logaritmos: evaluar, expandir, combinar y cambiar de base](l04_concept_leyes_logaritmos.qmd). Léela primero.
+
+En esta página, $a$ y $b$ son bases: números positivos distintos de 1. Un valor de calculadora se da con 4 cifras
+significativas, y los valores intermedios no se redondean. Intenta cada ejercicio antes de abrir la solución.
+
+## Evaluar con las leyes {#sec-evaluar}
+
+La ley del producto, la del cociente y la de la potencia están en la
+[sección 1 de la página de conceptos](l04_concept_leyes_logaritmos.qmd#c1-leyes), con
+[ejemplos de cómo evaluar con ellas](l04_concept_leyes_logaritmos.qmd#c1-evaluar).
+
+#### Ejercicio 1 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Evalúa sin calculadora.
+
+**(a)** $\log_{15} 45 + \log_{15} 5$
+
+**(b)** $\log_{3} 162 - \log_{3} 2$
+
+**(c)** $3\log_{2} 6 - \log_{2} 27$
+
+::: {.guiado}
+**(a)** $\log_{15} 45 + \log_{15} 5 =$ [$2$]{.casilla}
+
+**(b)** $\log_{3} 162 - \log_{3} 2 =$ [$4$]{.casilla}
+
+**(c)** $3\log_{2} 6 - \log_{2} 27 =$ [$3$]{.casilla}
+
+::: {.paso}
+En (a), la suma $\log_{15} 45 + \log_{15} 5$ es igual a
+
+- $\log_{15}(45 + 5)$
+
+  Sumar logaritmos corresponde a multiplicar lo que está dentro, no a sumarlo.
+- [$\log_{15}(45 \cdot 5)$]{.correcta}
+- $\left(\log_{15} 45\right)\left(\log_{15} 5\right)$
+
+  El producto va dentro de un solo logaritmo. Los dos logaritmos se suman, no se multiplican.
+:::
+
+::: {.paso}
+En (a), dentro del logaritmo queda el número [$225$]{.casilla}
+:::
+
+::: {.paso}
+En (b), dentro del logaritmo queda el número [$81$]{.casilla}
+:::
+
+::: {.paso}
+En (c), el primer término, $3\log_{2} 6$, es igual a
+
+- $\log_{2}(3 \cdot 6)$
+
+  El coeficiente no multiplica al número: tres veces $\log_{2} 6$ es $\log_{2}(6 \cdot 6 \cdot 6)$.
+- $\left(\log_{2} 6\right)^3$
+
+  El 3 multiplica al logaritmo. No es su exponente.
+- [$\log_{2}\left(6^3\right)$]{.correcta}
+:::
+
+::: {.paso}
+Esa potencia vale $6^3 =$ [$216$]{.casilla}
+:::
+
+::: {.paso}
+Al juntar los dos términos de (c), dentro del logaritmo queda el número [$8$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $2$; (b) $4$; (c) $3$. Dentro del logaritmo queda, en (a), $45 \cdot 5 = 225$; en (b),
+$\frac{162}{2} = 81$; en (c), con $6^3 = 216$, queda $\frac{216}{27} = 8$.
+
+**(a)**
+
+$$
+\begin{aligned}
+\log_{15} 45 + \log_{15} 5 &= \log_{15}(45 \cdot 5) && \text{ley del producto} \\
+&= \log_{15} 225 \\
+&= 2 && \text{porque } 15^2 = 225
+\end{aligned}
+$$
+
+**(b)**
+
+$$
+\begin{aligned}
+\log_{3} 162 - \log_{3} 2 &= \log_{3}\left(\frac{162}{2}\right) && \text{ley del cociente} \\[6pt]
+&= \log_{3} 81 \\
+&= 4 && \text{porque } 3^4 = 81
+\end{aligned}
+$$
+
+**(c)** El coeficiente 3 pasa primero a exponente. Después se junta.
+
+$$
+\begin{aligned}
+3\log_{2} 6 - \log_{2} 27 &= \log_{2}\left(6^3\right) - \log_{2} 27 && \text{ley de la potencia} \\
+&= \log_{2}\left(\frac{216}{27}\right) && \text{ley del cociente} \\[6pt]
+&= \log_{2} 8 \\
+&= 3 && \text{porque } 2^3 = 8
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+$$
+\begin{aligned}
+\log_{15} 45 + \log_{15} 5 &= \log_{15}(45 + 5) && \text{Incorrecto: la suma no entra en el logaritmo}
+\end{aligned}
+$$
+
+La ley del producto convierte la suma de logaritmos en el logaritmo de un producto:
+
+$$
+\begin{aligned}
+\log_{15} 45 + \log_{15} 5 &= \log_{15}(45 \cdot 5)
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Evalúa sin calculadora.
+
+**(a)** $\log 125 + \log 8$
+
+**(b)** $\log_{2} 96 - \log_{2} 3$
+
+**(c)** $2\log_{3} 15 - \log_{3} 25$
+
+::: {.guiado}
+**(a)** $\log 125 + \log 8 =$ [$3$]{.casilla}
+
+**(b)** $\log_{2} 96 - \log_{2} 3 =$ [$5$]{.casilla}
+
+**(c)** $2\log_{3} 15 - \log_{3} 25 =$ [$2$]{.casilla}
+
+::: {.paso}
+En (a), la suma $\log 125 + \log 8$ es igual a
+
+- [$\log(125 \cdot 8)$]{.correcta}
+- $\log(125 + 8)$
+
+  Sumar logaritmos corresponde a multiplicar lo que está dentro, no a sumarlo.
+- $\left(\log 125\right)\left(\log 8\right)$
+
+  El producto va dentro de un solo logaritmo. Los dos logaritmos se suman, no se multiplican.
+:::
+
+::: {.paso}
+En (a), dentro del logaritmo queda el número [$1000$]{.casilla}
+:::
+
+::: {.paso}
+En (b), dentro del logaritmo queda el número [$32$]{.casilla}
+:::
+
+::: {.paso}
+En (c), el primer término, $2\log_{3} 15$, es igual a
+
+- $\log_{3}(2 \cdot 15)$
+
+  El coeficiente no multiplica al número: dos veces $\log_{3} 15$ es $\log_{3}(15 \cdot 15)$.
+- [$\log_{3}\left(15^2\right)$]{.correcta}
+- $\left(\log_{3} 15\right)^2$
+
+  El 2 multiplica al logaritmo. No es su exponente.
+:::
+
+::: {.paso}
+Esa potencia vale $15^2 =$ [$225$]{.casilla}
+:::
+
+::: {.paso}
+Al juntar los dos términos de (c), dentro del logaritmo queda el número [$9$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $3$; (b) $5$; (c) $2$. Dentro del logaritmo queda, en (a), $125 \cdot 8 = 1000$; en (b),
+$\frac{96}{3} = 32$; en (c), con $15^2 = 225$, queda $\frac{225}{25} = 9$.
+
+**(a)**
+
+$$
+\begin{aligned}
+\log 125 + \log 8 &= \log(125 \cdot 8) && \text{ley del producto} \\
+&= \log 1000 \\
+&= 3 && \text{porque } 10^3 = 1000
+\end{aligned}
+$$
+
+**(b)**
+
+$$
+\begin{aligned}
+\log_{2} 96 - \log_{2} 3 &= \log_{2}\left(\frac{96}{3}\right) && \text{ley del cociente} \\[6pt]
+&= \log_{2} 32 \\
+&= 5 && \text{porque } 2^5 = 32
+\end{aligned}
+$$
+
+**(c)**
+
+$$
+\begin{aligned}
+2\log_{3} 15 - \log_{3} 25 &= \log_{3}\left(15^2\right) - \log_{3} 25 && \text{ley de la potencia} \\
+&= \log_{3}\left(\frac{225}{25}\right) && \text{ley del cociente} \\[6pt]
+&= \log_{3} 9 \\
+&= 2 && \text{porque } 3^2 = 9
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Evalúa sin calculadora.
+
+**(a)** $\log_{6} 108 + \log_{6} 12$
+
+**(b)** $\log_{7} 98 - \log_{7} 2$
+
+**(c)** $3\log_{5} 10 - \log_{5} 8$
+
+::: {.guiado}
+**(a)** $\log_{6} 108 + \log_{6} 12 =$ [$4$]{.casilla}
+
+**(b)** $\log_{7} 98 - \log_{7} 2 =$ [$2$]{.casilla}
+
+**(c)** $3\log_{5} 10 - \log_{5} 8 =$ [$3$]{.casilla}
+
+::: {.paso}
+En (a), la suma $\log_{6} 108 + \log_{6} 12$ es igual a
+
+- $\log_{6}(108 + 12)$
+
+  Sumar logaritmos corresponde a multiplicar lo que está dentro, no a sumarlo.
+- $\left(\log_{6} 108\right)\left(\log_{6} 12\right)$
+
+  El producto va dentro de un solo logaritmo. Los dos logaritmos se suman, no se multiplican.
+- [$\log_{6}(108 \cdot 12)$]{.correcta}
+:::
+
+::: {.paso}
+En (a), dentro del logaritmo queda el número [$1296$]{.casilla}
+:::
+
+::: {.paso}
+En (b), dentro del logaritmo queda el número [$49$]{.casilla}
+:::
+
+::: {.paso}
+En (c), el primer término, $3\log_{5} 10$, es igual a
+
+- $\log_{5}(3 \cdot 10)$
+
+  El coeficiente no multiplica al número: tres veces $\log_{5} 10$ es $\log_{5}(10 \cdot 10 \cdot 10)$.
+- [$\log_{5}\left(10^3\right)$]{.correcta}
+- $\left(\log_{5} 10\right)^3$
+
+  El 3 multiplica al logaritmo. No es su exponente.
+:::
+
+::: {.paso}
+Esa potencia vale $10^3 =$ [$1000$]{.casilla}
+:::
+
+::: {.paso}
+Al juntar los dos términos de (c), dentro del logaritmo queda el número [$125$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $4$; (b) $2$; (c) $3$. Dentro del logaritmo queda, en (a), $108 \cdot 12 = 1296$; en (b),
+$\frac{98}{2} = 49$; en (c), con $10^3 = 1000$, queda $\frac{1000}{8} = 125$.
+
+**(a)**
+
+$$
+\begin{aligned}
+\log_{6} 108 + \log_{6} 12 &= \log_{6}(108 \cdot 12) && \text{ley del producto} \\
+&= \log_{6} 1296 \\
+&= 4 && \text{porque } 6^4 = 1296
+\end{aligned}
+$$
+
+**(b)**
+
+$$
+\begin{aligned}
+\log_{7} 98 - \log_{7} 2 &= \log_{7}\left(\frac{98}{2}\right) && \text{ley del cociente} \\[6pt]
+&= \log_{7} 49 \\
+&= 2 && \text{porque } 7^2 = 49
+\end{aligned}
+$$
+
+**(c)**
+
+$$
+\begin{aligned}
+3\log_{5} 10 - \log_{5} 8 &= \log_{5}\left(10^3\right) - \log_{5} 8 && \text{ley de la potencia} \\
+&= \log_{5}\left(\frac{1000}{8}\right) && \text{ley del cociente} \\[6pt]
+&= \log_{5} 125 \\
+&= 3 && \text{porque } 5^3 = 125
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 2 (Básico)
+
+Evalúa sin calculadora.
+
+**(a)** $\log_{6} \sqrt[4]{216}$
+
+**(b)** $\log\left(\dfrac{1}{\sqrt[3]{100}}\right)$
+
+**(c)** $\ln\left(e^5\sqrt{e}\right)$
+
+**(d)** $\log_{2}\left(4^9 \cdot 32\right)$
+
+::: {.solucion}
+**Respuesta:** (a) $\frac{3}{4}$; (b) $-\frac{2}{3}$; (c) $\frac{11}{2}$; (d) $23$.
+
+Una raíz se escribe como exponente fraccionario, y la ley de la potencia lo saca como coeficiente.
+
+**(a)**
+
+$$
+\begin{aligned}
+\log_{6} \sqrt[4]{216} &= \log_{6}\left(216^{1/4}\right) \\[6pt]
+&= \frac{1}{4}\log_{6} 216 && \text{ley de la potencia} \\[6pt]
+&= \frac{1}{4} \cdot 3 && \text{porque } 6^3 = 216 \\[6pt]
+&= \frac{3}{4}
+\end{aligned}
+$$
+
+**(b)**
+
+$$
+\begin{aligned}
+\log\left(\frac{1}{\sqrt[3]{100}}\right) &= \log\left(100^{-1/3}\right) \\[6pt]
+&= -\frac{1}{3}\log 100 && \text{ley de la potencia} \\[6pt]
+&= -\frac{2}{3} && \text{porque } {\log 100} = 2
+\end{aligned}
+$$
+
+**(c)**
+
+$$
+\begin{aligned}
+\ln\left(e^5\sqrt{e}\right) &= \ln\left(e^5\right) + \ln\left(e^{1/2}\right) && \text{ley del producto} \\[6pt]
+&= 5 + \frac{1}{2} \\[6pt]
+&= \frac{11}{2}
+\end{aligned}
+$$
+
+**(d)** No hace falta calcular $4^9$.
+
+$$
+\begin{aligned}
+\log_{2}\left(4^9 \cdot 32\right) &= \log_{2}\left(4^9\right) + \log_{2} 32 && \text{ley del producto} \\
+&= 9\log_{2} 4 + \log_{2} 32 && \text{ley de la potencia} \\
+&= 9 \cdot 2 + 5 \\
+&= 23
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+$$
+\begin{aligned}
+\ln\left(e^5\sqrt{e}\right) &= 5 \cdot \frac{1}{2} && \text{Incorrecto: en un producto, los exponentes se suman}
+\end{aligned}
+$$
+
+$e^5\sqrt{e} = e^{5 + 1/2}$, y el logaritmo natural es ese exponente:
+
+$$
+\begin{aligned}
+\ln\left(e^5\sqrt{e}\right) &= 5 + \frac{1}{2}
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 3 (Intermedio)
+
+Para una base $a$, llama $p = \log_{a} 3$ y $q = \log_{a} 5$. Escribe con $p$ y $q$:
+
+**(a)** $\log_{a} 15$
+
+**(b)** $\log_{a}\left(\frac{25}{27}\right)$
+
+**(c)** $\log_{a} \sqrt{75}$
+
+**(d)** $\log_{a}\left(5a^2\right)$
+
+**(e)** Una compañera escribe $\log_{a} 8 = p + q$, porque $8 = 3 + 5$. ¿De qué número es $p + q$ el logaritmo? ¿Puede ser
+también el de 8?
+
+::: {.solucion}
+**Respuesta:** (a) $p + q$; (b) $2q - 3p$; (c) $\frac{p}{2} + q$; (d) $q + 2$; (e) de 15, y no puede ser también el de 8.
+
+La idea es escribir cada número con factores 3 y 5.
+
+**(a)** Como $15 = 3 \cdot 5$, la ley del producto da $\log_{a} 15 = \log_{a} 3 + \log_{a} 5 = p + q$.
+
+**(b)** $25 = 5^2$ y $27 = 3^3$. La ley del cociente da $\log_{a}\left(5^2\right) - \log_{a}\left(3^3\right)$, y la de la
+potencia, $2\log_{a} 5 - 3\log_{a} 3 = 2q - 3p$. No es $\frac{2q}{3p}$: el logaritmo de un cociente es una resta.
+
+**(c)** $75 = 3 \cdot 5^2$:
+
+$$
+\begin{aligned}
+\log_{a} \sqrt{75} &= \log_{a}\left(75^{1/2}\right) \\[6pt]
+&= \frac{1}{2}\log_{a}\left(3 \cdot 5^2\right) && \text{ley de la potencia} \\[6pt]
+&= \frac{1}{2}\left(\log_{a} 3 + \log_{a}\left(5^2\right)\right) && \text{ley del producto} \\[6pt]
+&= \frac{1}{2}\left(\log_{a} 3 + 2\log_{a} 5\right) && \text{ley de la potencia}
+\end{aligned}
+$$
+
+Con $p$ y $q$:
+
+$$
+\begin{aligned}
+\frac{1}{2}(p + 2q) &= \frac{p}{2} + q
+\end{aligned}
+$$
+
+**(d)** La ley del producto da $\log_{a} 5 + \log_{a}\left(a^2\right)$. El segundo término es 2, el exponente de $a$ que da
+$a^2$. Queda $q + 2$.
+
+**(e)** Por (a), $p + q$ es el logaritmo de 15. No puede ser también el de 8: un logaritmo es un exponente, y la base $a$
+elevada a un mismo exponente da un solo número.
+:::
+
+#### Ejercicio 4 (Avanzado)
+
+$A$ y $B$ son números positivos. Usa solo la ley del producto y $\log_{a} 1 = 0$, no los exponentes.
+
+**(a)** A partir de $B \cdot \frac{1}{B} = 1$, demuestra que $\log_{a}\left(\frac{1}{B}\right) = -\log_{a} B$.
+
+**(b)** Obtén la ley del cociente.
+
+**(c)** Obtén $\log_{a}\left(A^3\right) = 3\log_{a} A$.
+
+**(d)** A partir de $\sqrt{A} \cdot \sqrt{A} = A$, obtén $\log_{a} \sqrt{A}$.
+
+**(e)** ¿Con qué ley de exponentes demuestra la página de conceptos cada una de las tres leyes? ¿Qué cubre la demostración
+de la ley de la potencia que (c) y (d) no cubren?
+
+::: {.solucion title="Pista"}
+En (a), toma el logaritmo de los dos lados.
+:::
+
+::: {.solucion}
+**Respuesta:** (a), (b) y (c) son demostraciones; (d) $\log_{a} \sqrt{A} = \frac{1}{2}\log_{a} A$; (e) la del
+producto, con $a^{u + v} = a^u a^v$; la del cociente, con $a^{u - v} = \frac{a^u}{a^v}$; la de la potencia, con
+$a^{Cu} = \left(a^u\right)^C$, que cubre todos los exponentes reales a la vez.
+
+**(a)** $B$ y $\frac{1}{B}$ son positivos, así que la ley del producto se aplica a los dos:
+
+$$
+\begin{aligned}
+\log_{a} B + \log_{a}\left(\frac{1}{B}\right) &= \log_{a}\left(B \cdot \frac{1}{B}\right) && \text{ley del producto} \\[6pt]
+&= \log_{a} 1 \\
+&= 0
+\end{aligned}
+$$
+
+Al restar $\log_{a} B$ de los dos lados queda $\log_{a}\left(\frac{1}{B}\right) = -\log_{a} B$.
+
+**(b)** Un cociente es un producto: $\frac{A}{B} = A \cdot \frac{1}{B}$.
+
+$$
+\begin{aligned}
+\log_{a}\left(\frac{A}{B}\right) &= \log_{a}\left(A \cdot \frac{1}{B}\right) \\[6pt]
+&= \log_{a} A + \log_{a}\left(\frac{1}{B}\right) && \text{ley del producto} \\[6pt]
+&= \log_{a} A - \log_{a} B && \text{por (a)}
+\end{aligned}
+$$
+
+Aquí ningún paso puede usar la ley del cociente: es la que se quiere demostrar.
+
+**(c)** $A^3 = (A \cdot A) \cdot A$, y la ley del producto se usa dos veces:
+
+$$
+\begin{aligned}
+\log_{a}\left(A^3\right) &= \log_{a}(A \cdot A) + \log_{a} A && \text{ley del producto} \\
+&= \log_{a} A + \log_{a} A + \log_{a} A && \text{ley del producto} \\
+&= 3\log_{a} A
+\end{aligned}
+$$
+
+**(d)** La ley del producto, con los dos factores iguales a $\sqrt{A}$, da
+
+$$
+\begin{aligned}
+2\log_{a} \sqrt{A} &= \log_{a} \sqrt{A} + \log_{a} \sqrt{A} \\
+&= \log_{a}\left(\sqrt{A} \cdot \sqrt{A}\right) && \text{ley del producto} \\
+&= \log_{a} A
+\end{aligned}
+$$
+
+Al dividir entre 2 queda $\log_{a} \sqrt{A} = \frac{1}{2}\log_{a} A$.
+
+**(e)** La [demostración de la sección 1 de la página de conceptos](l04_concept_leyes_logaritmos.qmd#c1-prueba) usa
+$u = \log_{a} A$ y $v = \log_{a} B$, así que $a^u = A$ y $a^v = B$. Cada ley sale de una ley de exponentes:
+
+- la del producto, de $a^{u + v} = a^u a^v$, que es $AB$;
+- la del cociente, de $a^{u - v} = \frac{a^u}{a^v}$, que es $\frac{A}{B}$;
+- la de la potencia, de $a^{Cu} = \left(a^u\right)^C$, que es $A^C$.
+
+La última vale para cualquier exponente real $C$. En cambio, (c) demuestra solo el exponente 3, y (d), solo el exponente
+$\frac{1}{2}$.
+:::
+
+## Expandir {#sec-expandir}
+
+De aquí en adelante, $x$, $y$ y $z$ son positivos cuando están dentro de un logaritmo, salvo que el ejercicio diga otra
+cosa. Expandir es escribir un logaritmo como suma o resta de múltiplos de logaritmos más sencillos
+([sección 2 de la página de conceptos](l04_concept_leyes_logaritmos.qmd#c2-expandir)).
+
+#### Ejercicio 5 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Sean $x$ e $y$ positivos. Expande $\log_{2}\left(\frac{8x^5}{y^3}\right)$.
+
+::: {.guiado}
+La forma expandida tiene tres términos:
+
+- la constante: [$3$]{.casilla}
+
+- el coeficiente de $\log_{2} x$: [$5$]{.casilla}
+
+- el coeficiente de $\log_{2} y$, con su signo: [$-3$]{.casilla}
+
+::: {.paso}
+El primer paso es escribir el logaritmo como
+
+- [$\log_{2}\left(8x^5\right) - \log_{2}\left(y^3\right)$]{.correcta}
+- $\dfrac{\log_{2}\left(8x^5\right)}{\log_{2}\left(y^3\right)}$
+
+  Un cociente de logaritmos no es el logaritmo de un cociente.
+- $\log_{2}\left(8x^5\right) + \log_{2}\left(y^3\right)$
+
+  La suma corresponde a un producto, y $y^3$ está dividiendo.
+:::
+
+::: {.paso}
+El logaritmo del número es $\log_{2} 8 =$ [$3$]{.casilla}
+:::
+
+::: {.paso}
+El logaritmo de la potencia de $x$, $\log_{2}\left(x^5\right)$, es igual a
+
+- $\left(\log_{2} x\right)^5$
+
+  El 5 es exponente de $x$, no del logaritmo.
+- $\log_{2}(5x)$
+
+  $x^5$ es una potencia; $5x$ es un producto.
+- [$5\log_{2} x$]{.correcta}
+:::
+
+::: {.paso}
+El coeficiente de $\log_{2} x$ es [$5$]{.casilla} y el de $\log_{2} y$, con su signo, es [$-3$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $3 + 5\log_{2} x - 3\log_{2} y$. La constante es $3$, y los coeficientes son $5$ y $-3$.
+
+$$
+\begin{aligned}
+\log_{2}\left(\frac{8x^5}{y^3}\right) &= \log_{2}\left(8x^5\right) - \log_{2}\left(y^3\right) && \text{ley del cociente} \\[6pt]
+&= \log_{2} 8 + \log_{2}\left(x^5\right) - \log_{2}\left(y^3\right) && \text{ley del producto} \\
+&= \log_{2} 8 + 5\log_{2} x - 3\log_{2} y && \text{ley de la potencia} \\
+&= 3 + 5\log_{2} x - 3\log_{2} y && \text{porque } 2^3 = 8
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+$$
+\begin{aligned}
+\log_{2}\left(8x^5\right) &= 5\log_{2}(8x) && \text{Incorrecto: el exponente 5 es solo de } x
+\end{aligned}
+$$
+
+Primero se separa el producto, y después el 5 baja solo delante de $\log_{2} x$:
+
+$$
+\begin{aligned}
+\log_{2}\left(8x^5\right) &= \log_{2} 8 + \log_{2}\left(x^5\right) \\
+&= 3 + 5\log_{2} x
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Sean $x$ e $y$ positivos. Expande $\log_{6}\left(\frac{36x^4}{y^9}\right)$.
+
+::: {.guiado}
+La forma expandida tiene tres términos:
+
+- la constante: [$2$]{.casilla}
+
+- el coeficiente de $\log_{6} x$: [$4$]{.casilla}
+
+- el coeficiente de $\log_{6} y$, con su signo: [$-9$]{.casilla}
+
+::: {.paso}
+El primer paso es escribir el logaritmo como
+
+- $\dfrac{\log_{6}\left(36x^4\right)}{\log_{6}\left(y^9\right)}$
+
+  Un cociente de logaritmos no es el logaritmo de un cociente.
+- [$\log_{6}\left(36x^4\right) - \log_{6}\left(y^9\right)$]{.correcta}
+- $\log_{6}\left(36x^4\right) + \log_{6}\left(y^9\right)$
+
+  La suma corresponde a un producto, y $y^9$ está dividiendo.
+:::
+
+::: {.paso}
+El logaritmo del número es $\log_{6} 36 =$ [$2$]{.casilla}
+:::
+
+::: {.paso}
+El logaritmo de la potencia de $x$, $\log_{6}\left(x^4\right)$, es igual a
+
+- [$4\log_{6} x$]{.correcta}
+- $\left(\log_{6} x\right)^4$
+
+  El 4 es exponente de $x$, no del logaritmo.
+- $\log_{6}(4x)$
+
+  $x^4$ es una potencia; $4x$ es un producto.
+:::
+
+::: {.paso}
+El coeficiente de $\log_{6} x$ es [$4$]{.casilla} y el de $\log_{6} y$, con su signo, es [$-9$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $2 + 4\log_{6} x - 9\log_{6} y$. La constante es $2$, y los coeficientes son $4$ y $-9$.
+
+$$
+\begin{aligned}
+\log_{6}\left(\frac{36x^4}{y^9}\right) &= \log_{6}\left(36x^4\right) - \log_{6}\left(y^9\right) && \text{ley del cociente} \\[6pt]
+&= \log_{6} 36 + \log_{6}\left(x^4\right) - \log_{6}\left(y^9\right) && \text{ley del producto} \\
+&= \log_{6} 36 + 4\log_{6} x - 9\log_{6} y && \text{ley de la potencia} \\
+&= 2 + 4\log_{6} x - 9\log_{6} y && \text{porque } 6^2 = 36
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Sean $x$ e $y$ positivos. Expande $\log_{3}\left(\frac{81x^2}{y^7}\right)$.
+
+::: {.guiado}
+La forma expandida tiene tres términos:
+
+- la constante: [$4$]{.casilla}
+
+- el coeficiente de $\log_{3} x$: [$2$]{.casilla}
+
+- el coeficiente de $\log_{3} y$, con su signo: [$-7$]{.casilla}
+
+::: {.paso}
+El primer paso es escribir el logaritmo como
+
+- $\dfrac{\log_{3}\left(81x^2\right)}{\log_{3}\left(y^7\right)}$
+
+  Un cociente de logaritmos no es el logaritmo de un cociente.
+- [$\log_{3}\left(81x^2\right) - \log_{3}\left(y^7\right)$]{.correcta}
+- $\log_{3}\left(81x^2\right) + \log_{3}\left(y^7\right)$
+
+  La suma corresponde a un producto, y $y^7$ está dividiendo.
+:::
+
+::: {.paso}
+El logaritmo del número es $\log_{3} 81 =$ [$4$]{.casilla}
+:::
+
+::: {.paso}
+El logaritmo de la potencia de $x$, $\log_{3}\left(x^2\right)$, es igual a
+
+- $\log_{3}(2x)$
+
+  $x^2$ es una potencia; $2x$ es un producto.
+- $\left(\log_{3} x\right)^2$
+
+  El 2 es exponente de $x$, no del logaritmo.
+- [$2\log_{3} x$]{.correcta}
+:::
+
+::: {.paso}
+El coeficiente de $\log_{3} x$ es [$2$]{.casilla} y el de $\log_{3} y$, con su signo, es [$-7$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $4 + 2\log_{3} x - 7\log_{3} y$. La constante es $4$, y los coeficientes son $2$ y $-7$.
+
+$$
+\begin{aligned}
+\log_{3}\left(\frac{81x^2}{y^7}\right) &= \log_{3}\left(81x^2\right) - \log_{3}\left(y^7\right) && \text{ley del cociente} \\[6pt]
+&= \log_{3} 81 + \log_{3}\left(x^2\right) - \log_{3}\left(y^7\right) && \text{ley del producto} \\
+&= \log_{3} 81 + 2\log_{3} x - 7\log_{3} y && \text{ley de la potencia} \\
+&= 4 + 2\log_{3} x - 7\log_{3} y && \text{porque } 3^4 = 81
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 6 (Intermedio)
+
+Sean $x$ e $y$ positivos. Expande hasta donde las leyes lo permitan.
+
+**(a)** $\ln \sqrt[3]{\dfrac{x^2}{y}}$
+
+**(b)** $\log\left(\dfrac{x^6}{1000(x + 4)^2}\right)$
+
+**(c)** $\log_{7}\left(\dfrac{(x + 1)^4}{x\sqrt{x^2 + 6}}\right)$
+
+**(d)** $\ln\left(x^2 + 8x\right)$
+
+::: {.solucion title="Pista"}
+En (d), ¿se puede escribir lo que está dentro como un producto?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $\frac{2}{3}\ln x - \frac{1}{3}\ln y$; (b) $6\log x - 3 - 2\log(x + 4)$; (c)
+$4\log_{7}(x + 1) - \log_{7} x - \frac{1}{2}\log_{7}\left(x^2 + 6\right)$; (d) $\ln x + \ln(x + 8)$.
+
+**(a)** La raíz es el exponente $\frac{1}{3}$ de todo el cociente, así que $\frac{1}{3}$ multiplica a los dos términos.
+
+$$
+\begin{aligned}
+\ln \sqrt[3]{\frac{x^2}{y}} &= \ln\left(\left(\frac{x^2}{y}\right)^{1/3}\right) \\[6pt]
+&= \frac{1}{3}\ln\left(\frac{x^2}{y}\right) && \text{ley de la potencia} \\[6pt]
+&= \frac{1}{3}\left(\ln\left(x^2\right) - \ln y\right) && \text{ley del cociente} \\[6pt]
+&= \frac{1}{3}\left(2\ln x - \ln y\right) && \text{ley de la potencia} \\[6pt]
+&= \frac{2}{3}\ln x - \frac{1}{3}\ln y
+\end{aligned}
+$$
+
+**(b)** Todo el denominador se resta: el paréntesis lo recuerda.
+
+$$
+\begin{aligned}
+\log\left(\frac{x^6}{1000(x + 4)^2}\right) &= \log\left(x^6\right) - \log\left(1000(x + 4)^2\right) && \text{ley del cociente} \\[6pt]
+&= \log\left(x^6\right) - \left(\log 1000 + \log\left((x + 4)^2\right)\right) && \text{ley del producto} \\
+&= 6\log x - \left(\log 1000 + 2\log(x + 4)\right) && \text{ley de la potencia} \\
+&= 6\log x - 3 - 2\log(x + 4)
+\end{aligned}
+$$
+
+**(c)**
+
+$$
+\begin{aligned}
+& \log_{7}\left(\frac{(x + 1)^4}{x\sqrt{x^2 + 6}}\right) \\[12pt]
+&= \log_{7}\left((x + 1)^4\right) - \log_{7}\left(x\sqrt{x^2 + 6}\right) && \text{ley del cociente} \\[6pt]
+&= \log_{7}\left((x + 1)^4\right) - \log_{7} x - \log_{7}\left(\left(x^2 + 6\right)^{1/2}\right) && \text{ley del producto} \\[6pt]
+&= 4\log_{7}(x + 1) - \log_{7} x - \frac{1}{2}\log_{7}\left(x^2 + 6\right) && \text{ley de la potencia}
+\end{aligned}
+$$
+
+$x + 1$ y $x^2 + 6$ quedan enteros: son sumas, y el logaritmo de una suma no tiene ley
+([sección 2 de la página de conceptos](l04_concept_leyes_logaritmos.qmd#c2-no-hay)).
+
+**(d)** La suma no se separa como está. Primero se factoriza:
+
+$$
+\begin{aligned}
+\ln\left(x^2 + 8x\right) &= \ln\left(x(x + 8)\right) \\
+&= \ln x + \ln(x + 8) && \text{ley del producto}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (b), con un solo signo de menos:
+
+$$
+\begin{aligned}
+\log\left(\frac{x^6}{1000(x + 4)^2}\right) &= 6\log x - 3 + 2\log(x + 4) && \text{Incorrecto: } (x + 4)^2 \text{ también divide}
+\end{aligned}
+$$
+
+Cada factor del denominador se resta: $6\log x - 3 - 2\log(x + 4)$.
+
+En (d), separando la suma:
+
+$$
+\begin{aligned}
+\ln\left(x^2 + 8x\right) &= 2\ln x + \ln(8x) && \text{Incorrecto: el logaritmo de una suma no se separa}
+\end{aligned}
+$$
+
+Dentro hay una suma. Al factorizarla queda un producto, $x(x + 8)$, y ese sí se separa: $\ln x + \ln(x + 8)$.
+:::
+
+## Combinar, y con qué cuidado {#sec-combinar}
+
+Combinar es el camino contrario: cada coeficiente pasa a exponente, y después la suma se vuelve producto y la resta,
+cociente. Si hay corchetes, se trabaja de adentro hacia afuera
+([sección 2 de la página de conceptos](l04_concept_leyes_logaritmos.qmd#c2-combinar)).
+
+#### Ejercicio 7 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Sean $x$, $y$ y $z$ positivos. Combina en un solo logaritmo:
+
+$$
+4\log_{3} x - 2\log_{3} y + \frac{1}{2}\log_{3} z
+$$
+
+::: {.guiado}
+::: {.paso}
+El primer paso es
+
+- multiplicar $x$, $y$ y $z$ dentro de un logaritmo
+
+  Todavía no: la ley del producto es para logaritmos sin coeficiente.
+- [pasar cada coeficiente a exponente]{.correcta}
+- sumar los coeficientes: $4 - 2 + \frac{1}{2}$
+
+  Los tres logaritmos son distintos, así que sus coeficientes no se suman.
+:::
+
+::: {.paso}
+En el denominador queda la potencia de
+
+- [$y$, porque su logaritmo se resta]{.correcta}
+- $z$, porque su exponente es una fracción
+
+  Un exponente fraccionario es una raíz. No manda el factor al denominador.
+- ninguna letra, porque todo se multiplica
+
+  Restar un logaritmo corresponde a dividir.
+:::
+
+::: {.paso}
+El exponente de $x$ es [$4$]{.casilla}, el de $y$, como se escribe en el denominador, es [$2$]{.casilla}, y el de $z$, como
+decimal, es [$0.5$]{.casilla}
+:::
+
+::: {.paso}
+El resultado es
+
+- $\log_{3}\left(x^4\sqrt{z} - y^2\right)$
+
+  La resta de logaritmos es el logaritmo de un cociente, no el de una resta.
+- $\dfrac{\log_{3}\left(x^4\sqrt{z}\right)}{\log_{3}\left(y^2\right)}$
+
+  El cociente va dentro de un solo logaritmo.
+- [$\log_{3}\left(\dfrac{x^4\sqrt{z}}{y^2}\right)$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\log_{3}\left(\frac{x^4\sqrt{z}}{y^2}\right)$. Los exponentes de $x$, $y$ y $z$ son $4$, $2$ y
+$\frac{1}{2} = 0.5$.
+
+$$
+\begin{aligned}
+4\log_{3} x - 2\log_{3} y + \frac{1}{2}\log_{3} z &= \log_{3}\left(x^4\right) - \log_{3}\left(y^2\right) + \log_{3}\left(z^{1/2}\right) && \text{ley de la potencia} \\[6pt]
+&= \log_{3}\left(\frac{x^4}{y^2}\right) + \log_{3} \sqrt{z} && \text{ley del cociente} \\[6pt]
+&= \log_{3}\left(\frac{x^4\sqrt{z}}{y^2}\right) && \text{ley del producto}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+$$
+\begin{aligned}
+4\log_{3} x - 2\log_{3} y &= \log_{3}\left(x^4 - y^2\right) && \text{Incorrecto: la resta no entra en el logaritmo}
+\end{aligned}
+$$
+
+La ley del cociente convierte la resta de logaritmos en el logaritmo de un cociente:
+
+$$
+\begin{aligned}
+4\log_{3} x - 2\log_{3} y &= \log_{3}\left(\frac{x^4}{y^2}\right)
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Sean $x$, $y$ y $z$ positivos. Combina en un solo logaritmo:
+
+$$
+6\ln x - 5\ln y + \frac{1}{4}\ln z
+$$
+
+::: {.guiado}
+::: {.paso}
+El primer paso es
+
+- [pasar cada coeficiente a exponente]{.correcta}
+- multiplicar $x$, $y$ y $z$ dentro de un logaritmo
+
+  Todavía no: la ley del producto es para logaritmos sin coeficiente.
+- sumar los coeficientes: $6 - 5 + \frac{1}{4}$
+
+  Los tres logaritmos son distintos, así que sus coeficientes no se suman.
+:::
+
+::: {.paso}
+En el denominador queda la potencia de
+
+- $z$, porque su exponente es una fracción
+
+  Un exponente fraccionario es una raíz. No manda el factor al denominador.
+- ninguna letra, porque todo se multiplica
+
+  Restar un logaritmo corresponde a dividir.
+- [$y$, porque su logaritmo se resta]{.correcta}
+:::
+
+::: {.paso}
+El exponente de $x$ es [$6$]{.casilla}, el de $y$, como se escribe en el denominador, es [$5$]{.casilla}, y el de $z$, como
+decimal, es [$0.25$]{.casilla}
+:::
+
+::: {.paso}
+El resultado es
+
+- $\ln\left(x^6\sqrt[4]{z} - y^5\right)$
+
+  La resta de logaritmos es el logaritmo de un cociente, no el de una resta.
+- [$\ln\left(\dfrac{x^6\sqrt[4]{z}}{y^5}\right)$]{.correcta}
+- $\dfrac{\ln\left(x^6\sqrt[4]{z}\right)}{\ln\left(y^5\right)}$
+
+  El cociente va dentro de un solo logaritmo.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\ln\left(\frac{x^6\sqrt[4]{z}}{y^5}\right)$. Los exponentes de $x$, $y$ y $z$ son $6$, $5$ y
+$\frac{1}{4} = 0.25$.
+
+$$
+\begin{aligned}
+6\ln x - 5\ln y + \frac{1}{4}\ln z &= \ln\left(x^6\right) - \ln\left(y^5\right) + \ln\left(z^{1/4}\right) && \text{ley de la potencia} \\[6pt]
+&= \ln\left(\frac{x^6}{y^5}\right) + \ln \sqrt[4]{z} && \text{ley del cociente} \\[6pt]
+&= \ln\left(\frac{x^6\sqrt[4]{z}}{y^5}\right) && \text{ley del producto}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Sean $x$, $y$ y $z$ positivos. Combina en un solo logaritmo:
+
+$$
+3\log x - 8\log y + \frac{1}{5}\log z
+$$
+
+::: {.guiado}
+::: {.paso}
+El primer paso es
+
+- multiplicar $x$, $y$ y $z$ dentro de un logaritmo
+
+  Todavía no: la ley del producto es para logaritmos sin coeficiente.
+- sumar los coeficientes: $3 - 8 + \frac{1}{5}$
+
+  Los tres logaritmos son distintos, así que sus coeficientes no se suman.
+- [pasar cada coeficiente a exponente]{.correcta}
+:::
+
+::: {.paso}
+En el denominador queda la potencia de
+
+- $z$, porque su exponente es una fracción
+
+  Un exponente fraccionario es una raíz. No manda el factor al denominador.
+- [$y$, porque su logaritmo se resta]{.correcta}
+- ninguna letra, porque todo se multiplica
+
+  Restar un logaritmo corresponde a dividir.
+:::
+
+::: {.paso}
+El exponente de $x$ es [$3$]{.casilla}, el de $y$, como se escribe en el denominador, es [$8$]{.casilla}, y el de $z$, como
+decimal, es [$0.2$]{.casilla}
+:::
+
+::: {.paso}
+El resultado es
+
+- [$\log\left(\dfrac{x^3\sqrt[5]{z}}{y^8}\right)$]{.correcta}
+- $\log\left(x^3\sqrt[5]{z} - y^8\right)$
+
+  La resta de logaritmos es el logaritmo de un cociente, no el de una resta.
+- $\dfrac{\log\left(x^3\sqrt[5]{z}\right)}{\log\left(y^8\right)}$
+
+  El cociente va dentro de un solo logaritmo.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\log\left(\frac{x^3\sqrt[5]{z}}{y^8}\right)$. Los exponentes de $x$, $y$ y $z$ son $3$, $8$ y
+$\frac{1}{5} = 0.2$.
+
+$$
+\begin{aligned}
+3\log x - 8\log y + \frac{1}{5}\log z &= \log\left(x^3\right) - \log\left(y^8\right) + \log\left(z^{1/5}\right) && \text{ley de la potencia} \\[6pt]
+&= \log\left(\frac{x^3}{y^8}\right) + \log \sqrt[5]{z} && \text{ley del cociente} \\[6pt]
+&= \log\left(\frac{x^3\sqrt[5]{z}}{y^8}\right) && \text{ley del producto}
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 8 (Intermedio)
+
+Sea $x > 0$. Combina en un solo logaritmo. En (c) y (d), simplifica también lo que está dentro.
+
+**(a)** $\frac{1}{2}\left[\ln(x + 7) + 3\ln x\right] - 2\ln 5$
+
+**(b)** $3 - \log_{2} x$
+
+**(c)** $\log\left(x^2 + 3x\right) - \log x$
+
+**(d)** $\frac{2}{3}\ln 27 - \ln 18$; escríbelo también como un múltiplo de $\ln 2$.
+
+::: {.solucion}
+**Respuesta:** (a) $\ln\left(\frac{\sqrt{x^3(x + 7)}}{25}\right)$; (b) $\log_{2}\left(\frac{8}{x}\right)$; (c) $\log(x + 3)$; (d)
+$\ln\left(\frac{1}{2}\right) = -\ln 2$.
+
+**(a)** Primero el corchete, de adentro hacia afuera:
+
+$$
+\begin{aligned}
+\frac{1}{2}\left[\ln(x + 7) + 3\ln x\right] - 2\ln 5 &= \frac{1}{2}\left[\ln(x + 7) + \ln\left(x^3\right)\right] - \ln\left(5^2\right) && \text{ley de la potencia} \\[6pt]
+&= \frac{1}{2}\ln\left(x^3(x + 7)\right) - \ln 25 && \text{ley del producto} \\[6pt]
+&= \ln\left(\left(x^3(x + 7)\right)^{1/2}\right) - \ln 25 && \text{ley de la potencia} \\[6pt]
+&= \ln\left(\frac{\sqrt{x^3(x + 7)}}{25}\right) && \text{ley del cociente}
+\end{aligned}
+$$
+
+También es correcto dejar dentro $\frac{x\sqrt{x(x + 7)}}{25}$: es lo mismo, porque $x > 0$ y entonces $\sqrt{x^2} = x$.
+
+**(b)** El número suelto se escribe como un logaritmo de la misma base: $3 = \log_{2} 8$.
+
+$$
+\begin{aligned}
+3 - \log_{2} x &= \log_{2} 8 - \log_{2} x \\
+&= \log_{2}\left(\frac{8}{x}\right) && \text{ley del cociente}
+\end{aligned}
+$$
+
+**(c)**
+
+$$
+\begin{aligned}
+\log\left(x^2 + 3x\right) - \log x &= \log\left(\frac{x^2 + 3x}{x}\right) && \text{ley del cociente} \\[6pt]
+&= \log\left(\frac{x(x + 3)}{x}\right) \\[6pt]
+&= \log(x + 3)
+\end{aligned}
+$$
+
+**(d)**
+
+$$
+\begin{aligned}
+\frac{2}{3}\ln 27 - \ln 18 &= \ln\left(27^{2/3}\right) - \ln 18 && \text{ley de la potencia} \\[6pt]
+&= \ln 9 - \ln 18 && 27^{2/3} = \left(\sqrt[3]{27}\right)^2 = 9 \\
+&= \ln\left(\frac{9}{18}\right) && \text{ley del cociente} \\[6pt]
+&= \ln\left(\frac{1}{2}\right) \\[6pt]
+&= -\ln 2 && \text{porque } \frac{1}{2} = 2^{-1}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (b), metiendo el 3 como está:
+
+$$
+\begin{aligned}
+3 - \log_{2} x &= \log_{2}(3 - x) && \text{Incorrecto: el 3 no está dentro de ningún logaritmo}
+\end{aligned}
+$$
+
+En (c), restando dentro:
+
+$$
+\begin{aligned}
+\log\left(x^2 + 3x\right) - \log x &= \log\left(x^2 + 2x\right) && \text{Incorrecto: se restó } x \text{ en vez de dividir entre } x
+\end{aligned}
+$$
+
+Una resta de logaritmos es el logaritmo de un cociente, y un número suelto se convierte antes en logaritmo:
+$\log_{2}\left(\frac{8}{x}\right)$ en (b) y $\log(x + 3)$ en (c).
+:::
+
+#### Ejercicio 9 (Intermedio)
+
+En este ejercicio, $x$ puede ser cualquier número.
+
+**(a)** ¿Cuáles son los dominios de $\log_{3}\left(x^4\right)$ y de $4\log_{3} x$? Evalúa las dos expresiones, si existen, en
+$x = -9$.
+
+**(b)** Combina $\ln(x + 4) + \ln(x - 6)$ y compara los dominios de las dos formas.
+
+**(c)** ¿Tienen $\log_{3}\left(x^3\right)$ y $3\log_{3} x$ el mismo dominio? Compara con (a) y explica.
+
+**(d)** Entonces, ¿qué dice la ley de la potencia sobre las expresiones de (a), y para cuáles $x$?
+
+::: {.solucion}
+**Respuesta:** (a) $(-\infty, 0) \cup (0, \infty)$ y $(0, \infty)$; en $x = -9$, la primera vale $8$ y la segunda no existe. (b)
+$\ln\left((x + 4)(x - 6)\right)$; el dominio de la suma es $(6, \infty)$, y el de la forma combinada,
+$(-\infty, -4) \cup (6, \infty)$. (c) Sí, $(0, \infty)$. (d) Que son iguales para $x > 0$.
+
+**(a)** $x^4 > 0$ para todo $x \neq 0$, así que $\log_{3}\left(x^4\right)$ existe en $(-\infty, 0) \cup (0, \infty)$. En cambio,
+$4\log_{3} x$ necesita $x > 0$. En $x = -9$, $(-9)^4 = 6561$ y
+
+$$
+\begin{aligned}
+\log_{3}\left((-9)^4\right) &= \log_{3} 6561 \\
+&= 8 && \text{porque } 3^8 = 6561
+\end{aligned}
+$$
+
+pero $4\log_{3}(-9)$ no existe.
+
+**(b)** La ley del producto da $\ln\left((x + 4)(x - 6)\right)$. La suma necesita las dos condiciones a la vez, $x + 4 > 0$ y
+$x - 6 > 0$; las dos se cumplen cuando $x > 6$. La forma combinada solo pide que el producto sea positivo. Eso ocurre también
+cuando los dos factores son negativos, es decir, cuando $x < -4$. Por eso su dominio es mayor.
+
+Darle a la suma el dominio de la forma combinada es un error: para $x < -4$, ninguno de los dos logaritmos de la suma existe.
+
+**(c)** Sí. $x^3 > 0$ solo cuando $x > 0$, así que las dos expresiones tienen dominio $(0, \infty)$. En (a) no pasa lo mismo
+porque $x^4$ es positivo también para los $x$ negativos.
+
+**(d)** Dice que $\log_{3}\left(x^4\right) = 4\log_{3} x$ para $x > 0$, donde existen las dos. Para $x < 0$ no dice nada: la ley
+pide que $x$ sea positivo ([sección 2 de la página de conceptos](l04_concept_leyes_logaritmos.qmd#c2-condicion)).
+:::
+
+#### Ejercicio 10 (Intermedio)
+
+Un compañero dice que $\log_{2}(x + y) = \log_{2} x + \log_{2} y$ y lo prueba con $x = y = 2$.
+
+**(a)** Calcula los dos lados.
+
+**(b)** ¿Y con $x = 4$, $y = 8$?
+
+**(c)** Con $x = 3$, ¿para cuál $y$ se cumple la igualdad? En general, ¿qué tienen que cumplir $x$ e $y$?
+
+**(d)** Otra compañera prueba $\frac{\log_{2} x}{\log_{2} y} = \log_{2} x - \log_{2} y$ con $x = 16$, $y = 4$. Pruébala
+también con $x = 32$, $y = 2$.
+
+**(e)** ¿Qué demuestra una prueba con números cuando falla, y qué demuestra cuando funciona?
+
+::: {.solucion}
+**Respuesta:** (a) los dos lados valen $2$; (b) $\log_{2} 12 \approx 3.585$ y $5$: no se cumple; (c) $y = \frac{3}{2}$; en
+general, $x + y = xy$, con $x$ e $y$ positivos; (d) con 16 y 4, los dos lados valen $2$; con 32 y 2, valen $5$ y $4$; (e) si
+falla una vez, la igualdad no es una ley; si funciona una vez, no queda demostrado que lo sea.
+
+**(a)** $\log_{2}(2 + 2) = \log_{2} 4 = 2$, y $\log_{2} 2 + \log_{2} 2 = 1 + 1 = 2$.
+
+**(b)** $\log_{2}(4 + 8) = \log_{2} 12 \approx 3.585$, y $\log_{2} 4 + \log_{2} 8 = 2 + 3 = 5$.
+
+**(c)** Por la ley del producto, el lado derecho es $\log_{2}(xy)$. Si los dos logaritmos son iguales, al elevar 2 a cada
+lado queda
+
+$$
+2^{\log_{2}(x + y)} = 2^{\log_{2}(xy)}
+$$
+
+es decir, $x + y = xy$. Con $x = 3$:
+
+$$
+\begin{aligned}
+3 + y &= 3y \\
+3 &= 2y \\
+y &= \frac{3}{2}
+\end{aligned}
+$$
+
+**(d)** Con 16 y 4, el cociente es $\frac{4}{2} = 2$, y la diferencia, $4 - 2 = 2$. Con 32 y 2, el cociente es
+$\frac{5}{1} = 5$, y la diferencia, $5 - 1 = 4$.
+
+**(e)** Una ley vale para todos los números positivos, así que un solo caso que falla basta para rechazarla. Un caso que
+funciona no la demuestra: puede ser una coincidencia, como en (a). Concluir de (a) que la igualdad es una ley es justo el error
+que (b) descubre.
+:::
+
+## Cambio de base {#sec-cambio}
+
+La fórmula de cambio de base escribe un logaritmo con otra base:
+
+$$
+\log_{b} x = \frac{\log_{a} x}{\log_{a} b}
+$$
+
+La base nueva puede ser la de una tecla de la calculadora
+([sección 3 de la página de conceptos](l04_concept_leyes_logaritmos.qmd#c3-cambio)) o la que dé
+[un valor exacto](l04_concept_leyes_logaritmos.qmd#c3-exacto).
+
+#### Ejercicio 11 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+¿Entre cuáles dos números enteros consecutivos está $\log_{5} 42$? Calcúlalo con $\ln$, con 4 cifras significativas, y
+comprueba el resultado con $\log$.
+
+::: {.guiado}
+$\log_{5} 42 \approx$ [$\log_{5} 42 \approx 2.322$]{.casilla}
+
+::: {.paso}
+$\log_{5} 42$ está entre los enteros consecutivos [$2$]{.casilla} y [$3$]{.casilla}
+:::
+
+::: {.paso}
+Con logaritmos naturales, $\log_{5} 42$ es igual a
+
+- $\dfrac{\ln 5}{\ln 42}$
+
+  Está al revés: el logaritmo de la base va en el denominador. Este cociente es menor que 1.
+- [$\dfrac{\ln 42}{\ln 5}$]{.correcta}
+- $\ln\left(\dfrac{42}{5}\right)$
+
+  Eso es la resta $\ln 42 - \ln 5$, no el cociente de los dos logaritmos.
+:::
+
+::: {.paso}
+$\ln 42 \approx$ [$\ln 42 \approx 3.738$]{.casilla} y $\ln 5 \approx$ [$\ln 5 \approx 1.609$]{.casilla}
+:::
+
+::: {.paso}
+Con los dos logaritmos sin redondear, el cociente es [$\log_{5} 42 \approx 2.322$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\log_{5} 42 \approx 2.322$. Está entre $2$ y $3$, y se calcula con $\ln 42 \approx 3.738$ y
+$\ln 5 \approx 1.609$.
+
+**Estimación.** $5^2 = 25$ y $5^3 = 125$. Como 42 está entre 25 y 125, el exponente está entre 2 y 3.
+
+**Con $\ln$.** El número va arriba y la base, abajo:
+
+$$
+\begin{aligned}
+\log_{5} 42 &= \frac{\ln 42}{\ln 5} && \text{cambio de base} \\[6pt]
+&\approx 2.322
+\end{aligned}
+$$
+
+El cociente se calcula de una vez en la calculadora, sin redondear antes $\ln 42$ y $\ln 5$.
+
+**Con $\log$.** $\log 42 \approx 1.623$ y $\log 5 \approx 0.6990$. El cociente es el mismo:
+
+$$
+\begin{aligned}
+\log_{5} 42 &= \frac{\log 42}{\log 5} \\[6pt]
+&\approx 2.322
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+$$
+\begin{aligned}
+\log_{5} 42 &= \ln\left(\frac{42}{5}\right) && \text{Incorrecto: el cociente es de los logaritmos}
+\end{aligned}
+$$
+
+$\ln\left(\frac{42}{5}\right) \approx 2.128$ también está entre 2 y 3, así que la estimación no descubre este error. La
+fórmula divide un logaritmo entre otro:
+
+$$
+\begin{aligned}
+\log_{5} 42 &= \frac{\ln 42}{\ln 5}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+¿Entre cuáles dos números enteros consecutivos está $\log_{3} 200$? Calcúlalo con $\ln$, con 4 cifras significativas, y
+comprueba el resultado con $\log$.
+
+::: {.guiado}
+$\log_{3} 200 \approx$ [$\log_{3} 200 \approx 4.823$]{.casilla}
+
+::: {.paso}
+$\log_{3} 200$ está entre los enteros consecutivos [$4$]{.casilla} y [$5$]{.casilla}
+:::
+
+::: {.paso}
+Con logaritmos naturales, $\log_{3} 200$ es igual a
+
+- $\dfrac{\ln 3}{\ln 200}$
+
+  Está al revés: el logaritmo de la base va en el denominador. Este cociente es menor que 1.
+- $\ln\left(\dfrac{200}{3}\right)$
+
+  Eso es la resta $\ln 200 - \ln 3$, no el cociente de los dos logaritmos.
+- [$\dfrac{\ln 200}{\ln 3}$]{.correcta}
+:::
+
+::: {.paso}
+$\ln 200 \approx$ [$\ln 200 \approx 5.298$]{.casilla} y $\ln 3 \approx$ [$\ln 3 \approx 1.099$]{.casilla}
+:::
+
+::: {.paso}
+Con los dos logaritmos sin redondear, el cociente es [$\log_{3} 200 \approx 4.823$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\log_{3} 200 \approx 4.823$. Está entre $4$ y $5$, y se calcula con $\ln 200 \approx 5.298$ y
+$\ln 3 \approx 1.099$.
+
+**Estimación.** $3^4 = 81$ y $3^5 = 243$. Como 200 está entre 81 y 243, el exponente está entre 4 y 5.
+
+**Con $\ln$.**
+
+$$
+\begin{aligned}
+\log_{3} 200 &= \frac{\ln 200}{\ln 3} && \text{cambio de base} \\[6pt]
+&\approx 4.823
+\end{aligned}
+$$
+
+**Con $\log$.** $\log 200 \approx 2.301$ y $\log 3 \approx 0.4771$. El cociente es el mismo:
+
+$$
+\begin{aligned}
+\log_{3} 200 &= \frac{\log 200}{\log 3} \\[6pt]
+&\approx 4.823
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+¿Entre cuáles dos números enteros consecutivos está $\log_{2} 90$? Calcúlalo con $\ln$, con 4 cifras significativas, y
+comprueba el resultado con $\log$.
+
+::: {.guiado}
+$\log_{2} 90 \approx$ [$\log_{2} 90 \approx 6.492$]{.casilla}
+
+::: {.paso}
+$\log_{2} 90$ está entre los enteros consecutivos [$6$]{.casilla} y [$7$]{.casilla}
+:::
+
+::: {.paso}
+Con logaritmos naturales, $\log_{2} 90$ es igual a
+
+- [$\dfrac{\ln 90}{\ln 2}$]{.correcta}
+- $\dfrac{\ln 2}{\ln 90}$
+
+  Está al revés: el logaritmo de la base va en el denominador. Este cociente es menor que 1.
+- $\ln\left(\dfrac{90}{2}\right)$
+
+  Eso es la resta $\ln 90 - \ln 2$, no el cociente de los dos logaritmos.
+:::
+
+::: {.paso}
+$\ln 90 \approx$ [$\ln 90 \approx 4.500$]{.casilla} y $\ln 2 \approx$ [$\ln 2 \approx 0.6931$]{.casilla}
+:::
+
+::: {.paso}
+Con los dos logaritmos sin redondear, el cociente es [$\log_{2} 90 \approx 6.492$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\log_{2} 90 \approx 6.492$. Está entre $6$ y $7$, y se calcula con $\ln 90 \approx 4.500$ y
+$\ln 2 \approx 0.6931$.
+
+**Estimación.** $2^6 = 64$ y $2^7 = 128$. Como 90 está entre 64 y 128, el exponente está entre 6 y 7.
+
+**Con $\ln$.**
+
+$$
+\begin{aligned}
+\log_{2} 90 &= \frac{\ln 90}{\ln 2} && \text{cambio de base} \\[6pt]
+&\approx 6.492
+\end{aligned}
+$$
+
+**Con $\log$.** $\log 90 \approx 1.954$ y $\log 2 \approx 0.3010$. El cociente es el mismo:
+
+$$
+\begin{aligned}
+\log_{2} 90 &= \frac{\log 90}{\log 2} \\[6pt]
+&\approx 6.492
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 12 (Intermedio)
+
+Halla el valor exacto, sin calculadora.
+
+**(a)** $\log_{9} 243$
+
+**(b)** $\log_{1/8} 4$
+
+**(c)** $\log_{\sqrt{5}} 25$
+
+**(d)** $\frac{\ln 128}{\ln 2}$
+
+**(e)** $\left(\log_{3} 7\right)\left(\log_{7} 81\right)$
+
+::: {.solucion title="Pista"}
+En (e), cambia $\log_{7} 81$ a base 3.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $\frac{5}{2}$; (b) $-\frac{2}{3}$; (c) $4$; (d) $7$; (e) $4$.
+
+En (a), (b) y (c) conviene una base de la que tanto el número como la base original sean potencias.
+
+**(a)** Base 3, porque $243 = 3^5$ y $9 = 3^2$:
+
+$$
+\begin{aligned}
+\log_{9} 243 &= \frac{\log_{3} 243}{\log_{3} 9} \\[6pt]
+&= \frac{5}{2}
+\end{aligned}
+$$
+
+**(b)** Base 2, porque $4 = 2^2$ y $\frac{1}{8} = 2^{-3}$:
+
+$$
+\begin{aligned}
+\log_{1/8} 4 &= \frac{\log_{2} 4}{\rule{0pt}{2.8ex}\log_{2}\left(\frac{1}{8}\right)} \\[12pt]
+&= \frac{2}{-3} \\[6pt]
+&= -\frac{2}{3}
+\end{aligned}
+$$
+
+**(c)** Base 5, porque $25 = 5^2$ y $\sqrt{5} = 5^{1/2}$:
+
+$$
+\begin{aligned}
+\log_{\sqrt{5}} 25 &= \frac{\log_{5} 25}{\log_{5} \sqrt{5}} \\[12pt]
+&= 2 \div \frac{1}{2} \\[6pt]
+&= 4
+\end{aligned}
+$$
+
+**(d)** Aquí la fórmula se lee de derecha a izquierda:
+
+$$
+\begin{aligned}
+\frac{\ln 128}{\ln 2} &= \log_{2} 128 \\[6pt]
+&= 7 && \text{porque } 2^7 = 128
+\end{aligned}
+$$
+
+**(e)** Al cambiar $\log_{7} 81$ a base 3, el factor $\log_{3} 7$ se cancela:
+
+$$
+\begin{aligned}
+\left(\log_{3} 7\right)\left(\log_{7} 81\right) &= \left(\log_{3} 7\right)\left(\frac{\log_{3} 81}{\log_{3} 7}\right) \\[6pt]
+&= \log_{3} 81 \\
+&= 4
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+$$
+\begin{aligned}
+\frac{\ln 128}{\ln 2} &= \ln 64 && \text{Incorrecto: se dividió dentro del logaritmo}
+\end{aligned}
+$$
+
+$\ln 64$ es la resta $\ln 128 - \ln 2$. El cociente de los dos logaritmos es un cambio de base:
+
+$$
+\begin{aligned}
+\frac{\ln 128}{\ln 2} &= \log_{2} 128
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 13 (Intermedio)
+
+Sean $f(x) = \log_{3}(9x)$ y $g(x) = \log_{3}\left(\frac{x}{3}\right)$.
+
+**(a)** Expande cada una. ¿Qué le hace eso a la gráfica de $y = \log_{3} x$?
+
+**(b)** Halla el intercepto en $x$ de cada una.
+
+**(c)** ¿Cambió la asíntota vertical o el dominio?
+
+**(d)** Escribe $\log_{9} x$ como un múltiplo de $\log_{3} x$. ¿Qué tiene que ver su gráfica con la de $y = \log_{3} x$?
+
+**(e)** Bosqueja $y = \log_{3} x$, $f$ y $g$.
+
+::: {.solucion}
+**Respuesta:** (a) $f(x) = 2 + \log_{3} x$, 2 unidades hacia arriba; $g(x) = \log_{3} x - 1$, 1 unidad hacia abajo. (b) El
+de $f$ es $\left(\frac{1}{9}, 0\right)$, y el de $g$, $(3, 0)$. (c) No: $x = 0$ y $(0, \infty)$ en las tres. (d)
+$\log_{9} x = \frac{1}{2}\log_{3} x$, un acortamiento vertical. (e) En la figura.
+
+**(a)**
+
+$$
+\begin{aligned}
+\log_{3}(9x) &= \log_{3} 9 + \log_{3} x && \text{ley del producto} \\
+&= 2 + \log_{3} x
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\log_{3}\left(\frac{x}{3}\right) &= \log_{3} x - \log_{3} 3 && \text{ley del cociente} \\[6pt]
+&= \log_{3} x - 1
+\end{aligned}
+$$
+
+La gráfica de $f$ es la de $y = \log_{3} x$ movida 2 unidades hacia arriba, y la de $g$ es la misma gráfica movida 1 unidad
+hacia abajo.
+
+**(b)** Un logaritmo es 0 cuando lo que está dentro es 1. Para $f$, $9x = 1$ da $x = \frac{1}{9}$. Para $g$, $\frac{x}{3} = 1$
+da $x = 3$.
+
+**(c)** No. $9x > 0$ y $\frac{x}{3} > 0$ dicen lo mismo, $x > 0$. El dominio sigue siendo $(0, \infty)$, y la asíntota vertical,
+$x = 0$.
+
+**(d)**
+
+$$
+\begin{aligned}
+\log_{9} x &= \frac{\log_{3} x}{\log_{3} 9} && \text{cambio de base} \\[6pt]
+&= \frac{1}{2}\log_{3} x
+\end{aligned}
+$$
+
+Cada altura de la gráfica de $y = \log_{3} x$ queda multiplicada por $\frac{1}{2}$: es un acortamiento vertical.
+
+**(e)** En $x = 3$, las tres gráficas pasan por $(3, 1)$, $(3, 3)$ y $(3, 0)$, en ese orden.
+
+![$y = \log_3 x$, $f(x) = \log_3 (9x)$ y $g(x) = \log_3\left(\frac{x}{3}\right)$.](assets/l04_exercises_ej13.svg){#fig-ej13 width="100%" fig-alt="Tres curvas crecientes con la misma forma, para x mayor que 0; cerca del eje y, las tres bajan y salen por abajo de la ventana. En azul, y = log con base 3 de x, con el punto marcado (3, 1). En rojo, f(x) = log con base 3 de 9x, con el punto marcado (3, 3). En verde, g(x) = log con base 3 de x/3, con el punto marcado (3, 0). En x = 6, una flecha doble de largo 2 va de la curva azul a la roja, hacia arriba, y otra de largo 1 va de la azul a la verde, hacia abajo."}
+:::
+
+::: {.error-comun}
+Leer el 9 como un desplazamiento horizontal de 9 unidades:
+
+$$
+\begin{aligned}
+\log_{3}(9x) &= \log_{3}(x + 9) && \text{Incorrecto: el 9 multiplica a } x \text{, no se le suma}
+\end{aligned}
+$$
+
+La ley del producto dice qué hace ese 9: suma $\log_{3} 9 = 2$ a cada altura, así que la gráfica sube 2 unidades.
+:::
+
+#### Ejercicio 14 (Avanzado)
+
+$a$ y $b$ son bases.
+
+**(a)** Demuestra, a partir de la forma exponencial y sin la fórmula de cambio de base, que
+$\log_{b} a = \frac{1}{\log_{a} b}$.
+
+**(b)** Sin calculadora, evalúa $\frac{1}{\log_{2} 6} + \frac{1}{\log_{3} 6}$.
+
+**(c)** En general, sean $ab \neq 1$, $x > 0$ y $x \neq 1$. Demuestra que
+
+$$
+\frac{1}{\log_{a} x} + \frac{1}{\log_{b} x} = \frac{1}{\log_{ab} x}
+$$
+
+¿Por qué se pide que $ab \neq 1$?
+
+::: {.solucion title="Pista"}
+En (b), convierte cada fracción en un logaritmo con base 6.
+:::
+
+::: {.solucion}
+**Respuesta:** (b) $1$. (a) y (c) son demostraciones; se pide $ab \neq 1$ porque 1 no puede ser una base.
+
+**(a)** Sea $y = \log_{b} a$. En forma exponencial, $b^y = a$. Aquí $y \neq 0$, porque $b^0 = 1$ y $a \neq 1$. Entonces se
+puede elevar cada lado a $\frac{1}{y}$:
+
+$$
+\begin{aligned}
+\left(b^y\right)^{1/y} &= a^{1/y} \\
+b &= a^{1/y}
+\end{aligned}
+$$
+
+En forma logarítmica, $\log_{a} b = \frac{1}{y}$. Por lo tanto, $y = \frac{1}{\log_{a} b}$, que es lo que se quería demostrar.
+
+**(b)** Por (a), $\frac{1}{\log_{2} 6} = \log_{6} 2$ y $\frac{1}{\log_{3} 6} = \log_{6} 3$:
+
+$$
+\begin{aligned}
+\frac{1}{\log_{2} 6} + \frac{1}{\log_{3} 6} &= \log_{6} 2 + \log_{6} 3 && \text{por (a)} \\[6pt]
+&= \log_{6} 6 && \text{ley del producto} \\
+&= 1
+\end{aligned}
+$$
+
+**(c)** Como $x > 0$ y $x \neq 1$, $x$ puede ser una base. También $ab$, que es positivo y distinto de 1.
+
+$$
+\begin{aligned}
+\frac{1}{\log_{a} x} + \frac{1}{\log_{b} x} &= \log_{x} a + \log_{x} b && \text{por (a)} \\[6pt]
+&= \log_{x}(ab) && \text{ley del producto} \\
+&= \frac{1}{\log_{ab} x} && \text{por (a), con las bases } x \text{ y } ab
+\end{aligned}
+$$
+
+Si $ab = 1$, $\log_{ab} x$ no tiene sentido, porque 1 no es una base. La parte (b) es el caso $a = 2$, $b = 3$, $x = 6$.
+:::
+
+::: {.error-comun}
+En (b), sumando los denominadores:
+
+$$
+\begin{aligned}
+\frac{1}{\log_{2} 6} + \frac{1}{\log_{3} 6} &= \frac{1}{\log_{2} 6 + \log_{3} 6} && \text{Incorrecto: así no se suman fracciones}
+\end{aligned}
+$$
+
+En (c), sumando las bases:
+
+$$
+\begin{aligned}
+\log_{x} a + \log_{x} b &= \log_{x}(a + b) && \text{Incorrecto: la ley del producto da } {\log_{x}(ab)}
+\end{aligned}
+$$
+
+Lo que se suma son los logaritmos con base $x$, y su suma es el logaritmo del producto:
+
+$$
+\begin{aligned}
+\log_{x} a + \log_{x} b &= \log_{x}(ab)
+\end{aligned}
+$$
+:::
+
+## Fórmulas con logaritmos {#sec-formulas}
+
+El nivel de un sonido de intensidad $I$, en decibeles (dB), es $10\log\left(\frac{I}{I_0}\right)$, donde $I_0$ es la intensidad de
+un sonido apenas audible. La [sección 4 de la página de conceptos](l04_concept_leyes_logaritmos.qmd#c4-decibeles) compara dos
+niveles, y también pasa [de logaritmos a potencias](l04_concept_leyes_logaritmos.qmd#c4-potencias).
+
+#### Ejercicio 15 (Intermedio)
+
+En una oficina, una impresora produce un nivel de 62 dB. Las intensidades de varias impresoras se suman.
+
+**(a)** ¿Qué nivel producen juntas 6 impresoras iguales?
+
+**(b)** ¿Cuántas iguales, como mínimo, hacen falta para que el nivel llegue a 75 dB?
+
+**(c)** Un sonido es 35 veces tan intenso como otro. ¿En cuántos decibeles se diferencian sus niveles? ¿Hace falta saber el
+nivel de alguno?
+
+::: {.solucion}
+**Respuesta:** (a) $62 + 10\log 6 \approx 69.78$ dB; (b) 20 impresoras; (c) en $10\log 35 \approx 15.44$ dB, y no hace falta
+saber ninguno de los dos niveles.
+
+**(a)** Si $I$ es la intensidad de una impresora, la de 6 es $6I$. El nivel de una es $B_1 = 62$, y el de 6 es $B_6$:
+
+$$
+\begin{aligned}
+10\log\left(\frac{6I}{I_0}\right) &= 10\left(\log 6 + \log\left(\frac{I}{I_0}\right)\right) && \text{ley del producto} \\[6pt]
+&= 10\log 6 + 10\log\left(\frac{I}{I_0}\right)
+\end{aligned}
+$$
+
+Es decir, las 6 suman $10\log 6 \approx 7.782$ dB al nivel de una:
+
+$$
+\begin{aligned}
+B_6 &= 62 + 10\log 6 \\
+&\approx 69.78
+\end{aligned}
+$$
+
+**(b)** De la misma manera, $n$ impresoras suman $10\log n$. Faltan $75 - 62 = 13$ dB:
+
+$$
+\begin{aligned}
+10\log n &= 13 \\
+\log n &= 1.3 \\
+n &= 10^{1.3} && \text{forma exponencial}
+\end{aligned}
+$$
+
+$10^{1.3} \approx 19.95$, y el número de impresoras es entero: hacen falta 20. Responder 19, redondeando hacia abajo, no alcanza.
+La comprobación lo muestra:
+
+- con 19, $62 + 10\log 19 \approx 74.79$ dB;
+- con 20, $62 + 10\log 20 \approx 75.01$ dB.
+
+**(c)** Sean $I_1$ la intensidad del primero e $I_2$ la del segundo, con $I_1 = 35I_2$. La diferencia de los niveles es
+
+$$
+B_1 - B_2 = 10\log\left(\frac{I_1}{I_2}\right)
+$$
+
+y con $\frac{I_1}{I_2} = 35$ da
+
+$$
+\begin{aligned}
+10\log 35 &\approx 15.44
+\end{aligned}
+$$
+
+En la fórmula solo entra el cociente de las intensidades, así que los niveles mismos no hacen falta.
+:::
+
+::: {.error-comun}
+$$
+\begin{aligned}
+62 + 10\log 6 &= 6 \cdot 62 && \text{Incorrecto: se suman las intensidades, no los niveles}
+\end{aligned}
+$$
+
+Multiplicar la intensidad por 6 suma $10\log 6$ al nivel. No multiplica el nivel por 6.
+:::
+
+#### Ejercicio 16 (Intermedio)
+
+En un modelo inventado, $n$ personas terminan un trabajo en $T$ horas, con
+
+$$
+\log T = \log 90 - \frac{1}{2}\log n
+$$
+
+**(a)** Escribe $T$ sin logaritmos.
+
+**(b)** Halla $T$ para $n = 1$, $n = 9$ y $n = 36$.
+
+**(c)** ¿Entre cuánto se divide $T$ cuando el número de personas se multiplica por 4?
+
+**(d)** ¿Cuántas personas terminan en 10 horas?
+
+**(e)** Escribe $y$ sin logaritmos, si $\log y = 2\log x + 3$.
+
+::: {.solucion}
+**Respuesta:** (a) $T = \frac{90}{\sqrt{n}}$; (b) $90$, $30$ y $15$ horas; (c) entre 2; (d) $81$ personas; (e) $y = 1000x^2$.
+
+**(a)** Se combina el lado derecho en un solo logaritmo:
+
+$$
+\begin{aligned}
+\log 90 - \frac{1}{2}\log n &= \log 90 - \log\left(n^{1/2}\right) && \text{ley de la potencia} \\[6pt]
+&= \log\left(\frac{90}{\sqrt{n}}\right) && \text{ley del cociente}
+\end{aligned}
+$$
+
+Entonces $\log T = \log\left(\frac{90}{\sqrt{n}}\right)$. Al elevar 10 a los dos lados, como en la
+[sección 4 de la página de conceptos](l04_concept_leyes_logaritmos.qmd#c4-potencias), queda
+
+$$
+\begin{aligned}
+T &= \frac{90}{\sqrt{n}}
+\end{aligned}
+$$
+
+**(b)** $\frac{90}{\sqrt{1}} = 90$, $\frac{90}{\sqrt{9}} = 30$ y $\frac{90}{\sqrt{36}} = 15$.
+
+**(c)** Con $4n$ personas en lugar de $n$:
+
+$$
+\begin{aligned}
+\frac{90}{\sqrt{4n}} &= \frac{90}{2\sqrt{n}} \\[12pt]
+&= \frac{1}{2} \cdot \frac{90}{\sqrt{n}}
+\end{aligned}
+$$
+
+$T$ se divide entre 2, para cualquier $n$. El exponente de $n$ en el modelo es $-\frac{1}{2}$, y $4^{-1/2} = \frac{1}{2}$.
+
+**(d)**
+
+$$
+\begin{aligned}
+\frac{90}{\sqrt{n}} &= 10 \\[12pt]
+\sqrt{n} &= 9 \\
+n &= 81
+\end{aligned}
+$$
+
+**(e)** El número suelto es $3 = \log 1000$:
+
+$$
+\begin{aligned}
+2\log x + 3 &= \log\left(x^2\right) + \log 1000 && \text{ley de la potencia} \\
+&= \log\left(1000x^2\right) && \text{ley del producto}
+\end{aligned}
+$$
+
+Al elevar 10 a los dos lados de $\log y = \log\left(1000x^2\right)$ queda
+
+$$
+\begin{aligned}
+y &= 1000x^2
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Quitar los logaritmos término por término. En (a), eso da $T = 90 - \sqrt{n}$, y supone que
+
+$$
+\begin{aligned}
+\log 90 - \log \sqrt{n} &= \log\left(90 - \sqrt{n}\right) && \text{Incorrecto: restar logaritmos divide lo de dentro}
+\end{aligned}
+$$
+
+En (e), da $y = x^2 + 1000$, y supone que
+
+$$
+\begin{aligned}
+\log\left(x^2\right) + \log 1000 &= \log\left(x^2 + 1000\right) && \text{Incorrecto: sumar logaritmos multiplica lo de dentro}
+\end{aligned}
+$$
+
+Antes de quitar los logaritmos, cada lado tiene que ser un solo logaritmo.
+:::
+
+## Juicio y transferencia {#sec-juicio}
+
+#### Ejercicio 17 (Intermedio)
+
+Di si cada afirmación es verdadera o falsa, y explica por qué.
+
+**(1)** $\log_{3} 54 - \log_{3} 2 = 3$.
+
+**(2)** $\log(5 + 5) = \log 5 + \log 5$.
+
+**(3)** $\frac{\log 81}{\log 3} = \log 27$.
+
+**(4)** $\log_{2}\left(x^6\right) = 6\log_{2} x$ para todo $x \neq 0$.
+
+**(5)** Para $x > 0$, $\log_{2} x = 3\log_{8} x$.
+
+**(6)** $\left(\log_{5} x\right)^2 = 2\log_{5} x$ no se cumple para ningún $x > 0$.
+
+**(7)** $\log_{21} 3 + \log_{21} 7$ es un número entero.
+
+**(8)** Cuatro fuentes iguales siempre producen 4 veces el nivel, en dB, de una sola (sus intensidades se suman).
+
+::: {.solucion}
+**Respuesta:** (1) verdadera, (2) falsa, (3) falsa, (4) falsa, (5) verdadera, (6) falsa, (7) verdadera, (8) falsa.
+
+**(1)** Verdadera. Por la ley del cociente, es $\log_{3} 27 = 3$.
+
+**(2)** Falsa. $\log(5 + 5) = \log 10 = 1$, y $\log 5 + \log 5 \approx 1.398$. Lo cierto es que
+$\log(5 \cdot 5) = \log 5 + \log 5$.
+
+**(3)** Falsa. Por el cambio de base, $\frac{\log 81}{\log 3} = \log_{3} 81 = 4$. Lo que da $\log 27$ es la resta,
+$\log 81 - \log 3$.
+
+**(4)** Falsa. Para $x$ negativo, el lado izquierdo existe y el derecho no. La igualdad vale para todo $x > 0$.
+
+**(5)** Verdadera. Con base 2,
+
+$$
+\begin{aligned}
+\log_{8} x &= \frac{\log_{2} x}{\log_{2} 8} \\[6pt]
+&= \frac{\log_{2} x}{3}
+\end{aligned}
+$$
+
+y al multiplicar por 3 queda $3\log_{8} x = \log_{2} x$.
+
+**(6)** Falsa. La igualdad no es una ley, pero eso no quiere decir que nunca se cumpla. El cuadrado de un número es igual a
+su doble solo cuando el número es 0 o 2. Aquí el número es $\log_{5} x$: la igualdad se cumple en $x = 1$, donde vale 0, y en
+$x = 25$, donde vale 2, y en ningún otro $x$.
+
+**(7)** Verdadera. Por la ley del producto, es $\log_{21} 21 = 1$.
+
+**(8)** Falsa. Cuatro fuentes iguales suman $10\log 4$ al nivel de una. Si una produce 60 dB, las cuatro producen
+$60 + 10\log 4 \approx 66.02$ dB, muy lejos de 4 veces 60.
+:::
+
+#### Ejercicio 18 (Avanzado)
+
+Una regla crea contraseñas al azar. Si hay $N$ contraseñas posibles, todas igual de probables, la fuerza de la regla, en bits,
+es $H = \log_{2} N$.
+
+- *Regla 1*: 8 caracteres, cada uno escogido entre 94 símbolos. Hay $N = 94^8$ contraseñas.
+- *Regla 2*: 5 palabras escogidas de una lista de 4096 y unidas por guiones, que ninguna palabra lleva. Hay $N = 4096^5$
+  contraseñas.
+
+**(a)** Halla $H$ para cada regla.
+
+**(b)** ¿Cuántas veces el $N$ de la Regla 1 cabe en el $N$ de la Regla 2?
+
+**(c)** ¿Cuántos caracteres, como mínimo, debe tener la Regla 1 para alcanzar el $H$ de la Regla 2?
+
+**(d)** Otra regla: una palabra de la lista y un año, escogido entre 100 años posibles. ¿Cuál es su $H$?
+
+**(e)** ¿Qué regla, y con qué largo, escogerías para una contraseña que se aprende de memoria? ¿Y para un sistema que acepta a
+lo sumo 12 caracteres, si cada palabra tiene 4 letras o más?
+
+::: {.solucion title="Pista"}
+En (b), el $\log_{2}$ de un cociente es una diferencia.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $8\log_{2} 94 \approx 52.44$ bits y $60$ bits; (b) $2^{60 - 8\log_{2} 94} \approx 189.1$ veces; (c) $10$ caracteres; (d)
+$12 + \log_{2} 100 \approx 18.64$ bits; (e) de memoria, por ejemplo la Regla 2 con 5 palabras; en el sistema, la Regla 1 con
+12 caracteres.
+
+**(a)** La ley de la potencia baja el exponente.
+
+Regla 1: cada carácter aporta $\log_{2} 94 \approx 6.555$ bits.
+
+$$
+\begin{aligned}
+\log_{2}\left(94^8\right) &= 8\log_{2} 94 && \text{ley de la potencia} \\
+&\approx 52.44
+\end{aligned}
+$$
+
+Regla 2: $4096 = 2^{12}$, así que cada palabra aporta 12 bits.
+
+$$
+\begin{aligned}
+\log_{2}\left(4096^5\right) &= 5\log_{2} 4096 && \text{ley de la potencia} \\
+&= 5 \cdot 12 \\
+&= 60
+\end{aligned}
+$$
+
+**(b)** Se busca un cociente de números muy grandes. Su logaritmo es una diferencia:
+
+$$
+\begin{aligned}
+\log_{2}\left(\frac{4096^5}{94^8}\right) &= 60 - 8\log_{2} 94 && \text{ley del cociente} \\[6pt]
+&\approx 7.563
+\end{aligned}
+$$
+
+En forma exponencial, con la diferencia sin redondear, el cociente es
+
+$$
+\begin{aligned}
+2^{60 - 8\log_{2} 94} &\approx 189.1
+\end{aligned}
+$$
+
+**(c)** Con $n$ caracteres, la Regla 1 tiene $n\log_{2} 94$ bits. Con 9 no alcanza: $9\log_{2} 94 \approx 58.99$. Con 10 pasa de
+60: $10\log_{2} 94 \approx 65.55$. Hacen falta 10.
+
+**(d)** Hay $4096 \cdot 100$ contraseñas:
+
+$$
+\begin{aligned}
+\log_{2}(4096 \cdot 100) &= \log_{2} 4096 + \log_{2} 100 && \text{ley del producto} \\
+&= 12 + \log_{2} 100 \\
+&\approx 18.64
+\end{aligned}
+$$
+
+**(e)** *De memoria.* La Regla 2 con 5 palabras es más fuerte que la Regla 1 con 8 caracteres. Además, hay que recordar 5
+palabras, no 8 o 10 símbolos sin relación entre sí. Otra elección también es correcta si se razona con $H$ y con el uso que
+tendrá la contraseña.
+
+*En el sistema de 12 caracteres.* La Regla 2 con 5 palabras no cabe: necesita al menos $5 \cdot 4 = 20$ letras y 4 guiones, 24
+caracteres. Con menos palabras,
+
+- 2 palabras y un guion ocupan al menos 9 caracteres: pueden caber, pero dan solo $2 \cdot 12 = 24$ bits;
+- 3 palabras y 2 guiones ocupan al menos 14: no caben.
+
+La Regla 1 con 12 caracteres tiene $12\log_{2} 94 \approx 78.66$ bits. Es la más fuerte que cabe, así que aquí hay una sola
+respuesta.
+:::
+
+::: {.error-comun}
+En (b), dividiendo los bits:
+
+$$
+\begin{aligned}
+\frac{4096^5}{94^8} &= \frac{60}{8\log_{2} 94} && \text{Incorrecto: el cociente de los } H \text{ no es el de los } N
+\end{aligned}
+$$
+
+La diferencia de los $H$ es el logaritmo del cociente de los $N$, y para volver al cociente se eleva 2 a esa diferencia.
+:::
+
+## Casos especiales y errores comunes {#sec-casos}
+
+La página de conceptos tiene [otros cuatro errores](l04_concept_leyes_logaritmos.qmd#errores-comunes).
+
+::: {.error-comun}
+**Usar la ley del producto con números negativos.**
+
+$$
+\begin{aligned}
+\log\left((-2)(-50)\right) &= \log(-2) + \log(-50) && \text{Incorrecto: el lado derecho no existe}
+\end{aligned}
+$$
+
+La ley pide que los dos factores sean positivos. El producto sí lo es, así que el lado izquierdo existe y se calcula
+multiplicando primero:
+
+$$
+\begin{aligned}
+\log\left((-2)(-50)\right) &= \log 100 \\
+&= 2
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Multiplicar el número por el coeficiente.**
+
+$$
+\begin{aligned}
+\frac{1}{2}\log_{2} 64 &= \log_{2} 32 && \text{Incorrecto: } \frac{1}{2} \text{ pasa a ser exponente, no factor}
+\end{aligned}
+$$
+
+El exponente $\frac{1}{2}$ es una raíz cuadrada, no la mitad:
+
+$$
+\begin{aligned}
+\frac{1}{2}\log_{2} 64 &= \log_{2}\left(64^{1/2}\right) \\[6pt]
+&= \log_{2} 8 \\
+&= 3
+\end{aligned}
+$$
+
+En cambio, $\log_{2} 32 = 5$.
+:::
+
+::: {.error-comun}
+**Meter un número suelto en el logaritmo como factor.**
+
+$$
+\begin{aligned}
+3 + \log_{2} x &= \log_{2}(3x) && \text{Incorrecto: 3 no es } {\log_{2} 3}
+\end{aligned}
+$$
+
+En $x = 8$, el lado izquierdo es $3 + 3 = 6$, y el derecho es $\log_{2} 24 \approx 4.585$. El número se escribe primero como
+logaritmo de la misma base, $3 = \log_{2} 8$:
+
+$$
+\begin{aligned}
+3 + \log_{2} x &= \log_{2} 8 + \log_{2} x \\
+&= \log_{2}(8x)
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Cancelar el logaritmo en un cociente.**
+
+$$
+\begin{aligned}
+\frac{\log_{2} 12}{\log_{2} 3} &= \frac{12}{3} && \text{Incorrecto: } {\log_{2}} \text{ es una función, no un factor}
+\end{aligned}
+$$
+
+El valor equivocado es 4. El cociente de los dos logaritmos es un cambio de base:
+
+$$
+\begin{aligned}
+\frac{\log_{2} 12}{\log_{2} 3} &= \log_{3} 12 \\[6pt]
+&\approx 2.262
+\end{aligned}
+$$
+:::
