@@ -1,0 +1,756 @@
+---
+title: "Sucesiones aritméticas: diferencia común, n-ésimo término y suma"
+unit: "B"
+lesson: 8
+type: concept
+tags: [sucesión aritmética, diferencia común, n-ésimo término, suma parcial, notación de suma]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Objetivos de aprendizaje
+
+Al terminar esta lección podrás:
+
+- **Determinar** si una sucesión es aritmética, y cuál es su diferencia común: (a) desde sus primeros términos; (b) desde su fórmula. *(Analizar)*
+- **Explicar** (a) por qué $a_n = a_1 + (n-1)d$; (b) por qué la gráfica de una sucesión aritmética está sobre una recta, y cuál es su pendiente; (c) por qué la suma de los primeros $n$ términos es $\frac{n(a_1 + a_n)}{2}$. *(Comprender)*
+- **Usar** el n-ésimo término: (a) hallar una fórmula y términos lejanos desde $a_1$ y $d$, o desde una lista; (b) hallar la sucesión desde dos de sus términos; (c) hallar el lugar de un término, o mostrar que un número no es un término. *(Aplicar)*
+- **Trabajar** con sumas de sucesiones aritméticas: (a) hallar $S_n$ con cualquiera de las dos fórmulas; (b) contar los términos de una suma, escrita con "$\cdots$" o con $\sum$, y sumarlos; (c) hallar cuántos términos dan una suma. *(Aplicar)*
+- **Modelar** una situación con una sucesión aritmética: (a) decir qué es el lugar 1, hallar $a_1$ y $d$, y decir hasta dónde tiene sentido el modelo; (b) contestar con un término o con una suma, según la pregunta. *(Aplicar)*
+- **Juzgar** (a) afirmaciones sobre sucesiones aritméticas y sus sumas; (b) cuál de dos ofertas sirve para un propósito, por sus términos y sus totales. *(Evaluar)*
+
+> **Dónde encaja:** En la [L07](l07_concept_sucesiones_sumatoria.qmd) una sucesión se escribió con una fórmula o con una regla recursiva, y sus términos se sumaron. Esta lección estudia las sucesiones que se forman sumando siempre lo mismo.
+> Es la segunda lección del módulo B. La L09 sigue con las sucesiones en que cada término es el anterior multiplicado por un mismo número.
+
+> **Práctica:** [Ejercicios resueltos](l08_exercises_sucesiones_aritmeticas.qmd)
+
+> **En clase y después.** La clase recorre Por qué importa y las secciones de la 1 a la 4. Lo
+> marcado **Para leer después** amplía la lección. Los errores comunes, la pregunta frecuente y los
+> ejercicios son para repasar.
+
+## Por qué importa {#por-que-importa}
+
+**El plan para los 10 km.** Valeria quiere llegar a correr 10 km en una sesión de entrenamiento. En la primera sesión corre 2 km, y en cada sesión siguiente corre 0.5 km más que en la anterior. Se hace dos preguntas:
+
+- ¿En qué sesión corre los 10 km?
+- ¿Cuántos kilómetros ha corrido en total, contando esa sesión?
+
+Puede sumar medio kilómetro una y otra vez hasta llegar a 10, y después sumar toda la lista. Esta lección busca cómo saltar directamente a las dos respuestas. La [sección 2](#c2-lugar) contesta la primera pregunta y la [sección 3](#c3-parejas), la segunda.
+
+## 1. Sumar siempre lo mismo
+
+[]{#c1-definicion}Llamemos $a_n$ a los kilómetros que Valeria corre en la sesión $n$. Estas son las primeras cinco sesiones:
+
+| sesión $n$ | 1 | 2 | 3 | 4 | 5 |
+|---|:-:|:-:|:-:|:-:|:-:|
+| kilómetros $a_n$ | 2 | 2.5 | 3 | 3.5 | 4 |
+
+De una sesión a la siguiente se suma el mismo número, 0.5. Una sucesión que se forma así tiene nombre.
+
+:::: {.callout-note title="Sucesión aritmética"}
+Una sucesión es **aritmética** si cada término, desde el segundo, es el anterior más un mismo número $d$:
+
+$$
+a_n = a_{n-1} + d \quad \text{para } n \geq 2
+$$
+
+El número $d$ es la **diferencia común** de la sucesión.
+::::
+
+Es una regla recursiva, como las de la [sección 2 de la L07](l07_concept_sucesiones_sumatoria.qmd#c2-recursiva). Al despejar $d$ queda
+
+$$
+d = a_n - a_{n-1}
+$$
+
+La diferencia común es un término menos el anterior, en ese orden.
+
+**El plan de Valeria.** El primer término y la regla son
+
+$$
+a_1 = 2, \qquad a_n = a_{n-1} + 0.5 \quad \text{para } n \geq 2
+$$
+
+**Una lista que baja.** La sucesión $40, 33, 26, 19, 12, \ldots$ también es aritmética, si sigue así. Su diferencia común es el segundo término menos el primero:
+
+$$
+d = 33 - 40 = -7
+$$
+
+La lista baja porque $d$ es negativa: sumar $-7$ es restar 7.
+
+**Una lista que no cambia.** Con $d = 0$, todos los términos son iguales: $6, 6, 6, 6, \ldots$ Esta sucesión también es aritmética.
+
+El primer término y $d$ fijan todos los términos: desde $a_1$ la regla da $a_2$, desde $a_2$ da $a_3$, y así con cada lugar.
+
+### ¿Es aritmética? {#c1-reconocer}
+
+Para saberlo se mira la resta $a_n - a_{n-1}$, un término menos el anterior. Lo que se puede concluir depende de lo que se conoce:
+
+- **Con una lista,** dos diferencias distintas bastan para decir que no. Si todas las que se ven son iguales, la respuesta es sí solo si el patrón sigue, porque unos pocos términos no deciden una sucesión.
+- **Con una fórmula** se puede decidir para todo $n \geq 2$ a la vez: la sucesión es aritmética si la resta da un número que no depende de $n$.
+
+**(1)** La lista $\frac{7}{3}, 3, \frac{11}{3}, \frac{13}{3}, \ldots$ Las diferencias son
+
+$$
+\begin{aligned}
+3 - \frac{7}{3} &= \frac{2}{3} \\[6pt]
+\frac{11}{3} - 3 &= \frac{2}{3} \\[6pt]
+\frac{13}{3} - \frac{11}{3} &= \frac{2}{3}
+\end{aligned}
+$$
+
+Si la lista sigue así, es aritmética, con $d = \frac{2}{3}$.
+
+**(2)** La lista $2, 9, 16, 22, \ldots$ Las diferencias son
+
+$$
+\begin{aligned}
+9 - 2 &= 7 \\
+16 - 9 &= 7 \\
+22 - 16 &= 6
+\end{aligned}
+$$
+
+La tercera es distinta de las otras dos. La sucesión no es aritmética, siga como siga.
+
+**(3)** La fórmula $a_n = 11 - 6n$. El término anterior se halla con $n - 1$ en el lugar de $n$: $a_{n-1} = 11 - 6(n-1)$. La resta $a_n - a_{n-1}$ es
+
+$$
+\begin{aligned}
+11 - 6n - \left(11 - 6(n-1)\right) &= 11 - 6n - \left(11 - 6n + 6\right) \\
+&= 11 - 6n - 11 + 6n - 6 \\
+&= -6
+\end{aligned}
+$$
+
+La $n$ se cancela: la diferencia es $-6$ para todo $n \geq 2$. La sucesión es aritmética, con $a_1 = 11 - 6 \cdot 1 = 5$ y $d = -6$.
+
+**(4)** La fórmula $b_n = n^2 + 4n$. La resta $b_n - b_{n-1}$ es
+
+$$
+\begin{aligned}
+n^2 + 4n - \left((n-1)^2 + 4(n-1)\right) &= n^2 + 4n - \left(n^2 - 2n + 1 + 4n - 4\right) \\
+&= 2n + 3
+\end{aligned}
+$$
+
+Esta diferencia cambia con $n$, así que la sucesión no es aritmética. Se ve también en sus primeros términos, $5, 12, 21, 32$: las diferencias son 7, 9 y 11.
+
+## 2. El n-ésimo término
+
+[]{#c2-formula}Con la regla, para saber cuánto corre Valeria en la sesión 9 hay que pasar por las ocho anteriores. Una fórmula evita ese recorrido. Para encontrarla se cuentan los **pasos**: un paso va de un lugar al siguiente, y cada paso suma $d$.
+
+| Lugar | Pasos desde el lugar 1 | Término |
+|---|---|---|
+| 1 | 0 | $a_1$ |
+| 2 | 1 | ${a_1 + d}$ |
+| 3 | 2 | ${a_1 + 2d}$ |
+| 4 | 3 | ${a_1 + 3d}$ |
+| $n$ | ${n - 1}$ | ${a_1 + (n-1)d}$ |
+
+:::: {.callout-note title="El n-ésimo término de una sucesión aritmética"}
+Del lugar 1 al lugar $n$ hay $n - 1$ pasos, no $n$, y cada paso suma $d$:
+
+$$
+a_n = a_1 + (n-1)d
+$$
+::::
+
+Para comprobar la fórmula se hacen las dos preguntas de la [sección 2 de la L07](l07_concept_sucesiones_sumatoria.qmd#c2-dos-formulas): si da el mismo primer término y si cumple la regla.
+
+- **El primer término.** Con $n = 1$, la fórmula da $a_1 + 0 \cdot d = a_1$.
+- **La regla.** El término del lugar $n - 1$ es, según la fórmula, $a_1 + (n-2)d$. Al sumarle $d$ queda
+
+$$
+a_1 + (n-2)d + d = a_1 + (n-1)d
+$$
+
+que es lo que la fórmula da en el lugar $n$. La fórmula y la regla dan la misma sucesión.
+
+**El plan de Valeria.** Con $a_1 = 2$ y $d = 0.5$,
+
+$$
+\begin{aligned}
+a_n &= 2 + (n-1) \cdot 0.5 \\
+&= 2 + 0.5n - 0.5 \\
+&= 0.5n + 1.5
+\end{aligned}
+$$
+
+Ahora se puede ir a la sesión 9 sin hallar las anteriores. Son 8 pasos:
+
+$$
+a_9 = 2 + 8 \cdot 0.5 = 6
+$$
+
+En la sesión 9, Valeria corre 6 km.
+
+**La lista que baja.** Con $a_1 = 40$ y $d = -7$,
+
+$$
+\begin{aligned}
+a_n &= 40 + (n-1)(-7) \\
+&= 40 - 7n + 7 \\
+&= 47 - 7n
+\end{aligned}
+$$
+
+En el lugar 60 el término es
+
+$$
+a_{60} = 47 - 7 \cdot 60 = -373
+$$
+
+### Puntos sobre una recta {#c2-grafica}
+
+Al desarrollar el paréntesis, la fórmula se puede ordenar así:
+
+$$
+a_n = dn + (a_1 - d)
+$$
+
+Es la ecuación de una recta, con $n$ en el lugar de $x$. Por eso los puntos $(n, a_n)$ están sobre la recta
+
+$$
+y = dx + (a_1 - d)
+$$
+
+cuya pendiente es la diferencia común $d$.
+
+![Los primeros ocho términos del plan de Valeria y de la lista que baja, cada uno sobre su recta.](assets/l08_recta.svg){#fig-l08-recta width="100%" fig-alt="Dos gráficas de puntos azules sueltos, con n de 0 a 9 y un punto en cada lugar del 1 al 8. A la izquierda, los puntos del plan suben desde (1, 2) hasta (8, 5.5) sobre una recta gris; un escalón entre n = 4 y n = 5 mide 1 hacia la derecha y 0.5 hacia arriba. A la derecha, los puntos de la lista que baja van desde (1, 40) hasta (8, -9) sobre otra recta gris; un escalón entre n = 3 y n = 4 mide 1 hacia la derecha y 7 hacia abajo, con la etiqueta -7."}
+
+En la figura, el escalón muestra la pendiente. Un lugar a la derecha, el plan sube 0.5 y la otra lista baja 7, porque su $d$ es negativa.
+
+La sucesión tiene solo los puntos; la recta ayuda a ver que están alineados. En $x = 0$ la altura de la recta es $a_1 - d$: en el plan, $2 - 0.5 = 1.5$. Ese punto de la recta no es de la sucesión, porque no hay lugar 0.
+
+### Dos términos bastan {#c2-dos-terminos}
+
+No hace falta conocer el primer término para hallar una sucesión aritmética. Si se conocen los términos de un lugar $m$ y de un lugar $p$ más adelante, entre ellos hay $p - m$ pasos, y cada uno suma $d$:
+
+$$
+a_p = a_m + (p-m)d
+$$
+
+Al despejar, $d$ es lo que cambian los términos, dividido entre los pasos:
+
+$$
+d = \frac{a_p - a_m}{p - m}
+$$
+
+Es la pendiente entre los dos puntos $(m, a_m)$ y $(p, a_p)$. Los lugares tienen que ser distintos, para no dividir entre 0. Con $d$ se regresa a $a_1$.
+
+**Un ejemplo.** En una sucesión aritmética, $a_7 = 12$ y $a_{16} = 66$. Del lugar 7 al lugar 16 hay $16 - 7 = 9$ pasos, y los términos cambian $66 - 12 = 54$:
+
+$$
+d = \frac{66 - 12}{16 - 7} = \frac{54}{9} = 6
+$$
+
+Del lugar 7 al lugar 1 se regresan 6 pasos, y en cada uno se resta 6:
+
+$$
+a_1 = 12 - 6 \cdot 6 = -24
+$$
+
+La fórmula es
+
+$$
+\begin{aligned}
+a_n &= -24 + (n-1) \cdot 6 \\
+&= -24 + 6n - 6 \\
+&= 6n - 30
+\end{aligned}
+$$
+
+Da los dos términos conocidos, y también cualquier otro, como el del lugar 50:
+
+$$
+\begin{aligned}
+a_7 &= 6 \cdot 7 - 30 = 12 \\
+a_{16} &= 6 \cdot 16 - 30 = 66 \\
+a_{50} &= 6 \cdot 50 - 30 = 270
+\end{aligned}
+$$
+
+También se puede ver como el sistema $a_1 + 6d = 12$, $a_1 + 15d = 66$: al restar la primera ecuación de la segunda queda $9d = 54$.
+
+### ¿En qué lugar está? {#c2-lugar}
+
+Se trabaja como en la [sección 1 de la L07](l07_concept_sucesiones_sumatoria.qmd#c1-lugar): se iguala la fórmula al número y se resuelve para $n$. El número es un término si la solución es un número natural. En una sucesión aritmética con $d \neq 0$ la ecuación es de primer grado, así que un número está, a lo más, en un lugar.
+
+**La meta de Valeria.** ¿En qué sesión corre 10 km?
+
+$$
+\begin{aligned}
+0.5n + 1.5 &= 10 \\
+0.5n &= 8.5 && \text{se resta 1.5} \\
+n &= 17 && \text{se divide entre 0.5}
+\end{aligned}
+$$
+
+Valeria corre los 10 km en la sesión 17. Es la respuesta a la primera pregunta del plan.
+
+**¿Está $-100$ en la lista que baja?**
+
+$$
+\begin{aligned}
+47 - 7n &= -100 \\
+-7n &= -147 && \text{se resta 47} \\
+n &= 21 && \text{se divide entre } {-7}
+\end{aligned}
+$$
+
+Sí: es el término del lugar 21.
+
+**¿Y el 0?** La ecuación $47 - 7n = 0$ da
+
+$$
+n = \frac{47}{7} \approx 6.71
+$$
+
+que no es un número natural. El 0 no está en la lista. La solución cae entre los lugares 6 y 7, y los términos de esos lugares quedan uno a cada lado de 0:
+
+$$
+\begin{aligned}
+a_6 &= 47 - 7 \cdot 6 = 5 \\
+a_7 &= 47 - 7 \cdot 7 = -2
+\end{aligned}
+$$
+
+## 3. La suma
+
+[]{#c3-parejas}La segunda pregunta de Valeria pide una suma de 17 términos. Hay una manera de hallarla sin sumar uno por uno: escribir la suma dos veces, la segunda en el orden contrario. Probemos primero con cinco términos: 4, 7, 10, 13 y 16.
+
+$$
+\begin{array}{rcccccccccc}
+S_5 & = & 4 & + & 7 & + & 10 & + & 13 & + & 16 \\
+S_5 & = & 16 & + & 13 & + & 10 & + & 7 & + & 4 \\
+\hline
+2S_5 & = & 20 & + & 20 & + & 20 & + & 20 & + & 20
+\end{array}
+$$
+
+Todas las columnas suman 20. De una columna a la siguiente, el término de arriba sube 3 y el de abajo baja 3, así que la suma no cambia. Hay 5 columnas:
+
+$$
+\begin{aligned}
+2S_5 &= 5 \cdot 20 = 100 \\[6pt]
+S_5 &= \frac{100}{2} = 50
+\end{aligned}
+$$
+
+![La suma 4 + 7 + 10 + 13 + 16, escrita dos veces: en azul, en su orden; en anaranjado, en el orden contrario.](assets/l08_parejas.svg){#fig-l08-parejas width="100%" fig-alt="Cinco barras, en los lugares 1 a 5, cada una con dos partes. Las partes de abajo, azules, miden 4, 7, 10, 13 y 16. Las de arriba, anaranjadas, miden 16, 13, 10, 7 y 4. Todas las barras llegan a la altura 20, marcada con una recta gris discontinua."}
+
+En la figura, de una barra a la siguiente la parte azul crece 3 y la anaranjada se achica 3. Las cinco barras llegan a la misma altura, 20.
+
+**Con $n$ términos** pasa lo mismo. La suma, y debajo la misma suma en el orden contrario, son
+
+$$
+\begin{aligned}
+S_n &= a_1 + (a_1 + d) + \cdots + (a_n - d) + a_n \\
+S_n &= a_n + (a_n - d) + \cdots + (a_1 + d) + a_1
+\end{aligned}
+$$
+
+La primera columna suma $a_1 + a_n$. De una columna a la siguiente se suma $d$ arriba y se resta $d$ abajo, así que todas suman $a_1 + a_n$. Como hay $n$ columnas,
+
+$$
+2S_n = n(a_1 + a_n)
+$$
+
+y al dividir entre 2 queda la fórmula.
+
+:::: {.callout-note title="La suma de los primeros n términos de una sucesión aritmética"}
+$$
+S_n = \frac{n(a_1 + a_n)}{2}
+$$
+
+Es el número de términos, por la suma del primero y el último, dividido entre 2.
+::::
+
+También sirve si $n$ es impar. La columna del medio tiene entonces el mismo término dos veces, como $10 + 10$ en el ejemplo, y suma lo mismo que las otras.
+
+Con los términos $1, 2, \ldots, n$, el primero es 1 y el último es $n$. La fórmula da $\frac{n(n+1)}{2}$, la misma de la [sección 2 de la L07](l07_concept_sucesiones_sumatoria.qmd#c2-dos-formulas).
+
+**El total de Valeria.** En las primeras 17 sesiones, el primer término es 2 y el último es 10:
+
+$$
+S_{17} = \frac{17(2 + 10)}{2} = \frac{17 \cdot 12}{2} = 102
+$$
+
+Contando la sesión de la meta, Valeria ha corrido 102 km en total. Es la respuesta a la segunda pregunta.
+
+### Dos fórmulas para una suma {#c3-formulas}
+
+La fórmula anterior pide el último término. Si no se conoce, se escribe $a_1 + (n-1)d$ en el lugar de $a_n$. Entonces $a_1 + a_n$ es
+
+$$
+a_1 + a_1 + (n-1)d = 2a_1 + (n-1)d
+$$
+
+y la suma queda
+
+$$
+S_n = \frac{n}{2}\left[2a_1 + (n-1)d\right]
+$$
+
+Es la misma fórmula, escrita con otros datos. Cuál usar depende de lo que se conoce: el último término o $d$.
+
+**(1)** La suma de los primeros 24 términos de la sucesión aritmética $-5, -1, 3, \ldots$ Se conocen $a_1 = -5$ y $d = -1 - (-5) = 4$:
+
+$$
+\begin{aligned}
+S_{24} &= \frac{24}{2}\left[2(-5) + 23 \cdot 4\right] \\[6pt]
+&= 12\left[-10 + 92\right] \\
+&= 12 \cdot 82 \\
+&= 984
+\end{aligned}
+$$
+
+Con la otra fórmula primero se halla el último término, y la suma es la misma:
+
+$$
+\begin{aligned}
+a_{24} &= -5 + 23 \cdot 4 = 87 \\[6pt]
+S_{24} &= \frac{24(-5 + 87)}{2} = 984
+\end{aligned}
+$$
+
+**(2)** Una suma escrita con la notación de suma:
+
+$$
+\sum_{k=1}^{30} (6k - 1)
+$$
+
+De un valor de $k$ al siguiente, el término sube 6: los términos forman una sucesión aritmética. El primero, con $k = 1$, es $6 \cdot 1 - 1 = 5$. El último, con $k = 30$, es $6 \cdot 30 - 1 = 179$. Son 30 términos:
+
+$$
+S_{30} = \frac{30(5 + 179)}{2} = \frac{30 \cdot 184}{2} = 2760
+$$
+
+### Contar antes de sumar {#c3-contar}
+
+Las dos fórmulas piden cuántos términos se suman. A veces ese número no se da, y hay que contarlos. Si se conocen el primero, el último y $d$, con $d \neq 0$, se cuentan los pasos:
+
+$$
+\text{pasos} = \frac{\text{último} - \text{primero}}{d}
+$$
+
+:::: {.callout-important title="Los términos son los pasos más 1"}
+Cada paso lleva a un término nuevo, y falta contar el primero, al que no se llega con ningún paso.
+::::
+
+Con la notación $\sum_{k=m}^{n}$ se cuentan los valores de $k$: son $n - m + 1$, como en la [sección 4 de la L07](l07_concept_sucesiones_sumatoria.qmd#c4-leer).
+
+**(1)** Una suma escrita con "$\cdots$", de términos que suben 5:
+
+$$
+18 + 23 + 28 + \cdots + 123
+$$
+
+Se cuentan los pasos, y después los términos:
+
+$$
+\frac{123 - 18}{5} = \frac{105}{5} = 21
+$$
+
+Son 21 pasos, así que hay $21 + 1 = 22$ términos. La suma es
+
+$$
+S_{22} = \frac{22(18 + 123)}{2} = \frac{22 \cdot 141}{2} = 1551
+$$
+
+**(2)** Una suma que no empieza en $k = 1$:
+
+$$
+\sum_{k=4}^{20} (9 - 2k)
+$$
+
+De un valor de $k$ al siguiente, el término baja 2: los términos forman una sucesión aritmética. En la fórmula de la suma, "$a_1$" es el primer término que se suma, aquí el de $k = 4$:
+
+- el primero es $9 - 2 \cdot 4 = 1$;
+- el último es $9 - 2 \cdot 20 = -31$;
+- hay $20 - 4 + 1 = 17$ términos.
+
+La suma es
+
+$$
+\frac{17(1 + (-31))}{2} = \frac{17(-30)}{2} = -255
+$$
+
+### ¿Cuántos términos dan esa suma? {#c3-cuantos}
+
+Ahora se conoce el total y se busca $n$. La segunda fórmula, igualada al total, es una ecuación en $n$, de segundo grado si $d \neq 0$. Como $n$ cuenta términos, solo sirven las soluciones que son números naturales.
+
+En el plan de Valeria, $a_1 = 2$ y $d = 0.5$:
+
+$$
+\begin{aligned}
+S_n &= \frac{n}{2}\left[4 + (n-1) \cdot 0.5\right] \\[6pt]
+&= \frac{n}{2}\left[0.5n + 3.5\right] \\[6pt]
+&= \frac{n}{2} \cdot \frac{n + 7}{2} && 0.5n + 3.5 \text{ es la mitad de } n + 7 \\[6pt]
+&= \frac{n(n + 7)}{4}
+\end{aligned}
+$$
+
+**¿Después de cuántas sesiones ha corrido 65 km en total?** La ecuación es $\frac{n(n+7)}{4} = 65$. Al multiplicar por 4 y pasar todo a un lado queda $n^2 + 7n - 260 = 0$. La fórmula cuadrática, con el signo positivo, da
+
+$$
+\begin{aligned}
+n &= \frac{-7 + \sqrt{\vphantom{\big(}7^2 - 4(1)(-260)}}{2(1)} \\[12pt]
+&= \frac{-7 + \sqrt{1089}}{2} \\[6pt]
+&= \frac{-7 + 33}{2} \\[6pt]
+&= 13
+\end{aligned}
+$$
+
+Con el signo negativo sale $-20$, que se rechaza porque $n$ es un número de sesiones. Valeria ha corrido 65 km en total después de 13 sesiones.
+
+**¿En qué sesión pasa de 80 km en total?** La ecuación $\frac{n(n+7)}{4} = 80$ se convierte en $n^2 + 7n - 320 = 0$. Una solución es negativa; la otra es
+
+$$
+\begin{aligned}
+n &= \frac{-7 + \sqrt{\vphantom{\big(}7^2 - 4(1)(-320)}}{2(1)} \\[12pt]
+&= \frac{-7 + \sqrt{1329}}{2} \\[6pt]
+&\approx 14.7
+\end{aligned}
+$$
+
+Ninguna es un número natural: no hay una sesión en que el total sea exactamente 80 km. La solución positiva cae entre 14 y 15, y se prueban esos dos lugares:
+
+$$
+\begin{aligned}
+S_{14} &= \frac{14 \cdot 21}{4} = 73.5 \\[6pt]
+S_{15} &= \frac{15 \cdot 22}{4} = 82.5
+\end{aligned}
+$$
+
+Valeria pasa de 80 km en total en la sesión 15.
+
+## 4. En una situación
+
+[]{#c4-modelo}En una situación hay que hallar $a_1$ y $d$ en lo que se cuenta. Antes de usar la fórmula se toman tres decisiones:
+
+1. qué mide $a_n$, y en qué momento;
+2. cuánto es $a_1$, el término del lugar 1;
+3. cuánto es $d$, con su signo.
+
+Después queda una pregunta más: hasta qué lugar tiene sentido el modelo.
+
+**La cisterna.** Cuando empieza un corte de agua, una cisterna tiene 600 galones. En la casa se usan 45 galones cada día.
+
+*Qué mide $a_n$.* Los galones que quedan al final del día $n$.
+
+*Cuánto es $a_1$.* Lo que queda al final del día 1. No son los 600 galones, porque al final del día 1 ya se usaron 45:
+
+$$
+a_1 = 600 - 45 = 555
+$$
+
+*Cuánto es $d$.* Cada día quedan 45 galones menos que el anterior: $d = -45$. Al final de los días 1, 2 y 3 quedan 555, 510 y 465 galones.
+
+:::: {.callout-important title="Lo que hay al empezar no siempre es el primer término"}
+Primero se decide qué es el lugar 1. Aquí es el final del día 1, y los 600 galones son de antes.
+::::
+
+La fórmula es
+
+$$
+\begin{aligned}
+a_n &= 555 + (n-1)(-45) \\
+&= 555 - 45n + 45 \\
+&= 600 - 45n
+\end{aligned}
+$$
+
+*¿Hasta cuándo alcanza el agua?* Se busca cuándo quedan 0 galones:
+
+$$
+\begin{aligned}
+600 - 45n &= 0 \\
+45n &= 600 && \text{se suma } 45n \\[6pt]
+n &= \frac{40}{3} && \text{se divide entre 45}
+\end{aligned}
+$$
+
+La solución está entre 13 y 14. En esos dos días la fórmula da
+
+$$
+\begin{aligned}
+a_{13} &= 600 - 45 \cdot 13 = 15 \\
+a_{14} &= 600 - 45 \cdot 14 = -30
+\end{aligned}
+$$
+
+Al final del día 13 quedan 15 galones, que no alcanzan para otro día completo: el agua se acaba el día 14. No puede haber $-30$ galones en una cisterna. Ese número negativo dice que el modelo ya no tiene sentido en el lugar 14.
+
+### ¿Un término o una suma? {#c4-comparar}
+
+"¿Cuánto en la semana $n$?" pide un término. "¿Cuánto en total, en $n$ semanas?" pide una suma. Una oferta puede ganar en una pregunta y perder en la otra.
+
+**Dos empleos a tiempo parcial.** El empleo A paga \$120 la primera semana, y cada semana paga \$10 más que la anterior. El empleo B paga \$150 la primera semana, y cada semana paga \$5 más que la anterior. Sean $a_n$ y $b_n$ las pagas de la semana $n$, en dólares:
+
+$$
+\begin{aligned}
+a_n &= 120 + (n-1) \cdot 10 = 110 + 10n \\
+b_n &= 150 + (n-1) \cdot 5 = 145 + 5n
+\end{aligned}
+$$
+
+**¿En qué semana pagan lo mismo?** Se igualan los términos:
+
+$$
+\begin{aligned}
+110 + 10n &= 145 + 5n \\
+5n &= 35 && \text{se restan } 110 \text{ y } 5n \\
+n &= 7 && \text{se divide entre 5}
+\end{aligned}
+$$
+
+En la semana 7 los dos pagan \$180. Antes de esa semana paga más B; después, paga más A.
+
+**¿Después de cuántas semanas se ha ganado lo mismo en total?** Se igualan las sumas, con la segunda fórmula:
+
+$$
+\frac{n}{2}\left[240 + 10(n-1)\right] = \frac{n}{2}\left[300 + 5(n-1)\right]
+$$
+
+Como $n \neq 0$, se pueden dividir los dos lados entre $\frac{n}{2}$:
+
+$$
+\begin{aligned}
+240 + 10(n-1) &= 300 + 5(n-1) \\
+5(n-1) &= 60 && \text{se restan } 240 \text{ y } 5(n-1) \\
+n - 1 &= 12 && \text{se divide entre 5} \\
+n &= 13 && \text{se suma 1}
+\end{aligned}
+$$
+
+El total de A en 13 semanas es
+
+$$
+\frac{13}{2}\left[240 + 10 \cdot 12\right] = \frac{13}{2} \cdot 360 = 2340
+$$
+
+y el de B es el mismo. Después de 13 semanas, en cada empleo se han ganado \$2340. A paga más desde la semana 8, pero necesita las semanas 8 a 13 para compensar lo que pagó de menos en las primeras seis.
+
+**¿Cuál conviene?** Depende de cuánto tiempo se va a trabajar:
+
+| Semanas | Total de A | Total de B | Gana más en total |
+|---|---|---|---|
+| 10 | \$1650 | \$1725 | B |
+| 16 | \$3120 | \$3000 | A |
+
+A quien trabaje 10 semanas le conviene B, aunque en la semana 10 la paga de A es mayor. A quien trabaje 16 semanas le conviene A.
+
+## Para leer después {#leer-despues}
+
+### El promedio y el término del medio
+
+La fórmula de la suma también se puede escribir así:
+
+$$
+S_n = n \cdot \frac{a_1 + a_n}{2}
+$$
+
+Es el número de términos, por el promedio del primero y el último. Como el promedio de todos los términos es su suma dividida entre $n$, ese es también el promedio de todos.
+
+Si el número de términos es impar, hay un término en el medio, a tantos pasos del primero como del último. Del primero a él se suma lo mismo que de él al último, así que ese término es el promedio.
+
+En el plan de Valeria, el promedio de las 17 sesiones es
+
+$$
+\frac{2 + 10}{2} = 6
+$$
+
+El lugar del medio es el 9, a 8 pasos del 1 y a 8 pasos del 17, y $a_9 = 6$. El total es el mismo que si hubiera corrido 6 km en cada una de las 17 sesiones: $17 \cdot 6 = 102$.
+
+### Una suma que se repite
+
+La sucesión aritmética $24, 18, 12, 6, 0, -6, -12, -18, \ldots$ baja, pasa por 0 y sigue con términos negativos. Estas son sus sumas parciales:
+
+| $n$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| $a_n$ | 24 | 18 | 12 | 6 | 0 | $-6$ | $-12$ | $-18$ |
+| $S_n$ | 24 | 42 | 54 | 60 | 60 | 54 | 42 | 24 |
+
+Las sumas suben mientras se suman términos positivos, no cambian al sumar 0 y bajan cuando los términos son negativos. Por eso un mismo total puede aparecer dos veces. Con $a_1 = 24$ y $d = -6$,
+
+$$
+\begin{aligned}
+S_n &= \frac{n}{2}\left[48 + (n-1)(-6)\right] \\[6pt]
+&= \frac{n}{2}\left[54 - 6n\right] \\[6pt]
+&= 27n - 3n^2
+\end{aligned}
+$$
+
+¿Cuántos términos suman 54?
+
+$$
+\begin{aligned}
+27n - 3n^2 &= 54 \\
+n^2 - 9n + 18 &= 0 && \text{se pasa todo a un lado y se divide entre 3} \\
+(n - 3)(n - 6) &= 0 && \text{se factoriza} \\
+n &= 3 \quad \text{o} \quad n = 6
+\end{aligned}
+$$
+
+Las dos soluciones son números naturales, y ninguna se rechaza: los primeros 3 términos suman 54, y los primeros 6 también. Entre una suma y la otra se añaden los términos de los lugares 4, 5 y 6, que suman $6 + 0 + (-6) = 0$.
+
+## Errores comunes {#errores-comunes}
+
+1. **Dar un paso de más: $a_1 + nd$.** En la lista $40, 33, 26, \ldots$, del lugar 1 al lugar 60 hay 59 pasos, no 60. El término es $40 + 59(-7) = -373$. Con 60 pasos sale $40 + 60(-7) = -380$, que es el del lugar 61.
+
+2. **Restar al revés para hallar $d$.** En la misma lista, el primero menos el segundo es $40 - 33 = 7$. Con $d = 7$, el segundo término sería $40 + 7 = 47$, y es 33. La diferencia común es $33 - 40 = -7$: si la lista baja, $d$ es negativa.
+
+3. **Dar los pasos como número de términos.** En $18 + 23 + 28 + \cdots + 123$ hay 21 pasos y 22 términos. La suma es $\frac{22 \cdot 141}{2} = 1551$. Con 21 sale $\frac{21 \cdot 141}{2} = 1480.5$, que no puede ser: una suma de números enteros es un número entero.
+
+4. **Usar la fórmula de la suma con una sucesión que no es aritmética.** La suma $1 + 4 + 9 + 16 + 25$ es 55. La fórmula daría $\frac{5(1 + 25)}{2} = 65$. Falla porque las columnas no suman lo mismo: la primera es $1 + 25 = 26$ y la segunda, $4 + 16 = 20$.
+
+## Pregunta frecuente {#pregunta-frecuente}
+
+**¿Cuál de las dos fórmulas de la suma hay que recordar?** Basta una, la del primero y el último: $S_n = \frac{n(a_1 + a_n)}{2}$. La otra es la misma, con $a_n$ escrito con $d$. Qué hacer depende de lo que se conoce:
+
+| Qué se conoce | Qué hacer |
+|---|---|
+| el primero, el último y cuántos son | usar la primera fórmula |
+| el primero, $d$ y cuántos son | usar la segunda, o hallar $a_n$ y usar la primera |
+| el primero, el último y $d$, con ${d \neq 0}$ | contar los términos y usar la primera |
+| el primero, $d$ y el total | usar la segunda, como una ecuación para $n$ |
+
+## Ejercicios
+
+- En la [página de ejercicios](l08_exercises_sucesiones_aritmeticas.qmd):
+    - [La diferencia común](l08_exercises_sucesiones_aritmeticas.qmd#sec-diferencia) (Ejercicios 1 a 3): decidir si una lista o una fórmula es de una sucesión aritmética, y qué pasa con el término del medio.
+    - [El n-ésimo término](l08_exercises_sucesiones_aritmeticas.qmd#sec-termino) (Ejercicios 4 a 8): términos lejanos, gráficas, la sucesión desde dos términos, el lugar de un número y lo que sigue siendo aritmético.
+    - [La suma](l08_exercises_sucesiones_aritmeticas.qmd#sec-suma) (Ejercicios 9 a 13): sumar los primeros términos, contar antes de sumar, cuántos términos dan una suma, y de la suma a la sucesión.
+    - [Situaciones](l08_exercises_sucesiones_aritmeticas.qmd#sec-situaciones) (Ejercicios 14 y 15): una torre de vasos y el pago de una deuda.
+    - [Juicio y transferencia](l08_exercises_sucesiones_aritmeticas.qmd#sec-juicio) (Ejercicios 16 a 18): ocho afirmaciones, dos contratos de alquiler y el papel de un rollo.
+    - [Casos especiales y errores comunes](l08_exercises_sucesiones_aritmeticas.qmd#sec-casos).
+- **Ejercicios del texto:** sección 12.2, impares 1-53 y 59-67.
+
+## Resumen
+
+| Idea | Notación | Qué dice |
+|---|---|---|
+| sucesión aritmética | ${a_n = a_{n-1} + d}$ para ${n \geq 2}$ | cada término, desde el segundo, es el anterior más un mismo número |
+| diferencia común | ${d = a_n - a_{n-1}}$ | un término menos el anterior; puede ser positiva, negativa o cero |
+| n-ésimo término | ${a_n = a_1 + (n-1)d}$ | del lugar 1 al lugar $n$ hay ${n - 1}$ pasos, y cada uno suma $d$ |
+| gráfica | ${y = dx + (a_1 - d)}$ | los puntos ${(n, a_n)}$, sin unir, están sobre esta recta, de pendiente $d$ |
+| desde dos términos | ${d = \dfrac{a_p - a_m}{p - m}}$ | lo que cambian los términos, dividido entre los pasos; los lugares son distintos |
+| lugar de un término, si ${d \neq 0}$ | ${a_1 + (n-1)d = \text{ el número}}$ | se resuelve ${a_n = \text{ el número}}$; $n$ tiene que ser natural |
+| suma de los primeros $n$ términos | ${S_n = \dfrac{n(a_1 + a_n)}{2}}$ | número de términos, por la suma del primero y el último, dividido entre 2 |
+| la misma suma, con $d$ | ${S_n = \dfrac{n}{2}\left[2a_1 + (n-1)d\right]}$ | sirve si no se conoce el último término |
+| cuántos términos hay, si ${d \neq 0}$ | ${\dfrac{\text{último} - \text{primero}}{d} + 1}$ | son los pasos más 1 |
+| cuántos términos dan una suma | ${S_n = \text{ el total}}$ | es una ecuación en $n$, de segundo grado si ${d \neq 0}$; solo sirven las soluciones naturales |
+
+## Ideas clave
+
+- Una sucesión es aritmética si cada término, desde el segundo, es el anterior más un mismo número $d$, la diferencia común. Para saberlo se mira la resta $a_n - a_{n-1}$: tiene que dar el mismo número para todo $n \geq 2$.
+- Del lugar 1 al lugar $n$ hay $n - 1$ pasos, y cada uno suma $d$: $a_n = a_1 + (n-1)d$. Por eso dos términos de lugares distintos deciden toda la sucesión aritmética: $d$ es lo que cambian los términos, dividido entre los pasos.
+- La suma de los primeros $n$ términos de una sucesión aritmética es $S_n = \frac{n(a_1 + a_n)}{2}$. Antes de usarla se cuentan los términos: son los pasos más 1.
+- En una situación, primero se decide qué es el lugar 1; después se hallan $a_1$ y $d$. La fórmula puede seguir donde la situación ya no tiene sentido.
+
+## Lecturas adicionales
+
+- **Texto del curso:** Stewart, Redlin y Watson, *Precálculo*, sexta edición, sección 12.2 (sucesiones aritméticas).

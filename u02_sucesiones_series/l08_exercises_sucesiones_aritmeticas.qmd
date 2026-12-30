@@ -1,0 +1,2225 @@
+---
+title: "Sucesiones aritméticas: diferencia común, n-ésimo término y suma: ejercicios"
+unit: "B"
+lesson: 8
+type: exercises
+tags: [sucesión aritmética, diferencia común, n-ésimo término, suma parcial]
+difficulty: introductory
+---
+
+# Sucesiones aritméticas: diferencia común, n-ésimo término y suma: ejercicios
+
+> **Página de conceptos:** [Sucesiones aritméticas: diferencia común, n-ésimo término y suma](l08_concept_sucesiones_aritmeticas.qmd). Léela primero.
+
+En esta página, $n$ es un lugar o un número de términos: un número natural, desde 1. Los valores se dan exactos, salvo donde
+aparece $\approx$. Intenta cada ejercicio antes de abrir la solución.
+
+## La diferencia común {#sec-diferencia}
+
+La [sección 1 de la página de conceptos](l08_concept_sucesiones_aritmeticas.qmd#c1-definicion) dice qué es una sucesión
+aritmética y qué es su diferencia común. También explica
+[cómo reconocer una](l08_concept_sucesiones_aritmeticas.qmd#c1-reconocer), desde una lista o desde una fórmula.
+
+#### Ejercicio 1 (Básico)
+
+Cada lista sigue el patrón que muestra. ¿Es aritmética? Si lo es, da $d$ y el término que sigue.
+
+**(a)** $21, 15, 9, 3, \ldots$
+
+**(b)** $\frac{1}{4}, 1, \frac{7}{4}, \frac{5}{2}, \ldots$
+
+**(c)** $64, 32, 16, 8, \ldots$
+
+**(d)** $-4, -4, -4, -4, \ldots$
+
+::: {.solucion}
+**Respuesta:** (a) sí, $d = -6$ y sigue $-3$; (b) sí, $d = \frac{3}{4}$ y sigue $\frac{13}{4}$; (c) no; (d) sí, $d = 0$ y
+sigue $-4$.
+
+En cada lista se resta a cada término el término anterior, en ese orden. Si todas las diferencias son iguales, la sucesión es
+aritmética, y ese número es $d$.
+
+**(a)** Las tres diferencias:
+
+$$
+\begin{aligned}
+15 - 21 &= -6 \\
+9 - 15 &= -6 \\
+3 - 9 &= -6
+\end{aligned}
+$$
+
+Son iguales: $d = -6$. El término que sigue es $3 + (-6) = -3$.
+
+**(b)** Con denominador 4, los términos son $\frac{1}{4}$, $\frac{4}{4}$, $\frac{7}{4}$ y $\frac{10}{4}$:
+
+$$
+\begin{aligned}
+\frac{4}{4} - \frac{1}{4} &= \frac{3}{4} \\[6pt]
+\frac{7}{4} - \frac{4}{4} &= \frac{3}{4} \\[6pt]
+\frac{10}{4} - \frac{7}{4} &= \frac{3}{4}
+\end{aligned}
+$$
+
+Son iguales: $d = \frac{3}{4}$. El término que sigue es $\frac{10}{4} + \frac{3}{4} = \frac{13}{4}$.
+
+**(c)** Las tres diferencias:
+
+$$
+\begin{aligned}
+32 - 64 &= -32 \\
+16 - 32 &= -16 \\
+8 - 16 &= -8
+\end{aligned}
+$$
+
+No son iguales, así que la sucesión no es aritmética. La lista tiene un patrón: cada término es la mitad del anterior. Pero lo
+que se suma en cada paso cambia.
+
+**(d)** Cada diferencia es $-4 - (-4) = 0$. Son iguales: $d = 0$. Que nada cambie no la descarta: en cada paso se suma lo
+mismo, 0. El término que sigue es $-4$.
+:::
+
+::: {.error-comun}
+Restar en el orden contrario. En (a), $21 - 15 = 6$ no es $d$. Si $d$ fuera 6, el segundo término sería el primero más 6:
+
+$$
+\begin{aligned}
+15 &= 21 + 6 && \text{Incorrecto: } 21 + 6 \text{ es } 27
+\end{aligned}
+$$
+
+La diferencia es un término menos el anterior. Aquí la lista baja, y $d$ es negativa:
+
+$$
+\begin{aligned}
+15 - 21 &= -6
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 2 (Intermedio)
+
+Para cada fórmula, halla $a_n - a_{n-1}$ (con $n \geq 2$) y decide si la sucesión es aritmética. Si lo es, da $a_1$ y $d$.
+
+**(a)** $a_n = 9 - 5n$
+
+**(b)** $a_n = n^2 - 7n$
+
+**(c)** $a_n = \frac{3n + 4}{2}$
+
+**(d)** $a_n = \log\left(3 \cdot 10^n\right)$
+
+::: {.solucion title="Pista"}
+En (d), escribe la resta de los dos logaritmos como un solo logaritmo.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $-5$: sí, con $a_1 = 4$ y $d = -5$; (b) $2n - 8$: no; (c) $\frac{3}{2}$: sí, con $a_1 = \frac{7}{2}$ y
+$d = \frac{3}{2}$; (d) $1$: sí, con $a_1 = \log 30$ y $d = 1$.
+
+El término $a_{n-1}$ se halla poniendo $n - 1$ en el lugar de $n$, entre paréntesis.
+
+**(a)** La resta $a_n - a_{n-1}$:
+
+$$
+\begin{aligned}
+9 - 5n - \left(9 - 5(n-1)\right) &= 9 - 5n - \left(9 - 5n + 5\right) \\
+&= 9 - 5n - 9 + 5n - 5 \\
+&= -5
+\end{aligned}
+$$
+
+El resultado no depende de $n$: la sucesión es aritmética, con $d = -5$ y $a_1 = 9 - 5 \cdot 1 = 4$.
+
+**(b)** La resta $a_n - a_{n-1}$:
+
+$$
+\begin{aligned}
+n^2 - 7n - \left((n-1)^2 - 7(n-1)\right) &= n^2 - 7n - \left(n^2 - 9n + 8\right) \\
+&= 2n - 8
+\end{aligned}
+$$
+
+El resultado depende de $n$, así que la sucesión no es aritmética. Se ve en sus tres primeros términos, $-6$, $-10$ y $-12$:
+primero baja 4 y después baja 2.
+
+**(c)** La resta $a_n - a_{n-1}$:
+
+$$
+\begin{aligned}
+\frac{3n + 4}{2} - \frac{3(n-1) + 4}{2} &= \frac{3n + 4 - 3n + 3 - 4}{2} \\[6pt]
+&= \frac{3}{2}
+\end{aligned}
+$$
+
+La sucesión es aritmética, con $d = \frac{3}{2}$ y $a_1 = \frac{3 \cdot 1 + 4}{2} = \frac{7}{2}$.
+
+**(d)** La resta de dos logaritmos es el logaritmo del cociente
+([leyes de logaritmos, sección 1 de la L04](../u01_exponenciales_logaritmos/l04_concept_leyes_logaritmos.qmd#c1-leyes)):
+
+$$
+\begin{aligned}
+\log\left(3 \cdot 10^n\right) - \log\left(3 \cdot 10^{n-1}\right) &= \log \frac{3 \cdot 10^n}{3 \cdot 10^{n-1}} && \text{ley del cociente} \\[6pt]
+&= \log 10 \\
+&= 1
+\end{aligned}
+$$
+
+La sucesión es aritmética, con $d = 1$ y $a_1 = \log(3 \cdot 10) = \log 30$. Dentro del logaritmo, cada paso multiplica por
+10; fuera, suma 1.
+:::
+
+::: {.error-comun}
+En (b), quitar los paréntesis de $a_{n-1}$ sin cambiar todos los signos:
+
+$$
+\begin{aligned}
+&n^2 - 7n - \left((n-1)^2 - 7(n-1)\right) \\
+&= n^2 - 7n - (n-1)^2 - 7(n-1) && \text{Incorrecto: queda } {-7}(n-1)
+\end{aligned}
+$$
+
+El signo menos de afuera cambia los dos términos de adentro, y $-7(n-1)$ pasa a $+7(n-1)$:
+
+$$
+\begin{aligned}
+n^2 - 7n - \left((n-1)^2 - 7(n-1)\right) &= n^2 - 7n - (n-1)^2 + 7(n-1) \\
+&= 2n - 8
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 3 (Avanzado)
+
+**(a)** ¿Para qué $x$ son $2x - 1$, $3x + 2$ y $5x - 3$, en ese orden, términos consecutivos de una sucesión aritmética?
+Escribe los términos.
+
+**(b)** Demuestra que, en toda sucesión aritmética, cada término desde el segundo es el promedio de sus dos vecinos:
+$a_n = \frac{a_{n-1} + a_{n+1}}{2}$.
+
+**(c)** Ahora al revés: si una sucesión cumple eso para todo $n \geq 2$, ¿es aritmética?
+
+::: {.solucion}
+**Respuesta:** (a) $x = 8$; los términos son 15, 26 y 37, con $d = 11$; (b) la demostración está abajo; (c) sí.
+
+**(a)** Las dos diferencias tienen que ser iguales: el segundo menos el primero, y el tercero menos el segundo.
+
+$$
+\begin{aligned}
+(3x + 2) - (2x - 1) &= (5x - 3) - (3x + 2) \\
+x + 3 &= 2x - 5 && \text{simplificar cada lado} \\
+x &= 8
+\end{aligned}
+$$
+
+Con $x = 8$, los términos son $2 \cdot 8 - 1 = 15$, $3 \cdot 8 + 2 = 26$ y $5 \cdot 8 - 3 = 37$. Las diferencias son
+$26 - 15 = 11$ y $37 - 26 = 11$.
+
+**(b)** Sea $d$ la diferencia común. El término anterior a $a_n$ es $a_n - d$, porque al sumarle $d$ da $a_n$. El que sigue es
+$a_n + d$, por la definición. Se suman los dos vecinos:
+
+$$
+\begin{aligned}
+(a_n - d) + (a_n + d) &= 2a_n && \text{la } d \text{ se cancela}
+\end{aligned}
+$$
+
+Así, $a_{n-1} + a_{n+1} = 2a_n$. Al dividir entre 2, $a_n$ es el promedio de sus vecinos. Se pide $n \geq 2$ porque el primer
+término no tiene término anterior.
+
+**(c)** Sí. Para todo $n \geq 2$, la condición dice que $2a_n = a_{n-1} + a_{n+1}$. Se resta $a_n$ y se resta $a_{n-1}$ en los
+dos lados:
+
+$$
+a_n - a_{n-1} = a_{n+1} - a_n
+$$
+
+A la izquierda está una diferencia, y a la derecha, la que le sigue. La primera diferencia es igual a la segunda ($n = 2$), la
+segunda a la tercera ($n = 3$), y así sin parar. Todas son iguales, y la sucesión es aritmética.
+
+La página de conceptos tiene una idea parecida, para la suma:
+[el promedio y el término del medio](l08_concept_sucesiones_aritmeticas.qmd#leer-despues).
+:::
+
+::: {.error-comun}
+En (a), igualar dos términos en vez de igualar las diferencias. De $2x - 1 = 3x + 2$ sale $x = -3$, y los términos son $-7$,
+$-7$ y $-18$. Las diferencias no son iguales:
+
+$$
+\begin{aligned}
+-7 - (-7) &= -18 - (-7) && \text{Incorrecto: } 0 \text{ no es } {-11}
+\end{aligned}
+$$
+
+En una sucesión aritmética se repite la diferencia; los términos son iguales solo si $d = 0$. Con $x = 8$:
+
+$$
+\begin{aligned}
+26 - 15 &= 37 - 26
+\end{aligned}
+$$
+:::
+
+## El n-ésimo término {#sec-termino}
+
+La [sección 2 de la página de conceptos](l08_concept_sucesiones_aritmeticas.qmd#c2-formula) explica por qué
+$a_n = a_1 + (n-1)d$. También explica [cómo es la gráfica](l08_concept_sucesiones_aritmeticas.qmd#c2-grafica),
+[cómo hallar la sucesión desde dos de sus términos](l08_concept_sucesiones_aritmeticas.qmd#c2-dos-terminos) y
+[cómo hallar el lugar de un término](l08_concept_sucesiones_aritmeticas.qmd#c2-lugar).
+
+#### Ejercicio 4 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Una sucesión aritmética empieza con 17, 26.
+
+**(a)** Halla los primeros cuatro términos.
+
+**(b)** Halla una fórmula para $a_n$.
+
+**(c)** Halla el término del lugar 45.
+
+**(d)** ¿Cuántos pasos hay del lugar 1 al lugar 45? ¿Por qué?
+
+::: {.guiado}
+El término del lugar 45 es $a_{45} =$ [$413$]{.casilla}
+
+::: {.paso}
+La diferencia común es $d =$ [$9$]{.casilla}
+:::
+
+::: {.paso}
+El término del lugar 45 se halla con
+
+- $a_1 + 45d$
+
+  Da 422. Del lugar 1 al lugar 45 hay 44 pasos, no 45. Ese es el término del lugar 46.
+- [$a_1 + 44d$]{.correcta}
+- $44d$
+
+  Da 396. Eso es solo lo que la sucesión cambia en 44 pasos. Falta el primer término, de donde se empieza.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $a_1 = 17$, $a_2 = 26$, $a_3 = 35$ y $a_4 = 44$; (b) $a_n = 9n + 8$; (c) $a_{45} = 413$; (d) 44 pasos.
+
+**(a)** La diferencia común es el segundo término menos el primero, y se suma otra vez en cada paso:
+
+$$
+\begin{aligned}
+d &= 26 - 17 = 9 \\
+a_3 &= 26 + 9 = 35 \\
+a_4 &= 35 + 9 = 44
+\end{aligned}
+$$
+
+**(b)** Se ponen $a_1 = 17$ y $d = 9$ en $a_n = a_1 + (n-1)d$:
+
+$$
+\begin{aligned}
+a_n &= 17 + (n-1) \cdot 9 \\
+&= 17 + 9n - 9 && \text{distribuir el } 9 \\
+&= 9n + 8
+\end{aligned}
+$$
+
+En $n = 1$ da 17, y en $n = 2$ da 26, como en la lista.
+
+**(c)** Hasta el lugar 45 se suma 44 veces la diferencia:
+
+$$
+\begin{aligned}
+a_{45} &= 17 + 44 \cdot 9 \\
+&= 17 + 396 \\
+&= 413
+\end{aligned}
+$$
+
+La fórmula de (b) da lo mismo: $9 \cdot 45 + 8 = 413$.
+
+**(d)** Hay 44 pasos, uno menos que el lugar. El primer término está ahí antes de dar un paso, y cada uno de los otros 44
+lugares pide un paso.
+:::
+
+::: {.error-comun}
+Contar el lugar en vez de los pasos:
+
+$$
+\begin{aligned}
+17 + 44 \cdot 9 &= 17 + 45 \cdot 9 && \text{Incorrecto: son 44 pasos, no 45}
+\end{aligned}
+$$
+
+El lado derecho es 422, un paso de más. Una prueba rápida es hacer lo mismo con el lugar 2. Del primer término al segundo hay
+un solo paso:
+
+$$
+\begin{aligned}
+a_2 &= 17 + 1 \cdot 9 = 26
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Una sucesión aritmética empieza con 50, 42.
+
+**(a)** Halla los primeros cuatro términos.
+
+**(b)** Halla una fórmula para $a_n$.
+
+**(c)** Halla el término del lugar 33.
+
+**(d)** ¿Cuántos pasos hay del lugar 1 al lugar 33? ¿Por qué?
+
+::: {.guiado}
+El término del lugar 33 es $a_{33} =$ [$-206$]{.casilla}
+
+::: {.paso}
+La diferencia común es $d =$ [$-8$]{.casilla}
+:::
+
+::: {.paso}
+El término del lugar 33 se halla con
+
+- [$a_1 + 32d$]{.correcta}
+- $a_1 + 33d$
+
+  Da $-214$. Del lugar 1 al lugar 33 hay 32 pasos, no 33. Ese es el término del lugar 34.
+- $32d$
+
+  Da $-256$. Eso es solo lo que la sucesión cambia en 32 pasos. Falta el primer término, de donde se empieza.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $a_1 = 50$, $a_2 = 42$, $a_3 = 34$ y $a_4 = 26$; (b) $a_n = 58 - 8n$; (c) $a_{33} = -206$; (d) 32 pasos.
+
+**(a)** La diferencia común es el segundo término menos el primero:
+
+$$
+\begin{aligned}
+d &= 42 - 50 = -8 \\
+a_3 &= 42 - 8 = 34 \\
+a_4 &= 34 - 8 = 26
+\end{aligned}
+$$
+
+**(b)** Se ponen $a_1 = 50$ y $d = -8$ en $a_n = a_1 + (n-1)d$:
+
+$$
+\begin{aligned}
+a_n &= 50 + (n-1) \cdot (-8) \\
+&= 50 - 8n + 8 && \text{distribuir el } {-8} \\
+&= 58 - 8n
+\end{aligned}
+$$
+
+**(c)** Hasta el lugar 33 se suma 32 veces la diferencia:
+
+$$
+\begin{aligned}
+a_{33} &= 50 + 32 \cdot (-8) \\
+&= 50 - 256 \\
+&= -206
+\end{aligned}
+$$
+
+**(d)** Hay 32 pasos, uno menos que el lugar. El primer término está ahí antes de dar un paso, y cada uno de los otros 32
+lugares pide un paso.
+:::
+::::
+
+:::: {.variante}
+Una sucesión aritmética empieza con $-9$, $-3$.
+
+**(a)** Halla los primeros cuatro términos.
+
+**(b)** Halla una fórmula para $a_n$.
+
+**(c)** Halla el término del lugar 52.
+
+**(d)** ¿Cuántos pasos hay del lugar 1 al lugar 52? ¿Por qué?
+
+::: {.guiado}
+El término del lugar 52 es $a_{52} =$ [$297$]{.casilla}
+
+::: {.paso}
+La diferencia común es $d =$ [$6$]{.casilla}
+:::
+
+::: {.paso}
+El término del lugar 52 se halla con
+
+- $51d$
+
+  Da 306. Eso es solo lo que la sucesión cambia en 51 pasos. Falta el primer término, de donde se empieza.
+- $a_1 + 52d$
+
+  Da 303. Del lugar 1 al lugar 52 hay 51 pasos, no 52. Ese es el término del lugar 53.
+- [$a_1 + 51d$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $a_1 = -9$, $a_2 = -3$, $a_3 = 3$ y $a_4 = 9$; (b) $a_n = 6n - 15$; (c) $a_{52} = 297$; (d) 51 pasos.
+
+**(a)** La diferencia común es el segundo término menos el primero:
+
+$$
+\begin{aligned}
+d &= -3 - (-9) = 6 \\
+a_3 &= -3 + 6 = 3 \\
+a_4 &= 3 + 6 = 9
+\end{aligned}
+$$
+
+**(b)** Se ponen $a_1 = -9$ y $d = 6$ en $a_n = a_1 + (n-1)d$:
+
+$$
+\begin{aligned}
+a_n &= -9 + (n-1) \cdot 6 \\
+&= -9 + 6n - 6 && \text{distribuir el } 6 \\
+&= 6n - 15
+\end{aligned}
+$$
+
+**(c)** Hasta el lugar 52 se suma 51 veces la diferencia:
+
+$$
+\begin{aligned}
+a_{52} &= -9 + 51 \cdot 6 \\
+&= -9 + 306 \\
+&= 297
+\end{aligned}
+$$
+
+**(d)** Hay 51 pasos, uno menos que el lugar. El primer término está ahí antes de dar un paso, y cada uno de los otros 51
+lugares pide un paso.
+:::
+::::
+:::::
+
+#### Ejercicio 5 (Intermedio)
+
+La figura muestra los primeros cinco términos de tres sucesiones, A, B y C.
+
+![Los primeros cinco términos de las sucesiones A, B y C.](assets/l08_exercises_ej5.svg){#fig-l08-ej5 width="100%" fig-alt="Tres gráficas de puntos azules sueltos, tituladas A, B y C, con n de 0 a 6 en el eje horizontal y valores de -5 a 12 en el vertical. Cada una tiene cinco puntos, en n = 1 a 5. En A, las alturas son -1, 2, 5, 8 y 11. En B, las alturas son 9, 7, 5, 3 y 1. En C, las alturas son 1, 2, 4, 7 y 11."}
+
+**(a)** Una de las tres no es aritmética. ¿Cuál es, y cómo se ve?
+
+**(b)** Da $d$ y una fórmula para cada una de las otras dos. ¿Qué hace $d$ en la gráfica?
+
+**(c)** Un compañero dibuja la recta de la sucesión aritmética que sube, la extiende hasta el eje vertical y dice: "la sucesión
+empieza ahí". ¿Qué número es ese, y por qué no es un término?
+
+::: {.solucion}
+**Respuesta:** (a) C; (b) A tiene $d = 3$ y fórmula $3n - 4$, y B tiene $d = -2$ y fórmula $11 - 2n$; $d$ es la pendiente de la
+recta; (c) $-4$, que no es un término porque no hay lugar 0.
+
+**(a)** Los puntos de C no están sobre una recta: cada vez suben más. Sus alturas son 1, 2, 4, 7 y 11, y las diferencias son 1,
+2, 3 y 4. Los puntos de A están sobre una recta, y los de B, sobre otra.
+
+**(b)** De un punto de A al siguiente se sube 3; de un punto de B al siguiente se baja 2. El primer término de A es $-1$, y el de
+B es 9.
+
+Para A:
+
+$$
+\begin{aligned}
+-1 + (n-1) \cdot 3 &= 3n - 4
+\end{aligned}
+$$
+
+Para B:
+
+$$
+\begin{aligned}
+9 + (n-1) \cdot (-2) &= 11 - 2n
+\end{aligned}
+$$
+
+Las dos fórmulas son $d$ por $n$ más un número fijo, como la ecuación $y = mx + b$ de una recta. Por eso los puntos de cada una están
+sobre una recta. En la gráfica, $d$ es la pendiente de la recta: lo que se sube o se baja por cada lugar
+([la gráfica, en la sección 2 de la página de conceptos](l08_concept_sucesiones_aritmeticas.qmd#c2-grafica)).
+
+**(c)** La que sube es A. Su recta llega al eje vertical en la altura que da la fórmula con 0:
+
+$$
+\begin{aligned}
+3 \cdot 0 - 4 &= -4
+\end{aligned}
+$$
+
+Es $a_1 - d = -1 - 3$, un paso antes del primer término. Ese punto es de la recta, pero no de la sucesión: no hay lugar 0. La
+sucesión empieza en $n = 1$, con $a_1 = -1$. Tomar la altura en 0 como $a_1$ es un error común.
+:::
+
+#### Ejercicio 6 (Intermedio)
+
+::::: {.variantes}
+:::: {.variante}
+En una sucesión aritmética, $a_6 = 40$ y $a_{15} = -5$.
+
+**(a)** Halla $d$ y $a_1$.
+
+**(b)** Halla una fórmula para $a_n$.
+
+**(c)** Halla $a_{30}$.
+
+::: {.guiado}
+El término del lugar 30 es $a_{30} =$ [$-80$]{.casilla}
+
+::: {.paso}
+Los pasos del lugar 6 al lugar 15 son [$9$]{.casilla}
+:::
+
+::: {.paso}
+La diferencia común es $d =$ [$-5$]{.casilla}
+:::
+
+::: {.paso}
+El primer término es $a_1 =$ [$65$]{.casilla}
+:::
+
+::: {.paso}
+El término del lugar 30 se halla con
+
+- $a_{15} + 30d$
+
+  Da $-155$. Ahí 30 es el lugar, no los pasos. Del lugar 15 al lugar 30 hay 15 pasos.
+- $a_1 + 30d$
+
+  Da $-85$. Del lugar 1 al lugar 30 hay 29 pasos, no 30.
+- [$a_{15} + 15d$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $d = -5$ y $a_1 = 65$; (b) $a_n = 70 - 5n$; (c) $a_{30} = -80$.
+
+**(a)** Primero, los pasos del lugar 6 al lugar 15 y lo que la sucesión cambia en ellos:
+
+$$
+\begin{aligned}
+15 - 6 &= 9 && \text{pasos} \\
+-5 - 40 &= -45 && \text{cambio}
+\end{aligned}
+$$
+
+Cada paso cambia $d$:
+
+$$
+\begin{aligned}
+9d &= -45 \\
+d &= -5 && \text{dividir entre los 9 pasos}
+\end{aligned}
+$$
+
+Del lugar 1 al lugar 6 hay 5 pasos, así que $a_6 = a_1 + 5d$:
+
+$$
+\begin{aligned}
+40 &= a_1 + 5 \cdot (-5) \\
+a_1 &= 65
+\end{aligned}
+$$
+
+**(b)** Se ponen $a_1$ y $d$ en la fórmula del n-ésimo término:
+
+$$
+\begin{aligned}
+a_n &= 65 + (n-1) \cdot (-5) \\
+&= 65 - 5n + 5 \\
+&= 70 - 5n
+\end{aligned}
+$$
+
+Con esta fórmula, $a_6 = 70 - 30 = 40$ y $a_{15} = 70 - 75 = -5$, como se dio.
+
+**(c)** Del lugar 15 al lugar 30 hay 15 pasos:
+
+$$
+\begin{aligned}
+a_{30} &= -5 + 15 \cdot (-5) \\
+&= -5 - 75 \\
+&= -80
+\end{aligned}
+$$
+
+La fórmula da lo mismo: $70 - 5 \cdot 30 = -80$.
+:::
+
+::: {.error-comun}
+Dividir entre un lugar, no entre los pasos. Con $\frac{-45}{15}$ sale $d = -3$. Se prueba desde $a_6$: 9 pasos después tiene que
+estar $a_{15}$, que es $-5$.
+
+$$
+\begin{aligned}
+40 + 9 \cdot (-3) &= -5 && \text{Incorrecto: da 13}
+\end{aligned}
+$$
+
+Con $\frac{-5}{15}$, el término dividido entre su lugar, sale $d = -\frac{1}{3}$, y tampoco llega. Lo que cambian los
+términos se divide entre los pasos que los separan:
+
+$$
+\begin{aligned}
+40 + 9 \cdot (-5) &= -5
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+En una sucesión aritmética, $a_3 = 2$ y $a_{11} = 14$.
+
+**(a)** Halla $d$ y $a_1$.
+
+**(b)** Halla una fórmula para $a_n$.
+
+**(c)** Halla $a_{21}$.
+
+::: {.guiado}
+El término del lugar 21 es $a_{21} =$ [$29$]{.casilla}
+
+::: {.paso}
+Los pasos del lugar 3 al lugar 11 son [$8$]{.casilla}
+:::
+
+::: {.paso}
+La diferencia común es $d =$ [$1.5$]{.casilla}
+:::
+
+::: {.paso}
+El primer término es $a_1 =$ [$-1$]{.casilla}
+:::
+
+::: {.paso}
+El término del lugar 21 se halla con
+
+- $a_{11} + 21d$
+
+  Da 45.5. Ahí 21 es el lugar, no los pasos. Del lugar 11 al lugar 21 hay 10 pasos.
+- [$a_{11} + 10d$]{.correcta}
+- $a_1 + 21d$
+
+  Da 30.5. Del lugar 1 al lugar 21 hay 20 pasos, no 21.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $d = 1.5$ y $a_1 = -1$; (b) $a_n = 1.5n - 2.5$; (c) $a_{21} = 29$.
+
+**(a)** Primero, los pasos del lugar 3 al lugar 11 y lo que la sucesión cambia en ellos:
+
+$$
+\begin{aligned}
+11 - 3 &= 8 && \text{pasos} \\
+14 - 2 &= 12 && \text{cambio}
+\end{aligned}
+$$
+
+Cada paso cambia $d$:
+
+$$
+\begin{aligned}
+8d &= 12 \\
+d &= 1.5 && \text{dividir entre los 8 pasos}
+\end{aligned}
+$$
+
+Del lugar 1 al lugar 3 hay 2 pasos, así que $a_3 = a_1 + 2d$:
+
+$$
+\begin{aligned}
+2 &= a_1 + 2 \cdot 1.5 \\
+a_1 &= -1
+\end{aligned}
+$$
+
+**(b)** Se ponen $a_1$ y $d$ en la fórmula del n-ésimo término:
+
+$$
+\begin{aligned}
+a_n &= -1 + (n-1) \cdot 1.5 \\
+&= -1 + 1.5n - 1.5 \\
+&= 1.5n - 2.5
+\end{aligned}
+$$
+
+**(c)** Del lugar 11 al lugar 21 hay 10 pasos:
+
+$$
+\begin{aligned}
+a_{21} &= 14 + 10 \cdot 1.5 \\
+&= 14 + 15 \\
+&= 29
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+En una sucesión aritmética, $a_8 = -9$ y $a_{20} = 51$.
+
+**(a)** Halla $d$ y $a_1$.
+
+**(b)** Halla una fórmula para $a_n$.
+
+**(c)** Halla $a_{35}$.
+
+::: {.guiado}
+El término del lugar 35 es $a_{35} =$ [$126$]{.casilla}
+
+::: {.paso}
+Los pasos del lugar 8 al lugar 20 son [$12$]{.casilla}
+:::
+
+::: {.paso}
+La diferencia común es $d =$ [$5$]{.casilla}
+:::
+
+::: {.paso}
+El primer término es $a_1 =$ [$-44$]{.casilla}
+:::
+
+::: {.paso}
+El término del lugar 35 se halla con
+
+- [$a_{20} + 15d$]{.correcta}
+- $a_{20} + 35d$
+
+  Da 226. Ahí 35 es el lugar, no los pasos. Del lugar 20 al lugar 35 hay 15 pasos.
+- $a_1 + 35d$
+
+  Da 131. Del lugar 1 al lugar 35 hay 34 pasos, no 35.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $d = 5$ y $a_1 = -44$; (b) $a_n = 5n - 49$; (c) $a_{35} = 126$.
+
+**(a)** Primero, los pasos del lugar 8 al lugar 20 y lo que la sucesión cambia en ellos:
+
+$$
+\begin{aligned}
+20 - 8 &= 12 && \text{pasos} \\
+51 - (-9) &= 60 && \text{cambio}
+\end{aligned}
+$$
+
+Cada paso cambia $d$:
+
+$$
+\begin{aligned}
+12d &= 60 \\
+d &= 5 && \text{dividir entre los 12 pasos}
+\end{aligned}
+$$
+
+Del lugar 1 al lugar 8 hay 7 pasos, así que $a_8 = a_1 + 7d$:
+
+$$
+\begin{aligned}
+-9 &= a_1 + 7 \cdot 5 \\
+a_1 &= -44
+\end{aligned}
+$$
+
+**(b)** Se ponen $a_1$ y $d$ en la fórmula del n-ésimo término:
+
+$$
+\begin{aligned}
+a_n &= -44 + (n-1) \cdot 5 \\
+&= -44 + 5n - 5 \\
+&= 5n - 49
+\end{aligned}
+$$
+
+**(c)** Del lugar 20 al lugar 35 hay 15 pasos:
+
+$$
+\begin{aligned}
+a_{35} &= 51 + 15 \cdot 5 \\
+&= 51 + 75 \\
+&= 126
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 7 (Intermedio)
+
+Dos sucesiones son aritméticas: $a_n$ empieza con 12, 19, 26, y $b_n$ empieza con 90, 86.5, 83.
+
+**(a)** ¿Es 250 un término de $a_n$? ¿Y 400? Si lo es, ¿en qué lugar está?
+
+**(b)** ¿Cuál es el primer término de $a_n$ mayor que 1000?
+
+**(c)** ¿Cuál es el primer término negativo de $b_n$?
+
+::: {.solucion title="Pista"}
+En (b), resuelve la ecuación $a_n = 1000$ y prueba los números naturales a cada lado de su solución.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) 250 sí, en el lugar 35; 400 no; (b) 1006, en el lugar 143; (c) $b_{27} = -1$.
+
+Primero, las fórmulas. En $a_n$, $d = 19 - 12 = 7$; en $b_n$, $d = 86.5 - 90 = -3.5$.
+
+Para $a_n$:
+
+$$
+\begin{aligned}
+12 + (n-1) \cdot 7 &= 7n + 5
+\end{aligned}
+$$
+
+Para $b_n$:
+
+$$
+\begin{aligned}
+90 + (n-1) \cdot (-3.5) &= 93.5 - 3.5n
+\end{aligned}
+$$
+
+**(a)** Se busca un lugar $n$ que dé 250:
+
+$$
+\begin{aligned}
+7n + 5 &= 250 \\
+7n &= 245 \\
+n &= 35
+\end{aligned}
+$$
+
+Como 35 es un número natural, 250 es el término del lugar 35. Con 400:
+
+$$
+\begin{aligned}
+7n + 5 &= 400 \\
+7n &= 395 \\[6pt]
+n &= \frac{395}{7} \approx 56.4
+\end{aligned}
+$$
+
+Ese número no es natural, así que 400 no es un término. Queda entre dos términos seguidos: $a_{56} = 397$ y $a_{57} = 404$.
+
+**(b)** Se resuelve $a_n = 1000$:
+
+$$
+\begin{aligned}
+7n + 5 &= 1000 \\
+7n &= 995 \\[6pt]
+n &= \frac{995}{7} \approx 142.1
+\end{aligned}
+$$
+
+La solución está entre 142 y 143. Se prueban los dos lugares:
+
+$$
+\begin{aligned}
+a_{142} &= 7 \cdot 142 + 5 = 999 \\
+a_{143} &= 7 \cdot 143 + 5 = 1006
+\end{aligned}
+$$
+
+La sucesión sube, así que los términos anteriores a $a_{142}$ son menores que 999. El primero mayor que 1000 es $a_{143} = 1006$.
+
+**(c)** Se resuelve $b_n = 0$. De $93.5 - 3.5n = 0$ sale $3.5n = 93.5$:
+
+$$
+\begin{aligned}
+n &= \frac{93.5}{3.5} \\[6pt]
+&\approx 26.7
+\end{aligned}
+$$
+
+Se prueban los lugares 26 y 27. En el 26, $b_{26} = 93.5 - 3.5 \cdot 26 = 2.5$, todavía positivo. En el 27:
+
+$$
+\begin{aligned}
+b_{27} &= 93.5 - 3.5 \cdot 27 \\
+&= -1
+\end{aligned}
+$$
+
+La sucesión baja, así que todos los términos anteriores a $b_{26}$ son positivos. El primero negativo es $b_{27} = -1$.
+:::
+
+::: {.error-comun}
+En (a), redondear $n \approx 56.4$ y contestar que 400 está en el lugar 56:
+
+$$
+\begin{aligned}
+7 \cdot 56 + 5 &= 400 && \text{Incorrecto: da 397}
+\end{aligned}
+$$
+
+Un lugar es un número natural, no uno redondeado. Si la solución de la ecuación no es natural, el número no está en la sucesión.
+El término de ese lugar es otro:
+
+$$
+\begin{aligned}
+a_{56} &= 7 \cdot 56 + 5 = 397
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 8 (Avanzado)
+
+**(a)** Demuestra que toda sucesión con una fórmula $a_n = rn + s$, donde $r$ y $s$ son números fijos, es aritmética. ¿Cuáles son $d$
+y $a_1$?
+
+**(b)** Las sucesiones $a_n$ y $b_n$ son aritméticas, con diferencias $d_1$ y $d_2$. Demuestra que $c_n = a_n + b_n$ también es
+aritmética.
+
+**(c)** ¿Es siempre aritmética la sucesión de los productos, $a_n b_n$? Demuéstralo o da un ejemplo en contra.
+
+::: {.solucion}
+**Respuesta:** (a) $d = r$ y $a_1 = r + s$; (b) $c_n$ es aritmética, con diferencia $d_1 + d_2$; (c) no: con $a_n = n$ y $b_n = n$,
+el producto es $n^2$.
+
+**(a)** Para $n \geq 2$, se resta a $a_n$ el término anterior, que es $r(n-1) + s$:
+
+$$
+\begin{aligned}
+rn + s - \left(r(n-1) + s\right) &= rn + s - rn + r - s && \text{quitar los paréntesis} \\
+&= r
+\end{aligned}
+$$
+
+El resultado es $r$, sin importar $n$. Todas las diferencias son iguales, así que la sucesión es aritmética, con $d = r$. El
+primer término es el del lugar 1: $a_1 = r \cdot 1 + s = r + s$. No es $s$: ese número es la altura de la recta en 0.
+
+La página de conceptos va
+[de la diferencia a la fórmula](l08_concept_sucesiones_aritmeticas.qmd#c2-formula); aquí se fue de la fórmula a la diferencia.
+
+**(b)** Para $n \geq 2$, se escribe la diferencia de $c_n$ y se agrupa cada sucesión con la suya:
+
+$$
+\begin{aligned}
+(a_n + b_n) - (a_{n-1} + b_{n-1}) &= (a_n - a_{n-1}) + (b_n - b_{n-1})
+\end{aligned}
+$$
+
+Las dos sucesiones son aritméticas: el primer paréntesis de la derecha es $d_1$, y el segundo, $d_2$. Así,
+$c_n - c_{n-1} = d_1 + d_2$, que es el mismo número para todo $n \geq 2$: $c_n$ es aritmética.
+
+**(c)** No siempre. Sean $a_n = n$ y $b_n = n$, que son aritméticas, las dos con diferencia 1. El producto es $n^2$: 1, 4, 9, 16, y
+así. Sus diferencias son 3, 5 y 7, que no son iguales. Un solo ejemplo basta para contestar "no siempre".
+:::
+
+## La suma {#sec-suma}
+
+La [sección 3 de la página de conceptos](l08_concept_sucesiones_aritmeticas.qmd#c3-parejas) explica por qué la suma de los
+primeros $n$ términos es $\frac{n(a_1 + a_n)}{2}$. También muestra
+[otra fórmula para la misma suma](l08_concept_sucesiones_aritmeticas.qmd#c3-formulas),
+[cómo contar los términos](l08_concept_sucesiones_aritmeticas.qmd#c3-contar) y
+[cómo hallar cuántos términos dan una suma](l08_concept_sucesiones_aritmeticas.qmd#c3-cuantos).
+
+#### Ejercicio 9 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+En una sucesión aritmética, $a_1 = 6$ y $d = 4$. Se suman los primeros 25 términos.
+
+**(a)** Halla $a_{25}$.
+
+**(b)** Halla $S_{25}$.
+
+**(c)** Comprueba la suma con la otra fórmula.
+
+::: {.guiado}
+La suma es $S_{25} =$ [$1350$]{.casilla}
+
+::: {.paso}
+El último término que se suma es $a_{25} =$ [$102$]{.casilla}
+:::
+
+::: {.paso}
+La suma se halla con
+
+- [$\dfrac{25(a_1 + a_{25})}{2}$]{.correcta}
+
+- $25(a_1 + a_{25})$
+
+  Da 2700. Esa es la suma contada dos veces. Falta dividir entre 2.
+
+- $\dfrac{25(a_1 + d)}{2}$
+
+  Da 125. Ahí está $d$, lo que se suma en cada paso, donde va el último término.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $a_{25} = 102$; (b) $S_{25} = 1350$; (c) la otra fórmula también da 1350.
+
+**(a)** Del lugar 1 al lugar 25 hay 24 pasos:
+
+$$
+\begin{aligned}
+a_{25} &= 6 + 24 \cdot 4 \\
+&= 6 + 96 \\
+&= 102
+\end{aligned}
+$$
+
+**(b)** Se usa $S_n = \frac{n(a_1 + a_n)}{2}$, con el primer término, el último y cuántos son:
+
+$$
+\begin{aligned}
+S_{25} &= \frac{25(6 + 102)}{2} && \text{25 términos} \\[6pt]
+&= \frac{25 \cdot 108}{2} \\[6pt]
+&= 1350
+\end{aligned}
+$$
+
+**(c)** La otra fórmula es $S_n = \frac{n}{2}\left[2a_1 + (n-1)d\right]$. No pide el último término:
+
+$$
+\begin{aligned}
+S_{25} &= \frac{25}{2}\left[2 \cdot 6 + 24 \cdot 4\right] \\[6pt]
+&= \frac{25}{2} \cdot 108 \\[6pt]
+&= 1350
+\end{aligned}
+$$
+
+Da lo mismo. El 108 es otra vez el primer término más el último.
+:::
+
+::: {.error-comun}
+Olvidar dividir entre 2:
+
+$$
+\begin{aligned}
+\frac{25(6 + 102)}{2} &= 25(6 + 102) && \text{Incorrecto: el lado derecho es 2700}
+\end{aligned}
+$$
+
+Las 25 columnas suman 108 cada una, y en ellas cada término está dos veces: una en la fila escrita en orden y otra en la fila al
+revés. La suma es la mitad:
+
+$$
+\begin{aligned}
+\frac{25 \cdot 108}{2} &= 1350
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+En una sucesión aritmética, $a_1 = 80$ y $d = -6$. Se suman los primeros 20 términos.
+
+**(a)** Halla $a_{20}$.
+
+**(b)** Halla $S_{20}$.
+
+**(c)** Comprueba la suma con la otra fórmula.
+
+::: {.guiado}
+La suma es $S_{20} =$ [$460$]{.casilla}
+
+::: {.paso}
+El último término que se suma es $a_{20} =$ [$-34$]{.casilla}
+:::
+
+::: {.paso}
+La suma se halla con
+
+- $20(a_1 + a_{20})$
+
+  Da 920. Esa es la suma contada dos veces. Falta dividir entre 2.
+
+- $\dfrac{20(a_1 + d)}{2}$
+
+  Da 740. Ahí está $d$, lo que se suma en cada paso, donde va el último término.
+
+- [$\dfrac{20(a_1 + a_{20})}{2}$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $a_{20} = -34$; (b) $S_{20} = 460$; (c) la otra fórmula también da 460.
+
+**(a)** Del lugar 1 al lugar 20 hay 19 pasos:
+
+$$
+\begin{aligned}
+a_{20} &= 80 + 19 \cdot (-6) \\
+&= 80 - 114 \\
+&= -34
+\end{aligned}
+$$
+
+**(b)** Con el primer término, el último y cuántos son:
+
+$$
+\begin{aligned}
+S_{20} &= \frac{20(80 + (-34))}{2} && \text{20 términos} \\[6pt]
+&= \frac{20 \cdot 46}{2} \\[6pt]
+&= 460
+\end{aligned}
+$$
+
+**(c)** Con $S_n = \frac{n}{2}\left[2a_1 + (n-1)d\right]$:
+
+$$
+\begin{aligned}
+S_{20} &= \frac{20}{2}\left[2 \cdot 80 + 19 \cdot (-6)\right] \\[6pt]
+&= 10 \cdot 46 \\
+&= 460
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+En una sucesión aritmética, $a_1 = -7$ y $d = 3$. Se suman los primeros 30 términos.
+
+**(a)** Halla $a_{30}$.
+
+**(b)** Halla $S_{30}$.
+
+**(c)** Comprueba la suma con la otra fórmula.
+
+::: {.guiado}
+La suma es $S_{30} =$ [$1095$]{.casilla}
+
+::: {.paso}
+El último término que se suma es $a_{30} =$ [$80$]{.casilla}
+:::
+
+::: {.paso}
+La suma se halla con
+
+- $\dfrac{30(a_1 + d)}{2}$
+
+  Da $-60$. Ahí está $d$, lo que se suma en cada paso, donde va el último término.
+
+- [$\dfrac{30(a_1 + a_{30})}{2}$]{.correcta}
+
+- $30(a_1 + a_{30})$
+
+  Da 2190. Esa es la suma contada dos veces. Falta dividir entre 2.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $a_{30} = 80$; (b) $S_{30} = 1095$; (c) la otra fórmula también da 1095.
+
+**(a)** Del lugar 1 al lugar 30 hay 29 pasos:
+
+$$
+\begin{aligned}
+a_{30} &= -7 + 29 \cdot 3 \\
+&= -7 + 87 \\
+&= 80
+\end{aligned}
+$$
+
+**(b)** Con el primer término, el último y cuántos son:
+
+$$
+\begin{aligned}
+S_{30} &= \frac{30(-7 + 80)}{2} && \text{30 términos} \\[6pt]
+&= \frac{30 \cdot 73}{2} \\[6pt]
+&= 1095
+\end{aligned}
+$$
+
+**(c)** Con $S_n = \frac{n}{2}\left[2a_1 + (n-1)d\right]$:
+
+$$
+\begin{aligned}
+S_{30} &= \frac{30}{2}\left[2 \cdot (-7) + 29 \cdot 3\right] \\[6pt]
+&= 15 \cdot 73 \\
+&= 1095
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 10 (Intermedio)
+
+Halla cada suma. En (a) y en (b), los términos son los de una sucesión aritmética.
+
+**(a)** $14 + 20 + 26 + \cdots + 176$
+
+**(b)** $61 + 57 + 53 + \cdots + (-27)$
+
+**(c)** $\displaystyle\sum_{k=5}^{24} (8k - 3)$
+
+**(d)** La suma de todos los múltiplos de 7 entre 100 y 500.
+
+::: {.solucion title="Pista"}
+En (d), ¿cuál es el primer múltiplo de 7 después de 100? ¿Y el último antes de 500?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) 2660; (b) 391; (c) 2260; (d) 17157.
+
+En cada una, primero se cuentan los términos. Lo que cambia la sucesión del primer término al último, dividido entre $d$, da los
+pasos. Los términos son uno más que los pasos.
+
+**(a)** Aquí $d = 6$. Del primer término al último, la sucesión cambia $176 - 14 = 162$. Los términos son:
+
+$$
+\begin{aligned}
+\frac{162}{6} + 1 &= 27 + 1 \\
+&= 28
+\end{aligned}
+$$
+
+La suma:
+
+$$
+\begin{aligned}
+S_{28} &= \frac{28(14 + 176)}{2} \\[6pt]
+&= 14 \cdot 190 \\
+&= 2660
+\end{aligned}
+$$
+
+**(b)** Aquí $d = 57 - 61 = -4$. Los términos son:
+
+$$
+\begin{aligned}
+\frac{-27 - 61}{-4} + 1 &= 22 + 1 \\
+&= 23
+\end{aligned}
+$$
+
+La suma:
+
+$$
+\begin{aligned}
+S_{23} &= \frac{23(61 + (-27))}{2} \\[6pt]
+&= 23 \cdot 17 \\
+&= 391
+\end{aligned}
+$$
+
+**(c)** La expresión $8k - 3$ sube 8 cuando $k$ sube 1, así que los términos son los de una sucesión aritmética. El índice va de 5 a
+24, y las dos puntas cuentan: hay $24 - 5 + 1 = 20$ términos. El primero, con $k = 5$, es $8 \cdot 5 - 3 = 37$. El último, con
+$k = 24$, es $8 \cdot 24 - 3 = 189$. La suma:
+
+$$
+\begin{aligned}
+\frac{20(37 + 189)}{2} &= 10 \cdot 226 \\
+&= 2260
+\end{aligned}
+$$
+
+**(d)** El primer múltiplo de 7 después de 100 es $7 \cdot 15 = 105$, y el último antes de 500 es $7 \cdot 71 = 497$. Van de 7 en 7.
+Los términos son:
+
+$$
+\begin{aligned}
+\frac{497 - 105}{7} + 1 &= 56 + 1 \\
+&= 57
+\end{aligned}
+$$
+
+La suma:
+
+$$
+\begin{aligned}
+S_{57} &= \frac{57(105 + 497)}{2} \\[6pt]
+&= 57 \cdot 301 \\
+&= 17157
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (a), tomar los pasos como si fueran los términos:
+
+$$
+\begin{aligned}
+\frac{162}{6} + 1 &= 27 && \text{Incorrecto: son 27 pasos y 28 términos}
+\end{aligned}
+$$
+
+Con 27 términos la suma daría 2565, que es 95 menos. El primer término está ahí antes del primer paso, y hay que contarlo:
+
+$$
+\begin{aligned}
+\frac{162}{6} + 1 &= 28
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 11 (Intermedio)
+
+La sucesión $a_n$ es aritmética y empieza con 9, 13, 17.
+
+**(a)** ¿Cuántos términos, desde el primero, suman 555?
+
+**(b)** ¿Cuántos hacen falta para pasar de 1000?
+
+**(c)** La sucesión $b_n$ es aritmética y empieza con 30, 26, 22. ¿Cuántos términos suman 120? Explica lo que encuentres.
+
+::: {.solucion title="Pista"}
+En (c), si las dos soluciones de la ecuación son naturales, suma los términos y mira qué pasa.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) 15; (b) 21; (c) 6 o 10: las dos sirven.
+
+Primero, una fórmula para la suma de los primeros $n$ términos de $a_n$, con $a_1 = 9$ y $d = 4$:
+
+$$
+\begin{aligned}
+S_n &= \frac{n}{2}\left[2 \cdot 9 + (n-1) \cdot 4\right] \\[6pt]
+&= \frac{n(4n + 14)}{2} \\[6pt]
+&= 2n^2 + 7n
+\end{aligned}
+$$
+
+**(a)** La ecuación $2n^2 + 7n = 555$ es $2n^2 + 7n - 555 = 0$. Por la fórmula cuadrática, la solución positiva es:
+
+$$
+\begin{aligned}
+n &= \frac{-7 + \sqrt{\vphantom{\big(}7^2 - 4 \cdot 2 \cdot (-555)}}{2 \cdot 2} \\[6pt]
+&= \frac{-7 + 67}{4} \\[6pt]
+&= 15
+\end{aligned}
+$$
+
+La otra solución es $-18.5$. Se rechaza porque $n$ es un número de términos. Suman 555 los primeros 15 términos.
+
+**(b)** La ecuación $2n^2 + 7n = 1000$ no tiene una solución natural. Escrita como $2n^2 + 7n - 1000 = 0$, su solución positiva es:
+
+$$
+\begin{aligned}
+n &= \frac{-7 + \sqrt{\vphantom{\big(}7^2 - 4 \cdot 2 \cdot (-1000)}}{2 \cdot 2} \\[6pt]
+&\approx 20.7
+\end{aligned}
+$$
+
+La otra es negativa. Se prueban 20 y 21 términos:
+
+$$
+\begin{aligned}
+S_{20} &= 2 \cdot 20^2 + 7 \cdot 20 = 940 \\
+S_{21} &= 2 \cdot 21^2 + 7 \cdot 21 = 1029
+\end{aligned}
+$$
+
+Todos los términos de $a_n$ son positivos, así que cada suma es mayor que la anterior. Con 20 términos no se llega; con 21 se pasa.
+
+**(c)** En $b_n$, el primer término es $b_1 = 30$ y la diferencia es $-4$. La suma de sus primeros $n$ términos:
+
+$$
+\begin{aligned}
+\frac{n}{2}\left[2 \cdot 30 + (n-1) \cdot (-4)\right] &= \frac{n(64 - 4n)}{2} \\[6pt]
+&= 32n - 2n^2
+\end{aligned}
+$$
+
+Se iguala a 120:
+
+$$
+\begin{aligned}
+32n - 2n^2 &= 120 \\
+n^2 - 16n + 60 &= 0 && \text{pasar todo a un lado y dividir entre 2} \\
+n = 6 \quad &\text{o} \quad n = 10
+\end{aligned}
+$$
+
+Las dos soluciones son naturales, y las dos sirven. Los primeros 6 términos suman 120. Los términos de los lugares 7 a 10 son 6, 2,
+$-2$ y $-6$, que suman 0. Por eso, con 10 términos la suma es otra vez 120.
+
+Rechazar una de las dos por costumbre es un error. Una solución se rechaza por una razón, como en (a), donde es negativa.
+:::
+
+#### Ejercicio 12 (Intermedio)
+
+**(a)** En una sucesión aritmética, el primer término es 11 y los primeros 10 términos suman 245. Halla $d$.
+
+**(b)** En otra, $a_{12} = 36$ y $S_{12} = 168$. Halla $a_1$ y $d$.
+
+**(c)** Las sumas parciales de una sucesión son $S_n = 2n^2 - 5n$. ¿Es aritmética la sucesión? Halla su fórmula.
+
+::: {.solucion}
+**Respuesta:** (a) $d = 3$; (b) $a_1 = -8$ y $d = 4$; (c) sí: $a_n = 4n - 7$, con $a_1 = -3$ y $d = 4$.
+
+**(a)** El último término no se conoce, así que conviene la fórmula que usa $d$, con $n = 10$:
+
+$$
+\begin{aligned}
+\frac{10}{2}\left[2 \cdot 11 + 9d\right] &= 245 \\[6pt]
+5(22 + 9d) &= 245 \\
+22 + 9d &= 49 && \text{dividir entre 5} \\
+d &= 3
+\end{aligned}
+$$
+
+**(b)** Aquí se conoce el último término, y conviene la fórmula que lo usa, con $n = 12$:
+
+$$
+\begin{aligned}
+\frac{12(a_1 + 36)}{2} &= 168 \\[6pt]
+6(a_1 + 36) &= 168 \\
+a_1 + 36 &= 28 && \text{dividir entre 6} \\
+a_1 &= -8
+\end{aligned}
+$$
+
+Del lugar 1 al lugar 12 hay 11 pasos, que cambian $36 - a_1 = 36 - (-8) = 44$:
+
+$$
+\begin{aligned}
+11d &= 44 \\
+d &= 4
+\end{aligned}
+$$
+
+**(c)** Un término es una suma parcial menos la anterior, para $n \geq 2$
+([sección 3 de la L07](l07_concept_sucesiones_sumatoria.qmd#c3-sumas)): $a_n = S_n - S_{n-1}$. Con la fórmula de las sumas:
+
+$$
+\begin{aligned}
+2n^2 - 5n - \left(2(n-1)^2 - 5(n-1)\right) &= 2n^2 - 5n - \left(2n^2 - 9n + 7\right) \\
+&= 4n - 7
+\end{aligned}
+$$
+
+Falta el lugar 1. Ahí el término es la primera suma, $S_1 = 2 - 5 = -3$, y la fórmula también da $4 \cdot 1 - 7 = -3$. Así,
+$a_n = 4n - 7$ para todo $n$. Esa fórmula tiene la forma $rn + s$, y por el [Ejercicio 8](#ejercicio-8-avanzado) la sucesión es
+aritmética, con $d = 4$.
+:::
+
+::: {.error-comun}
+En (c), leer $d$ en la fórmula de las sumas: decir que $d$ es 2, o que es $-5$. Los números de $S_n$ no son los de la fórmula de los
+términos. Los dos primeros términos son $-3$ y $4 \cdot 2 - 7 = 1$:
+
+$$
+\begin{aligned}
+1 - (-3) &= 2 && \text{Incorrecto: la diferencia es 4}
+\end{aligned}
+$$
+
+La diferencia común se halla con términos, no con sumas:
+
+$$
+\begin{aligned}
+1 - (-3) &= 4
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 13 (Avanzado)
+
+**(a)** Escribe los primeros cuatro números impares y, debajo, los mismos cuatro en el orden contrario. ¿Cuánto suma cada columna?
+Explica por qué todas suman lo mismo, y halla la suma de los cuatro números.
+
+**(b)** Hazlo con los primeros $n$ números impares: demuestra que suman $n^2$.
+
+**(c)** Halla una fórmula para la suma de los primeros $n$ números pares, desde el 2.
+
+**(d)** Suma los resultados de (b) y (c). ¿Qué suma es? Compruébala con una fórmula que ya conoces.
+
+::: {.solucion}
+**Respuesta:** (a) cada columna suma 8, y la suma es 16; (b) la demostración está abajo; (c) $n(n+1)$; (d) $n(2n+1)$, que es
+$1 + 2 + 3 + \cdots + 2n$.
+
+**(a)** Las dos filas y la suma de cada columna:
+
+| | | | | |
+|---|:-:|:-:|:-:|:-:|
+| En orden | 1 | 3 | 5 | 7 |
+| Al revés | 7 | 5 | 3 | 1 |
+| Suma | 8 | 8 | 8 | 8 |
+
+La primera columna suma $1 + 7 = 8$. De una columna a la siguiente, el número de arriba sube 2 y el de abajo baja 2, así que la suma no
+cambia. Las cuatro columnas suman $4 \cdot 8$, y ahí cada número está dos veces. La suma es la mitad:
+
+$$
+\begin{aligned}
+\frac{4 \cdot 8}{2} &= 16
+\end{aligned}
+$$
+
+**(b)** Los números impares son una sucesión aritmética con $a_1 = 1$ y $d = 2$. El impar del lugar $n$:
+
+$$
+\begin{aligned}
+1 + (n-1) \cdot 2 &= 2n - 1
+\end{aligned}
+$$
+
+La primera columna tiene el 1 arriba y $2n - 1$ abajo: suma $2n$. Las demás suman lo mismo, por la razón de (a): arriba se sube 2 y abajo
+se baja 2. Hay $n$ columnas, y en ellas cada número está dos veces. La suma es:
+
+$$
+\begin{aligned}
+\frac{n(1 + 2n - 1)}{2} &= \frac{n \cdot 2n}{2} \\[6pt]
+&= n^2
+\end{aligned}
+$$
+
+En (a), $n = 4$ y la suma es $4^2 = 16$.
+
+**(c)** Los números pares desde el 2 son $2, 4, 6, \ldots$, y el del lugar $n$ es $2n$. Es una sucesión aritmética, con $d = 2$. La suma
+de los primeros $n$:
+
+$$
+\begin{aligned}
+\frac{n(2 + 2n)}{2} &= n(n + 1)
+\end{aligned}
+$$
+
+**(d)** Se suman las dos fórmulas:
+
+$$
+\begin{aligned}
+n^2 + n(n+1) &= 2n^2 + n \\
+&= n(2n + 1)
+\end{aligned}
+$$
+
+Los primeros $n$ impares llegan hasta $2n - 1$, y los primeros $n$ pares, hasta $2n$. Juntos son todos los números naturales de 1 a $2n$,
+cada uno una vez. Así, lo que se halló es $1 + 2 + 3 + \cdots + 2n$.
+
+Para comprobarlo, esa suma tiene $2n$ términos, el primero 1 y el último $2n$:
+
+$$
+\begin{aligned}
+\frac{2n(1 + 2n)}{2} &= n(2n + 1)
+\end{aligned}
+$$
+
+También sale de la fórmula de $1 + 2 + \cdots + n$
+([sección 2 de la L07](l07_concept_sucesiones_sumatoria.qmd#c2-dos-formulas)), con $2n$ en el lugar de $n$.
+:::
+
+::: {.error-comun}
+En (b), tomar $2n + 1$ como el impar del lugar $n$. Se prueba en el lugar 1, donde está el 1:
+
+$$
+\begin{aligned}
+2 \cdot 1 + 1 &= 1 && \text{Incorrecto: da 3}
+\end{aligned}
+$$
+
+Con $2n + 1$ la lista empezaría en 3. La fórmula es $2n - 1$:
+
+$$
+\begin{aligned}
+2 \cdot 1 - 1 &= 1
+\end{aligned}
+$$
+:::
+
+## Situaciones {#sec-situaciones}
+
+La [sección 4 de la página de conceptos](l08_concept_sucesiones_aritmeticas.qmd#c4-modelo) explica cómo escribir una situación con una
+sucesión aritmética: qué es el lugar 1 y hasta dónde sirve el modelo. También explica
+[cuándo la pregunta pide un término y cuándo una suma](l08_concept_sucesiones_aritmeticas.qmd#c4-comparar).
+
+#### Ejercicio 14 (Intermedio)
+
+Unos vasos de papel se guardan uno dentro de otro, en una torre. Un vaso mide 12 cm de alto, y cada vaso que se añade sube la torre
+1.5 cm. Sea $a_n$ la altura, en centímetros, de una torre de $n$ vasos.
+
+**(a)** ¿Cuáles son $a_1$ y $d$? Escribe una fórmula para $a_n$.
+
+**(b)** ¿Cuánto mide una torre de 10 vasos?
+
+**(c)** En una tablilla caben cosas de hasta 40 cm de alto. ¿Cuántos vasos caben ahí, a lo más, en una sola torre parada?
+
+**(d)** ¿Mide una torre de 20 vasos el doble de una de 10? Explica.
+
+::: {.solucion}
+**Respuesta:** (a) $a_1 = 12$, $d = 1.5$ y $a_n = 1.5n + 10.5$; (b) 25.5 cm; (c) 19 vasos; (d) no: mide 40.5 cm, y el doble de la de 10
+es 51 cm.
+
+**(a)** El lugar 1 es la torre de un solo vaso, que mide 12 cm: $a_1 = 12$. Cada vaso que se añade suma 1.5 cm: $d = 1.5$.
+
+$$
+\begin{aligned}
+a_n &= 12 + (n-1) \cdot 1.5 \\
+&= 1.5n + 10.5
+\end{aligned}
+$$
+
+**(b)** La torre de 10 vasos es la primera más 9 pasos:
+
+$$
+\begin{aligned}
+a_{10} &= 12 + 9 \cdot 1.5 \\
+&= 25.5
+\end{aligned}
+$$
+
+Mide 25.5 cm.
+
+**(c)** Se resuelve $a_n = 40$:
+
+$$
+\begin{aligned}
+1.5n + 10.5 &= 40 \\
+1.5n &= 29.5 \\
+n &\approx 19.7
+\end{aligned}
+$$
+
+Se prueban 19 y 20 vasos:
+
+$$
+\begin{aligned}
+a_{19} &= 1.5 \cdot 19 + 10.5 = 39 \\
+a_{20} &= 1.5 \cdot 20 + 10.5 = 40.5
+\end{aligned}
+$$
+
+La torre de 19 vasos mide 39 cm y cabe. La de 20 mide 40.5 cm y no cabe. Caben 19 vasos, a lo más.
+
+**(d)** No. La torre de 20 vasos mide 40.5 cm, y el doble de la de 10 es $2 \cdot 25.5 = 51$ cm: 10.5 cm más. Dos torres de 10 tienen
+dos vasos enteros a la vista, uno en cada una. Una torre de 20 tiene uno solo, y los demás suman 1.5 cm cada uno.
+:::
+
+::: {.error-comun}
+En (b), contar 10 pasos en vez de 9:
+
+$$
+\begin{aligned}
+12 + 9 \cdot 1.5 &= 12 + 10 \cdot 1.5 && \text{Incorrecto: el lado derecho es 27}
+\end{aligned}
+$$
+
+El primer vaso ya está en los 12 cm. Los otros 9 son los que suman 1.5 cm:
+
+$$
+\begin{aligned}
+12 + 9 \cdot 1.5 &= 25.5
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 15 (Avanzado)
+
+Joel le debe \$1230 a su hermana, sin intereses. El mes 1 le paga \$60. Después, cada mes le paga \$15 más que el mes anterior.
+
+**(a)** Escribe una fórmula para el pago del mes $n$.
+
+**(b)** Escribe una fórmula para lo que ha pagado en total después de $n$ meses.
+
+**(c)** ¿En qué mes termina de pagar? ¿Cuánto paga ese mes?
+
+**(d)** Si pagara lo mismo todos los meses, ¿de cuánto tendría que ser el pago para terminar en el mismo número de meses?
+
+**(e)** Con el pago igual de (d), sea $b_n$ lo que Joel debe todavía después de $n$ meses. ¿Cuáles son $b_1$ y $d$? Escribe una
+fórmula para $b_n$. ¿Hasta qué lugar tiene sentido?
+
+::: {.solucion title="Pista"}
+En (c), ¿debe todavía el pago completo del último mes?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $a_n = 45 + 15n$; (b) $S_n = \frac{15n(n+7)}{2}$; (c) en el mes 10, y ese mes paga \$150; (d) \$123 al mes; (e)
+$b_1 = 1107$, $d = -123$ y $b_n = 1230 - 123n$, hasta el lugar 10.
+
+**(a)** El lugar 1 es el mes 1, así que $a_1 = 60$. Cada pago es \$15 más que el anterior: $d = 15$.
+
+$$
+\begin{aligned}
+a_n &= 60 + (n-1) \cdot 15 \\
+&= 45 + 15n
+\end{aligned}
+$$
+
+**(b)** Lo pagado en total es una suma, la de los primeros $n$ pagos:
+
+$$
+\begin{aligned}
+S_n &= \frac{n(60 + 45 + 15n)}{2} && \text{el primer pago y el del mes } n \\[6pt]
+&= \frac{n(105 + 15n)}{2} \\[6pt]
+&= \frac{15n(n + 7)}{2} && \text{sacar el factor 15}
+\end{aligned}
+$$
+
+**(c)** Se busca cuándo el total llega a 1230. La ecuación $\frac{15n(n+7)}{2} = 1230$, multiplicada por 2 y dividida entre 15, es
+$n^2 + 7n - 164 = 0$. Su solución positiva es:
+
+$$
+\begin{aligned}
+n &= \frac{-7 + \sqrt{\vphantom{\big(}7^2 - 4 \cdot 1 \cdot (-164)}}{2 \cdot 1} \\[6pt]
+&\approx 9.8
+\end{aligned}
+$$
+
+La otra es negativa, y $n$ es un número de meses. Se prueban 9 y 10 meses:
+
+$$
+\begin{aligned}
+S_9 &= \frac{15 \cdot 9 \cdot 16}{2} = 1080 \\[6pt]
+S_{10} &= \frac{15 \cdot 10 \cdot 17}{2} = 1275
+\end{aligned}
+$$
+
+Después de 9 meses ha pagado \$1080, y todavía debe. Contestar "el mes 9", redondeando hacia abajo, es un error. Termina en el mes 10.
+
+El pago del mes 10 sería $45 + 15 \cdot 10 = 195$, pero ya no debe tanto:
+
+$$
+\begin{aligned}
+1230 - 1080 &= 150
+\end{aligned}
+$$
+
+En el mes 10 Joel paga solo los \$150 que le quedan. Las fórmulas de (a) y (b) sirven hasta el mes 9: para el mes 10 darían un pago de \$195 y un total de \$1275.
+
+**(d)** Son 10 meses con el mismo pago:
+
+$$
+\begin{aligned}
+\frac{1230}{10} &= 123
+\end{aligned}
+$$
+
+Tendría que pagar \$123 cada mes.
+
+**(e)** El lugar 1 es el final del mes 1, cuando ya hizo un pago: $b_1 = 1230 - 123 = 1107$. Los \$1230 son de antes, y no son un
+término. Cada mes debe \$123 menos: $d = -123$.
+
+$$
+\begin{aligned}
+b_n &= 1107 + (n-1) \cdot (-123) \\
+&= 1107 - 123n + 123 \\
+&= 1230 - 123n
+\end{aligned}
+$$
+
+En el lugar 10 da $1230 - 123 \cdot 10 = 0$: ya no debe nada. En el lugar 11 daría $-123$, y una deuda no puede ser negativa. La
+fórmula tiene sentido hasta el lugar 10.
+:::
+
+## Juicio y transferencia {#sec-juicio}
+
+Estos ejercicios piden decidir con razones y usar las sucesiones aritméticas en situaciones nuevas. Los apoyan las secciones
+[2](l08_concept_sucesiones_aritmeticas.qmd#c2-formula), [3](l08_concept_sucesiones_aritmeticas.qmd#c3-parejas) y
+[4](l08_concept_sucesiones_aritmeticas.qmd#c4-modelo) de la página de conceptos.
+
+#### Ejercicio 16 (Intermedio)
+
+¿Verdadero o falso? Da la razón.
+
+**(1)** Si $d$ es negativa, los términos son todos negativos desde algún lugar en adelante.
+
+**(2)** Si cada término de una sucesión aritmética se multiplica por 3, la sucesión nueva es aritmética.
+
+**(3)** Dos sucesiones aritméticas diferentes no pueden tener el mismo décimo término.
+
+**(4)** Dos sucesiones aritméticas con el mismo $a_3$ y el mismo $a_8$ son la misma.
+
+**(5)** Si en una sucesión aritmética $S_{10} = 0$, todos sus términos son 0.
+
+**(6)** Si $a_2 - a_1 = a_3 - a_2$, la sucesión es aritmética.
+
+**(7)** En toda sucesión aritmética, $S_{15} = 15a_8$.
+
+**(8)** Si $d$ es positiva, cada suma parcial es mayor que la anterior.
+
+::: {.solucion}
+**Respuesta:** (1) verdadero; (2) verdadero; (3) falso; (4) verdadero; (5) falso; (6) falso; (7) verdadero; (8) falso.
+
+**(1) Verdadero.** Cada paso quita la misma cantidad. Por alto que empiece la sucesión, con suficientes pasos baja de 0. Como sigue
+bajando, no vuelve a subir.
+
+**(2) Verdadero.** La diferencia nueva es $3a_n - 3a_{n-1} = 3(a_n - a_{n-1}) = 3d$, la misma en todos los pasos.
+
+**(3) Falso.** La sucesión con todos los términos iguales a 10 y la sucesión $a_n = n$ son aritméticas y diferentes, y las dos tienen 10
+en el lugar 10. Dos sucesiones aritméticas diferentes sí pueden coincidir en un lugar.
+
+**(4) Verdadero.** Del lugar 3 al lugar 8 hay 5 pasos, así que $5d = a_8 - a_3$. Eso fija $d$. Después, $a_1 = a_3 - 2d$ también queda
+fijo. Con el mismo $a_1$ y la misma $d$, todos los términos son iguales.
+
+**(5) Falso.** La sucesión $-9, -7, -5, \ldots$ tiene $d = 2$ y $a_{10} = 9$:
+
+$$
+\begin{aligned}
+S_{10} &= \frac{10(-9 + 9)}{2} \\[6pt]
+&= 0
+\end{aligned}
+$$
+
+Lo que dice $S_{10} = 0$ es que $a_1 + a_{10} = 0$.
+
+**(6) Falso.** En una sucesión que empieza con 1, 2, 3, 5, las dos primeras diferencias son 1, pero la tercera es 2. Para que sea
+aritmética, tienen que ser iguales todas las diferencias, no solo las dos primeras.
+
+**(7) Verdadero.** Del lugar 1 al 8 hay 7 pasos, y del 8 al 15 hay otros 7. Por eso $a_1 = a_8 - 7d$ y $a_{15} = a_8 + 7d$, que suman
+$2a_8$:
+
+$$
+\begin{aligned}
+S_{15} &= \frac{15 \cdot 2a_8}{2} \\[6pt]
+&= 15a_8
+\end{aligned}
+$$
+
+**(8) Falso.** La sucesión $-6, -4, -2, 0, \ldots$ tiene $d = 2$. Sus sumas parciales son $-6$, $-10$, $-12$ y $-12$: primero bajan, y
+la cuarta es igual a la tercera. Que los términos suban no dice que las sumas suban. Una suma parcial es mayor que la anterior cuando el
+término que se añade es positivo.
+:::
+
+#### Ejercicio 17 (Avanzado)
+
+Hay dos contratos para alquilar el mismo apartamento. Con el contrato A, la renta del mes 1 es \$900, y cada mes baja \$20. Con el
+contrato B, la renta del mes 1 es \$600, y cada mes sube \$10.
+
+**(a)** Escribe una fórmula para la renta del mes $n$ en cada contrato.
+
+**(b)** ¿En qué mes es igual la renta? ¿Después de cuántos meses son iguales los totales? ¿Es el mismo número? ¿Por qué?
+
+**(c)** Marta se quedará 12 meses, e Iván, 24. ¿Qué contrato escoge cada uno, si los dos quieren pagar lo menos posible en total?
+
+**(d)** Iván descubre que no puede pagar más de \$750 en ningún mes. ¿Qué cambia?
+
+::: {.solucion title="Pista"}
+En (b), escribe los dos totales con la fórmula de la suma y divide los dos entre $\frac{n}{2}$.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) A: $a_n = 920 - 20n$; B: $b_n = 590 + 10n$; (b) la renta, en el mes 11; los totales, después de 21 meses; no es el
+mismo número; (c) Marta, el B; Iván, el A; (d) ninguno de los dos contratos le sirve para 24 meses.
+
+**(a)** Sea $a_n$ la renta del mes $n$ con el contrato A, y $b_n$ la renta con el B. En A, $d = -20$; en B, $d = 10$.
+
+Para A:
+
+$$
+\begin{aligned}
+900 + (n-1) \cdot (-20) &= 920 - 20n
+\end{aligned}
+$$
+
+Para B:
+
+$$
+\begin{aligned}
+600 + (n-1) \cdot 10 &= 590 + 10n
+\end{aligned}
+$$
+
+**(b)** La renta es un término. Se igualan las dos fórmulas:
+
+$$
+\begin{aligned}
+920 - 20n &= 590 + 10n \\
+330 &= 30n \\
+n &= 11
+\end{aligned}
+$$
+
+En el mes 11, los dos contratos piden $920 - 20 \cdot 11 = 700$ dólares.
+
+El total es una suma. Después de $n$ meses, A suma $\frac{n}{2}(900 + 920 - 20n)$ y B suma $\frac{n}{2}(600 + 590 + 10n)$. Como $n$ no
+es 0, se pueden dividir los dos totales entre $\frac{n}{2}$:
+
+$$
+\begin{aligned}
+900 + 920 - 20n &= 600 + 590 + 10n \\
+630 &= 30n \\
+n &= 21
+\end{aligned}
+$$
+
+El total de los 21 meses, con A:
+
+$$
+\begin{aligned}
+\frac{21(1820 - 20 \cdot 21)}{2} &= \frac{21 \cdot 1400}{2} \\[6pt]
+&= 14700
+\end{aligned}
+$$
+
+Con B es también \$14700. No es el mismo número. En cada mes antes del 11, A pide más que B, y su total se adelanta durante 10 meses. Desde el
+mes 12, A pide menos que B, y necesita otros 10 meses para compensar.
+
+**(c)** Marta. En 12 meses, el total de A:
+
+$$
+\begin{aligned}
+\frac{12(1820 - 20 \cdot 12)}{2} &= 9480
+\end{aligned}
+$$
+
+El total de B:
+
+$$
+\begin{aligned}
+\frac{12(1190 + 10 \cdot 12)}{2} &= 7860
+\end{aligned}
+$$
+
+Marta escoge B: paga \$7860 y no \$9480. Mirar solo la renta del último mes la engañaría. En el mes 12, A ya pide menos (\$680 contra
+\$710), pero en total pagaría más.
+
+Iván. En 24 meses, el total de A:
+
+$$
+\begin{aligned}
+\frac{24(1820 - 20 \cdot 24)}{2} &= 16080
+\end{aligned}
+$$
+
+El total de B:
+
+$$
+\begin{aligned}
+\frac{24(1190 + 10 \cdot 24)}{2} &= 17160
+\end{aligned}
+$$
+
+Iván escoge A: paga \$16080 y no \$17160.
+
+**(d)** Ahora no basta con el total: hay que mirar cada mes. A pide \$900 en el mes 1, más de lo que Iván puede pagar. En B, la renta sube, y
+llega a 750 en:
+
+$$
+\begin{aligned}
+590 + 10n &= 750 \\
+n &= 16
+\end{aligned}
+$$
+
+Después del mes 16, B pide más de \$750; en el mes 24 pide $590 + 10 \cdot 24 = 830$ dólares. A le falla desde el primer mes, y B, después
+del mes 16. Ninguno de los dos le sirve para quedarse 24 meses.
+:::
+
+#### Ejercicio 18 (Avanzado)
+
+Un rollo de papel se hace enrollando el papel en un tubo. El radio del tubo es 2 cm, el papel tiene 0.02 cm de grueso y el rollo tiene 150
+capas. Toma cada capa como un círculo: el radio de la primera es el del tubo, y el de cada una de las siguientes es 0.02 cm mayor que el de
+la anterior.
+
+![El rollo visto de frente, con sus primeras cuatro capas. No está a escala.](assets/l08_exercises_ej18.svg){#fig-l08-ej18 width="100%" fig-alt="Un disco gris, el tubo, con su centro marcado. Una flecha del centro al borde del disco dice 2 cm. Cuatro círculos azules con el mismo centro son las capas: el primero está en el borde del tubo y los otros tres lo rodean, a la misma distancia uno del otro. Una flecha corta entre el segundo círculo y el tercero dice 0.02 cm."}
+
+**(a)** ¿Cuánto miden de largo las capas 1, 2 y 3? ¿Por qué son los largos una sucesión aritmética?
+
+**(b)** ¿Cuántos metros de papel hay en el rollo?
+
+**(c)** Un amigo dice: "con el doble de capas hay el doble de papel". ¿Tiene razón?
+
+**(d)** Una marca anuncia 40 m, con este tubo y este papel. ¿Cuántas capas necesita?
+
+::: {.solucion title="Pista"}
+En (a), escribe primero los tres radios. Un círculo de radio $r$ mide $2\pi r$ de largo.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) en centímetros, $a_1 = 4\pi$, $a_2 = 4.04\pi$ y $a_3 = 4.08\pi$; el radio sube lo mismo en cada capa, y el largo también; (b) unos 32.89 m; (c) no: hay
+unas 2.860 veces el papel; (d) 172 capas.
+
+Los largos se dan exactos, como múltiplos de $\pi$. Los redondeados tienen 4 cifras significativas; así lo escoge esta página.
+
+**(a)** Los radios son 2, 2.02 y 2.04 cm. Sea $a_n$ el largo de la capa $n$, en centímetros:
+
+$$
+\begin{aligned}
+a_1 &= 2\pi \cdot 2 = 4\pi \\
+a_2 &= 2\pi \cdot 2.02 = 4.04\pi \\
+a_3 &= 2\pi \cdot 2.04 = 4.08\pi
+\end{aligned}
+$$
+
+De una capa a la siguiente, el radio sube 0.02 cm, y el largo sube $2\pi \cdot 0.02 = 0.04\pi$ cm. Ese aumento es el mismo en todas las
+capas: la sucesión es aritmética, con $d = 0.04\pi$.
+
+**(b)** El papel es la suma de los 150 largos. La última capa:
+
+$$
+\begin{aligned}
+a_{150} &= 4\pi + 149 \cdot 0.04\pi \\
+&= 9.96\pi
+\end{aligned}
+$$
+
+La suma, en centímetros:
+
+$$
+\begin{aligned}
+S_{150} &= \frac{150(4\pi + 9.96\pi)}{2} \\[6pt]
+&= 1047\pi \\
+&\approx 3289
+\end{aligned}
+$$
+
+Son unos 3289 cm, que son 32.89 m de papel.
+
+**(c)** No. Con 300 capas, la última:
+
+$$
+\begin{aligned}
+a_{300} &= 4\pi + 299 \cdot 0.04\pi \\
+&= 15.96\pi
+\end{aligned}
+$$
+
+La suma:
+
+$$
+\begin{aligned}
+S_{300} &= \frac{300(4\pi + 15.96\pi)}{2} \\[6pt]
+&= 2994\pi
+\end{aligned}
+$$
+
+Son unos 94.06 m. Comparado con el primer rollo:
+
+$$
+\begin{aligned}
+\frac{2994\pi}{1047\pi} &\approx 2.860
+\end{aligned}
+$$
+
+Hay más del doble de papel, porque las 150 capas de afuera son más largas que las 150 de adentro.
+
+**(d)** Son 40 m, o 4000 cm. La suma de las primeras $n$ capas:
+
+$$
+\begin{aligned}
+S_n &= \frac{n}{2}\left[2 \cdot 4\pi + (n-1) \cdot 0.04\pi\right] \\[6pt]
+&= \frac{n}{2}\left[7.96\pi + 0.04\pi n\right] \\[6pt]
+&= \pi\left(0.02n^2 + 3.98n\right)
+\end{aligned}
+$$
+
+La ecuación $\pi\left(0.02n^2 + 3.98n\right) = 4000$, dividida entre $\pi$, es $0.02n^2 + 3.98n - \frac{4000}{\pi} = 0$. Su solución positiva
+es:
+
+$$
+\begin{aligned}
+n &= \frac{-3.98 + \sqrt{3.98^2 - 4 \cdot 0.02 \cdot \left(-\frac{4000}{\pi}\right)}}{2 \cdot 0.02} \\[6pt]
+&\approx 171.7
+\end{aligned}
+$$
+
+La otra es negativa, y $n$ es un número de capas. Se prueban 171 y 172 capas, en centímetros:
+
+$$
+\begin{aligned}
+S_{171} &= \pi\left(0.02 \cdot 171^2 + 3.98 \cdot 171\right) \approx 3975 \\
+S_{172} &= \pi\left(0.02 \cdot 172^2 + 3.98 \cdot 172\right) \approx 4009
+\end{aligned}
+$$
+
+Con 171 capas hay unos 39.75 m, y no llega. Con 172 hay unos 40.09 m. Necesita 172 capas.
+:::
+
+::: {.error-comun}
+En (b), multiplicar 150 por el largo de la primera capa:
+
+$$
+\begin{aligned}
+S_{150} &= 1047\pi = 150 \cdot 4\pi && \text{Incorrecto: el último lado es } 600\pi
+\end{aligned}
+$$
+
+Eso supone que todas las capas miden lo mismo que la primera. Las demás son más largas, y la suma las cuenta:
+
+$$
+\begin{aligned}
+\frac{150(4\pi + 9.96\pi)}{2} &= 1047\pi
+\end{aligned}
+$$
+:::
+
+## Casos especiales y errores comunes {#sec-casos}
+
+Los errores comunes de la página de conceptos están [en su propia sección](l08_concept_sucesiones_aritmeticas.qmd#errores-comunes). Estos son
+otros cuatro.
+
+::: {.error-comun}
+**(1) Dividir entre los lugares contados, no entre los pasos.** En una sucesión aritmética, $a_3 = 5$ y $a_8 = 65$. Del 3 al 8, contando los
+dos, hay seis lugares. Al dividir entre 6 lo que cambian los términos sale $d = \frac{60}{6} = 10$. Se prueba desde $a_3$, con los 5 pasos que
+hay hasta $a_8$:
+
+$$
+\begin{aligned}
+5 + 5 \cdot 10 &= 65 && \text{Incorrecto: da 55}
+\end{aligned}
+$$
+
+Los pasos están entre los lugares: son $8 - 3 = 5$, uno menos que los lugares contados.
+
+$$
+\begin{aligned}
+d &= \frac{65 - 5}{8 - 3} \\[6pt]
+&= 12
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**(2) Olvidar el término de $k = 0$.** En $\displaystyle\sum_{k=0}^{12} (5k + 1)$, decir que hay 12 términos porque el índice termina en 12. El
+primer término es 1 (con $k = 0$) y el último es 61 (con $k = 12$):
+
+$$
+\begin{aligned}
+\frac{13(1 + 61)}{2} &= \frac{12(1 + 61)}{2} && \text{Incorrecto: el lado derecho es 372}
+\end{aligned}
+$$
+
+El índice empieza en 0, y $k = 0$ también da un término. Son $12 - 0 + 1 = 13$ términos:
+
+$$
+\begin{aligned}
+\frac{13(1 + 61)}{2} &= 403
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**(3) "El doble del lugar, el doble del término".** En la sucesión aritmética que empieza con 7, 10, 13, el quinto término es 19. Decir que el
+décimo es el doble:
+
+$$
+\begin{aligned}
+7 + 9 \cdot 3 &= 2 \cdot 19 && \text{Incorrecto: } 34 \text{ no es } 38
+\end{aligned}
+$$
+
+Del lugar 5 al lugar 10 hay 5 pasos más, que suman $5d$. No se suma otra vez $a_5$:
+
+$$
+\begin{aligned}
+a_{10} &= 19 + 5 \cdot 3 \\
+&= 34
+\end{aligned}
+$$
+
+El término $a_{10}$ es $2a_5$ solo si $a_1 = d$. El [Ejercicio 14](#ejercicio-14-intermedio) tiene la misma idea en (d), con vasos.
+:::
+
+::: {.error-comun}
+**(4) Tomar lo que hay al principio como $a_1$.** Una cuenta empieza con \$500, y al final de cada mes se ponen \$40. Si $a_n$ es lo que hay
+después de $n$ meses, usar $a_1 = 500$ para hallar lo que hay después de 12 meses:
+
+$$
+\begin{aligned}
+500 + 12 \cdot 40 &= 500 + 11 \cdot 40 && \text{Incorrecto: el lado derecho es 940}
+\end{aligned}
+$$
+
+Los \$500 están antes del primer mes, y no son un término de esta sucesión. El primer término es lo que hay después del primer mes,
+$a_1 = 500 + 40 = 540$:
+
+$$
+\begin{aligned}
+a_{12} &= 540 + 11 \cdot 40 \\
+&= 980
+\end{aligned}
+$$
+
+Después de 12 meses hay \$980.
+:::
