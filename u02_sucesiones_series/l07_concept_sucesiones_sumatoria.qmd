@@ -1,0 +1,728 @@
+---
+title: "Sucesiones y notación de suma: términos, reglas recursivas y sumas parciales"
+unit: "B"
+lesson: 7
+type: concept
+tags: [sucesión, n-ésimo término, forma recursiva, sucesión de Fibonacci, suma parcial, notación de suma]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Objetivos de aprendizaje
+
+Al terminar esta lección podrás:
+
+- **Trabajar** con el n-ésimo término de una sucesión: (a) hallar términos desde una fórmula, y decidir si un número es un término y en qué lugar está; (b) hallar una fórmula desde los primeros términos, con su signo. *(Aplicar)*
+- **Explicar** (a) qué es una sucesión, una función sobre los números naturales, y qué muestra su gráfica; (b) por qué una fórmula y una regla recursiva dan la misma sucesión; (c) qué dice cada parte de $\sum_{k=m}^{n} a_k$, y qué puede cambiar sin que cambie la suma. *(Comprender)*
+- **Usar** la forma recursiva de una sucesión: (a) hallar términos, desde uno o desde dos anteriores; (b) escribir el primer término y la regla de una lista o de una situación. *(Aplicar)*
+- **Trabajar** con sumas parciales: (a) hallar $S_1, S_2, \ldots$ desde los términos, y un término desde dos sumas parciales; (b) hallar una fórmula para $S_n$, por su patrón o cancelando, y comprobarla. *(Aplicar)*
+- **Usar** la notación de suma: (a) desarrollar y calcular una suma; (b) escribir una suma con la notación. *(Aplicar)*
+- **Juzgar** (a) afirmaciones sobre sucesiones y sumas; (b) cuál de dos planes sirve para un propósito, por sus términos y sus sumas parciales, y si se puede confiar en un patrón visto en los primeros términos. *(Evaluar)*
+
+> **Dónde encaja:** En los modelos de la [L06](../u01_exponenciales_logaritmos/l06_concept_modelado_exp_log.qmd), el tiempo podía ser cualquier número de horas, también uno con decimales. En esta lección la variable es un lugar en una lista: 1, 2, 3, ...
+> Es la primera lección del módulo B. La L08 sigue con las sucesiones en que cada término es el anterior más un mismo número.
+
+> **Práctica:** [Ejercicios resueltos](l07_exercises_sucesiones_sumatoria.qmd)
+
+> **En clase y después.** La clase recorre Por qué importa y las secciones de la 1 a la 4. Lo
+> marcado **Para leer después** amplía la lección. Los errores comunes, la pregunta frecuente y los
+> ejercicios son para repasar.
+
+## Por qué importa {#por-que-importa}
+
+**La pirámide de chinas.** Un vendedor apila chinas (naranjas) en una pirámide. Cada nivel es un triángulo, y debajo de cada nivel va otro más grande. Los niveles se cuentan desde arriba.
+
+![Los primeros cuatro niveles de la pirámide, vistos desde arriba.](assets/l07_piramide.svg){#fig-l07-piramide width="100%" fig-alt="Cuatro triángulos de círculos anaranjados que se tocan, uno al lado del otro. El nivel 1 tiene 1 círculo. El nivel 2 tiene filas de 1 y 2 círculos: 3 en total. El nivel 3 tiene filas de 1, 2 y 3 círculos: 6 en total. El nivel 4 tiene filas de 1, 2, 3 y 4 círculos: 10 en total."}
+
+En la figura, cada nivel tiene una fila más que el anterior. El vendedor se hace dos preguntas:
+
+- ¿Cuántas chinas hay en el nivel 12?
+- ¿Cuántas chinas tiene una pirámide de 12 niveles?
+
+La primera pregunta pide un número de una lista: el del lugar 12. La segunda pide una suma de números de esa lista. Son las dos ideas de la lección: la [sección 1](#c1-definicion) contesta la primera pregunta y la [sección 3](#c3-sumas), la segunda.
+
+## 1. Una lista con lugares
+
+[]{#c1-definicion}La pirámide produce una lista de números, uno para cada nivel:
+
+| lugar $n$ | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| chinas en el nivel $n$ | 1 | 3 | 6 | 10 |
+
+A cada lugar le corresponde un solo número. Eso es una función, y su variable solo toma los valores 1, 2, 3, ...
+
+::: {.callout-note title="Sucesión"}
+Una **sucesión** es una función cuyo dominio son los números naturales 1, 2, 3, ... Su valor en $n$ se escribe $a_n$, no $f(n)$, y se llama el término del lugar $n$, o el **n-ésimo término**.
+:::
+
+La sucesión completa se escribe así:
+
+$$
+a_1, a_2, a_3, \ldots, a_n, \ldots
+$$
+
+Hay dos números que no se deben confundir: el lugar $n$ y el término $a_n$. En la pirámide, el término del lugar 4 es 10. El orden cuenta: una lista que empieza $3, 1, 6, 10$ es otra sucesión, aunque tenga los mismos números. Un término se puede repetir. Y la lista no termina, aunque las chinas sí se acaben.
+
+Ya viste una sucesión en la L02: los valores de $\left(1 + \frac{1}{n}\right)^n$ para $n = 1, 2, 3, \ldots$, que son [lo que da \$1 al 100% anual, capitalizado $n$ veces al año, después de un año](../u01_exponenciales_logaritmos/l02_concept_exponencial_natural.qmd#c1-un-dolar).
+
+Para la pirámide hay una fórmula:
+
+$$
+a_n = \frac{n(n+1)}{2}
+$$
+
+Da las cuatro cuentas de la tabla:
+
+$$
+\begin{aligned}
+a_1 &= \frac{1 \cdot 2}{2} = 1 \\[6pt]
+a_2 &= \frac{2 \cdot 3}{2} = 3 \\[6pt]
+a_3 &= \frac{3 \cdot 4}{2} = 6 \\[6pt]
+a_4 &= \frac{4 \cdot 5}{2} = 10
+\end{aligned}
+$$
+
+Que acierte en cuatro niveles no garantiza que acierte en los demás. La [sección 2](#c2-dos-formulas) explica por qué los da todos. Para el nivel 12,
+
+$$
+a_{12} = \frac{12 \cdot 13}{2} = 78
+$$
+
+En el nivel 12 hay 78 chinas: es la respuesta de la primera pregunta.
+
+### De la fórmula a los términos {#c1-terminos}
+
+Una **fórmula del n-ésimo término** da cada término desde su lugar. Para hallar un término, se pone el lugar en la fórmula. Por eso un término lejano no necesita los anteriores.
+
+**Primera sucesión:** $a_n = 20 - 3n$. Los primeros cuatro términos y el del lugar 40 son
+
+$$
+\begin{aligned}
+a_1 &= 20 - 3 \cdot 1 = 17 \\
+a_2 &= 20 - 3 \cdot 2 = 14 \\
+a_3 &= 20 - 3 \cdot 3 = 11 \\
+a_4 &= 20 - 3 \cdot 4 = 8 \\
+a_{40} &= 20 - 3 \cdot 40 = -100
+\end{aligned}
+$$
+
+**Segunda sucesión:** $b_n = \frac{2n}{n+3}$. Aquí el lugar aparece dos veces, y se pone en las dos:
+
+$$
+\begin{aligned}
+b_1 &= \frac{2 \cdot 1}{1 + 3} = \frac{1}{2} \\[6pt]
+b_2 &= \frac{2 \cdot 2}{2 + 3} = \frac{4}{5} \\[6pt]
+b_3 &= \frac{2 \cdot 3}{3 + 3} = 1 \\[6pt]
+b_4 &= \frac{2 \cdot 4}{4 + 3} = \frac{8}{7} \\[6pt]
+b_{40} &= \frac{2 \cdot 40}{40 + 3} = \frac{80}{43}
+\end{aligned}
+$$
+
+**Tercera sucesión:** $c_n = \dfrac{(-1)^{n+1} \cdot 5}{n}$. El factor $(-1)^{n+1}$ decide el signo:
+
+$$
+\begin{aligned}
+c_1 &= \frac{(-1)^2 \cdot 5}{1} = 5 \\[6pt]
+c_2 &= \frac{(-1)^3 \cdot 5}{2} = -\frac{5}{2} \\[6pt]
+c_3 &= \frac{(-1)^4 \cdot 5}{3} = \frac{5}{3} \\[6pt]
+c_4 &= \frac{(-1)^5 \cdot 5}{4} = -\frac{5}{4} \\[6pt]
+c_{40} &= \frac{(-1)^{41} \cdot 5}{40} = -\frac{1}{8}
+\end{aligned}
+$$
+
+El término del lugar 40 es negativo porque el exponente, 41, es impar.
+
+::: {.callout-tip title="Signos que alternan"}
+$(-1)^{n+1}$ vale 1 en los lugares impares y $-1$ en los pares. $(-1)^n$ hace lo contrario: vale $-1$ en los impares y 1 en los pares. Con uno de esos factores, los signos de los términos alternan si el resto de la fórmula conserva su signo.
+:::
+
+### Puntos sueltos {#c1-grafica}
+
+La gráfica de una sucesión son los puntos $(n, a_n)$, con $n = 1, 2, 3, \ldots$ No se unen, porque entre dos lugares seguidos no hay término: no existe el término del lugar 2.5.
+
+![Los primeros ocho términos de $b_n$ y de $c_n$.](assets/l07_terminos.svg){#fig-l07-terminos width="100%" fig-alt="Dos gráficas de puntos azules sueltos, con n de 0 a 9 y un punto en cada lugar del 1 al 8. A la izquierda, los puntos de b_n suben desde (1, 0.5) hasta (8, 1.455), sobre una curva gris clara y debajo de la recta horizontal discontinua y = 2. A la derecha, los puntos de c_n están arriba del eje horizontal en los lugares impares, desde (1, 5), y debajo en los pares, desde (2, -2.5), cada vez más cerca del eje."}
+
+A la izquierda, los puntos de $b_n$ están sobre la curva $y = \frac{2x}{x+3}$, dibujada en gris. La sucesión solo tiene los puntos, no la curva. Los términos suben y se acercan a 2, como una función se acerca a su asíntota horizontal. No llegan a 2: $2n < 2n + 6$, y al dividir los dos lados entre $n + 3$, que es positivo, queda $\frac{2n}{n+3} < 2$.
+
+A la derecha, los puntos de $c_n$ saltan de un lado del eje al otro, y se acercan a 0.
+
+### ¿Está ese número en la lista? {#c1-lugar}
+
+Ahora se conoce el número y se busca su lugar. Se iguala la fórmula al número y se resuelve para $n$. El número es un término si la ecuación tiene una solución que sea un número natural. Una solución cero, negativa o no entera no es un lugar.
+
+**¿Hay un nivel con 120 chinas?** La ecuación es $\frac{n(n+1)}{2} = 120$. Al multiplicar por 2 y pasar todo a un lado queda $n^2 + n - 240 = 0$. La fórmula cuadrática, con el signo positivo, da
+
+$$
+\begin{aligned}
+n &= \frac{-1 + \sqrt{1^2 - 4(1)(-240)}}{2(1)} \\[12pt]
+&= \frac{-1 + \sqrt{961}}{2} \\[6pt]
+&= \frac{-1 + 31}{2} \\[6pt]
+&= 15
+\end{aligned}
+$$
+
+Con el signo negativo sale $-16$, que se rechaza porque un lugar es un número natural. Sí hay un nivel con 120 chinas: el nivel 15.
+
+**¿Y uno con 100?** La ecuación es $n^2 + n - 200 = 0$. Su discriminante es
+
+$$
+1^2 - 4(1)(-200) = 801
+$$
+
+y 801 no es un cuadrado perfecto: está entre $28^2 = 784$ y $29^2 = 841$. Entonces ninguna de las dos soluciones es un número entero, y no hay un nivel con 100 chinas. El número cae entre dos niveles seguidos:
+
+$$
+\begin{aligned}
+a_{13} &= \frac{13 \cdot 14}{2} = 91 \\[6pt]
+a_{14} &= \frac{14 \cdot 15}{2} = 105
+\end{aligned}
+$$
+
+### De los términos a la fórmula {#c1-patron}
+
+Al revés: se conocen los primeros términos y se busca una fórmula. Conviene mirar cada parte por separado (el signo, el numerador, el denominador) y compararla con el lugar $n$. Al final, la fórmula se comprueba con todos los términos dados.
+
+**(1)** Los primeros términos son $\frac{5}{3}, \frac{8}{9}, \frac{11}{27}, \frac{14}{81}$.
+
+| lugar $n$ | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| numerador | 5 | 8 | 11 | 14 |
+| denominador | 3 | 9 | 27 | 81 |
+
+Los denominadores son las potencias de 3: $3^n$. Los numeradores suben de 3 en 3, como $3n$, y cada uno es 2 más que $3n$. Una fórmula es
+
+$$
+a_n = \frac{3n + 2}{3^n}
+$$
+
+En el lugar 4 da $\frac{3 \cdot 4 + 2}{3^4} = \frac{14}{81}$, y los otros tres se comprueban igual.
+
+**(2)** Los primeros términos son $3, -6, 12, -24$. El signo es positivo en los lugares impares: $(-1)^{n+1}$. Sin el signo quedan 3, 6, 12 y 24, que son 3 por 1, 2, 4 y 8: $3 \cdot 2^{n-1}$. Con las dos partes,
+
+$$
+\begin{aligned}
+a_n &= (-1)^{n+1} \cdot 3 \cdot 2^{n-1} \\
+&= 3 \cdot (-1)^{n-1} \cdot 2^{n-1} \\
+&= 3(-2)^{n-1}
+\end{aligned}
+$$
+
+En el segundo paso, $(-1)^{n+1} = (-1)^{n-1}$ porque los dos exponentes se llevan 2: los dos son pares o los dos son impares.
+
+**(3)** Los primeros términos son $1, 3, 9$. La fórmula $3^{n-1}$ los da. Pero $2n^2 - 4n + 3$ también:
+
+| lugar $n$ | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| ${3^{n-1}}$ | 1 | 3 | 9 | 27 |
+| ${2n^2 - 4n + 3}$ | 1 | 3 | 9 | 19 |
+
+Coinciden en los tres lugares dados y se separan en el cuarto.
+
+::: {.callout-important title="Unos pocos términos no deciden la fórmula"}
+Los términos dados sugieren una fórmula, pero no la deciden. Cuando un ejercicio pide "la fórmula", se refiere al patrón más sencillo. En una situación, decide la situación.
+:::
+
+## 2. Cada término desde el anterior
+
+[]{#c2-recursiva}Algunas sucesiones se describen mejor de un término al siguiente. En la pirámide, el nivel $n$ es el nivel de arriba con una fila más, de $n$ chinas. Eso dice cómo pasar de un nivel al próximo:
+
+$$
+a_1 = 1, \qquad a_n = a_{n-1} + n \quad \text{para } n \geq 2
+$$
+
+Una sucesión está **definida en forma recursiva** cuando se da el primer término y una regla que da cada uno de los demás desde el anterior. Esa regla se llama **regla recursiva**; aquí, casi siempre, solo "la regla". Desde el nivel 3, que tiene 6 chinas, la regla da
+
+$$
+\begin{aligned}
+a_4 &= 6 + 4 = 10 \\
+a_5 &= 10 + 5 = 15 \\
+a_6 &= 15 + 6 = 21
+\end{aligned}
+$$
+
+::: {.callout-important title="El término anterior"}
+$a_{n-1}$ es el término anterior a $a_n$. No es $a_n - 1$, ni el número $n - 1$. En la pirámide, con $n = 6$, el término anterior es $a_5 = 15$; en cambio, $a_6 - 1 = 20$ y $n - 1 = 5$.
+:::
+
+La regla sola no basta. Sin el primer término no puede empezar. Y con otro primer término, la misma regla da otra sucesión: si el primero es 4, los siguientes son $4 + 2 = 6$, $6 + 3 = 9$ y $9 + 4 = 13$, o sea, $4, 6, 9, 13, \ldots$
+
+**Otro ejemplo.** La regla puede multiplicar y restar:
+
+$$
+a_1 = 5, \qquad a_n = 3a_{n-1} - 4 \quad \text{para } n \geq 2
+$$
+
+Desde el segundo, cada término es el triple del anterior, menos 4:
+
+$$
+\begin{aligned}
+a_2 &= 3 \cdot 5 - 4 = 11 \\
+a_3 &= 3 \cdot 11 - 4 = 29 \\
+a_4 &= 3 \cdot 29 - 4 = 83 \\
+a_5 &= 3 \cdot 83 - 4 = 245
+\end{aligned}
+$$
+
+Los primeros cinco términos son $5, 11, 29, 83, 245$.
+
+### Una fórmula que cumple la regla {#c2-dos-formulas}
+
+La regla avanza paso a paso; una fórmula salta a cualquier lugar. ¿Cómo se sabe que las dos dan la misma sucesión, si no se pueden comparar todos los términos?
+
+::: {.callout-note title="Cuándo una fórmula y una regla coinciden"}
+Si la regla da cada término desde el anterior, una fórmula da la misma sucesión cuando
+
+1. da el mismo primer término, y
+2. cumple la regla para todo $n \geq 2$.
+:::
+
+¿Por qué basta? Los primeros términos son iguales. La regla convierte términos iguales en términos iguales, así que los segundos también lo son. Entonces lo son los terceros, y así siguen.
+
+**La pirámide.** La fórmula de la sección 1 es $\frac{n(n+1)}{2}$.
+
+1. Primer término: $\frac{1 \cdot 2}{2} = 1$, como en la definición.
+2. La regla: el término anterior a $a_n$ es el del lugar $n - 1$, y la fórmula dice que es $\frac{(n-1)n}{2}$. Con eso en el lugar de $a_{n-1}$, la regla $a_{n-1} + n$ da
+
+$$
+\begin{aligned}
+\frac{(n-1)n}{2} + n &= \frac{n^2 - n + 2n}{2} \\[6pt]
+&= \frac{n^2 + n}{2} \\[6pt]
+&= \frac{n(n+1)}{2}
+\end{aligned}
+$$
+
+Es la fórmula en el lugar $n$. Por eso la fórmula de la sección 1 vale para todos los niveles, no solo para los cuatro de la figura.
+
+De aquí sale algo más. La regla empieza en 1 y va sumando 2, 3, ..., hasta $n$. Entonces
+
+$$
+1 + 2 + \cdots + n = \frac{n(n+1)}{2}
+$$
+
+**El otro ejemplo.** Los términos $5, 11, 29, \ldots$ son 2 más que $3, 9, 27, \ldots$ Eso sugiere la fórmula $3^n + 2$, y hay que comprobarla.
+
+1. Primer término: $3^1 + 2 = 5$, como en la definición.
+2. La regla $3a_{n-1} - 4$, con $3^{n-1} + 2$ en el lugar de $a_{n-1}$:
+
+$$
+\begin{aligned}
+3\left(3^{n-1} + 2\right) - 4 &= 3^n + 6 - 4 \\
+&= 3^n + 2
+\end{aligned}
+$$
+
+La fórmula cumple las dos condiciones. Ahora el término del lugar 10 sale sin calcular los nueve anteriores:
+
+$$
+a_{10} = 3^{10} + 2 = 59051
+$$
+
+### Desde los dos anteriores {#c2-dos-anteriores}
+
+Una regla puede usar más de un término anterior. Si usa los dos anteriores, hacen falta los dos primeros términos. El ejemplo más conocido es la **sucesión de Fibonacci**:
+
+$$
+F_1 = 1, \qquad F_2 = 1, \qquad F_n = F_{n-1} + F_{n-2} \quad \text{para } n \geq 3
+$$
+
+Desde el tercero, cada término es la suma de los dos que están antes:
+
+$$
+\begin{aligned}
+F_3 &= 1 + 1 = 2 \\
+F_4 &= 2 + 1 = 3 \\
+F_5 &= 3 + 2 = 5 \\
+F_6 &= 5 + 3 = 8
+\end{aligned}
+$$
+
+Los primeros diez términos son $1, 1, 2, 3, 5, 8, 13, 21, 34, 55$.
+
+¿Por qué se da también $F_2$? En $n = 2$ la regla pediría $F_1$ y $F_0$, y no hay un lugar 0.
+
+Una sucesión así también está definida en forma recursiva: se dan los dos primeros términos y la regla. Una fórmula da la misma sucesión si da esos dos primeros términos y cumple la regla para todo $n \geq 3$.
+
+Con otros dos primeros términos, la misma regla da otra sucesión. Desde 6 y 2 salen $6, 2, 8, 10, 18, \ldots$
+
+La sucesión lleva el nombre de Leonardo de Pisa, Fibonacci, que escribió sobre ella en el siglo XIII.
+
+### Una dosis cada día {#c2-situacion}
+
+En una situación, la regla dice qué pasa entre un término y el siguiente: qué queda y qué se añade. Muchas veces es más fácil de hallar que una fórmula.
+
+Una persona toma 120 miligramos de una medicina cada 24 horas. La [vida media](../u01_exponenciales_logaritmos/l06_concept_modelado_exp_log.qmd#c3-vida-media) de la medicina en el cuerpo es de 12 horas. Sea $a_n$ la cantidad en el cuerpo, en miligramos, justo después de la dosis $n$.
+
+- **Qué queda.** En 24 horas pasan dos vidas medias. Queda la mitad de la mitad: la cuarta parte.
+- **Qué se añade.** La dosis nueva: 120 miligramos.
+
+$$
+a_1 = 120, \qquad a_n = \frac{a_{n-1}}{4} + 120 \quad \text{para } n \geq 2
+$$
+
+Las dosis 2, 3 y 4 dan
+
+$$
+\begin{aligned}
+a_2 &= \frac{120}{4} + 120 = 150 \\[6pt]
+a_3 &= \frac{150}{4} + 120 = 157.5 \\[6pt]
+a_4 &= \frac{157.5}{4} + 120 = 159.375 \approx 159.4
+\end{aligned}
+$$
+
+El último valor se redondea aquí a 4 cifras significativas. Justo después de la cuarta dosis hay unos 159.4 miligramos en el cuerpo.
+
+La cantidad sube, pero no crece sin límite. Si después de una dosis hubiera $x$ miligramos, con $x = \frac{x}{4} + 120$, la cantidad se repetiría de una dosis a la otra. Esa ecuación da $\frac{3x}{4} = 120$, o sea, $x = 160$. ¿Cuánto falta para llegar a 160 después de cada dosis? Después de la dosis $n$ faltan $160 - a_n$ miligramos. Con la regla en el lugar de $a_n$,
+
+$$
+\begin{aligned}
+160 - \left(\frac{a_{n-1}}{4} + 120\right) &= 40 - \frac{a_{n-1}}{4} \\[6pt]
+&= \frac{160 - a_{n-1}}{4}
+\end{aligned}
+$$
+
+Lo que falta se divide entre 4 con cada dosis nueva:
+
+| dosis $n$ | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| lo que falta para 160 (miligramos) | 40 | 10 | 2.5 | 0.625 |
+
+La cantidad se acerca a 160 miligramos y no llega.
+
+Los números son inventados: no son un consejo médico.
+
+## 3. Sumas parciales
+
+[]{#c3-sumas}La segunda pregunta del vendedor pide sumar los niveles del 1 al 12. La suma de los primeros $n$ términos de una sucesión se llama la **n-ésima suma parcial**, y se escribe $S_n$:
+
+$$
+S_n = a_1 + a_2 + \cdots + a_n
+$$
+
+No hay que sumar desde el principio cada vez. Para tener $S_n$, basta sumar un término a la suma anterior:
+
+$$
+S_1 = a_1, \qquad S_n = S_{n-1} + a_n \quad \text{para } n \geq 2
+$$
+
+Las sumas parciales forman otra sucesión, y esta es su definición en forma recursiva. En la pirámide, desde $n = 2$, cada suma es la de la izquierda más el nivel que tiene arriba:
+
+| $n$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| $a_n$ | 1 | 3 | 6 | 10 | 15 | 21 | 28 | 36 | 45 | 55 | 66 | 78 |
+| $S_n$ | 1 | 4 | 10 | 20 | 35 | 56 | 84 | 120 | 165 | 220 | 286 | 364 |
+
+La última suma es $286 + 78 = 364$. Una pirámide de 12 niveles tiene 364 chinas: es la respuesta de la segunda pregunta.
+
+También se puede ir al revés, de las sumas a los términos. Si a la suma de los primeros $n$ términos se le quita la de los primeros $n - 1$, solo queda el último:
+
+$$
+a_n = S_n - S_{n-1} \quad \text{para } n \geq 2
+$$
+
+Por ejemplo, el nivel 7 sale de dos sumas de la tabla:
+
+$$
+a_7 = S_7 - S_6 = 84 - 56 = 28
+$$
+
+![Los niveles de la pirámide y sus sumas parciales.](assets/l07_sumas.svg){#fig-l07-sumas width="100%" fig-alt="Gráfica de puntos sueltos, con n de 0 a 7 y la altura, en chinas, de 0 a 60. Los puntos azules son los niveles: 1, 3, 6, 10, 15 y 21. Los puntos rojos son las sumas parciales: 1, 4, 10, 20, 35 y 56. En n = 1 coinciden: un anillo rojo rodea el punto azul. En n = 6, un segmento vertical gris va de la altura 35 a la altura 56, con la etiqueta a_6."}
+
+En la figura, los puntos azules son los términos y los rojos, las sumas parciales. En $n = 1$ coinciden, porque $S_1 = a_1$. El segmento gris va de la altura de $S_5$ a la de $S_6$: mide $56 - 35 = 21$, que es $a_6$.
+
+### Una fórmula para la suma {#c3-patron}
+
+Para sumar muchos términos conviene una fórmula de $S_n$. Una manera de hallarla es calcular las primeras sumas parciales, buscar el patrón y comprobarlo.
+
+Para $a_n = \frac{3}{4^n}$, los primeros cuatro términos son $\frac{3}{4}, \frac{3}{16}, \frac{3}{64}, \frac{3}{256}$. Sus sumas parciales son
+
+$$
+\begin{aligned}
+S_1 &= \frac{3}{4} \\[6pt]
+S_2 &= \frac{3}{4} + \frac{3}{16} = \frac{15}{16} \\[6pt]
+S_3 &= \frac{15}{16} + \frac{3}{64} = \frac{63}{64} \\[6pt]
+S_4 &= \frac{63}{64} + \frac{3}{256} = \frac{255}{256}
+\end{aligned}
+$$
+
+A cada una le falta una fracción con numerador 1 para llegar a 1: $\frac{1}{4}$, $\frac{1}{16}$, $\frac{1}{64}$ y $\frac{1}{256}$. El patrón sugiere
+
+$$
+S_n = 1 - \frac{1}{4^n}
+$$
+
+Un patrón visto en cuatro valores es solo una sospecha. Se comprueba con la herramienta de la [sección 2](#c2-dos-formulas), porque las sumas parciales tienen primer término y regla: $S_1 = a_1$, y $S_n = S_{n-1} + a_n$ para $n \geq 2$.
+
+1. Primer término: $1 - \frac{1}{4} = \frac{3}{4}$, que es $a_1$.
+2. La regla $S_{n-1} + a_n$, con la fórmula en el lugar de $S_{n-1}$:
+
+$$
+\begin{aligned}
+1 - \frac{1}{4^{n-1}} + \frac{3}{4^n} &= 1 - \frac{4}{4^n} + \frac{3}{4^n} \\[6pt]
+&= 1 - \frac{1}{4^n}
+\end{aligned}
+$$
+
+El primer paso usa que $4^n = 4 \cdot 4^{n-1}$. El resultado es la fórmula en el lugar $n$, así que vale para todo $n$.
+
+### Términos que se cancelan {#c3-cancelar}
+
+Hay otra manera de hallar $S_n$. Sirve cuando cada término es una diferencia y lo que un término resta, el siguiente lo suma. Por ejemplo,
+
+$$
+a_n = \frac{1}{2n-1} - \frac{1}{2n+1}
+$$
+
+La suma de los primeros cuatro términos es
+
+$$
+S_4 = \left(1 - \frac{1}{3}\right) + \left(\frac{1}{3} - \frac{1}{5}\right) + \left(\frac{1}{5} - \frac{1}{7}\right) + \left(\frac{1}{7} - \frac{1}{9}\right) = 1 - \frac{1}{9} = \frac{8}{9}
+$$
+
+El primer paréntesis resta $\frac{1}{3}$ y el segundo lo suma: se cancelan. Lo mismo pasa con $\frac{1}{5}$ y con $\frac{1}{7}$. Solo quedan el principio, 1, y el final, $-\frac{1}{9}$.
+
+::: {.callout-tip title="No restes dentro de cada paréntesis"}
+Si se hacen las restas, queda $\frac{2}{3} + \frac{2}{15} + \frac{2}{35} + \frac{2}{63}$. La suma es la misma, pero ya no se ve qué se cancela.
+:::
+
+Las primeras cuatro sumas parciales son $\frac{2}{3}, \frac{4}{5}, \frac{6}{7}, \frac{8}{9}$.
+
+En general, $a_n$ resta $\frac{1}{2n+1}$. Eso es lo que sumaría el término siguiente, porque $2(n+1) - 1 = 2n + 1$. Pero en $S_n$ no hay un término siguiente, y $-\frac{1}{2n+1}$ queda:
+
+$$
+S_n = 1 - \frac{1}{2n+1} = \frac{2n}{2n+1}
+$$
+
+La suma de los primeros 50 términos sale en un paso:
+
+$$
+S_{50} = \frac{2 \cdot 50}{2 \cdot 50 + 1} = \frac{100}{101}
+$$
+
+## 4. Notación de suma
+
+[]{#c4-leer}Los puntos suspensivos de $a_1 + a_2 + \cdots + a_n$ dejan que el lector adivine lo que falta. La **notación de suma** dice exactamente qué se suma:
+
+$$
+\sum_{k=1}^{n} a_k = a_1 + a_2 + \cdots + a_n = S_n
+$$
+
+Se lee "la suma de $a_k$ desde $k = 1$ hasta $k = n$". Sus partes son
+
+- el símbolo $\sum$, la letra griega sigma, que indica una suma;
+- el **índice de suma**, $k$;
+- el **valor inicial** del índice, debajo del símbolo: aquí, 1;
+- el **valor final**, arriba: aquí, $n$;
+- la expresión que se suma, $a_k$.
+
+El índice toma cada valor entero, desde el inicial hasta el final, y desaparece al sumar. Por eso su letra no importa: $\sum_{j=1}^{n} a_j$ y $\sum_{i=1}^{n} a_i$ son la misma suma. El resultado depende de $n$, no de $k$.
+
+El índice puede empezar en otro entero:
+
+$$
+\sum_{k=m}^{n} a_k = a_m + a_{m+1} + \cdots + a_n
+$$
+
+::: {.callout-important title="Cuántos términos hay"}
+Con $m \leq n$, la suma $\sum_{k=m}^{n} a_k$ tiene $n - m + 1$ términos: uno por cada entero desde $m$ hasta $n$, los dos incluidos.
+:::
+
+**(1)** En la primera suma, $k$ vale 3, 4, 5, 6 y 7. Son $7 - 3 + 1 = 5$ términos:
+
+$$
+\sum_{k=3}^{7} (2k - 5) = (2 \cdot 3 - 5) + (2 \cdot 4 - 5) + (2 \cdot 5 - 5) + (2 \cdot 6 - 5) + (2 \cdot 7 - 5)
+$$
+
+$$
+1 + 3 + 5 + 7 + 9 = 25
+$$
+
+**(2)** El índice puede ser $i$, y puede haber signos que alternan:
+
+$$
+\sum_{i=2}^{4} \frac{(-1)^i \cdot 12}{i} = \frac{(-1)^2 \cdot 12}{2} + \frac{(-1)^3 \cdot 12}{3} + \frac{(-1)^4 \cdot 12}{4}
+$$
+
+$$
+6 - 4 + 3 = 5
+$$
+
+**(3)** Si la expresión no tiene $k$, se suma el mismo número una vez por cada valor de $k$. En $\sum_{k=1}^{8} 5$ hay ocho cincos:
+
+$$
+8 \cdot 5 = 40
+$$
+
+**(4)** El total de la pirámide de 12 niveles, que ya está en la tabla de la sección 3, se escribe
+
+$$
+\sum_{k=1}^{12} \frac{k(k+1)}{2} = 364
+$$
+
+### Escribir una suma {#c4-escribir}
+
+Para pasar de los puntos suspensivos al símbolo hay tres pasos:
+
+1. Hallar una fórmula para los términos, con $k$.
+2. Hallar el $k$ del primer término.
+3. Hallar el $k$ del último, con una ecuación.
+
+**(1)** La suma es $7 + 12 + 17 + \cdots + 52$. Los términos suben de 5 en 5, y el primero es $5 \cdot 1 + 2$: la fórmula es $5k + 2$, con $k = 1$ para el 7. El último término es 52:
+
+$$
+\begin{aligned}
+5k + 2 &= 52 \\
+5k &= 50 \\
+k &= 10
+\end{aligned}
+$$
+
+La suma queda
+
+$$
+7 + 12 + 17 + \cdots + 52 = \sum_{k=1}^{10} (5k + 2)
+$$
+
+Esta escritura no es la única. Si el índice empieza en 0 y termina en 9, $k + 1$ toma los valores de 1 a 10. Por eso, en la expresión, $k + 1$ ocupa el lugar de $k$:
+
+$$
+5(k + 1) + 2 = 5k + 7
+$$
+
+El índice empieza 1 antes y termina 1 antes, y la suma es la misma:
+
+$$
+\sum_{k=1}^{10} (5k + 2) = \sum_{k=0}^{9} (5k + 7)
+$$
+
+**(2)** La suma es $\frac{1}{2} - \frac{1}{4} + \frac{1}{6} - \cdots - \frac{1}{20}$. Los denominadores son $2k$, con $k = 1$ para el primero. Los signos alternan y el primer término es positivo, así que el exponente de $-1$ es $k + 1$. El último denominador es 20, y $2k = 20$ da $k = 10$. La suma queda
+
+$$
+\frac{1}{2} - \frac{1}{4} + \frac{1}{6} - \cdots - \frac{1}{20} = \sum_{k=1}^{10} \frac{(-1)^{k+1}}{2k}
+$$
+
+En $k = 10$ el signo es $(-1)^{11} = -1$, como en el último término de la lista.
+
+## Para leer después {#leer-despues}
+
+### La pirámide completa
+
+La tabla de la sección 3 llegó a 364 sumando nivel por nivel. También hay una fórmula para una pirámide de $n$ niveles:
+
+$$
+S_n = \frac{n(n+1)(n+2)}{6}
+$$
+
+Se comprueba con la misma herramienta.
+
+1. Primer término: $\frac{1 \cdot 2 \cdot 3}{6} = 1$, que es $a_1$.
+2. La regla $S_{n-1} + a_n$, con la fórmula en el lugar de $S_{n-1}$. En el último paso, $n - 1 + 3 = n + 2$:
+
+$$
+\begin{aligned}
+\frac{(n-1)n(n+1)}{6} + \frac{n(n+1)}{2} &= \frac{(n-1)n(n+1)}{6} + \frac{3n(n+1)}{6} \\[6pt]
+&= \frac{n(n+1)(n - 1 + 3)}{6} \\[6pt]
+&= \frac{n(n+1)(n+2)}{6}
+\end{aligned}
+$$
+
+La comprobación dice que la fórmula es correcta. No dice cómo se le ocurriría a alguien. Para 12 niveles da la suma de la tabla:
+
+$$
+S_{12} = \frac{12 \cdot 13 \cdot 14}{6} = 364
+$$
+
+**La pregunta al revés.** Con 1000 chinas, ¿cuántos niveles completos se pueden hacer? Las sumas crecen, así que se prueban lugares hasta pasar de 1000:
+
+$$
+\begin{aligned}
+S_{17} &= \frac{17 \cdot 18 \cdot 19}{6} = 969 \\[6pt]
+S_{18} &= \frac{18 \cdot 19 \cdot 20}{6} = 1140
+\end{aligned}
+$$
+
+Alcanza para 17 niveles, que usan 969 chinas. Sobran $1000 - 969 = 31$. Con un nivel más, la pirámide usaría 1140 chinas. El nivel 18, él solo, necesita $1140 - 969 = 171$, y las 31 que sobran no alcanzan.
+
+### Dos puestos
+
+Dos puestos venden chinas durante cinco días. El primero vende $a_n = 35$ el día $n$. El segundo vende cada día menos: $b_n = 70 - 10n$.
+
+| día $n$ | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| primer puesto, $a_n$ | 35 | 35 | 35 | 35 | 35 |
+| segundo puesto, $b_n$ | 60 | 50 | 40 | 30 | 20 |
+
+**¿Cuál vende más el día 5?** El primero: 35 chinas contra 20. Se comparan dos términos.
+
+**¿Cuál vendió más en los cinco días?** El segundo. Se comparan dos sumas parciales. La del primero es
+
+$$
+5 \cdot 35 = 175
+$$
+
+y la del segundo es
+
+$$
+60 + 50 + 40 + 30 + 20 = 200
+$$
+
+La pregunta decide qué se compara: los términos o las sumas parciales.
+
+## Errores comunes {#errores-comunes}
+
+1. **Tomar $a_{n-1}$ por el número $n - 1$.** En la pirámide, el nivel 5 es el nivel 4 con 5 chinas más: $10 + 5 = 15$. Con el número 4 en vez del término $a_4$ sale $4 + 5 = 9$, que no es la cuenta de ese nivel.
+
+2. **Dar el último término en vez de la suma.** ¿Cuántas chinas tiene una pirámide de 4 niveles? No son 10: esas son las del nivel 4. Son $1 + 3 + 6 + 10 = 20$.
+
+3. **Contar mal los términos.** En $\sum_{k=6}^{14} 2$ no hay $14 - 6 = 8$ términos, sino $14 - 6 + 1 = 9$, porque el 6 y el 14 también cuentan. La suma es $9 \cdot 2 = 18$, no 16.
+
+4. **Escribir $(-2)^n$ sin los paréntesis.** En el lugar 4, $(-2)^4 = 16$, pero $-2^4 = -16$: sin los paréntesis, la potencia se calcula primero y el signo se pone después.
+
+## Pregunta frecuente {#pregunta-frecuente}
+
+**¿Fórmula o regla?** La que conteste la pregunta:
+
+| Qué se pide | Qué sirve mejor |
+|---|---|
+| un término lejano | la fórmula |
+| si un número es un término | la fórmula |
+| cómo cambia un término al siguiente | la regla |
+| describir una situación que se cuenta paso a paso | primero, la regla |
+
+Con la regla se llega, pero paso a paso. La fórmula hay que encontrarla, y a veces no hay una sencilla a la vista. Si tienes las dos, [comprueba que coinciden](#c2-dos-formulas).
+
+## Ejercicios
+
+- En la [página de ejercicios](l07_exercises_sucesiones_sumatoria.qmd):
+    - [Términos y fórmulas](l07_exercises_sucesiones_sumatoria.qmd#sec-terminos) (Ejercicios 1 a 5): términos cercanos y lejanos, el signo, el lugar de un número, la fórmula de una lista y sucesiones en gráficas.
+    - [Forma recursiva](l07_exercises_sucesiones_sumatoria.qmd#sec-recursiva) (Ejercicios 6 a 8): un término tras otro, la regla y la fórmula de una lista, y un vivero.
+    - [Sumas parciales](l07_exercises_sucesiones_sumatoria.qmd#sec-sumas) (Ejercicios 9 a 12): de los términos a las sumas y al revés, y una fórmula para la suma, por su patrón o cancelando.
+    - [Notación de suma](l07_exercises_sucesiones_sumatoria.qmd#sec-notacion) (Ejercicios 13 a 15): desarrollar una suma, escribirla con el símbolo y decidir si dos escrituras son la misma suma.
+    - [Juicio y transferencia](l07_exercises_sucesiones_sumatoria.qmd#sec-juicio) (Ejercicios 16 a 18): ocho afirmaciones, dos planes de ahorro y de cuántas maneras se sube.
+    - [Casos especiales y errores comunes](l07_exercises_sucesiones_sumatoria.qmd#sec-casos).
+- **Ejercicios del texto:** sección 12.1, impares 1-79.
+
+## Resumen
+
+| Idea | Notación | Qué dice |
+|---|---|---|
+| sucesión | ${a_1, a_2, a_3, \ldots}$ | una función cuyo dominio son los números naturales; $a_n$ es el término del lugar $n$ |
+| fórmula del n-ésimo término | por ejemplo, ${a_n = \frac{n(n+1)}{2}}$ | da cada término desde su lugar; un número es un término si, al igualarlo a la fórmula, sale una solución $n$ natural |
+| gráfica | ${(n, a_n)}$ | puntos sin unir, uno en cada lugar ${n = 1, 2, 3, \ldots}$ |
+| definida en forma recursiva | por ejemplo, ${a_1 = 1}$ y ${a_n = a_{n-1} + n}$ para ${n \geq 2}$ | el primer término, o los primeros, y una regla que da cada uno de los demás desde los anteriores |
+| una fórmula y una regla que coinciden | la fórmula para ${n - 1}$, puesta en el lugar de $a_{n-1}$ | la fórmula da el mismo primer término, o los primeros, y cumple la regla para todo $n$ en que se aplica |
+| sucesión de Fibonacci | ${F_1 = 1}$, ${F_2 = 1}$ y ${F_n = F_{n-1} + F_{n-2}}$ para ${n \geq 3}$ | desde el tercero, cada término es la suma de los dos anteriores |
+| suma parcial | ${S_1 = a_1}$ y ${S_n = S_{n-1} + a_n}$ para ${n \geq 2}$ | $S_n$ es la suma de los primeros $n$ términos |
+| un término desde las sumas | ${a_n = S_n - S_{n-1}}$ | para ${n \geq 2}$; el primero es ${a_1 = S_1}$ |
+| notación de suma | ${\sum_{k=m}^{n} a_k}$ | la suma de $a_k$ desde ${k = m}$ hasta ${k = n}$; la letra del índice no la cambia |
+| cuántos términos | ${n - m + 1}$ | los de una suma desde ${k = m}$ hasta ${k = n}$, con ${m \leq n}$ |
+
+## Ideas clave
+
+- Una sucesión es una función cuyo dominio son los números naturales: $a_n$ es el término del lugar $n$. Una fórmula del n-ésimo término da cualquiera de ellos desde su lugar. Unos pocos términos sugieren una fórmula, pero no la deciden.
+- Una sucesión definida en forma recursiva necesita dos cosas: el primer término, o los primeros, y una regla que da cada uno de los demás desde los anteriores. Si una fórmula da esos primeros términos y cumple la regla, da la misma sucesión.
+- La n-ésima suma parcial, $S_n$, es la suma de los primeros $n$ términos. Empieza en $S_1 = a_1$ y, para $n \geq 2$, cada una suma un término a la anterior: $S_n = S_{n-1} + a_n$. Al revés, $a_n = S_n - S_{n-1}$ para $n \geq 2$.
+- En $\sum_{k=m}^{n} a_k$, con $m \leq n$, hay un término por cada entero $k$ desde $m$ hasta $n$: son $n - m + 1$ términos. La letra del índice no cambia la suma; el valor inicial y el valor final pueden cambiarla.
+
+## Lecturas adicionales
+
+- **Texto del curso:** Stewart, Redlin y Watson, *Precálculo*, sexta edición, sección 12.1 (sucesiones y notación de suma).

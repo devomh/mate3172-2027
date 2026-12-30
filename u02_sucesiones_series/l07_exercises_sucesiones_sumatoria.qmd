@@ -1,0 +1,1867 @@
+---
+title: "Sucesiones y notación de suma: términos, reglas recursivas y sumas parciales: ejercicios"
+unit: "B"
+lesson: 7
+type: exercises
+tags: [sucesión, n-ésimo término, forma recursiva, suma parcial, notación de suma]
+difficulty: introductory
+---
+
+# Sucesiones y notación de suma: términos, reglas recursivas y sumas parciales: ejercicios
+
+> **Página de conceptos:** [Sucesiones y notación de suma: términos, reglas recursivas y sumas parciales](l07_concept_sucesiones_sumatoria.qmd). Léela primero.
+
+En esta página, $n$ es un lugar: un número natural, desde 1. Los valores se dan exactos, con las fracciones simplificadas.
+Intenta cada ejercicio antes de abrir la solución.
+
+## Términos y fórmulas {#sec-terminos}
+
+La [sección 1 de la página de conceptos](l07_concept_sucesiones_sumatoria.qmd#c1-definicion) dice qué es una sucesión.
+También explica [cómo hallar términos con una fórmula](l07_concept_sucesiones_sumatoria.qmd#c1-terminos),
+[qué muestra la gráfica](l07_concept_sucesiones_sumatoria.qmd#c1-grafica),
+[cómo saber si un número está en la lista](l07_concept_sucesiones_sumatoria.qmd#c1-lugar) y
+[cómo hallar una fórmula](l07_concept_sucesiones_sumatoria.qmd#c1-patron) desde los primeros términos.
+
+#### Ejercicio 1 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Sea $a_n = n^2 - 5n$.
+
+**(a)** Halla los primeros cuatro términos.
+
+**(b)** Halla el término del lugar 20.
+
+::: {.guiado}
+El término del lugar 20 es $a_{20} =$ [$300$]{.casilla}
+
+::: {.paso}
+El primer término es $a_1 =$ [$-4$]{.casilla}
+:::
+
+::: {.paso}
+El tercer término es $a_3 =$ [$-6$]{.casilla}
+:::
+
+::: {.paso}
+El término del lugar 20 se halla con
+
+- $20 \cdot a_1$
+
+  Da $-80$. Eso supone que cada lugar aporta lo mismo que el primero. Pero $a_2$ es $-6$, y $2a_1$ es $-8$.
+- [$20^2 - 5 \cdot 20$]{.correcta}
+- $a_4 + 16$
+
+  Da 12. Eso supone que los términos suben de 1 en 1 en los 16 lugares que faltan. Pero de $a_3$ a $a_4$ suben 2.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $a_1 = -4$, $a_2 = -6$, $a_3 = -6$ y $a_4 = -4$; (b) $a_{20} = 300$.
+
+**(a)** Se pone cada lugar en la fórmula, en las dos $n$:
+
+$$
+\begin{aligned}
+a_1 &= 1^2 - 5 \cdot 1 = 1 - 5 = -4 \\
+a_2 &= 2^2 - 5 \cdot 2 = 4 - 10 = -6 \\
+a_3 &= 3^2 - 5 \cdot 3 = 9 - 15 = -6 \\
+a_4 &= 4^2 - 5 \cdot 4 = 16 - 20 = -4
+\end{aligned}
+$$
+
+**(b)** La fórmula da el término de cualquier lugar sin pasar por los anteriores. Se pone 20 en el lugar de $n$:
+
+$$
+\begin{aligned}
+a_{20} &= 20^2 - 5 \cdot 20 && \text{poner 20 en la fórmula} \\
+&= 400 - 100 && \text{la potencia y el producto primero} \\
+&= 300
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Multiplicar el primer término por el lugar:
+
+$$
+\begin{aligned}
+20^2 - 5 \cdot 20 &= 20 \cdot (-4) && \text{Incorrecto: } a_{20} \text{ no es } 20 \text{ veces } a_1
+\end{aligned}
+$$
+
+El lado derecho es $-80$. Contar los 16 lugares que faltan desde $a_4$ y sumar 16 tampoco sirve: da 12. La fórmula dice
+cómo cambia el término con el lugar, y aquí no es de ninguna de esas dos maneras. El término es $a_{20} = 300$.
+:::
+::::
+
+:::: {.variante}
+Sea $a_n = n^2 - 8n$.
+
+**(a)** Halla los primeros cuatro términos.
+
+**(b)** Halla el término del lugar 30.
+
+::: {.guiado}
+El término del lugar 30 es $a_{30} =$ [$660$]{.casilla}
+
+::: {.paso}
+El primer término es $a_1 =$ [$-7$]{.casilla}
+:::
+
+::: {.paso}
+El tercer término es $a_3 =$ [$-15$]{.casilla}
+:::
+
+::: {.paso}
+El término del lugar 30 se halla con
+
+- $30 \cdot a_1$
+
+  Da $-210$. Eso supone que cada lugar aporta lo mismo que el primero. Pero $a_2$ es $-12$, y $2a_1$ es $-14$.
+- $a_4 + 26$
+
+  Da 10. Eso supone que los términos suben de 1 en 1 en los 26 lugares que faltan. Pero de $a_3$ a $a_4$ bajan 1.
+- [$30^2 - 8 \cdot 30$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $a_1 = -7$, $a_2 = -12$, $a_3 = -15$ y $a_4 = -16$; (b) $a_{30} = 660$.
+
+**(a)** Se pone cada lugar en la fórmula, en las dos $n$:
+
+$$
+\begin{aligned}
+a_1 &= 1^2 - 8 \cdot 1 = 1 - 8 = -7 \\
+a_2 &= 2^2 - 8 \cdot 2 = 4 - 16 = -12 \\
+a_3 &= 3^2 - 8 \cdot 3 = 9 - 24 = -15 \\
+a_4 &= 4^2 - 8 \cdot 4 = 16 - 32 = -16
+\end{aligned}
+$$
+
+**(b)** Se pone 30 en el lugar de $n$:
+
+$$
+\begin{aligned}
+a_{30} &= 30^2 - 8 \cdot 30 && \text{poner 30 en la fórmula} \\
+&= 900 - 240 && \text{la potencia y el producto primero} \\
+&= 660
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Sea $a_n = 2n^2 - 9n$.
+
+**(a)** Halla los primeros cuatro términos.
+
+**(b)** Halla el término del lugar 15.
+
+::: {.guiado}
+El término del lugar 15 es $a_{15} =$ [$315$]{.casilla}
+
+::: {.paso}
+El primer término es $a_1 =$ [$-7$]{.casilla}
+:::
+
+::: {.paso}
+El tercer término es $a_3 =$ [$-9$]{.casilla}
+:::
+
+::: {.paso}
+El término del lugar 15 se halla con
+
+- [$2 \cdot 15^2 - 9 \cdot 15$]{.correcta}
+- $15 \cdot a_1$
+
+  Da $-105$. Eso supone que cada lugar aporta lo mismo que el primero. Pero $a_2$ es $-10$, y $2a_1$ es $-14$.
+- $a_4 + 11$
+
+  Da 7. Eso supone que los términos suben de 1 en 1 en los 11 lugares que faltan. Pero de $a_3$ a $a_4$ suben 5.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $a_1 = -7$, $a_2 = -10$, $a_3 = -9$ y $a_4 = -4$; (b) $a_{15} = 315$.
+
+**(a)** Se pone cada lugar en la fórmula, en las dos $n$. La potencia va antes que el producto por 2:
+
+$$
+\begin{aligned}
+a_1 &= 2 \cdot 1^2 - 9 \cdot 1 = 2 - 9 = -7 \\
+a_2 &= 2 \cdot 2^2 - 9 \cdot 2 = 8 - 18 = -10 \\
+a_3 &= 2 \cdot 3^2 - 9 \cdot 3 = 18 - 27 = -9 \\
+a_4 &= 2 \cdot 4^2 - 9 \cdot 4 = 32 - 36 = -4
+\end{aligned}
+$$
+
+**(b)** Se pone 15 en el lugar de $n$:
+
+$$
+\begin{aligned}
+a_{15} &= 2 \cdot 15^2 - 9 \cdot 15 && \text{poner 15 en la fórmula} \\
+&= 450 - 135 && \text{la potencia y los productos primero} \\
+&= 315
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 2 (Intermedio)
+
+Sean $a_n = (-1)^{n+1}(2n-1)^2$ y $b_n = (-1)^{2n} \cdot 7$.
+
+**(a)** Halla los primeros cuatro términos de $a_n$.
+
+**(b)** Sin calcularlo, ¿qué signo tiene $a_{75}$?
+
+**(c)** Halla los valores de $b_n$ para $n = 1, 2, 3, 4$. ¿Qué observas? ¿Es $b_n$ una sucesión? Explica.
+
+**(d)** Escribe una fórmula para la sucesión que tiene los términos de $a_n$ con todos los signos cambiados.
+
+::: {.solucion}
+**Respuesta:** (a) $a_1 = 1$, $a_2 = -9$, $a_3 = 25$ y $a_4 = -49$; (b) positivo; (c) los cuatro valores son 7, y $b_n$ sí
+es una sucesión; (d) $(-1)^n(2n-1)^2$.
+
+**(a)** Se pone el lugar en las dos partes, la del signo y la del cuadrado:
+
+$$
+\begin{aligned}
+a_1 &= (-1)^{2} \cdot 1^2 = 1 \\
+a_2 &= (-1)^{3} \cdot 3^2 = -9 \\
+a_3 &= (-1)^{4} \cdot 5^2 = 25 \\
+a_4 &= (-1)^{5} \cdot 7^2 = -49
+\end{aligned}
+$$
+
+**(b)** El cuadrado es positivo, así que el signo lo da la potencia de $-1$. En el lugar 75, el exponente es $75 + 1 = 76$,
+que es par. Por eso $a_{75}$ es positivo.
+
+**(c)** Los exponentes son 2, 4, 6 y 8, todos pares, y los valores son 7, 7, 7 y 7. Pasa lo mismo en todos los lugares: $2n$
+siempre es par, y $(-1)^{2n} = 1$. Aun así, $b_n$ es una sucesión: da un valor en cada número natural $n$. Una función puede
+dar el mismo valor en todos los $n$.
+
+**(d)** Basta cambiar el exponente $n + 1$ por $n$. Cuando uno de los dos es par, el otro es impar, así que cada signo
+cambia. La fórmula $(-1)^n(2n-1)^2$ da $-1$, $9$, $-25$, $49$ en los primeros cuatro lugares.
+:::
+
+::: {.error-comun}
+En (b), mirar el lugar en vez del exponente: "75 es impar, así que el término es negativo".
+
+$$
+\begin{aligned}
+(-1)^{75 + 1} &= -1 && \text{Incorrecto: el exponente es } 76 \text{, no } 75
+\end{aligned}
+$$
+
+El signo depende del exponente completo:
+
+$$
+\begin{aligned}
+(-1)^{75 + 1} &= (-1)^{76} \\
+&= 1
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 3 (Intermedio)
+
+Sean $a_n = 5n - 8$ y $b_n = n^2 + 2n$.
+
+**(a)** ¿Es 117 un término de $a_n$? Si lo es, ¿en qué lugar está?
+
+**(b)** ¿Es 200 un término de $a_n$? Si lo es, ¿en qué lugar está?
+
+**(c)** ¿Es 195 un término de $b_n$? Si lo es, ¿en qué lugar está?
+
+**(d)** ¿Cuál es el primer término de $b_n$ mayor que 1000? Di también en qué lugar está.
+
+::: {.solucion title="Pista para (d)"}
+Resuelve $n^2 = 1000$ para saber por dónde empezar a buscar.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) sí, en el lugar 25; (b) no; (c) sí, en el lugar 13; (d) 1023, en el lugar 31.
+
+**(a)** Se busca el lugar $n$ que da 117:
+
+$$
+\begin{aligned}
+5n - 8 &= 117 \\
+5n &= 125 && \text{sumar 8} \\
+n &= 25 && \text{dividir entre 5}
+\end{aligned}
+$$
+
+Como 25 es un número natural, 117 es el término del lugar 25.
+
+**(b)** Con 200, los mismos pasos dan
+
+$$
+\begin{aligned}
+5n - 8 &= 200 \\
+5n &= 208 \\
+n &= \frac{208}{5} = 41.6
+\end{aligned}
+$$
+
+No hay un lugar 41.6, así que 200 no es un término. La lista lo salta: $a_{41} = 197$ y $a_{42} = 202$.
+
+**(c)** La ecuación es $n^2 + 2n = 195$, es decir, $n^2 + 2n - 195 = 0$. La fórmula cuadrática da dos soluciones. La
+positiva es
+
+$$
+\begin{aligned}
+n &= \frac{-2 + \sqrt{2^2 - 4 \cdot 1 \cdot (-195)}}{2} \\[6pt]
+&= \frac{-2 + \sqrt{784}}{2} \\[6pt]
+&= \frac{-2 + 28}{2} \\[6pt]
+&= 13
+\end{aligned}
+$$
+
+La otra es $-15$, y se rechaza porque un lugar es un número natural. Por eso 195 es el término del lugar 13.
+
+**(d)** Los términos de $b_n$ crecen, porque al pasar al lugar siguiente crecen $n^2$ y $2n$. Entonces basta hallar dos
+términos seguidos, uno que no pase de 1000 y otro que sí. Como $31^2 = 961$ y $32^2 = 1024$, se empieza a buscar cerca de
+31:
+
+$$
+\begin{aligned}
+b_{30} &= 30^2 + 2 \cdot 30 = 960 \\
+b_{31} &= 31^2 + 2 \cdot 31 = 1023
+\end{aligned}
+$$
+
+El primero mayor que 1000 es 1023, el término del lugar 31.
+:::
+
+::: {.error-comun}
+En (b), redondear $41.6$ y contestar que 200 está en el lugar 42:
+
+$$
+\begin{aligned}
+5 \cdot 42 - 8 &= 200 && \text{Incorrecto: el término del lugar 42 es 202}
+\end{aligned}
+$$
+
+Un lugar no se redondea. Si la solución de la ecuación no es un número natural, el número no es un término:
+
+$$
+\begin{aligned}
+5 \cdot 42 - 8 &= 202
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 4 (Intermedio)
+
+Halla una fórmula para el n-ésimo término que dé los cuatro términos. Compruébala con todos ellos.
+
+**(a)** $\frac{2}{5},\ \frac{4}{25},\ \frac{6}{125},\ \frac{8}{625}$
+
+**(b)** $-1,\ 8,\ -27,\ 64$
+
+**(c)** $\frac{\sqrt{5}}{2},\ \frac{\sqrt{6}}{3},\ \frac{\sqrt{7}}{4},\ \frac{\sqrt{8}}{5}$
+
+**(d)** $8,\ 14,\ 20,\ 26$
+
+::: {.solucion title="Pista para (d)"}
+Cada término es 6 más que el anterior. Empieza con $6n$ y mira qué falta.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $\frac{2n}{5^n}$; (b) $(-1)^n n^3$; (c) $\frac{\sqrt{n+4}}{n+1}$; (d) $6n + 2$. Otra fórmula es correcta
+si da los cuatro términos.
+
+**(a)** Los numeradores 2, 4, 6, 8 son $2n$. Los denominadores 5, 25, 125, 625 son $5^n$. La comprobación:
+
+$$
+\begin{aligned}
+\frac{2 \cdot 1}{5^1} &= \frac{2}{5} && \text{lugar 1} \\[6pt]
+\frac{2 \cdot 2}{5^2} &= \frac{4}{25} && \text{lugar 2} \\[6pt]
+\frac{2 \cdot 3}{5^3} &= \frac{6}{125} && \text{lugar 3} \\[6pt]
+\frac{2 \cdot 4}{5^4} &= \frac{8}{625} && \text{lugar 4}
+\end{aligned}
+$$
+
+**(b)** Sin el signo, los términos son los cubos 1, 8, 27, 64, es decir, $n^3$. Los signos empiezan con menos y se alternan:
+eso lo da $(-1)^n$. La comprobación:
+
+$$
+\begin{aligned}
+(-1)^1 \cdot 1^3 &= -1 && \text{lugar 1} \\
+(-1)^2 \cdot 2^3 &= 8 && \text{lugar 2} \\
+(-1)^3 \cdot 3^3 &= -27 && \text{lugar 3} \\
+(-1)^4 \cdot 4^3 &= 64 && \text{lugar 4}
+\end{aligned}
+$$
+
+**(c)** Dentro de la raíz están 5, 6, 7, 8, que son $n + 4$. Los denominadores 2, 3, 4, 5 son $n + 1$. La comprobación:
+
+$$
+\begin{aligned}
+\frac{\sqrt{1 + 4}}{1 + 1} &= \frac{\sqrt{5}}{2} && \text{lugar 1} \\[12pt]
+\frac{\sqrt{2 + 4}}{2 + 1} &= \frac{\sqrt{6}}{3} && \text{lugar 2} \\[12pt]
+\frac{\sqrt{3 + 4}}{3 + 1} &= \frac{\sqrt{7}}{4} && \text{lugar 3} \\[12pt]
+\frac{\sqrt{4 + 4}}{4 + 1} &= \frac{\sqrt{8}}{5} && \text{lugar 4}
+\end{aligned}
+$$
+
+**(d)** Los términos suben de 6 en 6, como $6n$, que da 6, 12, 18, 24. A cada uno le faltan 2, así que la fórmula es
+$6n + 2$. La comprobación:
+
+$$
+\begin{aligned}
+6 \cdot 1 + 2 &= 8 && \text{lugar 1} \\
+6 \cdot 2 + 2 &= 14 && \text{lugar 2} \\
+6 \cdot 3 + 2 &= 20 && \text{lugar 3} \\
+6 \cdot 4 + 2 &= 26 && \text{lugar 4}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (d), poner el primer término en el lugar del aumento y el aumento en el lugar del número suelto, $8n + 6$:
+
+$$
+\begin{aligned}
+8 \cdot 1 + 6 &= 8 && \text{Incorrecto: esta fórmula empieza en 14, no en 8}
+\end{aligned}
+$$
+
+El número que multiplica a $n$ es lo que se suma cada vez, 6. La fórmula correcta empieza en 8:
+
+$$
+\begin{aligned}
+6 \cdot 1 + 2 &= 8
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 5 (Intermedio)
+
+La figura muestra los primeros seis términos de tres sucesiones, A, B y C.
+
+![Los primeros seis términos de las sucesiones A, B y C.](assets/l07_exercises_ej5.svg){#fig-ej5 width="100%" fig-alt="Tres gráficas de puntos sueltos, tituladas A, B y C, con n de 0 a 7 en el eje horizontal y valores de -5 a 5 en el vertical. Cada una tiene seis puntos, en n = 1 a 6. En A, las alturas son 0, 2, 2.667, 3, 3.2 y 3.333. En B, las alturas son -4, 2, -1.333, 1, -0.8 y 0.6667. En C, las alturas son 4, 3, 2.25, 1.688, 1.266 y 0.9492."}
+
+Hay cuatro fórmulas:
+
+**(1)** $\frac{4}{n}$
+
+**(2)** $4\left(\frac{3}{4}\right)^{n-1}$
+
+**(3)** $4 - \frac{4}{n}$
+
+**(4)** $\frac{(-1)^n \cdot 4}{n}$
+
+**(a)** ¿Qué fórmula tiene cada gráfica? Di qué la delató. Una de las fórmulas sobra.
+
+**(b)** Un compañero une los puntos de A con una curva. ¿Qué diría la curva que la sucesión no dice?
+
+**(c)** ¿A qué número parecen acercarse los términos de cada una?
+
+::: {.solucion}
+**Respuesta:** (a) A: (3), B: (4), C: (2); (b) que hay valores entre un lugar y el siguiente; (c) los de A, a 4; los de B, a
+0; los de C, a 0.
+
+**(a)** La gráfica A empieza en 0, y la fórmula (3) da $4 - \frac{4}{1} = 0$ en $n = 1$. La gráfica B cambia de signo de un
+punto al siguiente, y la única fórmula que hace eso es la (4), por el factor $(-1)^n$. La gráfica C empieza en 4, y ahí hay
+que mirar otro punto: las fórmulas (1) y (2) dan 4 en $n = 1$. El segundo término decide:
+
+$$
+\begin{aligned}
+\frac{4}{2} &= 2 && \text{fórmula (1)} \\[6pt]
+4\left(\frac{3}{4}\right)^{2-1} &= 3 && \text{fórmula (2)}
+\end{aligned}
+$$
+
+El segundo punto de C está a la altura 3, así que C es la (2). Sobra la (1). Decidir solo por el primer término no basta: no
+separa la (1) de la (2).
+
+**(b)** La curva tendría un valor a mitad de camino entre 2 y 3, por ejemplo. La sucesión no tiene ninguno ahí: su dominio
+es 1, 2, 3, ..., y no hay lugares intermedios.
+
+**(c)** En A, a 4: lo que se le resta a 4, $\frac{4}{n}$, se acerca a 0. En B, a 0: los puntos quedan a un lado y al otro del
+0, a una distancia de $\frac{4}{n}$. En C, a 0: cada término es $\frac{3}{4}$ del anterior.
+:::
+
+## Forma recursiva {#sec-recursiva}
+
+La [sección 2 de la página de conceptos](l07_concept_sucesiones_sumatoria.qmd#c2-recursiva) explica cómo una regla da cada
+término desde el anterior. También explica
+[cuándo una fórmula y una regla dan la misma sucesión](l07_concept_sucesiones_sumatoria.qmd#c2-dos-formulas) y
+[cómo sale una regla de una situación](l07_concept_sucesiones_sumatoria.qmd#c2-situacion).
+
+#### Ejercicio 6 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Una sucesión está definida en forma recursiva: $a_1 = 3$ y $a_n = 4a_{n-1} - 7$ para $n \geq 2$.
+
+Halla $a_2$, $a_3$, $a_4$ y $a_5$.
+
+::: {.guiado}
+El quinto término es $a_5 =$ [$173$]{.casilla}
+
+::: {.paso}
+El segundo término es $a_2 =$ [$5$]{.casilla}
+:::
+
+::: {.paso}
+El tercer término es $a_3 =$ [$13$]{.casilla}
+:::
+
+::: {.paso}
+El término $a_4$ se halla con
+
+- [$4 \cdot 13 - 7$]{.correcta}
+- $4 \cdot 3 - 7$
+
+  Ese 3 es el lugar del término anterior. La regla usa su valor: $a_3$, que es 13.
+- $4 \cdot 12 - 7$
+
+  Ese 12 es el término anterior menos 1. El $n - 1$ es el lugar del término anterior: no se le resta 1 a su valor.
+:::
+
+::: {.paso}
+El cuarto término es $a_4 =$ [$45$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $a_2 = 5$, $a_3 = 13$, $a_4 = 45$ y $a_5 = 173$.
+
+La regla dice: multiplica el término anterior por 4 y resta 7. Se empieza con $a_1 = 3$, y cada resultado se usa en la línea
+siguiente:
+
+$$
+\begin{aligned}
+a_2 &= 4 \cdot 3 - 7 = 5 && \text{el término anterior es } a_1 = 3 \\
+a_3 &= 4 \cdot 5 - 7 = 13 && \text{el término anterior es } a_2 = 5 \\
+a_4 &= 4 \cdot 13 - 7 = 45 && \text{el término anterior es } a_3 = 13 \\
+a_5 &= 4 \cdot 45 - 7 = 173 && \text{el término anterior es } a_4 = 45
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Para hallar $a_4$, usar el lugar 3 en vez del término que está en ese lugar:
+
+$$
+\begin{aligned}
+4 \cdot 13 - 7 &= 4 \cdot 3 - 7 && \text{Incorrecto: 3 es el lugar, y el término de ese lugar es 13}
+\end{aligned}
+$$
+
+El símbolo $a_{n-1}$ es el valor del término anterior. Con $n = 4$, es $a_3 = 13$:
+
+$$
+\begin{aligned}
+4 \cdot 13 - 7 &= 45
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Una sucesión está definida en forma recursiva: $a_1 = 10$ y $a_n = 3a_{n-1} - 18$ para $n \geq 2$.
+
+Halla $a_2$, $a_3$, $a_4$ y $a_5$.
+
+::: {.guiado}
+El quinto término es $a_5 =$ [$90$]{.casilla}
+
+::: {.paso}
+El segundo término es $a_2 =$ [$12$]{.casilla}
+:::
+
+::: {.paso}
+El tercer término es $a_3 =$ [$18$]{.casilla}
+:::
+
+::: {.paso}
+El término $a_4$ se halla con
+
+- $3 \cdot 3 - 18$
+
+  El segundo 3 es el lugar del término anterior. La regla usa su valor: $a_3$, que es 18.
+- $3 \cdot 17 - 18$
+
+  Ese 17 es el término anterior menos 1. El $n - 1$ es el lugar del término anterior: no se le resta 1 a su valor.
+- [$3 \cdot 18 - 18$]{.correcta}
+:::
+
+::: {.paso}
+El cuarto término es $a_4 =$ [$36$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $a_2 = 12$, $a_3 = 18$, $a_4 = 36$ y $a_5 = 90$.
+
+La regla dice: multiplica el término anterior por 3 y resta 18. Se empieza con $a_1 = 10$:
+
+$$
+\begin{aligned}
+a_2 &= 3 \cdot 10 - 18 = 12 && \text{el término anterior es } a_1 = 10 \\
+a_3 &= 3 \cdot 12 - 18 = 18 && \text{el término anterior es } a_2 = 12 \\
+a_4 &= 3 \cdot 18 - 18 = 36 && \text{el término anterior es } a_3 = 18 \\
+a_5 &= 3 \cdot 36 - 18 = 90 && \text{el término anterior es } a_4 = 36
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Una sucesión está definida en forma recursiva: $a_1 = 6$ y $a_n = 2a_{n-1} - 5$ para $n \geq 2$.
+
+Halla $a_2$, $a_3$, $a_4$ y $a_5$.
+
+::: {.guiado}
+El quinto término es $a_5 =$ [$21$]{.casilla}
+
+::: {.paso}
+El segundo término es $a_2 =$ [$7$]{.casilla}
+:::
+
+::: {.paso}
+El tercer término es $a_3 =$ [$9$]{.casilla}
+:::
+
+::: {.paso}
+El término $a_4$ se halla con
+
+- $2 \cdot 3 - 5$
+
+  Ese 3 es el lugar del término anterior. La regla usa su valor: $a_3$, que es 9.
+- [$2 \cdot 9 - 5$]{.correcta}
+- $2 \cdot 8 - 5$
+
+  Ese 8 es el término anterior menos 1. El $n - 1$ es el lugar del término anterior: no se le resta 1 a su valor.
+:::
+
+::: {.paso}
+El cuarto término es $a_4 =$ [$13$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $a_2 = 7$, $a_3 = 9$, $a_4 = 13$ y $a_5 = 21$.
+
+La regla dice: multiplica el término anterior por 2 y resta 5. Se empieza con $a_1 = 6$:
+
+$$
+\begin{aligned}
+a_2 &= 2 \cdot 6 - 5 = 7 && \text{el término anterior es } a_1 = 6 \\
+a_3 &= 2 \cdot 7 - 5 = 9 && \text{el término anterior es } a_2 = 7 \\
+a_4 &= 2 \cdot 9 - 5 = 13 && \text{el término anterior es } a_3 = 9 \\
+a_5 &= 2 \cdot 13 - 5 = 21 && \text{el término anterior es } a_4 = 13
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 7 (Intermedio)
+
+Una sucesión empieza con 7, 12, 22, 42, 82, y sigue de la misma manera.
+
+**(a)** Cada término es el doble del anterior, menos un número. Escribe la sucesión en forma recursiva.
+
+**(b)** Demuestra que la fórmula $5 \cdot 2^{n-1} + 2$ da la misma sucesión, y explica por qué bastan tus dos comprobaciones.
+
+**(c)** Halla $a_{12}$.
+
+**(d)** ¿Qué sucesión da la misma regla si el primer término es 2?
+
+::: {.solucion}
+**Respuesta:** (a) $a_1 = 7$ y $a_n = 2a_{n-1} - 2$ para $n \geq 2$; (b) la fórmula da el primer término y cumple la
+regla; (c) $a_{12} = 10242$; (d) la sucesión 2, 2, 2, 2, ...: todos sus términos son 2.
+
+**(a)** El doble de 7 es 14, y el término siguiente es 12: se resta 2. Los demás términos lo confirman:
+
+$$
+\begin{aligned}
+2 \cdot 12 - 2 &= 22 \\
+2 \cdot 22 - 2 &= 42 \\
+2 \cdot 42 - 2 &= 82
+\end{aligned}
+$$
+
+**(b)** Primera comprobación, el primer término. En $n = 1$, la fórmula da
+
+$$
+\begin{aligned}
+5 \cdot 2^{1-1} + 2 &= 5 \cdot 1 + 2 \\
+&= 7
+\end{aligned}
+$$
+
+Segunda comprobación, la regla. En el lugar $n - 1$, la fórmula da $5 \cdot 2^{n-2} + 2$. Se pone eso en el lugar de
+$a_{n-1}$, y debe salir la fórmula en el lugar $n$:
+
+$$
+\begin{aligned}
+2\left(5 \cdot 2^{n-2} + 2\right) - 2 &= 5 \cdot 2 \cdot 2^{n-2} + 4 - 2 && \text{distribuir el 2} \\
+&= 5 \cdot 2^{n-1} + 2 && \text{porque } 2 \cdot 2^{n-2} = 2^{n-1}
+\end{aligned}
+$$
+
+Las dos comprobaciones bastan, como en la
+[sección 2 de la página de conceptos](l07_concept_sucesiones_sumatoria.qmd#c2-dos-formulas): la fórmula y la regla coinciden
+en el primer término, y la regla pasa la coincidencia de cada término al siguiente. En cambio, comparar tres o cuatro
+términos y parar ahí no demuestra nada de los demás lugares.
+
+**(c)** La fórmula da el término sin pasar por los anteriores:
+
+$$
+\begin{aligned}
+a_{12} &= 5 \cdot 2^{11} + 2 \\
+&= 5 \cdot 2048 + 2 \\
+&= 10242
+\end{aligned}
+$$
+
+**(d)** Con $a_1 = 2$, el segundo término es
+
+$$
+\begin{aligned}
+a_2 &= 2 \cdot 2 - 2 = 2
+\end{aligned}
+$$
+
+El término vuelve a ser 2, y la regla hace lo mismo con él cada vez. La sucesión es siempre 2. La regla es la misma que en
+(a), pero la sucesión es otra: el primer término es parte de la definición.
+:::
+
+#### Ejercicio 8 (Avanzado)
+
+Un vivero tiene 656 plantas en el mes 1. Cada mes vende la cuarta parte de las que tiene, y después cultiva 100 nuevas. Sea
+$a_n$ el número de plantas en el mes $n$.
+
+**(a)** Escribe la sucesión en forma recursiva.
+
+**(b)** Halla los primeros cinco términos.
+
+**(c)** ¿Con cuántas plantas el número quedaría igual de un mes al otro?
+
+**(d)** Otro vivero hace lo mismo, pero empieza con 144 plantas. ¿A qué distancia está cada vivero del número de (c), mes por
+mes? ¿Qué va a pasar?
+
+::: {.solucion title="Pista para (a)"}
+Si se vende la cuarta parte, ¿qué fracción queda?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $a_1 = 656$ y $a_n = \frac{3}{4}a_{n-1} + 100$ para $n \geq 2$; (b) 656, 592, 544, 508 y 481 plantas; (c)
+con 400 plantas; (d) los dos están a la misma distancia, 256, 192, 144, 108 y 81 plantas en los primeros cinco meses, uno por
+encima y el otro por debajo, y los dos se acercan a 400.
+
+**(a)** Si se vende la cuarta parte, quedan tres cuartas partes de las plantas del mes anterior. Después se suman 100.
+
+**(b)** Se aplica la regla cuatro veces:
+
+$$
+\begin{aligned}
+a_2 &= \frac{3}{4} \cdot 656 + 100 = 492 + 100 = 592 \\[6pt]
+a_3 &= \frac{3}{4} \cdot 592 + 100 = 444 + 100 = 544 \\[6pt]
+a_4 &= \frac{3}{4} \cdot 544 + 100 = 408 + 100 = 508 \\[6pt]
+a_5 &= \frac{3}{4} \cdot 508 + 100 = 381 + 100 = 481
+\end{aligned}
+$$
+
+**(c)** Si hay $x$ plantas y el mes siguiente hay las mismas, entonces
+
+$$
+\begin{aligned}
+x &= \frac{3}{4}x + 100 \\[6pt]
+\frac{1}{4}x &= 100 && \text{restar } \frac{3}{4}x \\[6pt]
+x &= 400 && \text{multiplicar por 4}
+\end{aligned}
+$$
+
+**(d)** La regla es la misma, con primer término 144. La tabla compara los dos viveros con 400.
+
+| Mes | Primer vivero | Distancia a 400 | Segundo vivero | Distancia a 400 |
+|:---:|:---:|:---:|:---:|:---:|
+| 1 | 656 | 256 | 144 | 256 |
+| 2 | 592 | 192 | 208 | 192 |
+| 3 | 544 | 144 | 256 | 144 |
+| 4 | 508 | 108 | 292 | 108 |
+| 5 | 481 | 81 | 319 | 81 |
+
+El primero siempre está por encima de 400, y el segundo, a la misma distancia por debajo. Cada distancia es tres cuartas
+partes de la anterior. La regla dice por qué, si se le resta 400 al término nuevo:
+
+$$
+\begin{aligned}
+\frac{3}{4}a_{n-1} + 100 - 400 &= \frac{3}{4}a_{n-1} - 300 \\[6pt]
+&= \frac{3}{4}\left(a_{n-1} - 400\right) && \text{porque } \frac{3}{4} \cdot 400 = 300
+\end{aligned}
+$$
+
+Por eso los dos se acercan a 400, uno bajando y el otro subiendo.
+
+Desde el mes 6, los números ya no son enteros: el primer vivero tendría 460.75 plantas en el mes 6. El modelo aproxima el
+número de plantas.
+:::
+
+::: {.error-comun}
+En (a), tomar lo que se vende por lo que queda, $\frac{1}{4}a_{n-1} + 100$. En el mes 2:
+
+$$
+\begin{aligned}
+656 - \frac{1}{4} \cdot 656 + 100 &= \frac{1}{4} \cdot 656 + 100 && \text{Incorrecto: la cuarta parte es lo que se vende}
+\end{aligned}
+$$
+
+El lado derecho da 264 plantas. Lo que queda son tres cuartas partes:
+
+$$
+\begin{aligned}
+656 - \frac{1}{4} \cdot 656 + 100 &= \frac{3}{4} \cdot 656 + 100 \\[6pt]
+&= 592
+\end{aligned}
+$$
+:::
+
+## Sumas parciales {#sec-sumas}
+
+La [sección 3 de la página de conceptos](l07_concept_sucesiones_sumatoria.qmd#c3-sumas) explica qué es $S_n$ y cómo se halla
+un término desde dos sumas parciales. También halla una fórmula para $S_n$
+[por su patrón](l07_concept_sucesiones_sumatoria.qmd#c3-patron) y
+[cuando los términos se cancelan](l07_concept_sucesiones_sumatoria.qmd#c3-cancelar).
+
+#### Ejercicio 9 (Básico)
+
+Sean $a_n = 8 - 3n$ y $b_n = (-1)^{n+1} n$.
+
+**(a)** Halla los primeros cinco términos de $a_n$ y sus primeras cinco sumas parciales.
+
+**(b)** Halla los primeros seis términos de $b_n$ y sus primeras seis sumas parciales.
+
+**(c)** Para $b_n$, ¿cuánto es $S_{40}$? Fíjate en los lugares pares.
+
+**(d)** En (a), ¿desde qué lugar bajan las sumas parciales? ¿Por qué?
+
+::: {.solucion}
+**Respuesta:** (a) términos: $5$, $2$, $-1$, $-4$, $-7$; sumas: $5$, $7$, $6$, $2$, $-5$; (b) términos: $1$, $-2$, $3$, $-4$,
+$5$, $-6$; sumas: $1$, $-1$, $2$, $-2$, $3$, $-3$; (c) $S_{40} = -20$; (d) desde $S_3$, porque $a_3$ es el primer término
+negativo y los que siguen también son negativos.
+
+**(a)** Primero los términos:
+
+$$
+\begin{aligned}
+a_1 &= 8 - 3 \cdot 1 = 5 \\
+a_2 &= 8 - 3 \cdot 2 = 2 \\
+a_3 &= 8 - 3 \cdot 3 = -1 \\
+a_4 &= 8 - 3 \cdot 4 = -4 \\
+a_5 &= 8 - 3 \cdot 5 = -7
+\end{aligned}
+$$
+
+La primera suma parcial es el primer término. Cada una de las otras es la anterior más el término nuevo:
+
+$$
+\begin{aligned}
+S_1 &= 5 \\
+S_2 &= 5 + 2 = 7 \\
+S_3 &= 7 + (-1) = 6 \\
+S_4 &= 6 + (-4) = 2 \\
+S_5 &= 2 + (-7) = -5
+\end{aligned}
+$$
+
+Son dos listas distintas: la de los términos y la de las sumas. No contestes con la primera cuando se piden las sumas.
+
+**(b)** El factor $(-1)^{n+1}$ es 1 en los lugares impares y $-1$ en los pares. Las sumas se hallan igual que en (a), una
+desde la anterior.
+
+| $n$ | 1 | 2 | 3 | 4 | 5 | 6 |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| $b_n$ | $1$ | $-2$ | $3$ | $-4$ | $5$ | $-6$ |
+| $S_n$ | $1$ | $-1$ | $2$ | $-2$ | $3$ | $-3$ |
+
+**(c)** Hasta un lugar par, los términos se agrupan de dos en dos: $1 - 2$, $3 - 4$, $5 - 6$, y así hasta $39 - 40$. Cada
+pareja vale $-1$, y en 40 términos hay 20 parejas:
+
+$$
+\begin{aligned}
+S_{40} &= 20 \cdot (-1) \\
+&= -20
+\end{aligned}
+$$
+
+**(d)** Una suma parcial es menor que la anterior cuando el término nuevo es negativo. El primero negativo es $a_3 = -1$, y
+los que siguen también lo son, porque a 8 se le resta cada vez más. Por eso las sumas bajan desde $S_3$ en adelante.
+:::
+
+#### Ejercicio 10 (Intermedio)
+
+Las sumas parciales de una sucesión son $S_n = n^2 + 3n$.
+
+**(a)** Halla $a_5$.
+
+**(b)** Halla $a_1$.
+
+**(c)** Halla una fórmula para $a_n$, para $n \geq 2$. ¿Vale también para $n = 1$?
+
+**(d)** Haz lo mismo con $S_n = n^2 + 3n + 5$. ¿Qué cambia?
+
+::: {.solucion}
+**Respuesta:** (a) $a_5 = 12$; (b) $a_1 = 4$; (c) $a_n = 2n + 2$, y también vale para $n = 1$; (d) cambia solo el primer
+término, que ahora es 9, y la fórmula $2n + 2$ vale solo desde $n = 2$.
+
+**(a)** El quinto término es lo que se le suma a $S_4$ para llegar a $S_5$. Las dos sumas:
+
+$$
+\begin{aligned}
+4^2 + 3 \cdot 4 &= 28 && \text{la suma } S_4 \\
+5^2 + 3 \cdot 5 &= 40 && \text{la suma } S_5
+\end{aligned}
+$$
+
+Por eso $a_5 = S_5 - S_4$:
+
+$$
+\begin{aligned}
+a_5 &= 40 - 28 = 12
+\end{aligned}
+$$
+
+**(b)** La primera suma parcial tiene un solo término, así que $a_1 = S_1$:
+
+$$
+\begin{aligned}
+a_1 &= 1^2 + 3 \cdot 1 = 4
+\end{aligned}
+$$
+
+**(c)** Para $n \geq 2$, $a_n = S_n - S_{n-1}$. Con la fórmula de las sumas en los dos lugares, $n$ y $n - 1$:
+
+$$
+\begin{aligned}
+n^2 + 3n - \left((n-1)^2 + 3(n-1)\right) &= n^2 + 3n - \left(n^2 - 2n + 1 + 3n - 3\right) \\
+&= n^2 + 3n - \left(n^2 + n - 2\right) \\
+&= 2n + 2
+\end{aligned}
+$$
+
+En $n = 1$, la fórmula da $2 \cdot 1 + 2 = 4$, que es $a_1$. Vale también ahí.
+
+**(d)** El 5 está en $S_n$ y en $S_{n-1}$, y se cancela en la resta. Por eso $a_n = 2n + 2$ otra vez para $n \geq 2$, y $a_5$
+sigue siendo 12. El primer término sí cambia, porque es $S_1$ y ahí no se resta nada:
+
+$$
+\begin{aligned}
+a_1 &= 1^2 + 3 \cdot 1 + 5 = 9
+\end{aligned}
+$$
+
+La fórmula $2n + 2$ daría 4 en $n = 1$. Con estas sumas no vale para $n = 1$.
+:::
+
+::: {.error-comun}
+En (d), usar $2n + 2$ para $n = 1$ sin comprobar:
+
+$$
+\begin{aligned}
+1^2 + 3 \cdot 1 + 5 &= 2 \cdot 1 + 2 && \text{Incorrecto: la fórmula salió de una resta que empieza en } n = 2
+\end{aligned}
+$$
+
+Para $n = 1$ no hay un $S_0$ que restar. El primer término se halla aparte:
+
+$$
+\begin{aligned}
+1^2 + 3 \cdot 1 + 5 &= 9
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 11 (Intermedio)
+
+Sea $a_n = \frac{9}{10^n}$.
+
+**(a)** Escribe como decimales los primeros cuatro términos y las primeras cuatro sumas parciales.
+
+**(b)** Halla una fórmula para $S_n$ y compruébala.
+
+**(c)** ¿Cuál es la primera suma parcial mayor que $0.99999$?
+
+**(d)** ¿Hay alguna mayor que 1?
+
+::: {.solucion}
+**Respuesta:** (a) términos: $0.9$, $0.09$, $0.009$, $0.0009$; sumas: $0.9$, $0.99$, $0.999$, $0.9999$; (b)
+$S_n = 1 - \frac{1}{10^n}$; (c) $S_6 = 0.999999$; (d) no.
+
+**(a)** Cada término pone un 9 una cifra más a la derecha, y la suma parcial los junta.
+
+| $n$ | $a_n$ | $S_n$ |
+|:---:|:---:|:---:|
+| 1 | $0.9$ | $0.9$ |
+| 2 | $0.09$ | $0.99$ |
+| 3 | $0.009$ | $0.999$ |
+| 4 | $0.0009$ | $0.9999$ |
+
+**(b)** A $0.9$ le falta $\frac{1}{10}$ para llegar a 1; a $0.99$ le falta $\frac{1}{100}$; a $0.999$ le falta
+$\frac{1}{1000}$. El patrón es $S_n = 1 - \frac{1}{10^n}$. Se comprueba como una fórmula contra una regla. La primera suma
+debe ser $a_1$:
+
+$$
+\begin{aligned}
+1 - \frac{1}{10} &= \frac{9}{10}
+\end{aligned}
+$$
+
+Y al sumarle $a_n$ a la fórmula en el lugar $n - 1$, debe salir la fórmula en el lugar $n$:
+
+$$
+\begin{aligned}
+1 - \frac{1}{10^{n-1}} + \frac{9}{10^n} &= 1 - \frac{10}{10^n} + \frac{9}{10^n} && \text{igualar los denominadores} \\[6pt]
+&= 1 - \frac{1}{10^n}
+\end{aligned}
+$$
+
+**(c)** Las sumas crecen, porque cada término es positivo. Con la fórmula:
+
+$$
+\begin{aligned}
+1 - \frac{1}{10^5} &= 0.99999 && \text{la suma } S_5 \\[6pt]
+1 - \frac{1}{10^6} &= 0.999999 && \text{la suma } S_6
+\end{aligned}
+$$
+
+La suma $S_5$ es igual a $0.99999$, no mayor, así que no es la respuesta. La primera mayor es $S_6$.
+
+**(d)** No. Cada suma parcial es 1 menos un número positivo, para todo $n$. Siempre queda por debajo de 1.
+:::
+
+#### Ejercicio 12 (Avanzado)
+
+**(a)** Sea $a_n = \frac{1}{3n-2} - \frac{1}{3n+1}$. Halla las primeras cuatro sumas parciales y una fórmula para $S_n$.
+
+**(b)** Comprueba que $2n + 1 = (n+1)^2 - n^2$. Úsalo para hallar $S_n$ y $S_{20}$ cuando $a_n = 2n + 1$.
+
+**(c)** Sea ahora $a_n = \frac{1}{n} - \frac{1}{n+2}$. Escribe $S_4$ sin hacer las restas. ¿Qué queda? Halla $S_n$, para
+$n \geq 2$.
+
+::: {.solucion title="Pista para (c)"}
+Lo que resta un término no se suma en el término siguiente, sino dos términos después.
+:::
+
+::: {.solucion}
+**Respuesta:** En (a), $\frac{3}{4}$, $\frac{6}{7}$, $\frac{9}{10}$, $\frac{12}{13}$, y
+$S_n = 1 - \frac{1}{3n+1} = \frac{3n}{3n+1}$.
+
+En (b), $S_n = (n+1)^2 - 1$ y $S_{20} = 440$.
+
+En (c) queda $1 + \frac{1}{2} - \frac{1}{5} - \frac{1}{6} = \frac{17}{15}$, y
+$S_n = \frac{3}{2} - \frac{1}{n+1} - \frac{1}{n+2}$.
+
+**(a)** Lo que resta cada término es lo que suma el siguiente. Con dos términos se ve:
+
+$$
+\begin{aligned}
+S_2 &= \left(1 - \frac{1}{4}\right) + \left(\frac{1}{4} - \frac{1}{7}\right) \\[6pt]
+&= 1 - \frac{1}{7} && \text{se cancela } \frac{1}{4} \\[6pt]
+&= \frac{6}{7}
+\end{aligned}
+$$
+
+En todas quedan el 1 del principio y lo que resta el último término:
+
+$$
+\begin{aligned}
+1 - \frac{1}{4} &= \frac{3}{4} && \text{la suma } S_1 \\[6pt]
+1 - \frac{1}{10} &= \frac{9}{10} && \text{la suma } S_3 \\[6pt]
+1 - \frac{1}{13} &= \frac{12}{13} && \text{la suma } S_4
+\end{aligned}
+$$
+
+En el lugar $n$, lo que se resta es $\frac{1}{3n+1}$, y el término siguiente empieza con ese mismo número, porque
+$3(n + 1) - 2 = 3n + 1$. Por eso $S_n = 1 - \frac{1}{3n+1}$, que también se escribe
+
+$$
+\begin{aligned}
+1 - \frac{1}{3n+1} &= \frac{3n + 1 - 1}{3n+1} \\[6pt]
+&= \frac{3n}{3n+1}
+\end{aligned}
+$$
+
+**(b)** La igualdad:
+
+$$
+\begin{aligned}
+(n+1)^2 - n^2 &= n^2 + 2n + 1 - n^2 \\
+&= 2n + 1
+\end{aligned}
+$$
+
+Así, $a_1 = 2^2 - 1^2$, $a_2 = 3^2 - 2^2$, y cada término suma el cuadrado que el siguiente resta:
+
+$$
+S_n = \left(2^2 - 1^2\right) + \left(3^2 - 2^2\right) + \cdots + \left((n+1)^2 - n^2\right) = (n+1)^2 - 1
+$$
+
+Quedan el último cuadrado que se suma y el primero que se resta. Con $n = 20$:
+
+$$
+\begin{aligned}
+S_{20} &= 21^2 - 1 \\
+&= 441 - 1 \\
+&= 440
+\end{aligned}
+$$
+
+**(c)** Los cuatro términos, sin restar, y lo que queda:
+
+$$
+\begin{aligned}
+S_4 &= \left(1 - \frac{1}{3}\right) + \left(\frac{1}{2} - \frac{1}{4}\right) + \left(\frac{1}{3} - \frac{1}{5}\right) + \left(\frac{1}{4} - \frac{1}{6}\right) \\[6pt]
+&= 1 + \frac{1}{2} - \frac{1}{5} - \frac{1}{6} && \text{se cancelan } \frac{1}{3} \text{ y } \frac{1}{4} \\[6pt]
+&= \frac{17}{15}
+\end{aligned}
+$$
+
+Quedan dos números al principio, porque ningún término anterior los resta, y dos al final, porque los términos que los
+sumarían ya no están en la suma. En general, los dos últimos términos restan $\frac{1}{n+1}$ y $\frac{1}{n+2}$:
+
+$$
+\begin{aligned}
+S_n &= 1 + \frac{1}{2} - \frac{1}{n+1} - \frac{1}{n+2} \\[6pt]
+&= \frac{3}{2} - \frac{1}{n+1} - \frac{1}{n+2}
+\end{aligned}
+$$
+
+El razonamiento usa dos términos al principio y dos al final, y por eso pide $n \geq 2$. La fórmula vale también para
+$n = 1$: da $\frac{3}{2} - \frac{1}{2} - \frac{1}{3} = \frac{2}{3}$, que es $1 - \frac{1}{3}$, el primer término.
+:::
+
+::: {.error-comun}
+En (c), dejar un solo número en cada extremo, como en (a), y escribir $1 - \frac{1}{n+2}$. Con $n = 4$:
+
+$$
+\begin{aligned}
+1 + \frac{1}{2} - \frac{1}{5} - \frac{1}{6} &= 1 - \frac{1}{6} && \text{Incorrecto: faltan } \frac{1}{2} \text{ y } {-\frac{1}{5}}
+\end{aligned}
+$$
+
+En (a), un número se cancela con el término siguiente, y queda uno en cada extremo. En (c) se cancela dos términos después, y
+quedan dos en cada extremo:
+
+$$
+\begin{aligned}
+1 + \frac{1}{2} - \frac{1}{5} - \frac{1}{6} &= \frac{17}{15}
+\end{aligned}
+$$
+:::
+
+## Notación de suma {#sec-notacion}
+
+La sección 4 de la página de conceptos explica [cómo leer el símbolo](l07_concept_sucesiones_sumatoria.qmd#c4-leer) y
+[cómo escribir una suma](l07_concept_sucesiones_sumatoria.qmd#c4-escribir) con él.
+
+#### Ejercicio 13 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Desarrolla la suma y halla su valor:
+
+$$
+\sum_{k=3}^{6} \left(k^2 - 4\right)
+$$
+
+::: {.guiado}
+La suma es [$70$]{.casilla}
+
+::: {.paso}
+El número de términos es [$4$]{.casilla}
+:::
+
+::: {.paso}
+El primer término es [$5$]{.casilla}
+:::
+
+::: {.paso}
+La suma desarrollada es
+
+- $\left(1^2 - 4\right) + \left(2^2 - 4\right) + \cdots + \left(6^2 - 4\right)$
+
+  El índice empieza en el número que está debajo del símbolo, que aquí es 3, no 1.
+- $3 + 4 + 5 + 6$
+
+  Esos son los valores de $k$. Lo que se suma es la expresión $k^2 - 4$ con cada uno de ellos.
+- [$\left(3^2 - 4\right) + \left(4^2 - 4\right) + \left(5^2 - 4\right) + \left(6^2 - 4\right)$]{.correcta}
+:::
+
+::: {.paso}
+El último término es [$32$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** la suma es $70$.
+
+El índice $k$ va de 3 a 6, contando los dos extremos:
+
+$$
+\begin{aligned}
+6 - 3 + 1 &= 4 && \text{términos}
+\end{aligned}
+$$
+
+Se pone cada valor de $k$ en la expresión:
+
+$$
+\sum_{k=3}^{6} \left(k^2 - 4\right) = \left(3^2 - 4\right) + \left(4^2 - 4\right) + \left(5^2 - 4\right) + \left(6^2 - 4\right)
+$$
+
+Se halla cada término:
+
+$$
+\begin{aligned}
+3^2 - 4 &= 5 && \text{el primero} \\
+4^2 - 4 &= 12 \\
+5^2 - 4 &= 21 \\
+6^2 - 4 &= 32 && \text{el último}
+\end{aligned}
+$$
+
+Y se suman:
+
+$$
+\begin{aligned}
+5 + 12 + 21 + 32 &= 70
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Empezar en $k = 1$, por costumbre:
+
+$$
+\begin{aligned}
+5 + 12 + 21 + 32 &= 67 && \text{Incorrecto: 67 incluye los términos de } k = 1 \text{ y } k = 2
+\end{aligned}
+$$
+
+La suma empieza en $k = 3$ y vale 70. Hay otros dos errores frecuentes:
+
+- sumar los valores de $k$: $3 + 4 + 5 + 6 = 18$ no usa la expresión $k^2 - 4$;
+- contar los términos con $6 - 3 = 3$: eso deja fuera uno de los extremos, y son 4.
+:::
+::::
+
+:::: {.variante}
+Desarrolla la suma y halla su valor:
+
+$$
+\sum_{k=4}^{8} \left(k^2 - 10\right)
+$$
+
+::: {.guiado}
+La suma es [$140$]{.casilla}
+
+::: {.paso}
+El número de términos es [$5$]{.casilla}
+:::
+
+::: {.paso}
+El primer término es [$6$]{.casilla}
+:::
+
+::: {.paso}
+La suma desarrollada es
+
+- [$\left(4^2 - 10\right) + \left(5^2 - 10\right) + \left(6^2 - 10\right) + \left(7^2 - 10\right) + \left(8^2 - 10\right)$]{.correcta}
+- $\left(1^2 - 10\right) + \left(2^2 - 10\right) + \cdots + \left(8^2 - 10\right)$
+
+  El índice empieza en el número que está debajo del símbolo, que aquí es 4, no 1.
+- $4 + 5 + 6 + 7 + 8$
+
+  Esos son los valores de $k$. Lo que se suma es la expresión $k^2 - 10$ con cada uno de ellos.
+:::
+
+::: {.paso}
+El último término es [$54$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** la suma es $140$.
+
+El índice $k$ va de 4 a 8, contando los dos extremos:
+
+$$
+\begin{aligned}
+8 - 4 + 1 &= 5 && \text{términos}
+\end{aligned}
+$$
+
+Se pone cada valor de $k$ en la expresión:
+
+$$
+\sum_{k=4}^{8} \left(k^2 - 10\right) = \left(4^2 - 10\right) + \left(5^2 - 10\right) + \left(6^2 - 10\right) + \left(7^2 - 10\right) + \left(8^2 - 10\right)
+$$
+
+Se halla cada término:
+
+$$
+\begin{aligned}
+4^2 - 10 &= 6 && \text{el primero} \\
+5^2 - 10 &= 15 \\
+6^2 - 10 &= 26 \\
+7^2 - 10 &= 39 \\
+8^2 - 10 &= 54 && \text{el último}
+\end{aligned}
+$$
+
+Y se suman:
+
+$$
+\begin{aligned}
+6 + 15 + 26 + 39 + 54 &= 140
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Desarrolla la suma y halla su valor:
+
+$$
+\sum_{k=2}^{4} \left(2k^2 + 1\right)
+$$
+
+::: {.guiado}
+La suma es [$61$]{.casilla}
+
+::: {.paso}
+El número de términos es [$3$]{.casilla}
+:::
+
+::: {.paso}
+El primer término es [$9$]{.casilla}
+:::
+
+::: {.paso}
+La suma desarrollada es
+
+- $\left(2 \cdot 1^2 + 1\right) + \left(2 \cdot 2^2 + 1\right) + \left(2 \cdot 3^2 + 1\right) + \left(2 \cdot 4^2 + 1\right)$
+
+  El índice empieza en el número que está debajo del símbolo, que aquí es 2, no 1.
+- [$\left(2 \cdot 2^2 + 1\right) + \left(2 \cdot 3^2 + 1\right) + \left(2 \cdot 4^2 + 1\right)$]{.correcta}
+- $2 + 3 + 4$
+
+  Esos son los valores de $k$. Lo que se suma es la expresión $2k^2 + 1$ con cada uno de ellos.
+:::
+
+::: {.paso}
+El último término es [$33$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** la suma es $61$.
+
+El índice $k$ va de 2 a 4, contando los dos extremos:
+
+$$
+\begin{aligned}
+4 - 2 + 1 &= 3 && \text{términos}
+\end{aligned}
+$$
+
+Se pone cada valor de $k$ en la expresión:
+
+$$
+\sum_{k=2}^{4} \left(2k^2 + 1\right) = \left(2 \cdot 2^2 + 1\right) + \left(2 \cdot 3^2 + 1\right) + \left(2 \cdot 4^2 + 1\right)
+$$
+
+Se halla cada término:
+
+$$
+\begin{aligned}
+2 \cdot 2^2 + 1 &= 9 && \text{el primero} \\
+2 \cdot 3^2 + 1 &= 19 \\
+2 \cdot 4^2 + 1 &= 33 && \text{el último}
+\end{aligned}
+$$
+
+Y se suman:
+
+$$
+\begin{aligned}
+9 + 19 + 33 &= 61
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 14 (Intermedio)
+
+Escribe cada suma en notación de suma.
+
+**(a)** $5 + 9 + 13 + \cdots + 41$
+
+**(b)** $\frac{\sqrt{2}}{3} + \frac{\sqrt{3}}{4} + \frac{\sqrt{4}}{5} + \cdots + \frac{\sqrt{15}}{16}$ (se dejó $\sqrt{4}$ sin
+simplificar para que se vea el patrón)
+
+**(c)** $2 - 5 + 10 - 17 + 26$
+
+**(d)** Otra vez la suma de (a), ahora con el índice desde 0.
+
+::: {.solucion title="Pista para (b)"}
+Llama $k$ a lo que está dentro de la raíz.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $\sum_{k=1}^{10} (4k + 1)$; (b) $\sum_{k=2}^{15} \frac{\sqrt{k}}{k+1}$; (c)
+$\sum_{k=1}^{5} (-1)^{k+1}\left(k^2 + 1\right)$; (d) $\sum_{k=0}^{9} (4k + 5)$. Otra manera de escribirlas es correcta si da
+los mismos términos.
+
+**(a)** Los términos suben de 4 en 4, y $4k$ da 4, 8, 12: a cada uno le falta 1. La expresión es $4k + 1$. El último término
+dice dónde termina el índice: de $4k + 1 = 41$ sale $4k = 40$, y $k = 10$. La suma es
+
+$$
+5 + 9 + 13 + \cdots + 41 = \sum_{k=1}^{10} (4k + 1)
+$$
+
+El valor final es 10, no 41: el último término no es el último $k$ (es el error 4 de los
+[casos especiales](#sec-casos)).
+
+**(b)** Si $k$ es lo que está dentro de la raíz, el denominador es $k + 1$, y $k$ va de 2 a 15:
+
+$$
+\frac{\sqrt{2}}{3} + \frac{\sqrt{3}}{4} + \frac{\sqrt{4}}{5} + \cdots + \frac{\sqrt{15}}{16} = \sum_{k=2}^{15} \frac{\sqrt{k}}{k+1}
+$$
+
+**(c)** Sin los signos, 2, 5, 10, 17, 26 son los cuadrados más 1, $k^2 + 1$. Los signos empiezan con más y se alternan:
+$(-1)^{k+1}$.
+
+$$
+2 - 5 + 10 - 17 + 26 = \sum_{k=1}^{5} (-1)^{k+1}\left(k^2 + 1\right)
+$$
+
+**(d)** El índice baja 1 al principio y al final: va de 0 a 9. Para que los términos no cambien, en la expresión se pone
+$k + 1$ donde estaba $k$, y sale $4(k + 1) + 1 = 4k + 5$. La suma es
+
+$$
+5 + 9 + 13 + \cdots + 41 = \sum_{k=0}^{9} (4k + 5)
+$$
+:::
+
+#### Ejercicio 15 (Intermedio)
+
+**(a)** Halla $\displaystyle\sum_{k=2}^{5} (3k - 1)$.
+
+**(b)** ¿Cuáles de estas son iguales a ella? De cada una, di qué cambió.
+
+**(1)** $\displaystyle\sum_{j=2}^{5} (3j - 1)$
+
+**(2)** $\displaystyle\sum_{k=1}^{4} (3k + 2)$
+
+**(3)** $\displaystyle\left(\sum_{k=2}^{5} 3k\right) - 1$
+
+**(4)** $\displaystyle\sum_{k=1}^{4} (3k - 1)$
+
+**(5)** $\displaystyle\sum_{k=0}^{3} (3k + 5)$
+
+**(c)** ¿Cuántos términos tiene $\displaystyle\sum_{k=4}^{9} 7$? ¿Cuánto vale?
+
+::: {.solucion}
+**Respuesta:** (a) 38; (b) son iguales (1), (2) y (5), y no lo son (3) ni (4); (c) tiene 6 términos y vale 42.
+
+**(a)** Con $k = 2, 3, 4, 5$, los términos son 5, 8, 11 y 14:
+
+$$
+\begin{aligned}
+5 + 8 + 11 + 14 &= 38
+\end{aligned}
+$$
+
+**(b)** Se desarrolla cada una y se compara:
+
+- **(1) Sí.** Vale 38. Solo cambió la letra del índice, y los términos son los mismos.
+- **(2) Sí.** Vale 38. El índice empieza 1 antes, y la expresión se ajustó: $3(k + 1) - 1 = 3k + 2$. Los términos son 5, 8,
+  11 y 14.
+- **(3) No.** Vale $6 + 9 + 12 + 15 - 1 = 41$. El 1 se resta una sola vez, no en cada uno de los cuatro términos.
+- **(4) No.** Vale $2 + 5 + 8 + 11 = 26$. Se movió el índice y no se ajustó la expresión.
+- **(5) Sí.** Vale 38. El índice empieza 2 antes, y la expresión se ajustó: $3(k + 2) - 1 = 3k + 5$.
+
+**(c)** El índice va de 4 a 9, así que hay $9 - 4 + 1 = 6$ términos. La expresión no tiene $k$, y cada término es 7:
+
+$$
+\begin{aligned}
+7 + 7 + 7 + 7 + 7 + 7 &= 6 \cdot 7 \\
+&= 42
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (c), contar los términos con una resta, $9 - 4 = 5$:
+
+$$
+\begin{aligned}
+7 + 7 + 7 + 7 + 7 + 7 &= 5 \cdot 7 && \text{Incorrecto: la resta deja fuera uno de los extremos}
+\end{aligned}
+$$
+
+Los valores de $k$ son 4, 5, 6, 7, 8 y 9. Son 6:
+
+$$
+\begin{aligned}
+9 - 4 + 1 &= 6
+\end{aligned}
+$$
+:::
+
+## Juicio y transferencia {#sec-juicio}
+
+Estos ejercicios usan ideas de toda la lección. En cada uno, la razón cuenta tanto como la respuesta.
+
+#### Ejercicio 16 (Intermedio)
+
+¿Verdadero o falso? Da la razón.
+
+**(1)** Las listas 2, 5, 2, 5, ... y 5, 2, 5, 2, ... son la misma sucesión, porque tienen los mismos números.
+
+**(2)** Si $S_9 < S_8$, entonces $a_9$ es negativo.
+
+**(3)** El término del lugar 20 de $(-1)^{n+1} n^2$ es positivo.
+
+**(4)** Para cualquier sucesión, $\displaystyle\sum_{k=1}^{20} a_k = \sum_{j=1}^{20} a_j$.
+
+**(5)** La fórmula $a_n = n^2 + n$ cumple $a_1 = 2$ y $a_n = a_{n-1} + 2n$ para todo $n \geq 2$.
+
+**(6)** $\displaystyle\sum_{k=5}^{12} 3 = 24$.
+
+**(7)** Si todos los términos de una sucesión son positivos, sus sumas parciales llegan a pasar cualquier número.
+
+**(8)** Si una sucesión empieza con 5, 10, 20, su cuarto término es 40.
+
+::: {.solucion}
+**Respuesta:** (1) falso; (2) verdadero; (3) falso; (4) verdadero; (5) verdadero; (6) verdadero; (7) falso; (8) falso.
+
+**(1) Falso.** El orden cuenta: una empieza con 2 y la otra con 5. Dos sucesiones son la misma si tienen el mismo término en
+cada lugar.
+
+**(2) Verdadero.** El término nuevo es $a_9 = S_9 - S_8$. Si $S_9$ es menor que $S_8$, esa resta es negativa.
+
+**(3) Falso.** En el lugar 20, el exponente es $20 + 1 = 21$, que es impar:
+
+$$
+\begin{aligned}
+(-1)^{21} \cdot 20^2 &= -400
+\end{aligned}
+$$
+
+**(4) Verdadero.** La letra del índice no cambia los términos: las dos sumas son $a_1 + a_2 + \cdots + a_{20}$.
+
+**(5) Verdadero.** En $n = 1$, la fórmula da $1^2 + 1 = 2$. Para la regla, se pone la fórmula del lugar $n - 1$ donde está
+$a_{n-1}$:
+
+$$
+\begin{aligned}
+(n-1)^2 + (n-1) + 2n &= n^2 - 2n + 1 + n - 1 + 2n \\
+&= n^2 + n
+\end{aligned}
+$$
+
+**(6) Verdadero.** Hay $12 - 5 + 1 = 8$ términos, y cada uno es 3:
+
+$$
+\begin{aligned}
+8 \cdot 3 &= 24
+\end{aligned}
+$$
+
+Quien cuenta $12 - 5 = 7$ términos obtiene 21 y contesta que es falso.
+
+**(7) Falso.** Los términos del [Ejercicio 11](#ejercicio-11-intermedio) son todos positivos, y ninguna de sus sumas
+parciales pasa de 1: cada una es $1 - \frac{1}{10^n}$. Sumar sin parar no siempre da más que cualquier número.
+
+**(8) Falso.** Tres términos no obligan al cuarto. La fórmula $\frac{5n^2 - 5n + 10}{2}$ también empieza con 5, 10, 20, y su
+cuarto término es 35:
+
+$$
+\begin{aligned}
+\frac{5 \cdot 4^2 - 5 \cdot 4 + 10}{2} &= \frac{70}{2} \\[6pt]
+&= 35
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 17 (Avanzado)
+
+Con el plan A se ahorran \$36 cada semana. Con el plan B se ahorran \$6 la primera semana, y cada semana \$6 más que la
+anterior. Sean $a_n$ y $b_n$ los depósitos de la semana $n$ en los planes A y B.
+
+**(a)** Escribe una fórmula para cada depósito. Escribe también el del plan B en forma recursiva.
+
+**(b)** ¿En qué semana son iguales los depósitos? ¿Y los totales? ¿Es la misma semana? Explica.
+
+**(c)** Ana necesita \$270 al final de la semana 8. ¿Qué plan le sirve?
+
+**(d)** Luis va a ahorrar durante 20 semanas y quiere juntar lo más posible. ¿Qué plan le conviene? ¿Qué debe preguntarse antes?
+
+::: {.solucion title="Pista"}
+El total del plan B es $6(1 + 2 + \cdots + n)$, y $1 + 2 + \cdots + n = \frac{n(n+1)}{2}$ (está en la
+[sección 2 de la página de conceptos](l07_concept_sucesiones_sumatoria.qmd#c2-dos-formulas)).
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $a_n = 36$; $b_n = 6n$, o $b_1 = 6$ y $b_n = b_{n-1} + 6$ para $n \geq 2$; (b) los depósitos, en la semana
+6; los totales, en la semana 11, con \$396 en cada plan; no es la misma; (c) el plan A; (d) el plan B, si puede hacer los
+últimos depósitos, que llegan a \$120.
+
+**(a)** El depósito de A no cambia: $a_n = 36$. El de B es 6, 12, 18, ..., es decir, $b_n = 6n$. En forma recursiva, $b_1 = 6$
+y $b_n = b_{n-1} + 6$ para $n \geq 2$.
+
+**(b)** Los depósitos son iguales cuando
+
+$$
+\begin{aligned}
+6n &= 36 \\
+n &= 6
+\end{aligned}
+$$
+
+Los totales son sumas parciales. Hasta la semana $n$, el de A es $36n$, y el de B es $6 \cdot \frac{n(n+1)}{2} = 3n(n+1)$. Son
+iguales cuando $36n = 3n(n+1)$. Como $n$ no es 0, se divide entre $3n$:
+
+$$
+\begin{aligned}
+12 &= n + 1 \\
+n &= 11
+\end{aligned}
+$$
+
+La tabla muestra los dos momentos, en dólares.
+
+| Semana | Depósito A | Depósito B | Total A | Total B |
+|:---:|:---:|:---:|:---:|:---:|
+| 1 | 36 | 6 | 36 | 6 |
+| 2 | 36 | 12 | 72 | 18 |
+| 3 | 36 | 18 | 108 | 36 |
+| 4 | 36 | 24 | 144 | 60 |
+| 5 | 36 | 30 | 180 | 90 |
+| **6** | **36** | **36** | 216 | 126 |
+| 7 | 36 | 42 | 252 | 168 |
+| 8 | 36 | 48 | 288 | 216 |
+| 9 | 36 | 54 | 324 | 270 |
+| 10 | 36 | 60 | 360 | 330 |
+| **11** | 36 | 66 | **396** | **396** |
+
+No es la misma semana. En la semana 6 los depósitos son iguales, pero el total de A es \$216 y el de B es \$126: B todavía
+tiene que compensar sus primeras semanas, cuando depositaba menos.
+
+**(c)** Lo que Ana necesita es un total, así que se comparan los totales de la semana 8: \$288 con A y \$216 con B. Solo A
+llega a \$270. Comparar los depósitos de esa semana, \$36 y \$48, llevaría a escoger B, que no le sirve.
+
+**(d)** En 20 semanas, los totales son
+
+$$
+\begin{aligned}
+36 \cdot 20 &= 720 && \text{plan A} \\
+3 \cdot 20 \cdot 21 &= 1260 && \text{plan B}
+\end{aligned}
+$$
+
+B junta más. Pero su último depósito es $6 \cdot 20 = 120$ dólares. Antes de escoger, Luis debe preguntarse si puede poner
+esa cantidad en una semana. Si no puede, le conviene A, que puede terminar: el depósito es de \$36 todas las semanas.
+:::
+
+#### Ejercicio 18 (Avanzado)
+
+Una niña sube una escalera de uno en uno o de dos en dos escalones, y puede mezclar las dos maneras. Sea $a_n$ el número de
+maneras de subir $n$ escalones. El orden cuenta.
+
+**(a)** Haz la lista de las maneras de subir 1, 2, 3 y 4 escalones.
+
+**(b)** Explica por qué $a_n = a_{n-1} + a_{n-2}$ para $n \geq 3$. ¿Cuál puede ser el último movimiento?
+
+**(c)** ¿Cuántas maneras hay con 10 escalones?
+
+**(d)** Ahora la niña también puede subir tres escalones de una vez. Sea $b_n$ el número de maneras. Para 1, 2 y 3 escalones
+hay 1, 2 y 4 maneras, y un amigo dice: "Se duplica, es $2^{n-1}$". ¿Tiene razón? Compruébalo con 4 escalones. Después
+escribe una regla para $n \geq 4$ y di por qué vale para todos ellos.
+
+::: {.solucion title="Pista para (b)"}
+Separa las maneras de subir 4 escalones según su último movimiento.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) hay 1, 2, 3 y 5 maneras; (b) el último movimiento es de 1 o de 2 escalones, y cada caso cuenta una
+parte; (c) 89 maneras; (d) no: con 4 escalones hay 7 maneras, no 8; la regla es $b_n = b_{n-1} + b_{n-2} + b_{n-3}$ para $n \geq 4$.
+
+**(a)** Cada manera se escribe como una suma, en el orden en que se sube:
+
+| Escalones | Maneras | Cuántas |
+|:---------:|:-------------------------------------|:---------:|
+| 1 | $1$ | 1 |
+| 2 | $1+1$;&emsp;$2$ | 2 |
+| 3 | $1+1+1$;&emsp;$1+2$;&emsp;$2+1$ | 3 |
+| 4 | $1+1+1+1$;&emsp;$1+1+2$;&emsp;$1+2+1$;&emsp;$2+1+1$;&emsp;$2+2$ | 5 |
+
+El orden cuenta: $1 + 2$ y $2 + 1$ son dos maneras distintas. Quien las cuenta como una encuentra solo 2 maneras de subir 3
+escalones.
+
+**(b)** El último movimiento es de 1 escalón o de 2.
+
+- Si es de 1, antes se subieron $n - 1$ escalones, y eso se hace de $a_{n-1}$ maneras.
+- Si es de 2, antes se subieron $n - 2$ escalones, y eso se hace de $a_{n-2}$ maneras.
+
+Ninguna manera está en los dos grupos, y ninguna queda fuera de ellos. Por eso el total es la suma. Se pide $n \geq 3$ para
+que antes del último movimiento quede por lo menos 1 escalón en los dos casos.
+
+**(c)** Con $a_1 = 1$ y $a_2 = 2$, cada término es la suma de los dos anteriores. Hasta el lugar 10:
+
+$$
+1,\ 2,\ 3,\ 5,\ 8,\ 13,\ 21,\ 34,\ 55,\ 89
+$$
+
+La última suma es
+
+$$
+\begin{aligned}
+a_{10} &= 55 + 34 \\
+&= 89
+\end{aligned}
+$$
+
+**(d)** El amigo no tiene razón. Con 4 escalones, su fórmula da
+
+$$
+\begin{aligned}
+2^{4-1} &= 8
+\end{aligned}
+$$
+
+Pero hay 7 maneras: las 5 de la tabla, y además $1 + 3$ y $3 + 1$.
+
+Para hallar la regla se mira otra vez el último movimiento, que ahora puede ser de 1, de 2 o de 3 escalones. Antes de él se
+subieron $n - 1$, $n - 2$ o $n - 3$ escalones. Por eso, para $n \geq 4$,
+
+$$
+b_n = b_{n-1} + b_{n-2} + b_{n-3}
+$$
+
+Los términos que siguen son
+
+$$
+\begin{aligned}
+b_4 &= 4 + 2 + 1 = 7 \\
+b_5 &= 7 + 4 + 2 = 13 \\
+b_6 &= 13 + 7 + 4 = 24
+\end{aligned}
+$$
+
+La sucesión empieza con 1, 2, 4, 7, 13, 24. Esta regla vale para todo $n \geq 4$, porque su razón no depende de cuántos
+escalones haya. La fórmula del amigo salió de mirar tres términos, sin una razón, y falla en el cuarto.
+:::
+
+## Casos especiales y errores comunes {#sec-casos}
+
+La página de conceptos tiene [otros cuatro errores](l07_concept_sucesiones_sumatoria.qmd#errores-comunes).
+
+::: {.error-comun}
+**(1) Multiplicar dos sumas en vez de sumar los productos.** Para hallar $\displaystyle\sum_{k=1}^{3} k(k+1)$, separar los
+factores en dos sumas, $\displaystyle\left(\sum_{k=1}^{3} k\right)\left(\sum_{k=1}^{3} (k+1)\right)$:
+
+$$
+\begin{aligned}
+1 \cdot 2 + 2 \cdot 3 + 3 \cdot 4 &= (1 + 2 + 3)(2 + 3 + 4) && \text{Incorrecto: el lado derecho es 54}
+\end{aligned}
+$$
+
+El producto de dos sumas multiplica cada término de una por cada término de la otra. La suma pide solo los productos en que
+las dos partes tienen el mismo $k$:
+
+$$
+\begin{aligned}
+1 \cdot 2 + 2 \cdot 3 + 3 \cdot 4 &= 2 + 6 + 12 \\
+&= 20
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**(2) Creer que dos términos deciden la sucesión.** "La sucesión empieza con 2, 6, así que el tercer término es 10". La
+fórmula $2 \cdot 3^{n-1}$ también empieza con 2, 6. Su tercer término:
+
+$$
+\begin{aligned}
+2 \cdot 3^{3-1} &= 10 && \text{Incorrecto: es 18}
+\end{aligned}
+$$
+
+Dos términos caben en demasiados patrones. Las tres fórmulas de la tabla empiezan con 2, 6, y sus terceros términos son
+distintos.
+
+| Fórmula | $n = 1$ | $n = 2$ | $n = 3$ |
+|:---:|:---:|:---:|:---:|
+| $4n - 2$ | 2 | 6 | 10 |
+| $2 \cdot 3^{n-1}$ | 2 | 6 | 18 |
+| $n^2 + n$ | 2 | 6 | 12 |
+
+Para saber cuál es el tercer término hace falta la fórmula, la regla o la situación de donde salen los números.
+:::
+
+::: {.error-comun}
+**(3) Usar la regla demasiado pronto, o restar en el orden contrario.** Sean $a_1 = 9$, $a_2 = 4$ y
+$a_n = a_{n-1} - a_{n-2}$ para $n \geq 3$. Con $n = 2$, la regla pediría $a_0$, que no existe: como usa los dos términos
+anteriores, empieza en $n = 3$ (lo explica la
+[sección 2 de la página de conceptos](l07_concept_sucesiones_sumatoria.qmd#c2-dos-anteriores)). Y el orden de la resta cuenta:
+
+$$
+\begin{aligned}
+4 - 9 &= 9 - 4 && \text{Incorrecto: la regla resta } a_1 \text{ de } a_2 \text{, no } a_2 \text{ de } a_1
+\end{aligned}
+$$
+
+Al término anterior se le resta el que está dos lugares antes:
+
+$$
+\begin{aligned}
+a_3 &= 4 - 9 = -5 \\
+a_4 &= -5 - 4 = -9
+\end{aligned}
+$$
+
+La sucesión empieza con $9$, $4$, $-5$, $-9$.
+:::
+
+::: {.error-comun}
+**(4) Escribir el último término como el último $k$.** La suma $2 + 5 + 8 + \cdots + 50$ no es
+$\displaystyle\sum_{k=1}^{50} (3k - 1)$. Con $k = 50$, el último término sería
+
+$$
+\begin{aligned}
+3 \cdot 50 - 1 &= 50 && \text{Incorrecto: es 149}
+\end{aligned}
+$$
+
+Esa suma tiene 50 términos, demasiados. El valor final del índice es el lugar del último término:
+
+$$
+\begin{aligned}
+3k - 1 &= 50 \\
+3k &= 51 \\
+k &= 17
+\end{aligned}
+$$
+
+La suma tiene 17 términos:
+
+$$
+2 + 5 + 8 + \cdots + 50 = \sum_{k=1}^{17} (3k - 1)
+$$
+:::

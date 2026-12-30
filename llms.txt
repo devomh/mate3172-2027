@@ -18,3 +18,8 @@
 - [L05 · Ejercicios](https://devomh.github.io/mate3172-2027/u01_exponenciales_logaritmos/l05_exercises_ecuaciones_exp_log.md)
 - [L06 · Modelado con exp. y logaritmos](https://devomh.github.io/mate3172-2027/u01_exponenciales_logaritmos/l06_concept_modelado_exp_log.md)
 - [L06 · Ejercicios](https://devomh.github.io/mate3172-2027/u01_exponenciales_logaritmos/l06_exercises_modelado_exp_log.md)
+
+## Unidad II — Sucesiones y series (L07)
+
+- [L07 · Sucesiones y notación de suma](https://devomh.github.io/mate3172-2027/u02_sucesiones_series/l07_concept_sucesiones_sumatoria.md)
+- [L07 · Ejercicios](https://devomh.github.io/mate3172-2027/u02_sucesiones_series/l07_exercises_sucesiones_sumatoria.md)
