@@ -1,0 +1,2485 @@
+---
+title: "Modelado con funciones exponenciales y logarítmicas: crecimiento, vida media, enfriamiento y escalas: ejercicios"
+unit: "A"
+lesson: 6
+type: exercises
+tags: [crecimiento exponencial, tiempo de duplicación, tasa de crecimiento relativa, vida media, ley de enfriamiento de Newton, escala logarítmica, pH]
+difficulty: introductory
+---
+
+# Modelado con funciones exponenciales y logarítmicas: crecimiento, vida media, enfriamiento y escalas: ejercicios
+
+> **Página de conceptos:** [Modelado con funciones exponenciales y logarítmicas: crecimiento, vida media, enfriamiento y escalas](l06_concept_modelado_exp_log.qmd). Léela primero.
+
+En esta página, un valor de calculadora se da con 4 cifras significativas. Una cantidad de células, animales, plantas o
+usuarios se redondea al entero más cercano. Los valores intermedios no se redondean: una tasa como $\frac{\ln 2}{9}$ se
+puede mostrar redondeada, pero se usa exacta. Intenta cada ejercicio antes de abrir la solución.
+
+## Crecimiento {#sec-crecimiento}
+
+En esta sección, $a$ es el tiempo de duplicación, no una base. La
+[sección 1 de la página de conceptos](l06_concept_modelado_exp_log.qmd#c1-duplicar) cuenta duplicaciones y halla
+[el tamaño inicial cuando se conoce el de hoy](l06_concept_modelado_exp_log.qmd#c1-inicial). La sección 2 explica
+[la tasa de crecimiento relativa](l06_concept_modelado_exp_log.qmd#c2-tasa),
+[cómo pasar de una base a la otra](l06_concept_modelado_exp_log.qmd#c2-convertir) y
+[cómo sale un modelo de dos mediciones](l06_concept_modelado_exp_log.qmd#c2-mediciones). Las ecuaciones se resuelven
+[bajando el exponente](l05_concept_ecuaciones_exp_log.qmd#c1-bajar), como en la L05.
+
+#### Ejercicio 1 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Un cultivo de levadura empieza con 150 células, y su tamaño se duplica cada 4 horas.
+
+**(a)** Escribe el modelo: el número de células $n(t)$ a las $t$ horas.
+
+**(b)** ¿Cuántas células hay a las 11 horas?
+
+**(c)** ¿Cuándo hay 3000 células?
+
+::: {.guiado}
+A las 11 horas hay [$150 \cdot 2^{11/4} \approx 1009$]{.casilla} células.
+
+::: {.paso}
+En 11 horas, el número de duplicaciones es [$2.75$]{.casilla}
+:::
+
+::: {.paso}
+El modelo es
+
+- $n(t) = 150 \cdot 2^{4t}$
+
+  El exponente cuenta duplicaciones. Con $4t$ habría 4 duplicaciones en cada hora, y hay una cada 4 horas.
+- [$n(t) = 150 \cdot 2^{t/4}$]{.correcta}
+- $n(t) = 300^{t/4}$
+
+  Lo que se repite es multiplicar por 2. El 150 se cuenta una sola vez, fuera de la potencia. Con este modelo, en $t = 0$
+  habría 1 célula, no 150.
+:::
+
+::: {.paso}
+Para la parte (c), el tamaño buscado dividido entre el inicial es $2^{t/4} =$ [$20$]{.casilla}
+:::
+
+::: {.paso}
+El tiempo es $t \approx$ [$\frac{4\ln 20}{\ln 2} \approx 17.29$]{.casilla} horas
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $n(t) = 150 \cdot 2^{t/4}$; (b) unas 1009 células; (c) a las 17.29 horas, aproximadamente.
+
+**(a)** En $t$ horas hay $\frac{t}{4}$ duplicaciones, y cada una multiplica por 2. Por eso $n(t) = 150 \cdot 2^{t/4}$.
+
+**(b)** Primero se cuentan las duplicaciones:
+
+$$
+\begin{aligned}
+\frac{11}{4} &= 2.75 && \text{duplicaciones en 11 horas}
+\end{aligned}
+$$
+
+El modelo da
+
+$$
+\begin{aligned}
+150 \cdot 2^{2.75} &\approx 1009
+\end{aligned}
+$$
+
+**(c)** Se busca el $t$ que da 3000:
+
+$$
+\begin{aligned}
+150 \cdot 2^{t/4} &= 3000 \\
+2^{t/4} &= 20 && \text{dividir entre 150} \\
+\frac{t}{4}\ln 2 &= \ln 20 && \text{tomar } \ln \text{ de ambos lados y bajar el exponente} \\[6pt]
+t &= \frac{4\ln 20}{\ln 2} && \text{multiplicar por 4 y dividir entre } \ln 2
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+\frac{4\ln 20}{\ln 2} &\approx 17.29
+\end{aligned}
+$$
+
+El resultado es razonable: 20 está entre $2^4 = 16$ y $2^5 = 32$, así que hacen falta entre 4 y 5 duplicaciones, es decir,
+entre 16 y 20 horas.
+:::
+
+::: {.error-comun}
+Multiplicar el tiempo por 4 en vez de dividirlo:
+
+$$
+\begin{aligned}
+150 \cdot 2^{11/4} &= 150 \cdot 2^{4 \cdot 11} && \text{Incorrecto: el exponente es un número de duplicaciones}
+\end{aligned}
+$$
+
+El lado derecho pasa de $10^{15}$ células. En 11 horas no hay 44 duplicaciones, sino $\frac{11}{4} = 2.75$, y el
+resultado es de unas 1009 células.
+:::
+::::
+
+:::: {.variante}
+En una charca hay 60 plantas acuáticas, y su número se duplica cada 5 días.
+
+**(a)** Escribe el modelo: el número de plantas $n(t)$ a los $t$ días.
+
+**(b)** ¿Cuántas plantas hay a los 12 días?
+
+**(c)** ¿Cuándo hay 900 plantas?
+
+::: {.guiado}
+A los 12 días hay [$60 \cdot 2^{12/5} \approx 317$]{.casilla} plantas.
+
+::: {.paso}
+En 12 días, el número de duplicaciones es [$2.4$]{.casilla}
+:::
+
+::: {.paso}
+El modelo es
+
+- $n(t) = 60 \cdot 2^{5t}$
+
+  El exponente cuenta duplicaciones. Con $5t$ habría 5 duplicaciones en cada día, y hay una cada 5 días.
+- $n(t) = 120^{t/5}$
+
+  Lo que se repite es multiplicar por 2. El 60 se cuenta una sola vez, fuera de la potencia. Con este modelo, en $t = 0$
+  habría 1 planta, no 60.
+- [$n(t) = 60 \cdot 2^{t/5}$]{.correcta}
+:::
+
+::: {.paso}
+Para la parte (c), el tamaño buscado dividido entre el inicial es $2^{t/5} =$ [$15$]{.casilla}
+:::
+
+::: {.paso}
+El tiempo es $t \approx$ [$\frac{5\ln 15}{\ln 2} \approx 19.53$]{.casilla} días
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $n(t) = 60 \cdot 2^{t/5}$; (b) unas 317 plantas; (c) a los 19.53 días, aproximadamente.
+
+**(a)** En $t$ días hay $\frac{t}{5}$ duplicaciones, y cada una multiplica por 2.
+
+**(b)** Primero se cuentan las duplicaciones:
+
+$$
+\begin{aligned}
+\frac{12}{5} &= 2.4 && \text{duplicaciones en 12 días}
+\end{aligned}
+$$
+
+El modelo da
+
+$$
+\begin{aligned}
+60 \cdot 2^{2.4} &\approx 317
+\end{aligned}
+$$
+
+**(c)** Se busca el $t$ que da 900:
+
+$$
+\begin{aligned}
+60 \cdot 2^{t/5} &= 900 \\
+2^{t/5} &= 15 && \text{dividir entre 60} \\
+\frac{t}{5}\ln 2 &= \ln 15 && \text{tomar } \ln \text{ de ambos lados y bajar el exponente} \\[6pt]
+t &= \frac{5\ln 15}{\ln 2} && \text{multiplicar por 5 y dividir entre } \ln 2
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+\frac{5\ln 15}{\ln 2} &\approx 19.53
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+En un bosque hay 320 árboles de una especie invasora, y su número se duplica cada 8 años.
+
+**(a)** Escribe el modelo: el número de árboles $n(t)$ a los $t$ años.
+
+**(b)** ¿Cuántos árboles hay a los 18 años?
+
+**(c)** ¿Cuándo hay 4000 árboles?
+
+::: {.guiado}
+A los 18 años hay [$320 \cdot 2^{18/8} \approx 1522$]{.casilla} árboles.
+
+::: {.paso}
+En 18 años, el número de duplicaciones es [$2.25$]{.casilla}
+:::
+
+::: {.paso}
+El modelo es
+
+- [$n(t) = 320 \cdot 2^{t/8}$]{.correcta}
+- $n(t) = 320 \cdot 2^{8t}$
+
+  El exponente cuenta duplicaciones. Con $8t$ habría 8 duplicaciones en cada año, y hay una cada 8 años.
+- $n(t) = 640^{t/8}$
+
+  Lo que se repite es multiplicar por 2. El 320 se cuenta una sola vez, fuera de la potencia. Con este modelo, en $t = 0$
+  habría 1 árbol, no 320.
+:::
+
+::: {.paso}
+Para la parte (c), el tamaño buscado dividido entre el inicial es $2^{t/8} =$ [$12.5$]{.casilla}
+:::
+
+::: {.paso}
+El tiempo es $t \approx$ [$\frac{8\ln 12.5}{\ln 2} \approx 29.15$]{.casilla} años
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $n(t) = 320 \cdot 2^{t/8}$; (b) unos 1522 árboles; (c) a los 29.15 años, aproximadamente.
+
+**(a)** En $t$ años hay $\frac{t}{8}$ duplicaciones, y cada una multiplica por 2.
+
+**(b)** Primero se cuentan las duplicaciones:
+
+$$
+\begin{aligned}
+\frac{18}{8} &= 2.25 && \text{duplicaciones en 18 años}
+\end{aligned}
+$$
+
+El modelo da
+
+$$
+\begin{aligned}
+320 \cdot 2^{2.25} &\approx 1522
+\end{aligned}
+$$
+
+**(c)** Se busca el $t$ que da 4000:
+
+$$
+\begin{aligned}
+320 \cdot 2^{t/8} &= 4000 \\
+2^{t/8} &= 12.5 && \text{dividir entre 320} \\
+\frac{t}{8}\ln 2 &= \ln 12.5 && \text{tomar } \ln \text{ de ambos lados y bajar el exponente} \\[6pt]
+t &= \frac{8\ln 12.5}{\ln 2} && \text{multiplicar por 8 y dividir entre } \ln 2
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+\frac{8\ln 12.5}{\ln 2} &\approx 29.15
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 2 (Intermedio)
+
+Una planta invasora llegó a una finca hace 8 años. Hoy hay 2700 plantas, y su número se duplica cada 3 años. Supón que
+siempre ha crecido así.
+
+**(a)** ¿Cuántas plantas llegaron?
+
+**(b)** ¿Cuántas habrá dentro de 4 años?
+
+**(c)** Escribe el modelo con $t$ contado desde hoy. ¿Hace cuántos años había 1000 plantas?
+
+::: {.solucion title="Pista"}
+Para la parte (b) hay dos caminos: contar desde hoy, o contar 12 años desde la llegada. Prueba los dos.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) unas 425 plantas; (b) unas 6804 plantas; (c) $t \approx -4.299$, es decir, había
+1000 plantas hace unos 4.299 años.
+
+El modelo de la parte (c) es $n(t) = 2700 \cdot 2^{t/3}$.
+
+**(a)** Sea $n_0$ el número de plantas que llegaron. En 8 años hubo $\frac{8}{3}$ duplicaciones:
+
+$$
+\begin{aligned}
+n_0 \cdot 2^{8/3} &= 2700 \\
+n_0 &= \frac{2700}{2^{8/3}} && \text{dividir entre } 2^{8/3}
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+\frac{2700}{2^{8/3}} &\approx 425
+\end{aligned}
+$$
+
+**(b)** Desde hoy, en 4 años hay $\frac{4}{3}$ duplicaciones. Desde la llegada han pasado 12 años, que son 4 duplicaciones.
+Los dos caminos dan lo mismo:
+
+$$
+\begin{aligned}
+\frac{2700}{2^{8/3}} \cdot 2^4 &= 2700 \cdot 2^{4/3} && \text{porque } 4 - \frac{8}{3} = \frac{4}{3} \\[6pt]
+&\approx 6804
+\end{aligned}
+$$
+
+**(c)** Contado desde hoy, el tamaño en $t = 0$ es 2700, así que $n(t) = 2700 \cdot 2^{t/3}$. Se busca el $t$ que da 1000:
+
+$$
+\begin{aligned}
+2700 \cdot 2^{t/3} &= 1000 \\
+2^{t/3} &= \frac{10}{27} && \text{dividir entre 2700} \\[6pt]
+\frac{t}{3}\ln 2 &= \ln\left(\frac{10}{27}\right) && \text{tomar } \ln \text{ y bajar el exponente} \\[6pt]
+t &= \frac{3\ln\left(\frac{10}{27}\right)}{\ln 2}
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+\frac{3\ln\left(\frac{10}{27}\right)}{\ln 2} &\approx -4.299
+\end{aligned}
+$$
+
+El signo negativo indica un momento anterior a hoy: hace unos 4.299 años. La planta ya estaba en la finca, porque llegó hace
+8.
+:::
+
+::: {.error-comun}
+En la parte (a), dividir entre 2 una vez por cada año:
+
+$$
+\begin{aligned}
+\frac{2700}{2^{8/3}} &= \frac{2700}{2^8} && \text{Incorrecto: 8 años no son 8 duplicaciones}
+\end{aligned}
+$$
+
+Se divide entre 2 una vez por cada duplicación. Hay una cada 3 años, así que en 8 años hay $\frac{8}{3}$, y llegaron unas
+425 plantas.
+:::
+
+#### Ejercicio 3 (Básico)
+
+En una finca hay 1800 caracoles, y su número crece con una tasa de crecimiento relativa del 6% por mes.
+
+**(a)** Escribe el modelo: el número de caracoles $n(t)$ a los $t$ meses.
+
+**(b)** ¿Cuántos caracoles hay a los 9 meses?
+
+**(c)** ¿En qué porcentaje crece la población en un mes? Compáralo con la tasa y explica la diferencia.
+
+**(d)** ¿Cuándo hay 5000 caracoles?
+
+::: {.solucion}
+**Respuesta:** (a) $n(t) = 1800e^{0.06t}$; (b) unos 3089 caracoles; (c) un 6.184%, aproximadamente, más que la tasa; (d) a
+los 17.03 meses, aproximadamente.
+
+**(a)** La tasa se escribe como decimal, $r = 0.06$, y el tamaño inicial es 1800: $n(t) = 1800e^{0.06t}$.
+
+**(b)** Con $t = 9$, el exponente es $0.06 \cdot 9 = 0.54$:
+
+$$
+\begin{aligned}
+1800e^{0.54} &\approx 3089
+\end{aligned}
+$$
+
+**(c)** Un mes multiplica la población por $e^{0.06}$. Lo que se añade, comparado con lo que había, es
+
+$$
+\begin{aligned}
+e^{0.06} - 1 &\approx 0.06184
+\end{aligned}
+$$
+
+La población crece un 6.184% en un mes, un poco más del 6%. La tasa describe el crecimiento en cada instante, y los
+caracoles que se añaden durante el mes también se multiplican antes de que el mes termine.
+
+**(d)** Se busca el $t$ que da 5000:
+
+$$
+\begin{aligned}
+1800e^{0.06t} &= 5000 \\
+e^{0.06t} &= \frac{25}{9} && \text{dividir entre 1800} \\[6pt]
+0.06t &= \ln\left(\frac{25}{9}\right) && \text{tomar } \ln \text{ de ambos lados} \\[6pt]
+t &= \frac{\ln\left(\frac{25}{9}\right)}{0.06} && \text{dividir entre } 0.06
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+\frac{\ln\left(\frac{25}{9}\right)}{0.06} &\approx 17.03
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Usar el porcentaje sin escribirlo como decimal:
+
+$$
+\begin{aligned}
+1800e^{0.06t} &= 1800e^{6t} && \text{Incorrecto: 6\% es } 0.06 \text{, no 6}
+\end{aligned}
+$$
+
+Con $1800e^{6t}$, la población se multiplicaría cada mes por $e^6$, que es más de 400. El modelo es $1800e^{0.06t}$.
+:::
+
+#### Ejercicio 4 (Intermedio)
+
+**(a)** Escribe $n(t) = 350 \cdot 2^{t/9}$, con $t$ en días, en la forma $n_0e^{rt}$. ¿Qué porcentaje por día es $r$?
+
+**(b)** ¿Cuánto tarda en duplicarse $n(t) = 1200e^{0.052t}$, con $t$ en años? Escríbelo con base 2.
+
+**(c)** ¿Cuándo se triplica la población de la parte (a)?
+
+**(d)** ¿Cuál es la tasa de la parte (a) por semana? ¿En qué porcentaje crece esa población en una semana?
+
+::: {.solucion}
+**Respuesta:** (a) $n(t) = 350e^{rt}$ con $r = \frac{\ln 2}{9}$, un 7.702% por día, aproximadamente; (b) unos 13.33 años, y
+$n(t) = 1200 \cdot 2^{t/a}$ con $a = \frac{\ln 2}{0.052}$; (c) a los 14.26 días, aproximadamente; (d) la tasa es de un
+53.91% por semana, y la población crece un 71.45%, aproximadamente.
+
+**(a)** Como $2 = e^{\ln 2}$, los dos exponentes tienen que ser iguales para todo $t$:
+
+$$
+\begin{aligned}
+350 \cdot 2^{t/9} &= 350e^{\frac{\ln 2}{9}t} && \text{porque } 2 = e^{\ln 2}
+\end{aligned}
+$$
+
+La tasa es
+
+$$
+\begin{aligned}
+\frac{\ln 2}{9} &\approx 0.07702
+\end{aligned}
+$$
+
+Son un 7.702% por día.
+
+**(b)** Sea $a$ el tiempo de duplicación. En ese tiempo, la población se multiplica por 2:
+
+$$
+\begin{aligned}
+e^{0.052a} &= 2 \\
+0.052a &= \ln 2 && \text{tomar } \ln \text{ de ambos lados} \\
+a &= \frac{\ln 2}{0.052}
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+\frac{\ln 2}{0.052} &\approx 13.33
+\end{aligned}
+$$
+
+Con ese $a$, sin redondear, el modelo es $n(t) = 1200 \cdot 2^{t/a}$.
+
+**(c)** La población se triplica cuando el factor es 3:
+
+$$
+\begin{aligned}
+2^{t/9} &= 3 \\
+\frac{t}{9}\ln 2 &= \ln 3 \\[6pt]
+t &= \frac{9\ln 3}{\ln 2}
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+\frac{9\ln 3}{\ln 2} &\approx 14.26
+\end{aligned}
+$$
+
+**(d)** Una semana tiene 7 días, así que la tasa por semana es 7 veces la tasa por día:
+
+$$
+\begin{aligned}
+7 \cdot \frac{\ln 2}{9} &= \frac{7\ln 2}{9} \\[6pt]
+&\approx 0.5391
+\end{aligned}
+$$
+
+En una semana hay $\frac{7}{9}$ de una duplicación, y el factor es $2^{7/9}$:
+
+$$
+\begin{aligned}
+2^{7/9} - 1 &\approx 0.7145
+\end{aligned}
+$$
+
+La tasa es de un 53.91% por semana, y el crecimiento en una semana completa es de un 71.45%.
+:::
+
+::: {.error-comun}
+En la parte (b), cambiar la base y dejar la misma tasa:
+
+$$
+\begin{aligned}
+1200e^{0.052t} &= 1200 \cdot 2^{0.052t} && \text{Incorrecto: la tasa } 0.052 \text{ va con la base } e
+\end{aligned}
+$$
+
+La potencia $2^{0.052t}$ vale 2 cuando $0.052t = 1$, y $e^{0.052t}$ vale 2 cuando $0.052t = \ln 2$. Al cambiar la base
+cambia el exponente: con base 2 es $\frac{t}{a}$, con $a = \frac{\ln 2}{0.052}$.
+:::
+
+#### Ejercicio 5 (Intermedio)
+
+Explica qué está mal en cada afirmación, o por qué está bien. En la parte (d), contesta la pregunta.
+
+**(a)** "Con una tasa de crecimiento relativa del 20% por año, una población necesita 5 años para duplicarse, porque
+$5 \cdot 20 = 100$".
+
+**(b)** "Tu modelo es $500 \cdot 2^{t/8}$ y el mío es $500e^{rt}$ con $r = \frac{\ln 2}{8}$. Las bases son distintas, así
+que uno de los dos está mal".
+
+**(c)** "Con $r = 0.9$ por hora, en una hora hay un 90% más".
+
+**(d)** En $n(t) = n_0e^{rt}$, con la tasa de la parte (c) y $t$ en horas, ¿qué cambia y qué no cambia si $t$ se mide en
+minutos?
+
+::: {.solucion}
+**Respuesta:** (a) mal: se duplica en unos 3.466 años; (b) mal: es la misma función; (c) mal: hay aproximadamente un 146.0%
+más; (d) la tasa pasa a ser $0.015$ por minuto, y no cambian $n_0$ ni la población en cada momento.
+
+**(a)** Sumar $20\%$ cinco veces supone que cada año se añade lo mismo. Pero lo que se añade también crece, y la población
+se duplica antes:
+
+$$
+\begin{aligned}
+e^{0.2t} &= 2 \\
+0.2t &= \ln 2 \\
+t &= 5\ln 2 && \text{porque } \frac{1}{0.2} = 5
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+5\ln 2 &\approx 3.466
+\end{aligned}
+$$
+
+En 5 años, la población se multiplica por $e^{0.2 \cdot 5} = e \approx 2.718$, no por 2.
+
+**(b)** Los dos modelos dan el mismo número para todo $t$:
+
+$$
+\begin{aligned}
+e^{\frac{\ln 2}{8}t} &= \left(e^{\ln 2}\right)^{t/8} \\
+&= 2^{t/8}
+\end{aligned}
+$$
+
+**(c)** El 90% es la tasa en cada instante, no lo que se añade en una hora completa. Una hora multiplica por $e^{0.9}$:
+
+$$
+\begin{aligned}
+e^{0.9} - 1 &\approx 1.460
+\end{aligned}
+$$
+
+Hay aproximadamente un 146.0% más. La afirmación lee $r$ como si fuera el crecimiento de una hora completa.
+
+**(d)** Una hora tiene 60 minutos, y la tasa por minuto es
+
+$$
+\begin{aligned}
+\frac{0.9}{60} &= 0.015
+\end{aligned}
+$$
+
+Cambia el número que representa la tasa, porque cambia su unidad. El tamaño inicial es el mismo, y la población en cada
+momento también: a las 2 horas, por ejemplo, $0.9 \cdot 2$ y $0.015 \cdot 120$ son el mismo exponente.
+:::
+
+#### Ejercicio 6 (Intermedio)
+
+Supón que cada población crece exponencialmente.
+
+**(a)** En una laguna había 640 peces en un primer conteo y 1000 tres años después. Halla $r$ y el modelo.
+
+**(b)** ¿Cuántos peces hay en el año 8, contado desde el primer conteo? ¿En cuántos años se duplican?
+
+**(c)** Otra población tenía 450 individuos en $t = 2$ años y 1350 en $t = 7$. Halla $r$ y el tamaño en $t = 0$.
+
+::: {.solucion title="Pista"}
+Para la parte (c), escribe las dos ecuaciones y divide la de $t = 7$ entre la de $t = 2$. ¿Qué desaparece?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $r = \frac{1}{3}\ln\left(\frac{25}{16}\right) \approx 0.1488$ por año, y
+$n(t) = 640\left(\frac{25}{16}\right)^{t/3}$; (b) unos 2104 peces, y se duplican en unos 4.659 años; (c)
+$r = \frac{\ln 3}{5} \approx 0.2197$ por año, y en $t = 0$ había unos 290 individuos.
+
+**(a)** En 3 años, la población se multiplicó por el cociente de los dos conteos:
+
+$$
+\begin{aligned}
+\frac{1000}{640} &= \frac{25}{16} \\[6pt]
+&= 1.5625
+\end{aligned}
+$$
+
+La tasa cumple que tres años multiplican por ese factor:
+
+$$
+\begin{aligned}
+e^{3r} &= \frac{25}{16} \\[6pt]
+3r &= \ln\left(\frac{25}{16}\right) && \text{tomar } \ln \text{ de ambos lados} \\[6pt]
+r &= \frac{1}{3}\ln\left(\frac{25}{16}\right)
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+\frac{1}{3}\ln\left(\frac{25}{16}\right) &\approx 0.1488
+\end{aligned}
+$$
+
+El modelo es $n(t) = 640e^{rt}$ con ese $r$. Como cada 3 años multiplican por $\frac{25}{16}$, también se escribe
+$n(t) = 640\left(\frac{25}{16}\right)^{t/3}$.
+
+**(b)** En el año 8:
+
+$$
+\begin{aligned}
+640\left(\frac{25}{16}\right)^{8/3} &\approx 2104
+\end{aligned}
+$$
+
+Se duplican cuando el factor es 2:
+
+$$
+\begin{aligned}
+\left(\frac{25}{16}\right)^{t/3} &= 2 \\[6pt]
+\frac{t}{3}\ln\left(\frac{25}{16}\right) &= \ln 2 \\[6pt]
+t &= \frac{3\ln 2}{\ln\left(\frac{25}{16}\right)}
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+\frac{3\ln 2}{\ln\left(\frac{25}{16}\right)} &\approx 4.659
+\end{aligned}
+$$
+
+**(c)** Las dos ecuaciones son $n_0e^{7r} = 1350$ y $n_0e^{2r} = 450$. Al dividir la primera entre la segunda desaparece
+$n_0$:
+
+$$
+\begin{aligned}
+e^{5r} &= 3 && \text{porque } 7 - 2 = 5 \text{ y } \frac{1350}{450} = 3 \\[6pt]
+5r &= \ln 3 \\
+r &= \frac{\ln 3}{5}
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+\frac{\ln 3}{5} &\approx 0.2197
+\end{aligned}
+$$
+
+En 5 años la población se multiplica por 3. Desde $t = 0$ hasta $t = 2$ se multiplica por $3^{2/5}$, y para volver a
+$t = 0$ se divide entre ese factor:
+
+$$
+\begin{aligned}
+450 \cdot 3^{-2/5} &\approx 290
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En la parte (c), dividir entre 7:
+
+$$
+\begin{aligned}
+\frac{\ln 3}{5} &= \frac{\ln 3}{7} && \text{Incorrecto: entre los dos conteos no pasan 7 años}
+\end{aligned}
+$$
+
+La población se multiplicó por 3 entre $t = 2$ y $t = 7$, y ahí pasan $7 - 2 = 5$ años. La tasa es $\frac{\ln 3}{5}$.
+:::
+
+#### Ejercicio 7 (Avanzado)
+
+La tabla da los usuarios de tres servicios. Una raya indica que ese mes no se contó.
+
+| Servicio | mes 0 | mes 2 | mes 4 | mes 6 |
+|:--|--:|--:|--:|--:|
+| A | 240 | 300 | 375 | — |
+| B | 240 | 300 | 360 | — |
+| C | 320 | 400 | — | 625 |
+
+**(a)** ¿Cuáles concuerdan con un crecimiento exponencial? Decide con cocientes.
+
+**(b)** Si alguno no concuerda, ¿cómo crece?
+
+**(c)** A y B tienen espacio para 500 usuarios cada uno. ¿Cuándo lo llena cada uno, si sigue como hasta ahora? ¿Cuál de los
+dos debe comprar espacio primero?
+
+**(d)** ¿Prueban tres conteos que un servicio crece exponencialmente?
+
+::: {.solucion}
+**Respuesta:** (a) A y C concuerdan, y B no; (b) B crece por sumas iguales, 30 usuarios por mes; (c) A en unos 6.578 meses y
+B en unos 8.667, así que A debe comprar primero; (d) no.
+
+**(a)** Con crecimiento exponencial, tiempos iguales multiplican por el mismo factor. En A y en B, los conteos están cada 2
+meses. Los cocientes de A son iguales:
+
+$$
+\begin{aligned}
+\frac{300}{240} &= 1.25 \\[6pt]
+\frac{375}{300} &= 1.25
+\end{aligned}
+$$
+
+Los de B no lo son:
+
+$$
+\begin{aligned}
+\frac{300}{240} &= 1.25 \\[6pt]
+\frac{360}{300} &= 1.2
+\end{aligned}
+$$
+
+En C, los tiempos no son iguales. Del mes 0 al 2 pasa un intervalo de 2 meses, y del mes 2 al 6 pasan dos:
+
+$$
+\begin{aligned}
+\frac{400}{320} &= 1.25 \\[6pt]
+\frac{625}{400} &= 1.5625 \\[6pt]
+1.25^2 &= 1.5625
+\end{aligned}
+$$
+
+El segundo cociente es el primero al cuadrado, justo lo que corresponde a dos intervalos. C concuerda.
+
+**(b)** B suma 60 usuarios cada 2 meses, es decir, 30 por mes. Crece por sumas iguales, no por factores iguales: su gráfica
+es una recta.
+
+**(c)** El modelo de A es $240\left(\frac{5}{4}\right)^{t/2}$:
+
+$$
+\begin{aligned}
+240\left(\frac{5}{4}\right)^{t/2} &= 500 \\[6pt]
+\left(\frac{5}{4}\right)^{t/2} &= \frac{25}{12} && \text{dividir entre 240} \\[6pt]
+t &= \frac{2\ln\left(\frac{25}{12}\right)}{\ln\left(\frac{5}{4}\right)}
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+\frac{2\ln\left(\frac{25}{12}\right)}{\ln\left(\frac{5}{4}\right)} &\approx 6.578
+\end{aligned}
+$$
+
+El de B es $240 + 30t$:
+
+$$
+\begin{aligned}
+240 + 30t &= 500 \\
+t &= \frac{260}{30}
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+\frac{260}{30} &\approx 8.667
+\end{aligned}
+$$
+
+A llena su espacio primero y debe comprar primero, aunque en el mes 2 los dos servicios tenían los mismos usuarios. En el
+mes 8, A necesitaría espacio para unos 586 usuarios, y B para 480:
+
+$$
+\begin{aligned}
+240\left(\frac{5}{4}\right)^{8/2} &\approx 586
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+240 + 30 \cdot 8 &= 480
+\end{aligned}
+$$
+
+![Los usuarios de A y de B, si cada uno sigue como hasta ahora. La recta discontinua es el espacio de cada servicio.](assets/l06_exercises_ej7.svg){#fig-ej7 width="100%" fig-alt="Usuarios contra meses, de 0 a 10 meses y de 0 a 750 usuarios. En azul, la curva exponencial de A; en rojo, la recta de B. Las dos salen de 240 usuarios en el mes 0 y se cruzan otra vez en 300 en el mes 2. Después la curva de A queda por encima: en el mes 4, A tiene 375 y B tiene 360. Los conteos están marcados con puntos negros. Una recta horizontal gris discontinua marca 500 usuarios: la curva de A la cruza un poco después del mes 6.5, y la recta de B, más de dos meses después, un poco antes del mes 9."}
+
+**(d)** No. Los conteos de A y de C no contradicen el crecimiento exponencial, pero eso no lo prueba. Otro conteo podría
+contradecirlo.
+:::
+
+::: {.error-comun}
+En la parte (a), rechazar C porque sus dos cocientes no son iguales:
+
+$$
+\begin{aligned}
+\frac{625}{400} &= \frac{400}{320} && \text{Incorrecto: los dos intervalos no duran lo mismo}
+\end{aligned}
+$$
+
+El factor $1.25$ es el de 2 meses. En los 4 meses que van del mes 2 al 6, un crecimiento exponencial multiplica por
+$1.25^2 = 1.5625$, y eso es lo que pasa. Antes de comparar cocientes, compara los tiempos.
+:::
+
+## Decrecimiento y temperatura {#sec-decrecimiento}
+
+La sección 3 de la página de conceptos define [la vida media](l06_concept_modelado_exp_log.qmd#c3-vida-media), la
+[halla a partir de una medición](l06_concept_modelado_exp_log.qmd#c3-hallar) y presenta
+[la ley de enfriamiento de Newton](l06_concept_modelado_exp_log.qmd#c3-enfriar). La desintegración escrita con base $e$ está
+en [los conceptos de la L02](l02_concept_exponencial_natural.qmd#c4-desintegracion).
+
+#### Ejercicio 8 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Una sustancia radiactiva tiene una vida media de 9 días. Al principio hay 60 gramos.
+
+**(a)** Escribe el modelo con base 2: la masa $m(t)$, en gramos, a los $t$ días.
+
+**(b)** ¿Qué masa queda a los 21 días?
+
+**(c)** ¿Cuándo quedan solo 5 gramos?
+
+::: {.guiado}
+A los 21 días quedan [$60 \cdot 2^{-21/9} \approx 11.91$]{.casilla} gramos.
+
+::: {.paso}
+En 21 días, el número de vidas medias es aproximadamente [$\frac{21}{9} \approx 2.333$]{.casilla}
+:::
+
+::: {.paso}
+El modelo es
+
+- $m(t) = 60 \cdot 2^{t/9}$
+
+  Sin el signo menos, la masa crece: a los 9 días habría 120 gramos.
+- $m(t) = 60 - \frac{t}{9}$
+
+  Este modelo resta 1 gramo en cada vida media. En una vida media se pierde la mitad de lo que hay.
+- [$m(t) = 60 \cdot 2^{-t/9}$]{.correcta}
+:::
+
+::: {.paso}
+Para la parte (c), la fracción de la masa inicial que queda es aproximadamente [$\frac{5}{60} \approx 0.08333$]{.casilla}
+:::
+
+::: {.paso}
+El tiempo es $t \approx$ [$\frac{9\ln 12}{\ln 2} \approx 32.26$]{.casilla} días
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $m(t) = 60 \cdot 2^{-t/9}$; (b) unos 11.91 gramos; (c) a los 32.26 días, aproximadamente.
+
+**(a)** En $t$ días hay $\frac{t}{9}$ vidas medias, y cada una multiplica por $\frac{1}{2} = 2^{-1}$. Por eso
+$m(t) = 60 \cdot 2^{-t/9}$.
+
+**(b)** Primero se cuentan las vidas medias:
+
+$$
+\begin{aligned}
+\frac{21}{9} &\approx 2.333 && \text{vidas medias en 21 días}
+\end{aligned}
+$$
+
+El modelo da
+
+$$
+\begin{aligned}
+60 \cdot 2^{-21/9} &\approx 11.91
+\end{aligned}
+$$
+
+**(c)** La fracción que queda es
+
+$$
+\begin{aligned}
+\frac{5}{60} &= \frac{1}{12} \\[6pt]
+&\approx 0.08333
+\end{aligned}
+$$
+
+Se busca el $t$ que la da:
+
+$$
+\begin{aligned}
+60 \cdot 2^{-t/9} &= 5 \\
+2^{-t/9} &= \frac{1}{12} && \text{dividir entre 60} \\[6pt]
+-\frac{t}{9}\ln 2 &= -\ln 12 && \text{tomar } {\ln}\text{; } \ln\left(\frac{1}{12}\right) = -\ln 12 \\[6pt]
+t &= \frac{9\ln 12}{\ln 2} && \text{multiplicar por } {-9} \text{ y dividir entre } \ln 2
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+\frac{9\ln 12}{\ln 2} &\approx 32.26
+\end{aligned}
+$$
+
+El resultado es razonable: $\frac{1}{12}$ está entre $\frac{1}{8}$ y $\frac{1}{16}$, así que pasan entre 3 y 4 vidas medias,
+es decir, entre 27 y 36 días.
+:::
+
+::: {.error-comun}
+Olvidar el signo menos del exponente:
+
+$$
+\begin{aligned}
+60 \cdot 2^{-21/9} &= 60 \cdot 2^{21/9} && \text{Incorrecto: ese modelo crece}
+\end{aligned}
+$$
+
+El lado derecho es más de 60 gramos, más masa que al principio. Con el signo menos quedan unos 11.91 gramos.
+:::
+::::
+
+:::: {.variante}
+Una sustancia radiactiva tiene una vida media de 6 horas. Al principio hay 250 miligramos.
+
+**(a)** Escribe el modelo con base 2: la masa $m(t)$, en miligramos, a las $t$ horas.
+
+**(b)** ¿Qué masa queda a las 9 horas?
+
+**(c)** ¿Cuándo quedan solo 40 miligramos?
+
+::: {.guiado}
+A las 9 horas quedan [$250 \cdot 2^{-9/6} \approx 88.39$]{.casilla} miligramos.
+
+::: {.paso}
+En 9 horas, el número de vidas medias es [$1.5$]{.casilla}
+:::
+
+::: {.paso}
+El modelo es
+
+- [$m(t) = 250 \cdot 2^{-t/6}$]{.correcta}
+- $m(t) = 250 \cdot 2^{t/6}$
+
+  Sin el signo menos, la masa crece: a las 6 horas habría 500 miligramos.
+- $m(t) = 250 - \frac{t}{6}$
+
+  Este modelo resta 1 miligramo en cada vida media. En una vida media se pierde la mitad de lo que hay.
+:::
+
+::: {.paso}
+Para la parte (c), la fracción de la masa inicial que queda es [$0.16$]{.casilla}
+:::
+
+::: {.paso}
+El tiempo es $t \approx$ [$\frac{6\ln\left(\frac{25}{4}\right)}{\ln 2} \approx 15.86$]{.casilla} horas
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $m(t) = 250 \cdot 2^{-t/6}$; (b) unos 88.39 miligramos; (c) a las 15.86 horas, aproximadamente.
+
+**(a)** En $t$ horas hay $\frac{t}{6}$ vidas medias, y cada una multiplica por $\frac{1}{2} = 2^{-1}$.
+
+**(b)** Primero se cuentan las vidas medias:
+
+$$
+\begin{aligned}
+\frac{9}{6} &= 1.5 && \text{vidas medias en 9 horas}
+\end{aligned}
+$$
+
+El modelo da
+
+$$
+\begin{aligned}
+250 \cdot 2^{-1.5} &\approx 88.39
+\end{aligned}
+$$
+
+**(c)** La fracción que queda es
+
+$$
+\begin{aligned}
+\frac{40}{250} &= \frac{4}{25} \\[6pt]
+&= 0.16
+\end{aligned}
+$$
+
+Se busca el $t$ que la da:
+
+$$
+\begin{aligned}
+250 \cdot 2^{-t/6} &= 40 \\
+2^{-t/6} &= \frac{4}{25} && \text{dividir entre 250} \\[6pt]
+-\frac{t}{6}\ln 2 &= -\ln\left(\frac{25}{4}\right) && \text{tomar } {\ln}\text{; } \ln\left(\frac{4}{25}\right) = -\ln\left(\frac{25}{4}\right) \\[6pt]
+t &= \frac{6\ln\left(\frac{25}{4}\right)}{\ln 2} && \text{multiplicar por } {-6} \text{ y dividir entre } \ln 2
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+\frac{6\ln\left(\frac{25}{4}\right)}{\ln 2} &\approx 15.86
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Una sustancia radiactiva tiene una vida media de 25 años. Al principio hay 36 kilogramos.
+
+**(a)** Escribe el modelo con base 2: la masa $m(t)$, en kilogramos, a los $t$ años.
+
+**(b)** ¿Qué masa queda a los 40 años?
+
+**(c)** ¿Cuándo quedan solo 10 kilogramos?
+
+::: {.guiado}
+A los 40 años quedan [$36 \cdot 2^{-40/25} \approx 11.88$]{.casilla} kilogramos.
+
+::: {.paso}
+En 40 años, el número de vidas medias es [$1.6$]{.casilla}
+:::
+
+::: {.paso}
+El modelo es
+
+- $m(t) = 36 - \frac{t}{25}$
+
+  Este modelo resta 1 kilogramo en cada vida media. En una vida media se pierde la mitad de lo que hay.
+- [$m(t) = 36 \cdot 2^{-t/25}$]{.correcta}
+- $m(t) = 36 \cdot 2^{t/25}$
+
+  Sin el signo menos, la masa crece: a los 25 años habría 72 kilogramos.
+:::
+
+::: {.paso}
+Para la parte (c), la fracción de la masa inicial que queda es aproximadamente [$\frac{10}{36} \approx 0.2778$]{.casilla}
+:::
+
+::: {.paso}
+El tiempo es $t \approx$ [$\frac{25\ln\left(\frac{18}{5}\right)}{\ln 2} \approx 46.20$]{.casilla} años
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $m(t) = 36 \cdot 2^{-t/25}$; (b) unos 11.88 kilogramos; (c) a los 46.20 años, aproximadamente.
+
+**(a)** En $t$ años hay $\frac{t}{25}$ vidas medias, y cada una multiplica por $\frac{1}{2} = 2^{-1}$.
+
+**(b)** Primero se cuentan las vidas medias:
+
+$$
+\begin{aligned}
+\frac{40}{25} &= 1.6 && \text{vidas medias en 40 años}
+\end{aligned}
+$$
+
+El modelo da
+
+$$
+\begin{aligned}
+36 \cdot 2^{-1.6} &\approx 11.88
+\end{aligned}
+$$
+
+**(c)** La fracción que queda es
+
+$$
+\begin{aligned}
+\frac{10}{36} &= \frac{5}{18} \\[6pt]
+&\approx 0.2778
+\end{aligned}
+$$
+
+Se busca el $t$ que la da:
+
+$$
+\begin{aligned}
+36 \cdot 2^{-t/25} &= 10 \\
+2^{-t/25} &= \frac{5}{18} && \text{dividir entre 36} \\[6pt]
+-\frac{t}{25}\ln 2 &= -\ln\left(\frac{18}{5}\right) && \text{tomar } {\ln}\text{; } \ln\left(\frac{5}{18}\right) = -\ln\left(\frac{18}{5}\right) \\[6pt]
+t &= \frac{25\ln\left(\frac{18}{5}\right)}{\ln 2} && \text{multiplicar por } {-25} \text{ y dividir entre } \ln 2
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+\frac{25\ln\left(\frac{18}{5}\right)}{\ln 2} &\approx 46.20
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 9 (Intermedio)
+
+Una muestra radiactiva pasa de 90 miligramos a 63 en 11 días.
+
+**(a)** ¿Cuál es su vida media?
+
+**(b)** ¿Cuándo queda el 10% de la muestra?
+
+**(c)** ¿Sería otra la vida media si la muestra hubiera empezado con 200 miligramos?
+
+**(d)** ¿Qué porcentaje queda después de 3 vidas medias, para cualquier sustancia?
+
+::: {.solucion}
+**Respuesta:** (a) unos 21.38 días; (b) a los 71.01 días, aproximadamente; (c) no; (d) el 12.5%.
+
+**(a)** Sea $h$ la vida media, en días. A los 11 días quedan 63 miligramos:
+
+$$
+\begin{aligned}
+90 \cdot 2^{-11/h} &= 63 \\
+2^{-11/h} &= \frac{7}{10} && \text{dividir entre 90} \\[6pt]
+-\frac{11}{h}\ln 2 &= \ln\left(\frac{7}{10}\right) && \text{tomar } \ln \text{ y bajar el exponente} \\[6pt]
+h &= -\frac{11\ln 2}{\ln\left(\frac{7}{10}\right)}
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+-\frac{11\ln 2}{\ln\left(\frac{7}{10}\right)} &\approx 21.38
+\end{aligned}
+$$
+
+La vida media es positiva, porque $\ln\left(\frac{7}{10}\right)$ es negativo. Y es más de 11 días, como debe ser: a los 11
+días queda más de la mitad.
+
+**(b)** Cada 11 días, la masa se multiplica por $\frac{7}{10}$. Queda el 10% cuando el factor es $\frac{1}{10}$:
+
+$$
+\begin{aligned}
+\left(\frac{7}{10}\right)^{t/11} &= \frac{1}{10} \\[6pt]
+\frac{t}{11}\ln\left(\frac{7}{10}\right) &= \ln\left(\frac{1}{10}\right) \\[6pt]
+t &= \frac{11\ln\left(\frac{1}{10}\right)}{\ln\left(\frac{7}{10}\right)}
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+\frac{11\ln\left(\frac{1}{10}\right)}{\ln\left(\frac{7}{10}\right)} &\approx 71.01
+\end{aligned}
+$$
+
+**(c)** No. En el cálculo de $h$ solo entran los 11 días y la fracción que queda, $\frac{7}{10}$. La misma sustancia, con 200
+miligramos al principio, tendría esa misma fracción a los 11 días: quedarían 140 miligramos.
+
+**(d)** Cada vida media multiplica por $\frac{1}{2}$:
+
+$$
+\begin{aligned}
+\left(\frac{1}{2}\right)^3 &= 0.125
+\end{aligned}
+$$
+
+Queda el 12.5%.
+:::
+
+::: {.error-comun}
+En la parte (a), usar la fracción que se perdió:
+
+$$
+\begin{aligned}
+\frac{63}{90} &= \frac{3}{10} && \text{Incorrecto: } \frac{3}{10} \text{ es lo que se desintegró}
+\end{aligned}
+$$
+
+El modelo $m(t)$ da la masa que queda, y la fracción que queda es $\frac{63}{90} = \frac{7}{10}$. Con $\frac{3}{10}$, la vida
+media saldría de menos de 11 días, aunque a los 11 días todavía queda más de la mitad.
+:::
+
+#### Ejercicio 10 (Avanzado)
+
+En un modelo inventado, que no es un consejo médico, cada dosis de un medicamento tiene 400 miligramos y entra a la sangre
+de una vez. Allí, su vida media es de 6 horas. El medicamento hace efecto desde 150 miligramos en la sangre, y por encima de
+700 es peligroso.
+
+**(a)** ¿Cuánto tiempo hace efecto una sola dosis?
+
+**(b)** Se toma una dosis cada 4, cada 8 o cada 12 horas. En cada caso, ¿cuánto medicamento hay justo antes y justo después
+de la segunda dosis, y justo antes y justo después de la tercera?
+
+**(c)** ¿Cuál de los tres horarios escogerías, y por qué no los otros?
+
+::: {.solucion title="Pista"}
+Para la parte (b): justo antes de una dosis hay lo que queda de todo lo que había. La dosis se le suma.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) unas 8.490 horas; (b) la tabla de abajo; (c) cada 8 horas.
+
+**(a)** La dosis deja de hacer efecto cuando quedan menos de 150 miligramos. Se busca el momento en que quedan 150:
+
+$$
+\begin{aligned}
+400 \cdot 2^{-t/6} &= 150 \\
+2^{-t/6} &= \frac{3}{8} && \text{dividir entre 400} \\[6pt]
+t &= \frac{6\ln\left(\frac{8}{3}\right)}{\ln 2}
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+\frac{6\ln\left(\frac{8}{3}\right)}{\ln 2} &\approx 8.490
+\end{aligned}
+$$
+
+**(b)** Entre una dosis y la siguiente, la cantidad se multiplica por $2^{-4/6}$, por $2^{-8/6}$ o por $2^{-12/6}$. Cada 4
+horas:
+
+$$
+\begin{aligned}
+400 \cdot 2^{-4/6} &\approx 252.0 && \text{antes de la segunda} \\
+400 \cdot 2^{-4/6} + 400 &\approx 652.0 && \text{después de la segunda} \\
+\left(400 \cdot 2^{-4/6} + 400\right) \cdot 2^{-4/6} &\approx 410.7 && \text{antes de la tercera} \\
+\left(400 \cdot 2^{-4/6} + 400\right) \cdot 2^{-4/6} + 400 &\approx 810.7 && \text{después de la tercera}
+\end{aligned}
+$$
+
+Cada 8 horas:
+
+$$
+\begin{aligned}
+400 \cdot 2^{-8/6} &\approx 158.7 \\
+400 \cdot 2^{-8/6} + 400 &\approx 558.7 \\
+\left(400 \cdot 2^{-8/6} + 400\right) \cdot 2^{-8/6} &\approx 221.7 \\
+\left(400 \cdot 2^{-8/6} + 400\right) \cdot 2^{-8/6} + 400 &\approx 621.7
+\end{aligned}
+$$
+
+Cada 12 horas, que son dos vidas medias, el factor es $\frac{1}{4}$:
+
+$$
+\begin{aligned}
+\frac{400}{4} &= 100 \\[6pt]
+100 + 400 &= 500 \\
+\frac{500}{4} &= 125 \\[6pt]
+125 + 400 &= 525
+\end{aligned}
+$$
+
+En miligramos:
+
+| Horario | Antes de la segunda | Después de la segunda | Antes de la tercera | Después de la tercera |
+|:--|--:|--:|--:|--:|
+| cada 4 horas | 252.0 | 652.0 | 410.7 | 810.7 |
+| cada 8 horas | 158.7 | 558.7 | 221.7 | 621.7 |
+| cada 12 horas | 100.0 | 500.0 | 125.0 | 525.0 |
+
+**(c)** Cada 8 horas. Antes de cada dosis todavía hay más de 150 miligramos, así que el medicamento hace efecto todo el
+tiempo, y la cantidad no llega a 700. Los otros dos horarios fallan:
+
+- cada 4 horas, la tercera dosis sube la cantidad a unos 810.7 miligramos, por encima de los 700;
+- cada 12 horas, el medicamento deja de hacer efecto antes de cada dosis nueva: quedan 100 miligramos antes de la segunda y
+  125 antes de la tercera.
+
+Con más dosis cada 8 horas, la cantidad sigue subiendo un poco, pero nunca llega a 663.2 miligramos. Esto se da aquí sin
+demostración.
+:::
+
+::: {.error-comun}
+En la parte (b), contar solo la última dosis:
+
+$$
+\begin{aligned}
+\left(400 \cdot 2^{-4/6} + 400\right) \cdot 2^{-4/6} &= 400 \cdot 2^{-4/6} && \text{Incorrecto: falta lo que queda de la primera}
+\end{aligned}
+$$
+
+Antes de la tercera dosis queda una parte de la segunda y también una parte de la primera. Cada 4 horas, son unos 410.7
+miligramos, no 252.0.
+:::
+
+#### Ejercicio 11 (Intermedio)
+
+::::: {.variantes}
+:::: {.variante}
+Un pan sale del horno a 96 grados Celsius y se deja en una cocina que está a 24. A los 15 minutos está a 69 grados. Supón que
+se enfría según la ley de Newton.
+
+**(a)** Halla $k$, con $t$ en minutos.
+
+**(b)** ¿A qué temperatura está a los 25 minutos?
+
+**(c)** ¿Cuándo está a 30 grados?
+
+::: {.guiado}
+A los 25 minutos, el pan está a [$24 + 72e^{-\frac{5}{3}\ln\left(\frac{8}{5}\right)} \approx 56.90$]{.casilla} grados.
+
+::: {.paso}
+La diferencia inicial con el entorno es $D_0 =$ [$72$]{.casilla} grados
+:::
+
+::: {.paso}
+La ecuación para hallar $k$ es
+
+- $96e^{-15k} = 69$
+
+  Lo que decae es la diferencia con el entorno, no la temperatura. Según esta ecuación, el pan acabaría cerca de 0 grados.
+- [$24 + 72e^{-15k} = 69$]{.correcta}
+- $24 + 96e^{-15k} = 69$
+
+  Lo que multiplica a la potencia es la diferencia inicial, $D_0$, no la temperatura inicial. Con esta ecuación, el pan
+  habría salido del horno a 120 grados.
+:::
+
+::: {.paso}
+La diferencia a los 15 minutos, dividida entre la inicial, es $e^{-15k} =$ [$0.625$]{.casilla}
+:::
+
+::: {.paso}
+La constante es $k \approx$ [$\frac{1}{15}\ln\left(\frac{8}{5}\right) \approx 0.03133$]{.casilla} por minuto
+:::
+
+::: {.paso}
+El pan está a 30 grados a los [$\frac{15\ln 12}{\ln\left(\frac{8}{5}\right)} \approx 79.30$]{.casilla} minutos
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $k = \frac{1}{15}\ln\left(\frac{8}{5}\right) \approx 0.03133$ por minuto; (b) a unos 56.90 grados; (c) a
+los 79.30 minutos, aproximadamente.
+
+**(a)** La temperatura del entorno es $T_s = 24$, y la diferencia inicial es
+
+$$
+\begin{aligned}
+96 - 24 &= 72
+\end{aligned}
+$$
+
+El modelo es $T(t) = 24 + 72e^{-kt}$. A los 15 minutos, la temperatura es 69:
+
+$$
+\begin{aligned}
+24 + 72e^{-15k} &= 69 \\
+72e^{-15k} &= 45 && \text{restar 24} \\
+e^{-15k} &= 0.625 && \text{dividir entre 72} \\
+-15k &= \ln\left(\frac{5}{8}\right) && \text{tomar } {\ln}\text{; } 0.625 = \frac{5}{8} \\[6pt]
+k &= \frac{1}{15}\ln\left(\frac{8}{5}\right) && \text{porque } {-\ln\left(\frac{5}{8}\right)} = \ln\left(\frac{8}{5}\right)
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+\frac{1}{15}\ln\left(\frac{8}{5}\right) &\approx 0.03133
+\end{aligned}
+$$
+
+**(b)** Con el $k$ exacto, $25k = \frac{25}{15}\ln\left(\frac{8}{5}\right) = \frac{5}{3}\ln\left(\frac{8}{5}\right)$:
+
+$$
+\begin{aligned}
+24 + 72e^{-\frac{5}{3}\ln\left(\frac{8}{5}\right)} &\approx 56.90
+\end{aligned}
+$$
+
+**(c)** Se busca el $t$ que da 30 grados:
+
+$$
+\begin{aligned}
+24 + 72e^{-kt} &= 30 \\
+72e^{-kt} &= 6 && \text{restar 24} \\
+e^{-kt} &= \frac{1}{12} && \text{dividir entre 72} \\[6pt]
+kt &= \ln 12 && \text{tomar } \ln \text{ y cambiar los signos} \\
+t &= \frac{\ln 12}{k} && \text{dividir entre } k
+\end{aligned}
+$$
+
+Con el $k$ exacto, dividir entre $k$ es multiplicar por 15 y dividir entre $\ln\left(\frac{8}{5}\right)$:
+
+$$
+\begin{aligned}
+\frac{15\ln 12}{\ln\left(\frac{8}{5}\right)} &\approx 79.30
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Aplicar el decaimiento a la temperatura:
+
+$$
+\begin{aligned}
+24 + 72e^{-15k} &= 96e^{-15k} && \text{Incorrecto: lo que decae es la diferencia con el entorno}
+\end{aligned}
+$$
+
+Con $96e^{-15k} = 69$, el pan se enfriaría hacia 0 grados, y en una cocina a 24 no baja de 24. La potencia multiplica a la
+diferencia, 72, y la temperatura del entorno se suma aparte: $24 + 72e^{-15k} = 69$.
+:::
+::::
+
+:::: {.variante}
+Una sopa se sirve a 80 grados Celsius en un comedor que está a 20. A los 12 minutos está a 65 grados. Supón que se enfría
+según la ley de Newton.
+
+**(a)** Halla $k$, con $t$ en minutos.
+
+**(b)** ¿A qué temperatura está a los 30 minutos?
+
+**(c)** ¿Cuándo está a 35 grados?
+
+::: {.guiado}
+A los 30 minutos, la sopa está a [$20 + 60e^{-\frac{5}{2}\ln\left(\frac{4}{3}\right)} \approx 49.23$]{.casilla} grados.
+
+::: {.paso}
+La diferencia inicial con el entorno es $D_0 =$ [$60$]{.casilla} grados
+:::
+
+::: {.paso}
+La ecuación para hallar $k$ es
+
+- $80e^{-12k} = 65$
+
+  Lo que decae es la diferencia con el entorno, no la temperatura. Según esta ecuación, la sopa acabaría cerca de 0 grados.
+- $20 + 80e^{-12k} = 65$
+
+  Lo que multiplica a la potencia es la diferencia inicial, $D_0$, no la temperatura inicial. Con esta ecuación, la sopa se
+  habría servido a 100 grados.
+- [$20 + 60e^{-12k} = 65$]{.correcta}
+:::
+
+::: {.paso}
+La diferencia a los 12 minutos, dividida entre la inicial, es $e^{-12k} =$ [$0.75$]{.casilla}
+:::
+
+::: {.paso}
+La constante es $k \approx$ [$\frac{1}{12}\ln\left(\frac{4}{3}\right) \approx 0.02397$]{.casilla} por minuto
+:::
+
+::: {.paso}
+La sopa está a 35 grados a los [$\frac{12\ln 4}{\ln\left(\frac{4}{3}\right)} \approx 57.83$]{.casilla} minutos
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $k = \frac{1}{12}\ln\left(\frac{4}{3}\right) \approx 0.02397$ por minuto; (b) a unos 49.23 grados; (c) a
+los 57.83 minutos, aproximadamente.
+
+**(a)** La temperatura del entorno es $T_s = 20$, y la diferencia inicial es
+
+$$
+\begin{aligned}
+80 - 20 &= 60
+\end{aligned}
+$$
+
+El modelo es $T(t) = 20 + 60e^{-kt}$. A los 12 minutos, la temperatura es 65:
+
+$$
+\begin{aligned}
+20 + 60e^{-12k} &= 65 \\
+60e^{-12k} &= 45 && \text{restar 20} \\
+e^{-12k} &= 0.75 && \text{dividir entre 60} \\
+-12k &= \ln\left(\frac{3}{4}\right) && \text{tomar } {\ln}\text{; } 0.75 = \frac{3}{4} \\[6pt]
+k &= \frac{1}{12}\ln\left(\frac{4}{3}\right) && \text{porque } {-\ln\left(\frac{3}{4}\right)} = \ln\left(\frac{4}{3}\right)
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+\frac{1}{12}\ln\left(\frac{4}{3}\right) &\approx 0.02397
+\end{aligned}
+$$
+
+**(b)** Con el $k$ exacto, $30k = \frac{30}{12}\ln\left(\frac{4}{3}\right) = \frac{5}{2}\ln\left(\frac{4}{3}\right)$:
+
+$$
+\begin{aligned}
+20 + 60e^{-\frac{5}{2}\ln\left(\frac{4}{3}\right)} &\approx 49.23
+\end{aligned}
+$$
+
+**(c)** Se busca el $t$ que da 35 grados:
+
+$$
+\begin{aligned}
+20 + 60e^{-kt} &= 35 \\
+60e^{-kt} &= 15 && \text{restar 20} \\
+e^{-kt} &= \frac{1}{4} && \text{dividir entre 60} \\[6pt]
+kt &= \ln 4 && \text{tomar } \ln \text{ y cambiar los signos} \\
+t &= \frac{\ln 4}{k} && \text{dividir entre } k
+\end{aligned}
+$$
+
+Con el $k$ exacto, dividir entre $k$ es multiplicar por 12 y dividir entre $\ln\left(\frac{4}{3}\right)$:
+
+$$
+\begin{aligned}
+\frac{12\ln 4}{\ln\left(\frac{4}{3}\right)} &\approx 57.83
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Una taza de té se prepara a 78 grados Celsius en una terraza que está a 28. A los 8 minutos está a 58 grados. Supón que se
+enfría según la ley de Newton.
+
+**(a)** Halla $k$, con $t$ en minutos.
+
+**(b)** ¿A qué temperatura está a los 20 minutos?
+
+**(c)** ¿Cuándo está a 32 grados?
+
+::: {.guiado}
+A los 20 minutos, el té está a [$28 + 50e^{-\frac{5}{2}\ln\left(\frac{5}{3}\right)} \approx 41.94$]{.casilla} grados.
+
+::: {.paso}
+La diferencia inicial con el entorno es $D_0 =$ [$50$]{.casilla} grados
+:::
+
+::: {.paso}
+La ecuación para hallar $k$ es
+
+- [$28 + 50e^{-8k} = 58$]{.correcta}
+- $28 + 78e^{-8k} = 58$
+
+  Lo que multiplica a la potencia es la diferencia inicial, $D_0$, no la temperatura inicial. Con esta ecuación, el té se
+  habría preparado a 106 grados.
+- $78e^{-8k} = 58$
+
+  Lo que decae es la diferencia con el entorno, no la temperatura. Según esta ecuación, el té acabaría cerca de 0 grados.
+:::
+
+::: {.paso}
+La diferencia a los 8 minutos, dividida entre la inicial, es $e^{-8k} =$ [$0.6$]{.casilla}
+:::
+
+::: {.paso}
+La constante es $k \approx$ [$\frac{1}{8}\ln\left(\frac{5}{3}\right) \approx 0.06385$]{.casilla} por minuto
+:::
+
+::: {.paso}
+El té está a 32 grados a los [$\frac{8\ln\left(\frac{25}{2}\right)}{\ln\left(\frac{5}{3}\right)} \approx 39.56$]{.casilla} minutos
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $k = \frac{1}{8}\ln\left(\frac{5}{3}\right) \approx 0.06385$ por minuto; (b) a unos 41.94 grados; (c) a
+los 39.56 minutos, aproximadamente.
+
+**(a)** La temperatura del entorno es $T_s = 28$, y la diferencia inicial es
+
+$$
+\begin{aligned}
+78 - 28 &= 50
+\end{aligned}
+$$
+
+El modelo es $T(t) = 28 + 50e^{-kt}$. A los 8 minutos, la temperatura es 58:
+
+$$
+\begin{aligned}
+28 + 50e^{-8k} &= 58 \\
+50e^{-8k} &= 30 && \text{restar 28} \\
+e^{-8k} &= 0.6 && \text{dividir entre 50} \\
+-8k &= \ln\left(\frac{3}{5}\right) && \text{tomar } {\ln}\text{; } 0.6 = \frac{3}{5} \\[6pt]
+k &= \frac{1}{8}\ln\left(\frac{5}{3}\right) && \text{porque } {-\ln\left(\frac{3}{5}\right)} = \ln\left(\frac{5}{3}\right)
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+\frac{1}{8}\ln\left(\frac{5}{3}\right) &\approx 0.06385
+\end{aligned}
+$$
+
+**(b)** Con el $k$ exacto, $20k = \frac{20}{8}\ln\left(\frac{5}{3}\right) = \frac{5}{2}\ln\left(\frac{5}{3}\right)$:
+
+$$
+\begin{aligned}
+28 + 50e^{-\frac{5}{2}\ln\left(\frac{5}{3}\right)} &\approx 41.94
+\end{aligned}
+$$
+
+**(c)** Se busca el $t$ que da 32 grados:
+
+$$
+\begin{aligned}
+28 + 50e^{-kt} &= 32 \\
+50e^{-kt} &= 4 && \text{restar 28} \\
+e^{-kt} &= \frac{2}{25} && \text{dividir entre 50} \\[6pt]
+kt &= \ln\left(\frac{25}{2}\right) && \text{tomar } \ln \text{ y cambiar los signos} \\[6pt]
+t &= \frac{\ln\left(\frac{25}{2}\right)}{k} && \text{dividir entre } k
+\end{aligned}
+$$
+
+Con el $k$ exacto, dividir entre $k$ es multiplicar por 8 y dividir entre $\ln\left(\frac{5}{3}\right)$:
+
+$$
+\begin{aligned}
+\frac{8\ln\left(\frac{25}{2}\right)}{\ln\left(\frac{5}{3}\right)} &\approx 39.56
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 12 (Avanzado)
+
+Se va la luz, y una nevera cerrada se calienta según la ley de Newton. La cocina se mantiene a 30 grados Celsius. La nevera
+empieza a 4 grados, y a las 2 horas está a 7.
+
+**(a)** ¿Cuál es $D_0$, y qué dice su signo?
+
+**(b)** Halla $k$, con $t$ en horas.
+
+**(c)** ¿Cuántas horas después de irse la luz llega la nevera a 10 grados?
+
+**(d)** La temperatura sube y, sin embargo, algo decae exponencialmente. ¿Qué es? ¿Puede la nevera llegar a estar más
+caliente que la cocina?
+
+::: {.solucion}
+**Respuesta:** (a) $D_0 = -26$: la nevera empieza más fría que la cocina; (b)
+$k = \frac{1}{2}\ln\left(\frac{26}{23}\right) \approx 0.06130$ por hora; (c) unas 4.280 horas después; (d) decae el tamaño de
+la diferencia con la cocina, y la nevera no puede pasar de 30 grados.
+
+**(a)** La diferencia es la temperatura del objeto menos la del entorno:
+
+$$
+\begin{aligned}
+4 - 30 &= -26
+\end{aligned}
+$$
+
+Es negativa porque la nevera empieza más fría que la cocina.
+
+**(b)** El modelo es $T(t) = 30 - 26e^{-kt}$. A las 2 horas, la diferencia es $7 - 30 = -23$:
+
+$$
+\begin{aligned}
+30 - 26e^{-2k} &= 7 \\
+-26e^{-2k} &= -23 && \text{restar 30} \\
+e^{-2k} &= \frac{23}{26} && \text{dividir entre } {-26} \\[6pt]
+k &= \frac{1}{2}\ln\left(\frac{26}{23}\right) && \text{tomar } \ln \text{ y dividir entre } {-2}
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+\frac{1}{2}\ln\left(\frac{26}{23}\right) &\approx 0.06130
+\end{aligned}
+$$
+
+**(c)** Se busca el $t$ que da 10 grados:
+
+$$
+\begin{aligned}
+30 - 26e^{-kt} &= 10 \\
+-26e^{-kt} &= -20 && \text{restar 30} \\
+e^{-kt} &= \frac{10}{13} && \text{dividir entre } {-26} \\[6pt]
+t &= \frac{\ln\left(\frac{13}{10}\right)}{k} && \text{tomar } \ln \text{ y dividir entre } {-k}
+\end{aligned}
+$$
+
+Con el $k$ exacto:
+
+$$
+\begin{aligned}
+\frac{2\ln\left(\frac{13}{10}\right)}{\ln\left(\frac{26}{23}\right)} &\approx 4.280
+\end{aligned}
+$$
+
+**(d)** Lo que decae es la diferencia con la cocina, en tamaño: $26e^{-kt}$. La temperatura sube porque esa diferencia se
+hace cada vez más pequeña. La nevera no puede estar más caliente que la cocina: $26e^{-kt}$ es positivo para todo $t$, así
+que
+
+$$
+30 - 26e^{-kt} < 30.
+$$
+:::
+
+::: {.error-comun}
+Escribir la diferencia inicial sin su signo:
+
+$$
+\begin{aligned}
+4 - 30 &= 26 && \text{Incorrecto: la nevera está más fría que la cocina}
+\end{aligned}
+$$
+
+Con $D_0 = 26$, el modelo $30 + 26e^{-kt}$ describe un objeto que empieza más caliente que la cocina y se enfría. Tampoco
+sirve un modelo de crecimiento como $4e^{rt}$ para la temperatura: no tiene techo, y pasaría de 30 grados.
+:::
+
+## Escalas logarítmicas {#sec-escalas}
+
+La sección 4 de la página de conceptos reúne las tres escalas:
+[el nivel de un sonido](l06_concept_modelado_exp_log.qmd#c4-sonido),
+[la magnitud de un terremoto](l06_concept_modelado_exp_log.qmd#c4-temblores) y
+[el pH](l06_concept_modelado_exp_log.qmd#c4-ph). Los decibeles aparecen por primera vez en
+[los conceptos de la L03](l03_concept_funciones_logaritmicas.qmd#c5-decibeles), y la diferencia de dos niveles, en
+[los de la L04](l04_concept_leyes_logaritmos.qmd#c4-decibeles). "Veces más intenso" se refiere aquí al cociente de las
+intensidades.
+
+#### Ejercicio 13 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+La concentración de iones de hidrógeno de un jugo es de $6.5 \cdot 10^{-4}$ moles por litro.
+
+**(a)** Antes de usar la calculadora, ¿entre qué dos números enteros está su pH?
+
+**(b)** ¿Cuál es su pH, con 4 cifras significativas?
+
+**(c)** ¿Es una solución ácida o básica?
+
+::: {.guiado}
+El pH está entre los enteros [$3$]{.casilla} y [$4$]{.casilla}, y es aproximadamente
+[$-\log\left(6.5 \cdot 10^{-4}\right) \approx 3.187$]{.casilla}
+
+::: {.paso}
+La expresión que da el pH es
+
+- [$-\log\left(6.5 \cdot 10^{-4}\right)$]{.correcta}
+- $\log\left(6.5 \cdot 10^{-4}\right)$
+
+  Falta el signo menos de la definición. Este logaritmo es negativo, porque la concentración es menos de 1.
+- $-\ln\left(6.5 \cdot 10^{-4}\right)$
+
+  El pH usa el logaritmo común, de base 10, no el natural.
+:::
+
+::: {.paso}
+La concentración está entre $10^{-4}$ y $10^{-3}$, dos potencias de 10 consecutivas, así que su pH está entre
+[$3$]{.casilla} y [$4$]{.casilla}
+:::
+
+::: {.paso}
+Con la calculadora, el pH es aproximadamente [$-\log\left(6.5\cdot 10^{-4}\right) \approx 3.187$]{.casilla}
+:::
+
+::: {.paso}
+La solución es
+
+- neutra, porque su pH es 7
+
+  El pH de este jugo no es 7. Compáralo con 7.
+- básica, porque su pH es mayor que 7
+
+  Compara el pH que calculaste con 7: es menor.
+- [ácida, porque su pH es menor que 7]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) entre 3 y 4; (b) aproximadamente 3.187; (c) es ácida.
+
+**(a)** La concentración está entre dos potencias de 10: $10^{-4} < 6.5 \cdot 10^{-4} < 10^{-3}$. El pH de cada una es un
+entero:
+
+$$
+\begin{aligned}
+-\log\left(10^{-3}\right) &= 3 \\
+-\log\left(10^{-4}\right) &= 4
+\end{aligned}
+$$
+
+El pH del jugo está entre 3 y 4.
+
+**(b)** Con la definición:
+
+$$
+\begin{aligned}
+-\log\left(6.5 \cdot 10^{-4}\right) &\approx 3.187
+\end{aligned}
+$$
+
+**(c)** El pH es menor que 7, así que el jugo es una solución ácida.
+:::
+
+::: {.error-comun}
+Contestar 4 mirando solo el exponente:
+
+$$
+\begin{aligned}
+-\log\left(6.5 \cdot 10^{-4}\right) &= 4 && \text{Incorrecto: ese es el pH de } 10^{-4}
+\end{aligned}
+$$
+
+La concentración $6.5 \cdot 10^{-4}$ es mayor que $10^{-4}$. A más concentración, menos pH: el del jugo es menor que 4,
+aproximadamente 3.187.
+:::
+::::
+
+:::: {.variante}
+La concentración de iones de hidrógeno de una solución de bicarbonato de sodio es de $4.8 \cdot 10^{-9}$ moles por litro.
+
+**(a)** Antes de usar la calculadora, ¿entre qué dos números enteros está su pH?
+
+**(b)** ¿Cuál es su pH, con 4 cifras significativas?
+
+**(c)** ¿Es una solución ácida o básica?
+
+::: {.guiado}
+El pH está entre los enteros [$8$]{.casilla} y [$9$]{.casilla}, y es aproximadamente
+[$-\log\left(4.8 \cdot 10^{-9}\right) \approx 8.319$]{.casilla}
+
+::: {.paso}
+La expresión que da el pH es
+
+- $\log\left(4.8 \cdot 10^{-9}\right)$
+
+  Falta el signo menos de la definición. Este logaritmo es negativo, porque la concentración es menos de 1.
+- [$-\log\left(4.8 \cdot 10^{-9}\right)$]{.correcta}
+- $-\ln\left(4.8 \cdot 10^{-9}\right)$
+
+  El pH usa el logaritmo común, de base 10, no el natural.
+:::
+
+::: {.paso}
+La concentración está entre $10^{-9}$ y $10^{-8}$, dos potencias de 10 consecutivas, así que su pH está entre
+[$8$]{.casilla} y [$9$]{.casilla}
+:::
+
+::: {.paso}
+Con la calculadora, el pH es aproximadamente [$-\log\left(4.8\cdot 10^{-9}\right) \approx 8.319$]{.casilla}
+:::
+
+::: {.paso}
+La solución es
+
+- [básica, porque su pH es mayor que 7]{.correcta}
+- neutra, porque su pH es 7
+
+  El pH de esta solución no es 7. Compáralo con 7.
+- ácida, porque su pH es menor que 7
+
+  Compara el pH que calculaste con 7: es mayor.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) entre 8 y 9; (b) aproximadamente 8.319; (c) es básica.
+
+**(a)** La concentración está entre dos potencias de 10: $10^{-9} < 4.8 \cdot 10^{-9} < 10^{-8}$. El pH de cada una es un
+entero:
+
+$$
+\begin{aligned}
+-\log\left(10^{-8}\right) &= 8 \\
+-\log\left(10^{-9}\right) &= 9
+\end{aligned}
+$$
+
+El pH de la solución está entre 8 y 9.
+
+**(b)** Con la definición:
+
+$$
+\begin{aligned}
+-\log\left(4.8 \cdot 10^{-9}\right) &\approx 8.319
+\end{aligned}
+$$
+
+**(c)** El pH es mayor que 7, así que la solución es básica.
+:::
+::::
+
+:::: {.variante}
+La concentración de iones de hidrógeno del agua de un pozo es de $1.7 \cdot 10^{-6}$ moles por litro.
+
+**(a)** Antes de usar la calculadora, ¿entre qué dos números enteros está su pH?
+
+**(b)** ¿Cuál es su pH, con 4 cifras significativas?
+
+**(c)** ¿Es una solución ácida o básica?
+
+::: {.guiado}
+El pH está entre los enteros [$5$]{.casilla} y [$6$]{.casilla}, y es aproximadamente
+[$-\log\left(1.7 \cdot 10^{-6}\right) \approx 5.770$]{.casilla}
+
+::: {.paso}
+La expresión que da el pH es
+
+- $\log\left(1.7 \cdot 10^{-6}\right)$
+
+  Falta el signo menos de la definición. Este logaritmo es negativo, porque la concentración es menos de 1.
+- $-\ln\left(1.7 \cdot 10^{-6}\right)$
+
+  El pH usa el logaritmo común, de base 10, no el natural.
+- [$-\log\left(1.7 \cdot 10^{-6}\right)$]{.correcta}
+:::
+
+::: {.paso}
+La concentración está entre $10^{-6}$ y $10^{-5}$, dos potencias de 10 consecutivas, así que su pH está entre
+[$5$]{.casilla} y [$6$]{.casilla}
+:::
+
+::: {.paso}
+Con la calculadora, el pH es aproximadamente [$-\log\left(1.7\cdot 10^{-6}\right) \approx 5.770$]{.casilla}
+:::
+
+::: {.paso}
+La solución es
+
+- básica, porque su pH es mayor que 7
+
+  Compara el pH que calculaste con 7: es menor.
+- [ácida, porque su pH es menor que 7]{.correcta}
+- neutra, porque su pH es 7
+
+  El pH de esta agua no es 7. Compáralo con 7.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** (a) entre 5 y 6; (b) aproximadamente 5.770; (c) es ácida.
+
+**(a)** La concentración está entre dos potencias de 10: $10^{-6} < 1.7 \cdot 10^{-6} < 10^{-5}$. El pH de cada una es un
+entero:
+
+$$
+\begin{aligned}
+-\log\left(10^{-5}\right) &= 5 \\
+-\log\left(10^{-6}\right) &= 6
+\end{aligned}
+$$
+
+El pH del agua está entre 5 y 6.
+
+**(b)** Con la definición:
+
+$$
+\begin{aligned}
+-\log\left(1.7 \cdot 10^{-6}\right) &\approx 5.770
+\end{aligned}
+$$
+
+**(c)** El pH es menor que 7, así que el agua del pozo es una solución ácida.
+:::
+::::
+:::::
+
+#### Ejercicio 14 (Intermedio)
+
+**(a)** El pH de una solución es $3.4$. ¿Cuál es su concentración de iones de hidrógeno?
+
+**(b)** El nivel de un sonido es de 72 decibeles. ¿Cuál es su intensidad, en vatios por metro cuadrado?
+
+**(c)** El pH de otra solución es $5.9$. ¿Cuántas veces la concentración de esta solución es la de la parte (a)?
+
+**(d)** A la solución de la parte (a) se le añade agua hasta que su concentración es la quinta parte. ¿El pH sube o baja, y
+cuánto? ¿Cuál es ahora?
+
+**(e)** Ahora, de la cantidad a la escala. ¿Cuál es el nivel de un sonido de $2.5 \cdot 10^{-6}$ vatios por metro cuadrado?
+¿Cuál es la magnitud de un terremoto cuyo registro fue 30000 veces $S$?
+
+::: {.solucion}
+**Respuesta:** (a) $10^{-3.4}$ moles por litro; (b) $10^{-4.8}$ vatios por metro cuadrado; (c) $10^{2.5}$, unas 316.2
+veces; (d) sube $\log 5$, unos 0.6990, y ahora es aproximadamente 4.099; (e) unos 63.98 decibeles, y una magnitud de 4.477,
+aproximadamente.
+
+En notación científica, (a) es aproximadamente $3.981 \cdot 10^{-4}$, y (b), $1.585 \cdot 10^{-5}$.
+
+**(a)** Sea $x$ la concentración, en moles por litro:
+
+$$
+\begin{aligned}
+-\log x &= 3.4 \\
+\log x &= -3.4 && \text{cambiar los signos} \\
+x &= 10^{-3.4} && \text{forma exponencial}
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+10^{-3.4} &\approx 3.981 \cdot 10^{-4}
+\end{aligned}
+$$
+
+**(b)** Ahora sea $x$ la intensidad, en vatios por metro cuadrado. El nivel compara $x$ con $I_0 = 10^{-12}$:
+
+$$
+\begin{aligned}
+10\log\left(\frac{x}{10^{-12}}\right) &= 72 \\[6pt]
+\log\left(\frac{x}{10^{-12}}\right) &= 7.2 && \text{dividir entre 10} \\[6pt]
+\frac{x}{10^{-12}} &= 10^{7.2} && \text{forma exponencial} \\[6pt]
+x &= 10^{-12} \cdot 10^{7.2} && \text{multiplicar por } 10^{-12}
+\end{aligned}
+$$
+
+Con una sola potencia de 10:
+
+$$
+\begin{aligned}
+10^{-12} \cdot 10^{7.2} &= 10^{-4.8} \\
+&\approx 1.585 \cdot 10^{-5}
+\end{aligned}
+$$
+
+**(c)** Por la parte (a), una solución de pH $5.9$ tiene una concentración de $10^{-5.9}$. El cociente es
+
+$$
+\begin{aligned}
+\frac{10^{-3.4}}{10^{-5.9}} &= 10^{2.5} && \text{porque } {-3.4} - (-5.9) = 2.5 \\[6pt]
+&\approx 316.2
+\end{aligned}
+$$
+
+La solución de pH menor es la de más concentración.
+
+**(d)** Con $x$ la concentración de la parte (a), la nueva es $\frac{x}{5}$:
+
+$$
+\begin{aligned}
+-\log\left(\frac{x}{5}\right) &= -(\log x - \log 5) && \text{logaritmo de un cociente} \\[6pt]
+&= -\log x + \log 5
+\end{aligned}
+$$
+
+El pH sube $\log 5$, y antes era $3.4$:
+
+$$
+\begin{aligned}
+\log 5 &\approx 0.6990
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+3.4 + \log 5 &\approx 4.099
+\end{aligned}
+$$
+
+**(e)** Para el sonido, primero se divide entre $I_0$:
+
+$$
+\begin{aligned}
+\frac{2.5 \cdot 10^{-6}}{10^{-12}} &= 2.5 \cdot 10^6
+\end{aligned}
+$$
+
+El nivel es
+
+$$
+\begin{aligned}
+10\log\left(2.5 \cdot 10^6\right) &\approx 63.98
+\end{aligned}
+$$
+
+Para el terremoto, el cociente $\frac{I}{S}$ es 30000:
+
+$$
+\begin{aligned}
+\log 30000 &\approx 4.477
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En la parte (d), dividir el pH entre 5:
+
+$$
+\begin{aligned}
+3.4 + \log 5 &= \frac{3.4}{5} && \text{Incorrecto: la que se divide entre 5 es la concentración}
+\end{aligned}
+$$
+
+Dividir la concentración entre 5 le suma $\log 5$ al pH. El pH sube, porque la solución es menos ácida.
+
+En la parte (e), tomar el logaritmo de la intensidad sin dividir entre $I_0$:
+
+$$
+\begin{aligned}
+10\log\left(2.5 \cdot 10^6\right) &= 10\log\left(2.5 \cdot 10^{-6}\right) && \text{Incorrecto: falta dividir entre } I_0
+\end{aligned}
+$$
+
+El lado derecho es negativo. El nivel compara la intensidad con $I_0$, y es de unos 63.98 decibeles.
+:::
+
+#### Ejercicio 15 (Intermedio)
+
+Dos terremotos tuvieron magnitudes de $4.2$ y $6.1$ en la escala de Richter.
+
+**(a)** ¿Cuántas veces más intenso que el primero fue el segundo?
+
+**(b)** Un tercer terremoto fue 25 veces más intenso que el primero. ¿Cuál fue su magnitud?
+
+**(c)** Un cuarto terremoto tuvo la mitad de la intensidad del segundo. ¿Cuál fue su magnitud?
+
+**(d)** ¿Cuántas veces más intenso es un terremoto de magnitud 6 que uno de magnitud 3? Explícalo con la definición.
+
+::: {.solucion}
+**Respuesta:** (a) $10^{1.9}$, unas 79.43 veces; (b) $4.2 + \log 25 \approx 5.598$; (c) $6.1 - \log 2 \approx 5.799$; (d)
+1000 veces.
+
+**(a)** Sea $q$ la intensidad del segundo dividida entre la del primero. La diferencia de magnitudes es $\log q$:
+
+$$
+\begin{aligned}
+\log q &= 6.1 - 4.2 \\
+\log q &= 1.9 \\
+q &= 10^{1.9} && \text{forma exponencial}
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+10^{1.9} &\approx 79.43
+\end{aligned}
+$$
+
+**(b)** Ahora se conoce el cociente, 25, y se busca la magnitud. A la del primero se le suma $\log 25$:
+
+$$
+\begin{aligned}
+4.2 + \log 25 &\approx 5.598
+\end{aligned}
+$$
+
+**(c)** El cociente de la intensidad del cuarto y la del segundo es $\frac{1}{2}$, y
+$\log\left(\frac{1}{2}\right) = -\log 2$:
+
+$$
+\begin{aligned}
+6.1 - \log 2 &\approx 5.799
+\end{aligned}
+$$
+
+**(d)** Por la definición, la magnitud es el exponente de 10 que da $\frac{I}{S}$. Para magnitud 6, $\frac{I}{S} = 10^6$, y
+para magnitud 3, $\frac{I}{S} = 10^3$:
+
+$$
+\begin{aligned}
+\frac{10^6}{10^3} &= 10^3 \\[6pt]
+&= 1000
+\end{aligned}
+$$
+
+El doble de la magnitud no es el doble de la intensidad: es el cuadrado de $\frac{I}{S}$, porque
+$10^6 = \left(10^3\right)^2$.
+:::
+
+::: {.error-comun}
+Tratar la magnitud como si fuera la intensidad. En la parte (a):
+
+$$
+\begin{aligned}
+10^{1.9} &= 6.1 - 4.2 && \text{Incorrecto: la diferencia es el exponente, no el cociente}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+10^{1.9} &= \frac{6.1}{4.2} && \text{Incorrecto: se dividen las intensidades, no las magnitudes}
+\end{aligned}
+$$
+
+El cociente de las intensidades es $10^{6.1 - 4.2} = 10^{1.9}$. En la parte (c):
+
+$$
+\begin{aligned}
+6.1 - \log 2 &= \frac{6.1}{2} && \text{Incorrecto: la mitad es de la intensidad}
+\end{aligned}
+$$
+
+La mitad de la intensidad baja la magnitud en $\log 2$, menos de una unidad. Y en la parte (d), 6 es el doble de 3, pero el
+cociente de las intensidades es 1000, no 2.
+:::
+
+## Juicio y transferencia {#sec-juicio}
+
+El Ejercicio 16 repasa las cuatro secciones de la página de conceptos. El Ejercicio 17 usa
+[la regla de las escalas logarítmicas](l06_concept_modelado_exp_log.qmd#c4-sonido) con una escala nueva.
+
+#### Ejercicio 16 (Intermedio)
+
+Di si cada afirmación es verdadera o falsa, y explica por qué.
+
+**(1)** Si una población crece exponencialmente y se duplica cada 10 días, en 5 días crece un 50%.
+
+**(2)** Una población con una tasa de crecimiento relativa del 4% por año se duplica antes que una con el 3%, sin importar
+sus tamaños.
+
+**(3)** Después de 4 vidas medias queda menos del 10%.
+
+**(4)** $80 \cdot 4^{t/10}$ y $80 \cdot 2^{t/5}$ son la misma función.
+
+**(5)** Según la ley de enfriamiento de Newton, un café caliente acaba, después de suficiente tiempo, exactamente a la
+temperatura del cuarto.
+
+**(6)** Un sonido de 80 decibeles es 50 veces más intenso que uno de 30.
+
+**(7)** Una solución de pH 5 tiene 100 veces la concentración de iones de hidrógeno de una de pH 7.
+
+**(8)** De dos sustancias que se desintegran, la de vida media más larga tiene la tasa $r$ más grande.
+
+::: {.solucion}
+**Respuesta:** (1) F; (2) V; (3) V; (4) V; (5) F; (6) F; (7) V; (8) F.
+
+**(1)** Falsa. En 5 días hay media duplicación, y el factor es $2^{5/10} = \sqrt{2} \approx 1.4142$. La población crece
+aproximadamente un 41.42%.
+
+**(2)** Verdadera. El tiempo de duplicación es $\frac{\ln 2}{r}$, sin $n_0$, y una tasa más grande lo hace más corto.
+
+**(3)** Verdadera. Queda $\left(\frac{1}{2}\right)^4 = 0.0625$, el 6.25%.
+
+**(4)** Verdadera. Como $4 = 2^2$, se tiene $4^{t/10} = 2^{2t/10} = 2^{t/5}$.
+
+**(5)** Falsa. La diferencia con el cuarto es $D_0e^{-kt}$, y una potencia de $e$ nunca es 0. El café se acerca a la
+temperatura del cuarto tanto como se quiera, pero en el modelo no la alcanza.
+
+**(6)** Falsa. La diferencia de 50 decibeles no es el cociente. El cociente de las intensidades es
+$10^{50/10} = 10^5 = 100000$: el primer sonido es 100000 veces más intenso.
+
+**(7)** Verdadera. El cociente es $\frac{10^{-5}}{10^{-7}} = 10^2 = 100$. Que 5 sea menor que 7 no la hace falsa: el signo
+menos de la definición invierte el orden, y a menos pH, más concentración.
+
+**(8)** Falsa. La tasa es $r = \frac{\ln 2}{h}$, con $h$ la vida media. Una vida media más larga da una tasa más pequeña.
+:::
+
+#### Ejercicio 17 (Avanzado)
+
+En astronomía, cada estrella tiene una magnitud, según la luz que nos llega de ella. Cinco magnitudes más significan 100 veces
+menos luz, y diferencias iguales de magnitud significan siempre el mismo factor.
+
+**(a)** ¿Entre cuánto se divide la luz por cada magnitud?
+
+**(b)** ¿Cuántas veces la luz de una estrella de magnitud 4 es la de una de magnitud 1?
+
+**(c)** La luz que recoge una abertura circular es proporcional al cuadrado de su diámetro. En la oscuridad, la pupila mide
+unos 7 milímetros de ancho, y se ve hasta la magnitud 6 (toma los dos datos como dados). ¿Cuántas veces la luz del ojo recoge
+un telescopio de 70 milímetros? ¿Y uno de 150?
+
+**(d)** Supón que con un telescopio que recoge $q$ veces la luz del ojo se ve hasta una estrella de la que llega $q$ veces menos
+luz que de una de magnitud 6. ¿Hasta qué magnitud se ve con cada telescopio?
+
+**(e)** El de 70 milímetros es más liviano y más barato. Dos personas tienen cada una una lista de objetos que quieren ver. El
+menos brillante de la primera lista tiene magnitud $10.2$, y el menos brillante de la segunda, $12.4$. ¿Qué telescopio le
+conviene a cada una?
+
+::: {.solucion title="Pista"}
+Para la parte (a): cinco factores iguales, multiplicados, dan 100.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) entre $100^{1/5} \approx 2.512$; (b) $100^{3/5}$, unas 15.85 veces; (c) 100 veces y unas 459.2 veces; (d)
+hasta la magnitud 11 y hasta la 12.65, aproximadamente; (e) a la primera, el de 70 milímetros; a la segunda, el de 150.
+
+**(a)** Sea $b$ el factor de una magnitud. Cinco magnitudes multiplican por $b$ cinco veces:
+
+$$
+\begin{aligned}
+b^5 &= 100 \\
+b &= 100^{1/5}
+\end{aligned}
+$$
+
+El valor de calculadora:
+
+$$
+\begin{aligned}
+100^{1/5} &\approx 2.512
+\end{aligned}
+$$
+
+**(b)** De la magnitud 1 a la 4 hay 3 magnitudes, y el factor se aplica 3 veces:
+
+$$
+\begin{aligned}
+\left(100^{1/5}\right)^3 &= 100^{3/5} \\
+&\approx 15.85
+\end{aligned}
+$$
+
+La estrella de magnitud 1 es la más brillante de las dos.
+
+**(c)** Se compara cada diámetro con el de la pupila, y el cociente se eleva al cuadrado:
+
+$$
+\begin{aligned}
+\left(\frac{70}{7}\right)^2 &= 100
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\left(\frac{150}{7}\right)^2 &\approx 459.2
+\end{aligned}
+$$
+
+**(d)** Con un telescopio que recoge $q$ veces la luz del ojo se ve, según la suposición, hasta una estrella de la que llega $q$
+veces menos luz que de una de magnitud 6. Sea $x$ el número de magnitudes que añade a las 6 del ojo:
+
+$$
+\begin{aligned}
+100^{x/5} &= q \\
+\frac{x}{5}\ln 100 &= \ln q && \text{tomar } \ln \text{ y bajar el exponente} \\[6pt]
+x &= \frac{5\ln q}{\ln 100}
+\end{aligned}
+$$
+
+Se ve hasta la magnitud $6 + x$. Con el de 70 milímetros, $q = 100$, y con el de 150, $q = \left(\frac{150}{7}\right)^2$:
+
+$$
+\begin{aligned}
+6 + \frac{5\ln 100}{\ln 100} &= 11
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+6 + \frac{5\ln\left(\left(\frac{150}{7}\right)^2\right)}{\ln 100} &\approx 12.65
+\end{aligned}
+$$
+
+El 11 es exacto.
+
+**(e)** A la primera persona le conviene el de 70 milímetros. Llega a la magnitud 11, y su lista termina en $10.2$. Lo que
+añade el de 150 no está en su lista, y pesa y cuesta más. A la segunda le conviene el de 150: su lista llega a $12.4$, y con
+el de 70 no puede terminarla. Otra elección también es correcta si dice a qué se renuncia, por ejemplo, a los objetos menos
+brillantes de la segunda lista a cambio de un telescopio más liviano.
+:::
+
+::: {.error-comun}
+En la parte (a), repartir el factor como si fuera una suma:
+
+$$
+\begin{aligned}
+100^{1/5} &= \frac{100}{5} && \text{Incorrecto: los factores se multiplican, no se suman}
+\end{aligned}
+$$
+
+Con un factor de $\frac{100}{5} = 20$ por magnitud, cinco magnitudes darían $20^5$, mucho más que 100. En la parte (d), no
+pienses que la magnitud más grande es la de la estrella más brillante: en esta escala, más magnitud es menos luz, y un
+telescopio mejor llega a magnitudes más grandes.
+:::
+
+## Casos especiales y errores comunes {#sec-casos}
+
+La página de conceptos tiene [otros cuatro errores](l06_concept_modelado_exp_log.qmd#errores-comunes).
+
+::: {.error-comun}
+**Redondear la tasa demasiado pronto.** Un cultivo empieza con 100 bacterias y se duplica cada 3 horas. ¿Cuántas hay a las 48
+horas? La tasa es $\frac{\ln 2}{3}$, y con dos cifras es $0.23$:
+
+$$
+\begin{aligned}
+100 \cdot 2^{48/3} &= 100e^{0.23 \cdot 48} && \text{Incorrecto: } 0.23 \text{ no es } \frac{\ln 2}{3} \text{, sino un redondeo}
+\end{aligned}
+$$
+
+El lado derecho da unas 6231765 bacterias, más de 300000 menos que el valor exacto. La tasa se multiplica por 48 en el
+exponente, y el error del redondeo también. Usa el número de duplicaciones, o la tasa exacta:
+
+$$
+\begin{aligned}
+100 \cdot 2^{48/3} &= 100 \cdot 2^{16} \\
+&= 6553600
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Dividir un porcentaje entre los años.** Una población creció un 44% en 2 años, el mismo porcentaje cada año. ¿Cuánto creció
+cada año? No es $\frac{44}{2} = 22$ por ciento:
+
+$$
+\begin{aligned}
+1.22^2 &= 1.44 && \text{Incorrecto: } 1.22^2 = 1.4884
+\end{aligned}
+$$
+
+Con un 22% cada año, en 2 años habría crecido un 48.84%, no un 44%. Cada año multiplica, así que se busca el factor que, al
+cuadrado, da $1.44$:
+
+$$
+\begin{aligned}
+1.44 &= 1.2^2
+\end{aligned}
+$$
+
+Creció un 20% cada año.
+:::
+
+::: {.error-comun}
+**Olvidar el signo menos del pH.** La concentración de iones de hidrógeno de una solución es de $3 \cdot 10^{-6}$ moles por
+litro:
+
+$$
+\begin{aligned}
+-\log\left(3 \cdot 10^{-6}\right) &= \log\left(3 \cdot 10^{-6}\right) && \text{Incorrecto: el pH es el de la izquierda}
+\end{aligned}
+$$
+
+El logaritmo es aproximadamente $-5.523$. El signo menos es parte de la definición, y el pH es
+
+$$
+\begin{aligned}
+-\log\left(3 \cdot 10^{-6}\right) &\approx 5.523
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Buscar un momento que no existe.** Un objeto a 75 grados se enfría en un cuarto que está a 25. ¿Cuándo está a 20 grados?
+
+$$
+\begin{aligned}
+25 + 50e^{-kt} &= 20 \\
+50e^{-kt} &= -5 \\
+-kt &= \ln\left(-\frac{1}{10}\right) && \text{Incorrecto: ese logaritmo no existe}
+\end{aligned}
+$$
+
+La ecuación $50e^{-kt} = -5$ no tiene solución, porque $50e^{-kt}$ es positivo para todo $t$. El objeto se enfría hacia los
+25 grados del cuarto y nunca los pasa. Antes de calcular, mira si la temperatura que te piden está entre la inicial y la del
+entorno.
+:::

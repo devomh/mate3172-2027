@@ -1,0 +1,663 @@
+---
+title: "Modelado con funciones exponenciales y logarítmicas: crecimiento, vida media, enfriamiento y escalas"
+unit: "A"
+lesson: 6
+type: concept
+tags: [crecimiento exponencial, tasa de crecimiento relativa, vida media, ley de enfriamiento de Newton, escala logarítmica]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Objetivos de aprendizaje
+
+Al terminar esta lección podrás:
+
+- **Construir** un modelo de crecimiento exponencial y usarlo para hallar un tamaño o un tiempo: (a) desde el tiempo de duplicación, también cuando no se da el tamaño inicial; (b) desde la tasa de crecimiento relativa; (c) desde dos mediciones. *(Aplicar)*
+- **Explicar** (a) qué dice una tasa de crecimiento relativa $r$, y por qué cada unidad de tiempo multiplica por $e^r$ y no por $1 + r$; (b) por qué un modelo con base 2 y uno con base $e$ son la misma función, y cómo se pasa de uno al otro; (c) qué es lo que decae cuando un objeto se enfría o se calienta. *(Comprender)*
+- **Modelar** una disminución y usar el modelo: (a) con la vida media dada, hallar la cantidad que queda o el tiempo; (b) hallar la vida media desde una medición; (c) con la ley de enfriamiento de Newton, hallar la constante, una temperatura o un tiempo. *(Aplicar)*
+- **Trabajar** con escalas logarítmicas (decibeles, magnitud, pH): (a) pasar de la cantidad a su nivel, y al revés; (b) comparar dos cantidades desde sus niveles, y al revés. *(Aplicar)*
+- **Juzgar** (a) afirmaciones sobre crecimiento, decaimiento y escalas; (b) si un modelo corresponde a unos datos, y cuál de varias opciones sirve para un propósito, haciendo cálculos con el modelo. *(Evaluar)*
+
+> **Dónde encaja:** La [L05](l05_concept_ecuaciones_exp_log.qmd) resolvió ecuaciones con la incógnita en un exponente. Esta lección escribe primero el modelo y luego usa esas ecuaciones para responder.
+> Es la última lección del módulo A; el módulo B sigue con sucesiones y series.
+
+> **Práctica:** [Ejercicios resueltos](l06_exercises_modelado_exp_log.qmd)
+
+> **En clase y después.** La clase recorre Por qué importa y las secciones de la 1 a la 4. Lo
+> marcado **Para leer después** amplía la lección. Los errores comunes, la pregunta frecuente y los
+> ejercicios son para repasar.
+
+## Por qué importa {#por-que-importa}
+
+**Se fue la luz.** A las 6:00 p.m. se va la luz y el arroz se queda fuera de la nevera. Cada gramo de arroz tiene en ese momento 200 bacterias, y ese número se duplica cada 30 minutos. ¿A qué hora tendrá cada gramo 90000 bacterias?
+
+Hasta ahora la función venía dada. Aquí se conocen el comienzo y el tiempo en que se duplica la población, y la función hay que escribirla primero. La sección 1 la escribe y [responde la pregunta](#c1-duplicar).
+
+Los números son inventados: no son un consejo sobre seguridad de alimentos.
+
+## 1. Crecer por duplicaciones
+
+[]{#c1-duplicar}En el arroz, cada 30 minutos el número de bacterias se multiplica por 2:
+
+| $t$ (minutos) | 0 | 30 | 60 | 90 |
+|---|---|---|---|---|
+| bacterias en cada gramo | 200 | 400 | 800 | 1600 |
+
+Una cantidad positiva tiene **crecimiento exponencial** si en tiempos iguales se multiplica siempre por el mismo factor, mayor que 1. Si empieza en $n_0$ y se duplica cada $a$ unidades de tiempo, el modelo es
+
+$$
+n(t) = n_0 2^{t/a}
+$$
+
+- $n(t)$ es el tamaño de la población en el momento $t$.
+- $n_0$ es el tamaño en $t = 0$.
+- $a$ es el **tiempo de duplicación**.
+- $\frac{t}{a}$ es el número de duplicaciones, que no tiene que ser un entero.
+
+::: {.callout-important title="La letra a es aquí un tiempo, no una base"}
+En las lecciones anteriores, $a$ era una base. Aquí la base es 2, y $a$ es el tiempo de duplicación. Para que $\frac{t}{a}$ cuente duplicaciones, $t$ y $a$ tienen que estar en la misma unidad.
+:::
+
+**El modelo del arroz.** Con $n_0 = 200$ y $a = 30$, si $t$ está en minutos,
+
+$$
+n(t) = 200 \cdot 2^{t/30}
+$$
+
+**¿Cuántas bacterias hay después de 75 minutos?** Han ocurrido $\frac{75}{30} = 2.5$ duplicaciones:
+
+$$
+200 \cdot 2^{75/30} = 200 \cdot 2^{2.5} \approx 1131
+$$
+
+A los 75 minutos hay unas 1131 bacterias en cada gramo.
+
+En esta página, un valor de calculadora se escribe con 4 cifras significativas y con $\approx$. Un número de bacterias o de animales se redondea a la unidad, y uno muy grande se escribe con una potencia de 10. Los cálculos usan los valores exactos, no los redondeados.
+
+**¿Cuándo hay 90000?** Es una ecuación exponencial, que se resuelve [como en la L05](l05_concept_ecuaciones_exp_log.qmd#c1-bajar):
+
+$$
+\begin{aligned}
+200 \cdot 2^{t/30} &= 90000 && \text{el modelo, igualado a 90000} \\[6pt]
+2^{t/30} &= 450 && \text{se divide entre 200} \\[6pt]
+\frac{t}{30}\ln 2 &= \ln 450 && \text{logaritmo natural de ambos lados} \\[6pt]
+t &= \frac{30\ln 450}{\ln 2} \approx 264.4 && \text{se despeja } t
+\end{aligned}
+$$
+
+Son unos 264.4 minutos, es decir, unas 4 horas y 24 minutos. Cada gramo de arroz tendrá 90000 bacterias a eso de las 10:24 p.m.
+
+![El número de bacterias en cada gramo de arroz, cada 30 minutos.](assets/l06_duplicar.svg){#fig-duplicar width="100%" fig-alt="Gráfica de n contra t, con t de 0 a 150 minutos y n de 0 a 7000 bacterias en cada gramo. La curva azul sube cada vez más rápido. Hay seis puntos marcados: (0, 200), (30, 400), (60, 800), (90, 1600), (120, 3200) y (150, 6400). Una flecha con la etiqueta 'por 2' va de cada punto al siguiente."}
+
+En la figura, de un punto al siguiente pasan 30 minutos y la altura se duplica. Los tiempos son iguales, pero los aumentos no lo son: en los primeros 30 minutos se añaden 200 bacterias, y en los últimos 30, 3200.
+
+### Cuando se conoce el tamaño de hoy {#c1-inicial}
+
+$n_0$ es el tamaño en el momento que se escoge como $t = 0$. Si el tamaño que se conoce es el de un momento posterior, hay dos caminos: poner ese tamaño en el modelo y despejar $n_0$, o escoger hoy como $t = 0$. En el segundo, un momento del pasado tiene $t$ negativo.
+
+**Ejemplo.** Hace 15 meses se pusieron tilapias en una charca. Hoy hay 5200, y la población se duplica cada 6 meses. ¿Cuántas se pusieron? ¿Cuántas habrá 24 meses después de ponerlas?
+
+**(1) $t = 0$ es el día en que se pusieron.** Hoy es $t = 15$, y la incógnita es $n_0$:
+
+$$
+\begin{aligned}
+n_0 2^{15/6} &= 5200 && \text{el tamaño de hoy, en el modelo} \\[6pt]
+n_0 &= \frac{5200}{2^{15/6}} \approx 919 && \text{se despeja } n_0
+\end{aligned}
+$$
+
+Se pusieron unas 919 tilapias. En el mes 24, con el valor exacto de $n_0$:
+
+$$
+\frac{5200}{2^{15/6}} \cdot 2^{24/6} \approx 14708
+$$
+
+**(2) $t = 0$ es hoy.** Ahora $n_0 = 5200$. El mes 24 queda a $24 - 15 = 9$ meses de hoy:
+
+$$
+5200 \cdot 2^{9/6} \approx 14708
+$$
+
+Y el día en que se pusieron es $t = -15$:
+
+$$
+5200 \cdot 2^{-15/6} \approx 919
+$$
+
+Los dos caminos dan la misma población en el mismo momento: unas 14708 tilapias en el mes 24. Lo que cambia es desde cuándo se cuenta el tiempo.
+
+## 2. La tasa de crecimiento
+
+[]{#c2-tasa}Otras veces no se conoce el tiempo de duplicación, sino la rapidez con que crece la población, comparada con su tamaño. En el modelo
+
+$$
+n(t) = n_0e^{rt}
+$$
+
+con $r > 0$, el número $r$ es la **tasa de crecimiento relativa**: la rapidez con que crece la población en cada instante, expresada como una proporción de la población en ese instante. Tiene unidad: por hora, por año. En palabras se da como un por ciento, y en la fórmula se escribe como un decimal.
+
+Es la forma de $Pe^{rt}$, el [interés capitalizado continuamente](l02_concept_exponencial_natural.qmd#c3-limite) de la L02. Que una tasa relativa constante lleva a esta forma se enuncia aquí sin demostrarlo: la demostración necesita cálculo.
+
+Una unidad de tiempo después, la población se ha multiplicado por $e^r$:
+
+$$
+n_0e^{r(t + 1)} = n_0e^{rt} \cdot e^r
+$$
+
+Ese factor es mayor que $1 + r$, porque también crece lo que se va añadiendo.
+
+**Ejemplo.** En una isla pequeña hay 2500 iguanas, y su tasa de crecimiento relativa es 15% al año. Con $t$ en años,
+
+$$
+n(t) = 2500e^{0.15t}
+$$
+
+**¿Cuántas habrá después de 4 años?**
+
+$$
+2500e^{0.15(4)} = 2500e^{0.6} \approx 4555
+$$
+
+Habrá unas 4555 iguanas.
+
+**¿Cuándo habrá 10000?**
+
+$$
+\begin{aligned}
+2500e^{0.15t} &= 10000 && \text{el modelo, igualado a 10000} \\[6pt]
+e^{0.15t} &= 4 && \text{se divide entre 2500} \\[6pt]
+0.15t &= \ln 4 && \text{forma logarítmica} \\[6pt]
+t &= \frac{\ln 4}{0.15} \approx 9.242 && \text{se divide entre 0.15}
+\end{aligned}
+$$
+
+Habrá 10000 iguanas en unos 9.242 años.
+
+**¿Cuánto crece la población en un año?** El factor de un año es
+
+$$
+e^{0.15} \approx 1.162
+$$
+
+y el crecimiento, como proporción de la población al empezar el año, es
+
+$$
+e^{0.15} - 1 \approx 0.1618
+$$
+
+¿De dónde sale la diferencia con el 15%? Si lo que se añade no creciera hasta el final del año, el factor sería 1.15. Si el 15% se reparte en dos mitades de 7.5%, la segunda actúa también sobre lo que añadió la primera, y el factor es $1.075^2 \approx 1.156$. Cuantas más partes iguales, mayor es el factor, y se acerca a $e^{0.15} \approx 1.162$, como en el [interés de la L02](l02_concept_exponencial_natural.qmd#c3-limite).
+
+::: {.callout-warning title="Una tasa de 15% al año no es un aumento de 15% en un año"}
+Con esa tasa, las iguanas aumentan 16.18% en un año. El 15% dice con qué rapidez crece la población en cada instante, comparada con la que hay en ese instante.
+:::
+
+### De duplicaciones a tasa, y al revés {#c2-convertir}
+
+Un modelo con base 2 se puede escribir con base $e$, porque $2 = e^{\ln 2}$:
+
+$$
+2^{t/a} = \left(e^{\ln 2}\right)^{t/a} = e^{\frac{\ln 2}{a}t}
+$$
+
+Al comparar con $e^{rt}$ se obtiene la tasa desde el tiempo de duplicación:
+
+$$
+r = \frac{\ln 2}{a}
+$$
+
+y, al despejar, el tiempo de duplicación desde la tasa:
+
+$$
+a = \frac{\ln 2}{r}
+$$
+
+No son dos modelos: son una misma función escrita de dos maneras. La unidad de $r$ es la inversa de la de $a$. Si $a$ está en minutos, $r$ es una tasa por minuto.
+
+**(1) La tasa del arroz.** Se duplica cada 30 minutos:
+
+$$
+\frac{\ln 2}{30} \approx 0.02310
+$$
+
+La tasa es de aproximadamente 0.02310 por minuto. En horas, $a = \frac{1}{2}$:
+
+$$
+\frac{\ln 2}{1/2} = 2\ln 2 = \ln 4 \approx 1.386
+$$
+
+Es una tasa de 138.6% por hora. Eso no quiere decir que en una hora las bacterias aumenten 138.6%: en una hora hay dos duplicaciones, y el número se multiplica por $e^{\ln 4} = 4$.
+
+**Comprobación.** Con la tasa por minuto, a los 90 minutos:
+
+$$
+200e^{\frac{\ln 2}{30}(90)} = 200e^{3\ln 2} = 200 \cdot 2^3 = 1600
+$$
+
+Con la tasa por hora, 90 minutos son 1.5 horas:
+
+$$
+200e^{(\ln 4)(1.5)} = 200 \cdot 4^{1.5} = 1600
+$$
+
+Son las 1600 bacterias de la tabla de la sección 1.
+
+**(2) ¿En cuánto tiempo se duplican las iguanas?** Con $r = 0.15$ por año:
+
+$$
+\frac{\ln 2}{0.15} \approx 4.621
+$$
+
+Se duplican cada 4.621 años, aproximadamente. Para llegar de 2500 a 10000 hacen falta dos duplicaciones, y por eso el tiempo del ejemplo anterior, $\frac{\ln 4}{0.15}$, es el doble de este.
+
+### Dos mediciones {#c2-mediciones}
+
+A veces no se conoce ni una tasa ni un tiempo de duplicación, sino dos mediciones. Si el crecimiento se toma como exponencial, bastan. Sea $q$ el cociente de la segunda cantidad entre la primera, y sea $p$ el tiempo entre las dos. Si $t = 0$ es la primera medición,
+
+$$
+n(t) = n_0q^{t/p}
+$$
+
+Con base $e$, como $q = e^{\ln q}$, la misma función es
+
+$$
+n(t) = n_0e^{rt}
+$$
+
+con
+
+$$
+r = \frac{\ln q}{p}
+$$
+
+El exponente $\frac{t}{p}$ cuenta cuántas veces ha pasado el tiempo $p$, y cada vez la población se multiplica por $q$. El tiempo de duplicación es el caso $q = 2$.
+
+**Ejemplo.** En un humedal se contaron 340 garzas y, 5 años después, 510. ¿Cuántas habrá en el año 12, contando desde el primer conteo?
+
+El cociente es
+
+$$
+\frac{510}{340} = \frac{3}{2} = 1.5
+$$
+
+El modelo es $n(t) = 340\left(\frac{3}{2}\right)^{t/5}$, y la tasa por año,
+
+$$
+\frac{1}{5}\ln\left(\frac{3}{2}\right) \approx 0.08109
+$$
+
+En el año 12:
+
+$$
+340\left(\frac{3}{2}\right)^{12/5} \approx 900
+$$
+
+Según el modelo, habrá unas 900 garzas.
+
+**¿Y si el crecimiento no es exponencial?** Dos mediciones positivas en momentos distintos siempre dan un modelo así, y por eso no lo ponen a prueba. Una tercera sí: en tiempos iguales, el factor tiene que repetirse. Del año 5 al año 10 pasan otros 5 años, y el modelo da
+
+$$
+510 \cdot \frac{3}{2} = 765
+$$
+
+Si en el año 10 se cuentan 765 garzas, la medición concuerda con el modelo. Si se cuentan 680, no: el factor sería $\frac{680}{510} = \frac{4}{3}$, no $\frac{3}{2}$. En ese caso se habrían añadido 170 garzas en cada uno de los dos períodos de 5 años. Eso es crecer por sumas iguales, como en una recta.
+
+## 3. Decrecer hacia un valor
+
+[]{#c3-vida-media}Una sustancia que se desintegra pierde la mitad en tiempos iguales. La **vida media** $h$ es el tiempo en que queda la mitad, y no depende de la cantidad que haya. Si al principio hay $m_0$,
+
+$$
+m(t) = m_0 2^{-t/h}
+$$
+
+Con base $e$, la misma función es
+
+$$
+m(t) = m_0e^{-rt}
+$$
+
+con
+
+$$
+r = \frac{\ln 2}{h}
+$$
+
+Aquí $r > 0$ es una tasa relativa de disminución: la rapidez con que se pierde la sustancia en cada instante, como proporción de la que queda.
+
+Este modelo es la [desintegración de la L02](l02_concept_exponencial_natural.qmd#c4-desintegracion), con $m_0$ en el lugar de $C$, y ahora construida desde $h$. El exponente $\frac{t}{h}$ cuenta vidas medias. Por el signo menos, cada vida media divide entre 2, mientras que cada duplicación multiplicaba por 2.
+
+**Ejemplo.** Una muestra de 80 gramos se desintegra con una vida media de 12 días:
+
+| $t$ (días) | 0 | 12 | 24 | 36 |
+|---|---|---|---|---|
+| gramos que quedan | 80 | 40 | 20 | 10 |
+
+**(1) El modelo.** Con $t$ en días, $m(t) = 80 \cdot 2^{-t/12}$. Con base $e$ es $m(t) = 80e^{-rt}$, donde $r$, por día, es
+
+$$
+\frac{\ln 2}{12} \approx 0.05776
+$$
+
+**(2) ¿Cuánto queda después de 20 días?**
+
+$$
+80 \cdot 2^{-20/12} \approx 25.20
+$$
+
+Quedan unos 25.20 gramos.
+
+**(3) ¿Cuándo quedan 12 gramos?**
+
+$$
+\begin{aligned}
+80 \cdot 2^{-t/12} &= 12 && \text{el modelo, igualado a 12} \\[6pt]
+2^{-t/12} &= \frac{3}{20} && \text{se divide entre 80: queda la fracción 0.15} \\[6pt]
+-\frac{t}{12}\ln 2 &= \ln\left(\frac{3}{20}\right) && \text{logaritmo natural de ambos lados} \\[6pt]
+t &= -\frac{12}{\ln 2}\ln\left(\frac{3}{20}\right) \approx 32.84 && \text{se despeja } t
+\end{aligned}
+$$
+
+Quedan 12 gramos después de unos 32.84 días. Concuerda con la tabla: 12 está entre 20 y 10, y 32.84 está entre 24 y 36.
+
+### Hallar la vida media {#c3-hallar}
+
+Si se sabe qué fracción queda después de un tiempo, se puede hallar $h$. No hace falta la cantidad inicial, porque divide a los dos lados de la ecuación. Si después de $p$ unidades de tiempo queda la fracción $q$, con $0 < q < 1$,
+
+$$
+2^{-p/h} = q
+$$
+
+y al despejar
+
+$$
+h = -\frac{p\ln 2}{\ln q}
+$$
+
+que es un tiempo positivo, porque $\ln q < 0$.
+
+**Ejemplo.** Un medicamento se elimina de la sangre. Después de 5 horas queda el 68% de la cantidad inicial. ¿Cuál es su vida media? La cantidad inicial $m_0$ no se conoce, y en $m_0 2^{-5/h} = 0.68m_0$ se divide entre ella:
+
+$$
+\begin{aligned}
+2^{-5/h} &= 0.68 && \text{se divide entre } m_0 \\[6pt]
+-\frac{5}{h}\ln 2 &= \ln 0.68 && \text{logaritmo natural de ambos lados} \\[6pt]
+h &= -\frac{5\ln 2}{\ln 0.68} \approx 8.986 && \text{se despeja } h
+\end{aligned}
+$$
+
+La vida media es de unas 8.986 horas. Es más que 5 horas, como debe ser: a las 5 horas todavía queda más de la mitad.
+
+**¿Cuándo queda solo el 20%?** No hace falta usar $h$. Con la medición, el modelo es $m(t) = m_0q^{t/5}$, con $q = 0.68$:
+
+$$
+\begin{aligned}
+0.68^{t/5} &= 0.2 && \text{se divide entre } m_0 \\[6pt]
+\frac{t}{5}\ln 0.68 &= \ln 0.2 && \text{logaritmo natural de ambos lados} \\[6pt]
+t &= \frac{5\ln 0.2}{\ln 0.68} \approx 20.87 && \text{se despeja } t
+\end{aligned}
+$$
+
+Queda el 20% después de unas 20.87 horas.
+
+### Lo que decae es la diferencia {#c3-enfriar}
+
+En un cuarto a temperatura constante, un objeto caliente se enfría hacia la temperatura del cuarto, no hacia 0. La **ley de enfriamiento de Newton**, que aquí se enuncia sin demostrarla, dice cómo:
+
+$$
+T(t) = T_s + D_0e^{-kt}
+$$
+
+- $T(t)$ es la temperatura del objeto en el momento $t$.
+- $T_s$ es la **temperatura del entorno**, que es constante.
+- $D_0 = T(0) - T_s$ es la diferencia con el entorno al principio.
+- $k > 0$ es una constante que depende del objeto.
+
+::: {.callout-important title="Decae la diferencia, no la temperatura"}
+Si $D_0 \neq 0$, el tamaño de la diferencia con el entorno, $|D_0|e^{-kt}$, decae exponencialmente. La temperatura se acerca a $T_s$ sin llegar, y la recta $T = T_s$ es una asíntota.
+:::
+
+**Ejemplo.** Un flan sale del horno a 90 grados Celsius, y el cuarto está a 26. A los 20 minutos, el flan está a 58 grados. La diferencia al principio es $D_0 = 90 - 26 = 64$. La medición de los 20 minutos da $k$:
+
+$$
+\begin{aligned}
+26 + 64e^{-20k} &= 58 && \text{la temperatura a los 20 minutos} \\[6pt]
+64e^{-20k} &= 32 && \text{la diferencia a los 20 minutos} \\[6pt]
+e^{-20k} &= \frac{1}{2} && \text{se divide entre 64} \\[6pt]
+-20k &= \ln\left(\frac{1}{2}\right) && \text{forma logarítmica} \\[6pt]
+k &= \frac{\ln 2}{20} \approx 0.03466 && \text{porque } \ln\left(\tfrac{1}{2}\right) = -\ln 2
+\end{aligned}
+$$
+
+Con ese $k$, $e^{-kt} = 2^{-t/20}$, y la diferencia se reduce a la mitad cada 20 minutos:
+
+| $t$ (minutos) | 0 | 20 | 40 | 60 |
+|---|---|---|---|---|
+| diferencia con el entorno | 64 | 32 | 16 | 8 |
+| temperatura del flan | 90 | 58 | 42 | 34 |
+
+![La temperatura del flan y su diferencia con el entorno.](assets/l06_enfriar.svg){#fig-enfriar width="100%" fig-alt="Gráfica de T contra t, con t de 0 a 100 minutos y T de 0 a 100 grados Celsius. La curva azul baja desde (0, 90) y se acerca a la recta horizontal discontinua T = 26, la temperatura del entorno. Hay cuatro puntos marcados: (0, 90), (20, 58), (40, 42) y (60, 34). Un segmento gris une cada punto con la recta T = 26, y su etiqueta es la diferencia: 64, 32, 16 y 8."}
+
+En la figura, cada segmento gris mide la mitad del anterior. Las temperaturas no se reducen a la mitad: 58 no es la mitad de 90.
+
+**¿Cuándo está el flan a 36 grados?** La diferencia es entonces $36 - 26 = 10$. En $64e^{-kt} = 10$, se usa el valor exacto, $k = \frac{\ln 2}{20}$:
+
+$$
+\begin{aligned}
+64e^{-\frac{\ln 2}{20}t} &= 10 && \text{la diferencia, igualada a 10} \\[6pt]
+e^{-\frac{\ln 2}{20}t} &= \frac{5}{32} && \text{se divide entre 64} \\[6pt]
+-\frac{\ln 2}{20}t &= \ln\left(\frac{5}{32}\right) && \text{forma logarítmica} \\[6pt]
+t &= \frac{20}{\ln 2}\ln\left(\frac{32}{5}\right) \approx 53.56 && \text{porque } \ln\left(\tfrac{5}{32}\right) = -\ln\left(\tfrac{32}{5}\right)
+\end{aligned}
+$$
+
+El flan está a 36 grados después de unos 53.56 minutos.
+
+**Un objeto que se calienta.** La fórmula es la misma, con $D_0 < 0$. Una bebida fría, a 6 grados, se deja en el mismo cuarto, así que $D_0 = 6 - 26 = -20$. A los 25 minutos está a 16 grados. La diferencia es entonces $16 - 26 = -10$, la mitad de la inicial, y por eso $k = \frac{\ln 2}{25}$:
+
+$$
+T(t) = 26 - 20e^{-kt}
+$$
+
+A los 50 minutos, la diferencia se ha reducido a la mitad dos veces:
+
+$$
+26 - 20 \cdot 2^{-50/25} = 26 - 5 = 21
+$$
+
+La bebida está a 21 grados. Su temperatura sube hacia 26 sin llegar.
+
+## 4. Escalas logarítmicas
+
+[]{#c4-sonido}Cuando una cantidad va de valores muy pequeños a valores muy grandes, conviene medir el logaritmo de su cociente con una cantidad de referencia. Eso es una **escala logarítmica**. Tres de ellas siguen la misma regla:
+
+| Escala | Cantidad | Fórmula | Si la cantidad se multiplica por 10 |
+|---|---|---|---|
+| decibeles | intensidad $I$ de un sonido | ${B = 10\log\left(\frac{I}{I_0}\right)}$ | $+10$ |
+| magnitud | intensidad $I$ de un terremoto | ${M = \log\left(\frac{I}{S}\right)}$ | $+1$ |
+| pH | concentración $\left[\text{H}^+\right]$ | ${\text{pH} = -\log\left[\text{H}^+\right]}$ | $-1$ |
+
+Las dos últimas se definen más abajo. En las tres, multiplicar la cantidad por 10 suma o resta siempre lo mismo en la escala.
+
+**El sonido, con su referencia.** La L03 y la L04 usaron el nivel $B$ en decibeles, con $I_0$ la intensidad de un sonido apenas audible. Su valor usual es $I_0 = 10^{-12}$ vatios por metro cuadrado, y con él el nivel sale de una intensidad medida. Al revés, $I = I_0 10^{B/10}$ ([L03](l03_concept_funciones_logaritmicas.qmd#c5-decibeles)). Para dos sonidos, la diferencia de niveles es $B_1 - B_2 = 10\log\left(\frac{I_1}{I_2}\right)$ ([L04](l04_concept_leyes_logaritmos.qmd#c4-decibeles)), y en forma exponencial, $\frac{I_1}{I_2} = 10^{(B_1 - B_2)/10}$.
+
+**Ejemplo.** El sonido de una licuadora tiene una intensidad de $4 \cdot 10^{-4}$ vatios por metro cuadrado. Su cociente con la referencia es
+
+$$
+\frac{4 \cdot 10^{-4}}{10^{-12}} = 4 \cdot 10^8
+$$
+
+y su nivel,
+
+$$
+10\log\left(4 \cdot 10^8\right) \approx 86.02
+$$
+
+El nivel es de unos 86.02 decibeles.
+
+### Restar magnitudes, dividir intensidades {#c4-temblores}
+
+La **magnitud** de un terremoto en la escala de Richter es
+
+$$
+M = \log\left(\frac{I}{S}\right)
+$$
+
+Aquí la intensidad $I$ es la amplitud que registra un sismógrafo a 100 km del epicentro, y $S$ es la de un terremoto estándar, que tiene magnitud 0. La escala compara registros; no compara energía ni daños.
+
+**Del registro a la magnitud, y al revés.** Si el registro de un terremoto es 5000 veces $S$, su magnitud es
+
+$$
+\log 5000 \approx 3.699
+$$
+
+Al revés, desde la magnitud, $I = S \cdot 10^M$.
+
+**Dos terremotos.** Por la ley del cociente, al restar dos magnitudes desaparece $S$:
+
+$$
+\log\left(\frac{I_1}{S}\right) - \log\left(\frac{I_2}{S}\right) = \log\left(\frac{I_1}{I_2}\right)
+$$
+
+Es decir,
+
+$$
+M_1 - M_2 = \log\left(\frac{I_1}{I_2}\right)
+$$
+
+y en forma exponencial
+
+$$
+\frac{I_1}{I_2} = 10^{M_1 - M_2}
+$$
+
+**Ejemplo.** Un terremoto tiene magnitud 5.6, y otro, 3.9. La diferencia es 1.7, y el cociente de las intensidades,
+
+$$
+10^{5.6 - 3.9} = 10^{1.7} \approx 50.12
+$$
+
+El primero es unas 50.12 veces más intenso que el segundo. No es 1.7 veces más intenso: 1.7 es el exponente.
+
+**¿Qué magnitud tiene un terremoto 8 veces más intenso que el primero?** El cociente es 8, y su logaritmo se suma a la magnitud del primero:
+
+$$
+5.6 + \log 8 \approx 6.503
+$$
+
+La magnitud es de unos 6.503. En la escala, multiplicar la intensidad por 8 es sumar $\log 8$.
+
+### El pH: un signo menos {#c4-ph}
+
+El **pH** de una solución mide su concentración de iones de hidrógeno, $\left[\text{H}^+\right]$. Los corchetes indican una concentración, en moles por litro:
+
+$$
+\text{pH} = -\log\left[\text{H}^+\right]
+$$
+
+Al revés, la concentración sale del pH:
+
+$$
+\left[\text{H}^+\right] = 10^{-\text{pH}}
+$$
+
+La referencia es 1 mol por litro, y por eso no se escribe. Las concentraciones suelen ser mucho menores que 1, así que su logaritmo es negativo. El signo menos hace que el pH sea entonces positivo.
+
+::: {.callout-important title="La escala va al revés"}
+Un pH menor es una concentración mayor: si el pH baja 1, la concentración se multiplica por 10. Una solución es **ácida** si su pH es menor que 7, **neutra** si es 7 y **básica** si es mayor que 7.
+:::
+
+**(1) De la concentración al pH.** Una muestra de lluvia tiene $2.5 \cdot 10^{-5}$ moles por litro de iones de hidrógeno:
+
+$$
+-\log\left(2.5 \cdot 10^{-5}\right) \approx 4.602
+$$
+
+Su pH es de unos 4.602. Es menor que 7: la muestra es ácida.
+
+**(2) Del pH a la concentración.** Una muestra de agua tiene pH 8.1:
+
+$$
+10^{-8.1} \approx 7.943 \cdot 10^{-9}
+$$
+
+Su concentración es de unos $7.943 \cdot 10^{-9}$ moles por litro. El pH es mayor que 7: la muestra es básica.
+
+## Para leer después {#leer-despues}
+
+**¿Hasta cuándo sirve el modelo del arroz?** El modelo exponencial no tiene techo; la comida y el espacio sí. Por eso sirve mientras la población es pequeña comparada con su capacidad de carga. El [modelo logístico de la L02](l02_concept_exponencial_natural.qmd#c4-denominador) sí tiene techo. En una de sus formas es
+
+$$
+\frac{L}{1 + be^{-rt}}
+$$
+
+Supón que la capacidad de carga es $L = 5 \cdot 10^8$ bacterias en cada gramo (un número inventado). Para que los dos modelos empiecen en 200, $b = \frac{L}{200} - 1 = 2499999$. La tasa es la misma, $r = \ln 4$ por hora. Con $t$ en horas, el modelo exponencial es $200 \cdot 4^t$:
+
+| $t$ (horas) | Modelo exponencial | Modelo logístico |
+|---|---|---|
+| 4 | 51200 | 51195 |
+| 8 | $1.311 \cdot 10^7$ | $1.277 \cdot 10^7$ |
+| 10 | $2.097 \cdot 10^8$ | $1.477 \cdot 10^8$ |
+| 12 | $3.355 \cdot 10^9$ | $4.352 \cdot 10^8$ |
+| 24 | $5.629 \cdot 10^{16}$ | $5.000 \cdot 10^8$ |
+
+Al principio, los dos modelos casi coinciden. A las 10:24 p.m., unas 4.4 horas después de irse la luz, el modelo exponencial todavía sirve, y la respuesta de la sección 1 también. A las 12 horas ya da más bacterias que la capacidad de carga. A las 24 horas, el logístico está casi en su capacidad y el exponencial sigue subiendo: después de un día, ya no sirve.
+
+## Errores comunes {#errores-comunes}
+
+1. **Mezclar unidades.** ¿Cuántas bacterias hay en cada gramo de arroz después de 2 horas? Con $t = 2$ y $a = 30$ se obtiene $200 \cdot 2^{2/30} \approx 209$, porque $t$ está en horas y $a$ en minutos. Con las dos en minutos, $200 \cdot 2^{120/30} = 3200$.
+
+2. **"En la mitad del tiempo, crece la mitad".** A los 15 minutos no hay 300 bacterias en cada gramo de arroz, sino $200 \cdot 2^{15/30} \approx 283$. Media duplicación multiplica por $2^{1/2} = \sqrt{2}$, no por 1.5.
+
+3. **"Después de dos vidas medias no queda nada".** De la muestra de 80 gramos, a los 24 días no quedan 0 gramos, sino 20: queda la mitad de la mitad.
+
+4. **Aplicar el decaimiento a la temperatura.** Para el flan, $90 \cdot 2^{-t/20}$ da 22.5 grados a los 40 minutos: más frío que el cuarto, que está a 26. Lo que se reduce a la mitad es la diferencia con el entorno, y la temperatura es $26 + 64 \cdot 2^{-40/20} = 42$ grados.
+
+## Pregunta frecuente {#pregunta-frecuente}
+
+**¿Base 2 o base $e$?** La que den los datos: la función es la misma. Esta tabla dice qué forma sale directamente de lo que se conoce:
+
+| Se conoce | Forma directa |
+|---|---|
+| el tiempo de duplicación $a$ | ${n_0 2^{t/a}}$ |
+| la vida media $h$ | ${m_0 2^{-t/h}}$ |
+| la tasa relativa $r$ | ${n_0e^{rt}}$ si crece, ${m_0e^{-rt}}$ si decrece |
+| dos mediciones, con cociente $q$ y separadas por un tiempo $p$ | ${n_0q^{t/p}}$ |
+
+Para comparar dos poblaciones, usa la misma forma en las dos. Con base $e$ se comparan las tasas; con base 2, los tiempos de duplicación. Y si la tasa sale de un cálculo, como $\frac{\ln 2}{a}$, la base 2 evita redondearla.
+
+## Ejercicios
+
+- En la [página de ejercicios](l06_exercises_modelado_exp_log.qmd):
+    - [Crecimiento](l06_exercises_modelado_exp_log.qmd#sec-crecimiento) (Ejercicios 1 a 7): desde el tiempo de duplicación, desde la tasa y desde dos conteos; cambiar la base, leer una tasa y decidir si unos datos crecen exponencialmente.
+    - [Decrecimiento y temperatura](l06_exercises_modelado_exp_log.qmd#sec-decrecimiento) (Ejercicios 8 a 12): lo que queda, medir una vida media, cada cuántas horas dar una dosis, el pan recién horneado y la nevera sin luz.
+    - [Escalas logarítmicas](l06_exercises_modelado_exp_log.qmd#sec-escalas) (Ejercicios 13 a 15): calcular un pH, pasar de la escala a la cantidad y al revés, y comparar terremotos.
+    - [Juicio y transferencia](l06_exercises_modelado_exp_log.qmd#sec-juicio) (Ejercicios 16 y 17): ocho afirmaciones, y un telescopio para cada lista.
+    - [Casos especiales y errores comunes](l06_exercises_modelado_exp_log.qmd#sec-casos).
+- **Ejercicios del texto:** sección 4.6, impares 1-21, 25-31 y 35-39.
+
+## Resumen
+
+En la tabla, $t$ y los tiempos $a$, $h$ y $p$ están en la misma unidad.
+
+| Idea | Notación | Qué dice |
+|---|---|---|
+| tiempo de duplicación | ${n(t) = n_0 2^{t/a}}$ | $\frac{t}{a}$ cuenta las duplicaciones, enteras o no; $a$ es un tiempo |
+| tasa de crecimiento relativa | ${n(t) = n_0e^{rt}}$ | $r > 0$ es la rapidez en cada instante, como proporción de la población; cada unidad de tiempo multiplica por $e^r$, más que ${1 + r}$ |
+| de $a$ a $r$ | ${r = \frac{\ln 2}{a}}$ | la misma función con otra base; al revés, ${a = \frac{\ln 2}{r}}$ |
+| dos mediciones | ${n(t) = n_0q^{t/p}}$ | $q$ es el cociente y $p$ el tiempo entre las dos; ${r = \frac{\ln q}{p}}$; una tercera medición pone a prueba el modelo |
+| vida media | ${m(t) = m_0 2^{-t/h}}$ | cada $h$ queda la mitad; ${r = \frac{\ln 2}{h}}$ en $m_0e^{-rt}$ |
+| ley de enfriamiento de Newton | ${T(t) = T_s + D_0e^{-kt}}$ | decae la diferencia con el entorno; ${D_0 = T(0) - T_s}$, negativa si el objeto se calienta |
+| nivel de un sonido | ${B = 10\log\left(\frac{I}{I_0}\right)}$ | en decibeles, con ${I_0 = 10^{-12}}$ vatios por metro cuadrado |
+| magnitud | ${M = \log\left(\frac{I}{S}\right)}$ | $S$ es la intensidad de un terremoto de magnitud 0 |
+| diferencia de magnitudes | ${\frac{I_1}{I_2} = 10^{M_1 - M_2}}$ | restar magnitudes es dividir intensidades |
+| pH | ${\text{pH} = -\log\left[\text{H}^+\right]}$ | al revés, ${\left[\text{H}^+\right] = 10^{-\text{pH}}}$; un pH menor es una concentración mayor |
+
+## Ideas clave
+
+- Crecer exponencialmente es multiplicarse por el mismo factor, mayor que 1, en tiempos iguales. Con tamaño inicial $n_0$ y tiempo de duplicación $a$, $n(t) = n_0 2^{t/a}$: $\frac{t}{a}$ cuenta las duplicaciones, enteras o no, si $t$ y $a$ están en la misma unidad.
+- En $n(t) = n_0e^{rt}$, con $r > 0$, $r$ es la tasa de crecimiento relativa. Es la misma función que $n_0 2^{t/a}$ si $r = \frac{\ln 2}{a}$, o sea, $a = \frac{\ln 2}{r}$. Cada unidad de tiempo multiplica por $e^r$, que es más que $1 + r$.
+- Con vida media $h$ queda $m(t) = m_0 2^{-t/h}$, igual a $m_0e^{-rt}$ con $r = \frac{\ln 2}{h}$. Cuando un objeto se enfría o se calienta, si la temperatura del entorno es constante, lo que decae así es su diferencia con el entorno: $T(t) = T_s + D_0e^{-kt}$.
+- En una escala logarítmica, restar niveles es dividir cantidades. Entre dos terremotos, $\frac{I_1}{I_2} = 10^{M_1 - M_2}$; entre dos sonidos, $\frac{I_1}{I_2} = 10^{(B_1 - B_2)/10}$. En el pH el signo se invierte: el pH menor es el de mayor concentración.
+
+## Lecturas adicionales
+
+- **Texto del curso:** Stewart, Redlin y Watson, *Precálculo*, sexta edición, sección 4.6 (modelado con funciones exponenciales y logarítmicas).
