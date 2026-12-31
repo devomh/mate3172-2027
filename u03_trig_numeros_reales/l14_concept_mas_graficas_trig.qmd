@@ -1,0 +1,517 @@
+---
+title: "Gráficas de tangente, cotangente, cosecante y secante"
+unit: "C"
+lesson: 14
+type: concept
+tags: [tangente, cotangente, cosecante, secante, asíntota vertical, período, curva guía, rama, desfase, gráficas]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Objetivos de aprendizaje
+
+Al terminar esta lección podrás:
+
+- **Explicar**, desde el punto terminal y desde los cocientes y los recíprocos, (a) dónde tiene cada una de las cuatro gráficas sus asíntotas verticales, y qué hace la función a cada lado de una; (b) el período, el rango y la simetría de cada una. *(Comprender)*
+- **Trazar** un período completo, sacando antes $k$ como factor si hace falta, (a) de $y = a\tan k(x - b) + c$ o $y = a\cot k(x - b) + c$, con dos asíntotas y tres puntos; (b) de $y = a\csc k(x - b) + c$ o $y = a\sec k(x - b) + c$, sobre su curva guía. *(Aplicar)*
+- **Pasar** (a) de una ecuación a su período, sus asíntotas y su rango; (b) de una gráfica, o de sus datos, a una ecuación. *(Analizar)*
+- **Juzgar** (a) afirmaciones sobre estas gráficas, y si dos ecuaciones dan la misma; (b) para qué valores una fórmula con una tangente, una cotangente, una secante o una cosecante describe una situación. *(Evaluar)*
+
+> **Dónde encaja:** La [L13](l13_concept_graficas_trig.qmd) dibujó las gráficas del seno y del coseno, y les cambió la altura, el ancho y el lugar.
+> Esta lección hace lo mismo con las otras cuatro funciones de la [L12](l12_concept_funciones_trig_reales.qmd#c1-cuatro).
+
+> **Práctica:** [Ejercicios resueltos](l14_exercises_mas_graficas_trig.qmd)
+
+> **En clase y después.** La clase recorre Por qué importa y las secciones de la 1 a la 4. Lo
+> marcado **Para leer después** amplía la lección. Los errores comunes, la pregunta frecuente y los
+> ejercicios son para repasar.
+
+## Por qué importa {#por-que-importa}
+
+**¿A qué altura mira una cámara que gira?** Una cámara está en el suelo, a 50 m de una torre vertical que mide 200 m de alto. Empieza mirando al pie de la torre, a nivel, y gira hacia arriba, siempre igual de rápido. A los 30 segundos mira directamente hacia arriba.
+
+![Hacia dónde mira la cámara en cuatro momentos, a escala.](assets/l14_camara.svg){#fig-l14-camara width="100%" fig-alt="Dibujo a escala. A la izquierda, una cámara en el suelo; a 50 metros, a la derecha, una torre vertical de 200 metros. Cuatro líneas de rayas salen de la cámara y llegan a la torre: la del segundo 0, a nivel, al pie de la torre; la del segundo 10, un poco más arriba; la del segundo 20, algo por debajo de la mitad de la torre; y la del segundo 25, cerca de la punta."}
+
+Cada línea de rayas es la mirada de la cámara en un momento. ¿A qué altura llega? La tabla lo dice para cuatro momentos, como si en el lugar de la torre hubiera una pared tan alta como haga falta. (En esta página, un valor redondeado lleva un número fijo de cifras significativas: aquí, 4.)
+
+| segundos | 10 | 20 | 28 | 29 |
+|---|---|---|---|---|
+| altura a la que mira, en metros | 28.87 | 86.60 | 475.7 | 954.1 |
+
+La cámara gira siempre igual de rápido, pero la mirada no sube siempre igual de rápido. En los primeros diez segundos sube 28.87 m. En un solo segundo, del 28 al 29, sube unos 478 metros.
+
+¿A qué altura mira en el segundo 30? ¿Y después? Las secciones 1 a 3 estudian cuatro gráficas en las que pasan cosas así, y la [sección 4](#c4-camara) contesta las dos preguntas.
+
+## 1. Tangente y cotangente
+
+[]{#c1-tangente}**Al lado de $\frac{\pi}{2}$.** La tangente de un número es la altura de su punto terminal entre la primera coordenada (así se definió en la [L12](l12_concept_funciones_trig_reales.qmd#c1-cuatro)):
+
+$$
+\tan x = \frac{\operatorname{sen} x}{\cos x}
+$$
+
+Aquí el número se llama $x$ y la altura de la gráfica se llama $y$, como en las [curvas de la L13](l13_concept_graficas_trig.qmd#c1-simetria). Entre 0 y $\frac{\pi}{2}$ el seno crece y el coseno baja, los dos positivos. Un numerador mayor entre un denominador menor da un cociente mayor: la tangente crece.
+
+¿Hasta dónde? Cerca de $\frac{\pi}{2}$ el seno es casi 1, y el coseno es casi 0 y todavía positivo. Estos cuatro números se acercan a $\frac{\pi}{2} \approx 1.571$ por la izquierda:
+
+| $x$ | $\operatorname{sen} x$ | $\cos x$ | $\tan x$ |
+|---|---|---|---|
+| 1.2 | 0.9320 | 0.3624 | 2.572 |
+| 1.45 | 0.9927 | 0.1205 | 8.238 |
+| 1.54 | 0.9995 | 0.03079 | 32.46 |
+| 1.569 | 1.000 | 0.001796 | 556.7 |
+
+(El último seno es menor que 1: al redondearlo da 1.000.) Un número cercano a 1, dividido entre un número positivo tan pequeño como se quiera, da uno tan grande como se quiera. Se escribe así:
+
+$$
+\tan x \to \infty \quad \text{cuando} \quad x \to \left(\frac{\pi}{2}\right)^-
+$$
+
+Se lee "$\tan x$ crece sin límite cuando $x$ se acerca a $\frac{\pi}{2}$ por la izquierda". El signo $-$ de arriba dice el lado: $x$ se acerca por números menores que $\frac{\pi}{2}$. Un signo $+$ quiere decir por la derecha, y $-\infty$ quiere decir que la función baja sin límite.
+
+::: {.callout-important}
+**$\infty$ no es un número, ni un valor de la función.** En $x = \frac{\pi}{2}$ la tangente no está definida. La flecha dice qué pasa al lado de ese número, no en él.
+:::
+
+La recta $x = \frac{\pi}{2}$ es una **asíntota vertical** de la gráfica, como lo es el eje $y$ en la gráfica de [$y = \log_a x$](../u01_exponenciales_logaritmos/l03_concept_funciones_logaritmicas.qmd#c2-reflejo).
+
+La tangente es una [función impar](l12_concept_funciones_trig_reales.qmd#c4-par-impar): $\tan(-x) = -\tan x$. Por eso a la izquierda de 0 pasa lo mismo, pero hacia abajo:
+
+$$
+\tan x \to -\infty \quad \text{cuando} \quad x \to \left(-\frac{\pi}{2}\right)^+
+$$
+
+Entre las dos rectas la tangente sube todo el camino y pasa por todas las alturas. Estos cinco puntos exactos ayudan a dibujarla:
+
+| $x$ | ${-\dfrac{\pi}{3}}$ | ${-\dfrac{\pi}{4}}$ | $0$ | $\dfrac{\pi}{4}$ | $\dfrac{\pi}{3}$ |
+|---|---|---|---|---|---|
+| $\tan x$ | ${-\sqrt{3}}$ | ${-1}$ | $0$ | $1$ | $\sqrt{3}$ |
+
+![La tangente entre dos asíntotas seguidas, con los cinco puntos.](assets/l14_tangente.svg){#fig-l14-tangente width="100%" fig-alt="Gráfica de y = tan x en rojo, entre las rectas verticales de rayas x = menos pi medios y x = pi medios, con y de menos 5 a 5. La curva viene de muy abajo al lado de la recta izquierda, sube siempre, pasa por el origen y se va hacia arriba al lado de la recta derecha. Tiene cinco puntos negros: en menos pi tercios, a la altura menos raíz de 3; en menos pi cuartos, a la altura menos 1; en el origen; en pi cuartos, a la altura 1; y en pi tercios, a la altura raíz de 3."}
+
+El borde del dibujo corta la curva, pero ella sigue: hacia arriba al lado de la recta derecha y hacia abajo al lado de la izquierda. Se acerca a las dos rectas y no toca ninguna.
+
+### Se repite cada $\pi$ {#c1-periodo}
+
+Media vuelta después, el punto terminal es el [opuesto](l11_concept_circulo_unitario.qmd#c4-simetria): sus dos coordenadas cambian de signo. El cociente de las dos no cambia:
+
+$$
+\frac{-\operatorname{sen} x}{-\cos x} = \frac{\operatorname{sen} x}{\cos x} = \tan x
+$$
+
+Por eso, para todo $x$ en que la tangente está definida,
+
+$$
+\tan(x + \pi) = \tan x
+$$
+
+¿Sirve un número positivo menor que $\pi$? No. Si $0 < p < \pi$, los números $-\frac{p}{2}$ y $\frac{p}{2}$ están los dos entre $-\frac{\pi}{2}$ y $\frac{\pi}{2}$, a distancia $p$ uno del otro. Entre esas dos rectas la tangente sube, así que en esos dos números tiene alturas distintas, y sumar $p$ no la repite. Con $p = \frac{\pi}{2}$, por ejemplo, los números son $-\frac{\pi}{4}$ y $\frac{\pi}{4}$, y las alturas son $-1$ y 1.
+
+El **período de la tangente es $\pi$**, no $2\pi$. Sumar $2\pi$ también la repite, pero no es el menor número que lo hace.
+
+La gráfica completa es, entonces, el tramo entre $-\frac{\pi}{2}$ y $\frac{\pi}{2}$ copiado cada $\pi$. De ahí sale lo demás, con $n$ un número entero cualquiera:
+
+- **Asíntotas:** $x = \frac{\pi}{2} + n\pi$, donde el coseno vale 0.
+
+- **Dominio:** todos los [demás números reales](l12_concept_funciones_trig_reales.qmd#c2-dominio).
+
+- **Rango:** todos los números reales.
+
+- **Simetría:** respecto al origen, porque la tangente es impar.
+
+A la derecha de $\frac{\pi}{2}$ empieza otro tramo, y empieza desde abajo:
+
+$$
+\tan x \to -\infty \quad \text{cuando} \quad x \to \left(\frac{\pi}{2}\right)^+
+$$
+
+Allí el seno sigue siendo casi 1, pero el coseno ya es negativo. Es una sola recta con dos sentidos opuestos: a su izquierda la tangente crece sin límite, y a su derecha baja sin límite.
+
+### La cotangente {#c1-cotangente}
+
+En la cotangente el seno pasa a ser el denominador:
+
+$$
+\cot x = \frac{\cos x}{\operatorname{sen} x}
+$$
+
+Sus asíntotas están donde el seno vale 0: en $x = n\pi$, con $n$ entero. Media vuelta después también cambian de signo las dos coordenadas, y el cociente queda igual:
+
+$$
+\cot(x + \pi) = \cot x
+$$
+
+El tramo que conviene dibujar va de una asíntota a la siguiente, de 0 a $\pi$. En ese tramo el seno es positivo, y el signo del cociente lo decide el coseno:
+
+- Al lado de 0, por la derecha, el coseno es casi 1 y el seno es pequeño: $\cot x \to \infty$ cuando $x \to 0^+$.
+- Al lado de $\pi$, por la izquierda, el coseno es casi $-1$ y el seno es pequeño: $\cot x \to -\infty$ cuando $x \to \pi^-$.
+
+En medio, la cotangente baja. Donde la tangente está definida y no vale 0, la cotangente es su recíproca, y el recíproco de un número que crece sin cambiar de signo se hace menor. Eso pasa de 0 a $\frac{\pi}{2}$, con números positivos, y de $\frac{\pi}{2}$ a $\pi$, con números negativos. Entre los dos pedazos, en $\frac{\pi}{2}$, la cotangente vale 0. Tres puntos:
+
+| $x$ | $\dfrac{\pi}{4}$ | $\dfrac{\pi}{2}$ | $\dfrac{3\pi}{4}$ |
+|---|---|---|---|
+| $\cot x$ | $1$ | $0$ | ${-1}$ |
+
+En $\frac{\pi}{2}$, donde la cotangente vale 0, la tangente tiene su asíntota.
+
+El período de la cotangente también es $\pi$. Si $0 < p < \pi$, los números $\frac{\pi}{2} - \frac{p}{2}$ y $\frac{\pi}{2} + \frac{p}{2}$ están los dos entre 0 y $\pi$, y la cotangente, que allí baja todo el camino, tiene en ellos alturas distintas. Su rango es todos los números reales, y su gráfica es simétrica respecto al origen, porque la cotangente también es [impar](l12_concept_funciones_trig_reales.qmd#c4-par-impar).
+
+![La tangente, arriba, y la cotangente, abajo. En trazo grueso, el tramo que se repite cada $\pi$.](assets/l14_tan_cot.svg){#fig-l14-tan-cot .figura-alta width="100%" fig-alt="Dos gráficas en rojo, una sobre la otra, con x de menos 3 pi medios a 5 pi medios y con y de menos 4 a 4. Arriba, y = tan x: tramos que suben, separados por rectas verticales de rayas en menos 3 pi medios, menos pi medios, pi medios, 3 pi medios y 5 pi medios; corta el eje x en menos pi, 0, pi y 2 pi, y el tramo entre menos pi medios y pi medios es grueso. Abajo, y = cot x: tramos que bajan, separados por rectas de rayas en menos pi, 0, pi y 2 pi; corta el eje x en menos 3 pi medios, menos pi medios, pi medios, 3 pi medios y 5 pi medios, y el tramo entre 0 y pi es grueso."}
+
+Los tramos de la tangente suben y los de la cotangente bajan. Cada una tiene sus asíntotas donde la otra corta el eje $x$.
+
+## 2. Cosecante y secante
+
+[]{#c2-reciproco}**Alturas recíprocas.** Las dos funciones que faltan son [recíprocas](l12_concept_funciones_trig_reales.qmd#c1-cuatro) del seno y del coseno:
+
+$$
+\begin{aligned}
+\csc x &= \frac{1}{\operatorname{sen} x} \\[6pt]
+\sec x &= \frac{1}{\cos x}
+\end{aligned}
+$$
+
+Cada altura de estas gráficas es, pues, la recíproca de una altura de las [curvas de la L13](l13_concept_graficas_trig.qmd#c1-cinco). Y del recíproco se sabe esto:
+
+- El de 1 es 1, y el de $-1$ es $-1$.
+- El de un número cercano a 0 queda lejos de 0, con el mismo signo.
+- El 0 no tiene recíproco.
+
+Por eso la cosecante se dibuja sobre la gráfica del seno. Donde el seno vale 1 o $-1$, las dos se tocan. Donde el seno se acerca a 0, la cosecante se aleja de 0 sin límite. Donde el seno vale 0, hay una asíntota.
+
+| $x$ | $0.1$ | $\dfrac{\pi}{6}$ | $\dfrac{\pi}{2}$ | $\dfrac{5\pi}{6}$ |
+|---|---|---|---|---|
+| $\operatorname{sen} x$ | 0.09983 | $\dfrac{1}{2}$ | $1$ | $\dfrac{1}{2}$ |
+| $\csc x$ | 10.02 | $2$ | $1$ | $2$ |
+
+![La cosecante (rojo) sobre el seno (azul, de rayas), entre $0$ y $2\pi$.](assets/l14_reciproco.svg){#fig-l14-reciproco width="100%" fig-alt="Entre x = 0 y x = 2 pi, con y de menos 4 a 4: la curva y = sen x en azul, de rayas, y la curva y = csc x en rojo. Hay rectas verticales de rayas en 0, pi y 2 pi. Entre 0 y pi la curva roja está por encima de la azul, tiene forma de U y la toca en pi medios, a la altura 1. Entre pi y 2 pi está por debajo, tiene forma de U invertida y la toca en 3 pi medios, a la altura menos 1. En pi sextos, una línea de puntos vertical va de la altura un medio, en la curva azul, a la altura 2, en la roja."}
+
+La línea de puntos une, en $x = \frac{\pi}{6}$, la altura del seno, $\frac{1}{2}$, con su recíproca, 2.
+
+Al lado de $\pi$, por la izquierda, el seno es positivo y se acerca a 0, así que $\csc x \to \infty$ cuando $x \to \pi^-$. Del otro lado de $\pi$, la figura muestra la cosecante hacia abajo. ¿Qué signos lo explican? Lo pregunta el [Ejercicio 2 de la página de ejercicios](l14_exercises_mas_graficas_trig.qmd#ejercicio-2-intermedio).
+
+### Las ramas de la cosecante y la secante {#c2-ramas}
+
+Cada pedazo de gráfica entre dos asíntotas seguidas se llama **rama**, también en la tangente y la cotangente. Las ramas de la cosecante y de la secante dejan una franja sin alturas. Como $-1 \leq \operatorname{sen} x \leq 1$, un recíproco positivo nunca es menor que 1 y uno negativo nunca es mayor que $-1$. Con el coseno pasa lo mismo. El rango de las dos funciones es
+
+$$
+\left(-\infty, -1\right] \cup \left[1, \infty\right)
+$$
+
+Una vuelta después, el seno y el coseno son los mismos, y sus recíprocos también:
+
+$$
+\begin{aligned}
+\csc(x + 2\pi) &= \csc x \\
+\sec(x + 2\pi) &= \sec x
+\end{aligned}
+$$
+
+El número $\pi$ ya no sirve: media vuelta después la altura es la opuesta, y donde había una rama que se abre hacia arriba hay una que se abre hacia abajo. Tampoco sirve otro número positivo menor que $2\pi$. La cosecante vale 1 solo donde el seno vale 1, y eso pasa una vez en cada vuelta. Con la secante y el coseno es igual. El **período de las dos es $2\pi$**.
+
+- **Asíntotas:** las de la cosecante están en $x = n\pi$, como las de la cotangente, porque las dos tienen el seno en el denominador. Las de la secante están en $x = \frac{\pi}{2} + n\pi$, como las de la tangente, porque las dos tienen el coseno. En los dos casos, $n$ es un número entero.
+
+- **Simetría:** la cosecante es impar, y su gráfica es simétrica respecto al origen. La secante es [par](l12_concept_funciones_trig_reales.qmd#c4-par-impar), y la suya es simétrica respecto al eje $y$.
+
+De 0 a $2\pi$, la cosecante toca al seno en $\left(\frac{\pi}{2}, 1\right)$ y $\left(\frac{3\pi}{2}, -1\right)$, y la secante toca al coseno en $(0, 1)$, $(\pi, -1)$ y $(2\pi, 1)$.
+
+![La cosecante sobre el seno, arriba, y la secante sobre el coseno, abajo.](assets/l14_csc_sec.svg){#fig-l14-csc-sec .figura-alta width="100%" fig-alt="Dos gráficas, una sobre la otra, con x de menos 3 pi medios a 5 pi medios y con y de menos 4 a 4. Arriba, y = csc x en rojo sobre y = sen x en azul, de rayas, con rectas verticales de rayas en menos pi, 0, pi y 2 pi. Abajo, y = sec x en rojo sobre y = cos x en azul, de rayas, con rectas verticales de rayas en menos 3 pi medios, menos pi medios, pi medios, 3 pi medios y 5 pi medios. En las dos, las ramas se abren una hacia arriba y la siguiente hacia abajo, y un punto negro marca dónde cada rama toca la curva azul: a la altura 1 las de arriba y a la altura menos 1 las de abajo."}
+
+Las ramas se turnan: una hacia arriba, la siguiente hacia abajo. Las de arriba tocan la curva azul en un máximo de ella, y las de abajo, en un mínimo.
+
+## 3. Curvas cambiadas
+
+[]{#c3-altura}**La altura: $a$ y $c$.** Las cuatro gráficas se cambian con los mismos cuatro números que las de la L13: $a$, $k$, $b$ y $c$. En toda la sección, $a \neq 0$ y $k > 0$. Para la altura, el orden es [el de siempre](l13_concept_graficas_trig.qmd#c2-vertical): cada altura se multiplica por $a$ y después se le suma $c$. Son el alargamiento o acortamiento, la reflexión y el desplazamiento de la [L01](../u01_exponenciales_logaritmos/l01_concept_funciones_exponenciales.qmd#c3-transformaciones).
+
+Las asíntotas no se mueven con $a$ ni con $c$. Donde la tangente no está definida, multiplicar o sumar no la define.
+
+La tangente y la cotangente no tienen máximo ni mínimo, así que **no tienen amplitud**. ¿Dónde se ve $a$, entonces? A mitad de camino entre el punto del medio y cada asíntota. Allí la función sin cambiar vale 1 o $-1$, y la cambiada, $c + a$ o $c - a$. Si $a < 0$, la tangente baja y la cotangente sube. El rango sigue siendo todos los números reales.
+
+**Ejemplo.** En $y = -2\tan x + 1$, $a = -2$ y $c = 1$. Una fila para cada paso:
+
+| $x$ | ${-\dfrac{\pi}{4}}$ | $0$ | $\dfrac{\pi}{4}$ |
+|---|---|---|---|
+| $\tan x$ | ${-1}$ | $0$ | $1$ |
+| ${-2\tan x}$ | $2$ | $0$ | ${-2}$ |
+| ${-2\tan x + 1}$ | $3$ | $1$ | ${-1}$ |
+
+Los tres puntos son $\left(-\frac{\pi}{4}, 3\right)$, $(0, 1)$ y $\left(\frac{\pi}{4}, -1\right)$.
+
+![La tangente (azul) y $y = -2\tan x + 1$ (rojo), entre las mismas asíntotas.](assets/l14_altura.svg){#fig-l14-altura width="100%" fig-alt="Entre las rectas verticales de rayas x = menos pi medios y x = pi medios: en azul fino, y = tan x, que sube y pasa por el origen; en rojo, y = menos 2 tan x más 1, que baja. La roja tiene tres puntos negros: en menos pi cuartos, a la altura 3; en 0, a la altura 1; y en pi cuartos, a la altura menos 1. Una recta horizontal gris de rayas marca y = 1."}
+
+Las dos curvas comparten las asíntotas. La roja baja, porque $a < 0$, y su punto del medio está en la recta $y = 1$.
+
+### Tangente y cotangente: $k$ y $b$ {#c3-tangente}
+
+La tangente dibuja un período mientras $x$ va de $-\frac{\pi}{2}$ a $\frac{\pi}{2}$. En $y = a\tan k(x - b) + c$, lo que está dentro es $k(x - b)$, así que la curva dibuja un período mientras **lo de dentro** va de $-\frac{\pi}{2}$ a $\frac{\pi}{2}$. Para eso, $x - b$ va de $-\frac{\pi}{2k}$ a $\frac{\pi}{2k}$. Quedan:
+
+$$
+\text{período } \frac{\pi}{k}, \qquad \text{asíntotas } x = b - \frac{\pi}{2k} \ \text{ y } \ x = b + \frac{\pi}{2k}
+$$
+
+Hay medio período de $b$ a cada asíntota. En $y = a\cot k(x - b) + c$, lo de dentro va de 0 a $\pi$. El período es el mismo, y el tramo empieza en $b$:
+
+$$
+\text{período } \frac{\pi}{k}, \qquad \text{asíntotas } x = b \ \text{ y } \ x = b + \frac{\pi}{k}
+$$
+
+Entre las dos asíntotas bastan tres puntos, el del medio y los dos que están a mitad de camino hacia cada asíntota:
+
+| Altura | a la izquierda | en el medio | a la derecha |
+|---|---|---|---|
+| tangente | ${c - a}$ | $c$ | ${c + a}$ |
+| cotangente | ${c + a}$ | $c$ | ${c - a}$ |
+
+El dibujo se hace en este orden:
+
+1. Si dentro hay una suma, [saca $k$ como factor](l13_concept_graficas_trig.qmd#c3-factorizar).
+2. Halla el período, $\frac{\pi}{k}$, y el desfase, $b$.
+3. Halla las dos asíntotas. Para la tangente están a medio período a cada lado de $b$. Para la cotangente están en $b$ y en $b$ más un período.
+4. Marca el punto del medio, a la altura $c$.
+5. Marca los dos puntos a mitad de camino hacia cada asíntota, con las alturas de la tabla.
+6. Traza la curva.
+
+**Ejemplo 1.** $y = 2\tan \frac{\pi}{6}x$. Aquí $a = 2$, $k = \frac{\pi}{6}$, $b = 0$ y $c = 0$. El período es
+
+$$
+\frac{\pi}{k} = \pi \div \frac{\pi}{6} = \pi \cdot \frac{6}{\pi} = 6
+$$
+
+Medio período es 3, y las asíntotas son $x = -3$ y $x = 3$. El punto del medio es $(0, 0)$. A mitad de camino están $x = -\frac{3}{2}$, con altura $-2$, y $x = \frac{3}{2}$, con altura 2: los puntos $\left(-\frac{3}{2}, -2\right)$ y $\left(\frac{3}{2}, 2\right)$.
+
+**Ejemplo 2.** $y = 3\cot\left(2x - \frac{\pi}{4}\right)$. Dentro hay una suma, así que primero va el factor:
+
+$$
+y = 3\cot\left(2x - \frac{\pi}{4}\right) = 3\cot 2\left(x - \frac{\pi}{8}\right)
+$$
+
+El desfase es $\frac{\pi}{8}$ y el período es $\frac{\pi}{2}$. Es una cotangente: la primera asíntota es $x = \frac{\pi}{8}$, y la segunda está un período después:
+
+$$
+\frac{\pi}{8} + \frac{\pi}{2} = \frac{5\pi}{8}
+$$
+
+Los tres puntos parten el tramo en cuatro pedazos iguales, cada uno de $\frac{\pi}{8}$. Como $a = 3$ y $c = 0$, son $\left(\frac{\pi}{4}, 3\right)$, $\left(\frac{3\pi}{8}, 0\right)$ y $\left(\frac{\pi}{2}, -3\right)$.
+
+![Un período de cada ejemplo: dos asíntotas y tres puntos.](assets/l14_tan_k.svg){#fig-l14-tan-k width="100%" fig-alt="Dos paneles. A la izquierda, y = 2 tan de pi sextos de x: entre las rectas de rayas x = menos 3 y x = 3, una curva roja que sube, con puntos negros en (menos 3 medios, menos 2), (0, 0) y (3 medios, 2). A la derecha, y = 3 cot 2 (x menos pi octavos): entre las rectas de rayas x = pi octavos y x = 5 pi octavos, una curva roja que baja, con puntos negros en (pi cuartos, 3), (3 pi octavos, 0) y (pi medios, menos 3)."}
+
+En la tangente, $b$ es la $x$ del punto del medio. En la cotangente, $b$ es la primera asíntota.
+
+### Cosecante y secante: la curva guía {#c3-secante}
+
+La cosecante se dibujó sobre el seno, y la secante, sobre el coseno. Con las curvas cambiadas se hace igual. La **curva guía** de $y = a\csc k(x - b) + c$ es $y = a\operatorname{sen} k(x - b) + c$, y la de $y = a\sec k(x - b) + c$ es $y = a\cos k(x - b) + c$: los mismos cuatro números, con el seno o el coseno.
+
+1. Si hace falta, saca $k$ como factor.
+2. Dibuja la guía con rayas, con sus [cinco puntos](l13_concept_graficas_trig.qmd#c2-cinco).
+3. Pon una asíntota donde la guía corta su línea central, $y = c$. Allí el seno o el coseno vale 0.
+4. Marca los puntos donde la guía tiene un máximo o un mínimo.
+5. Desde cada uno traza una rama, que toca la guía en ese punto y se aleja de la línea central.
+
+Donde la guía tiene un máximo o un mínimo, el seno o el coseno vale 1 o $-1$. Su recíproco es ese mismo número, y los mismos $a$ y $c$ dan la misma altura. Solo 1 y $-1$ son iguales a su recíproco: por eso la curva toca su guía justo ahí, y en ningún otro punto. Con $a = 3$ y $c = 0$, por ejemplo, las dos están a la altura 3 en el máximo de la guía: ya no son alturas recíprocas.
+
+De la guía se leen también el período y el rango:
+
+$$
+\text{período } \frac{2\pi}{k}, \qquad \text{rango } \left(-\infty, c - |a|\right] \cup \left[c + |a|, \infty\right)
+$$
+
+El período es el de la guía. El rango es lo que la guía deja fuera, más las dos alturas de sus extremos, $c - |a|$ y $c + |a|$. El número $|a|$ es la amplitud de la guía, no de la curva: la cosecante y la secante tampoco tienen amplitud.
+
+**Ejemplo 1.** $y = 3\csc \frac{\pi}{4}x$. La guía es $y = 3\operatorname{sen} \frac{\pi}{4}x$, con período
+
+$$
+\frac{2\pi}{k} = 2\pi \div \frac{\pi}{4} = 2\pi \cdot \frac{4}{\pi} = 8
+$$
+
+Sus cinco puntos están en $x = 0, 2, 4, 6, 8$. Corta su línea central, el eje $x$, en 0, 4 y 8, y ahí van las asíntotas: $x = 0$, $x = 4$ y $x = 8$. Tiene su máximo en $(2, 3)$, de donde sale una rama hacia arriba, y su mínimo en $(6, -3)$, de donde sale una hacia abajo.
+
+**Ejemplo 2.** $y = -3\sec\left(4x - \frac{\pi}{2}\right) + 1$. Primero, el factor:
+
+$$
+y = -3\sec\left(4x - \frac{\pi}{2}\right) + 1 = -3\sec 4\left(x - \frac{\pi}{8}\right) + 1
+$$
+
+El desfase es $\frac{\pi}{8}$, el período es $\frac{2\pi}{4} = \frac{\pi}{2}$ y su cuarta parte es $\frac{\pi}{8}$. La guía es $y = -3\cos 4\left(x - \frac{\pi}{8}\right) + 1$, con línea central $y = 1$:
+
+| $x$ | $\dfrac{\pi}{8}$ | $\dfrac{\pi}{4}$ | $\dfrac{3\pi}{8}$ | $\dfrac{\pi}{2}$ | $\dfrac{5\pi}{8}$ |
+|---|---|---|---|---|---|
+| guía | ${-2}$ | $1$ | $4$ | $1$ | ${-2}$ |
+| secante cambiada | toca | asíntota | toca | asíntota | toca |
+
+Las asíntotas son $x = \frac{\pi}{4}$ y $x = \frac{\pi}{2}$. La curva toca su guía en $\left(\frac{\pi}{8}, -2\right)$, $\left(\frac{3\pi}{8}, 4\right)$ y $\left(\frac{5\pi}{8}, -2\right)$. Como $a < 0$, la primera rama se abre hacia abajo. El rango es $\left(-\infty, -2\right] \cup \left[4, \infty\right)$.
+
+![Un período de cada ejemplo (rojo) sobre su curva guía (azul, de rayas).](assets/l14_sec_k.svg){#fig-l14-sec-k width="100%" fig-alt="Dos paneles. A la izquierda, y = 3 csc de pi cuartos de x, en rojo, sobre su guía azul de rayas, una curva seno de altura 3: rectas verticales de rayas en 0, 4 y 8, una rama hacia arriba que toca la guía en (2, 3) y una hacia abajo que la toca en (6, menos 3). A la derecha, y = menos 3 sec 4 (x menos pi octavos) más 1, en rojo, sobre su guía azul, y la recta y = 1 gris de rayas: rectas verticales de rayas en pi cuartos y pi medios, una rama completa hacia arriba que toca la guía en (3 pi octavos, 4), y media rama hacia abajo a cada extremo, con los puntos (pi octavos, menos 2) y (5 pi octavos, menos 2)."}
+
+En el segundo panel el período empieza en la mitad de una rama y termina en la mitad de otra: $b$ es un número donde la secante toca su guía, no una asíntota.
+
+### De la gráfica a la ecuación {#c3-leer}
+
+En las cuatro funciones el denominador es un seno o un coseno de $k(x - b)$, y vale 0 cada media vuelta, es decir, cada vez que lo de dentro avanza $\pi$. Entonces $x$ avanza $\frac{\pi}{k}$: esa es la distancia entre dos asíntotas seguidas. De la distancia sale $k$:
+
+$$
+k = \frac{\pi}{\text{distancia}}
+$$
+
+En una tangente o una cotangente, esa distancia es el período. En una cosecante o una secante es **la mitad** del período, porque la rama siguiente se abre hacia el otro lado.
+
+Después de $k$ se escoge la función:
+
+| Lo que se ve | Función | Dónde está $b$ |
+|---|---|---|
+| cada rama pasa por todas las alturas | tangente | en el punto del medio |
+| cada rama pasa por todas las alturas | cotangente | en una asíntota |
+| hay una franja sin alturas | secante | en el punto más bajo o más alto de una rama |
+| hay una franja sin alturas | cosecante | en una asíntota |
+
+El signo de $a$ se ve en las ramas. Con $a > 0$, la tangente sube y la cotangente baja. En la secante, la rama que tiene su punto más bajo o más alto en $x = b$ se abre hacia arriba; en la cosecante, se abre hacia arriba la rama que empieza en $x = b$, a su derecha. Con $a < 0$ es al revés.
+
+Quedan $c$ y $|a|$, que se leen en las alturas. Al final se comprueba un punto.
+
+![Dos curvas sin ecuación.](assets/l14_leer.svg){#fig-l14-leer width="100%" fig-alt="Dos paneles con curvas rojas y rectas verticales de rayas. A la izquierda, ramas que suben, con rectas de rayas en menos 1, 3 y 7; la rama entre menos 1 y 3 tiene marcados los puntos (1, 0) y (2, 3). A la derecha, ramas que se abren una hacia arriba y la siguiente hacia abajo, con rectas de rayas en menos 1 medio, 5 medios, 11 medios y 17 medios; está marcado el punto más bajo de una rama, (1, 5), y el más alto de la siguiente, (4, menos 1)."}
+
+**Ejemplo 1, a la izquierda.** Las asíntotas $x = -1$ y $x = 3$ son seguidas, a distancia 4. Cada rama pasa por todas las alturas, así que el período es 4 y $k = \frac{\pi}{4}$. La curva sube: sirve una tangente con $a > 0$. El punto del medio es $(1, 0)$, de modo que $b = 1$ y $c = 0$. El punto $(2, 3)$ está a mitad de camino entre el del medio y la asíntota $x = 3$. Allí la altura es $c + a$, y $a = 3$. La ecuación es
+
+$$
+y = 3\tan \frac{\pi}{4}(x - 1)
+$$
+
+Comprobación en $x = 2$: $3\tan \frac{\pi}{4} = 3$.
+
+**Ejemplo 2, a la derecha.** Hay una franja sin alturas, entre el punto más bajo de una rama, $(1, 5)$, y el más alto de la siguiente, $(4, -1)$. La línea central de la guía está a mitad de camino entre esas dos alturas, y $|a|$ es la mitad de lo que las separa:
+
+$$
+\begin{aligned}
+c &= \frac{5 + (-1)}{2} = 2 \\[6pt]
+|a| &= \frac{5 - (-1)}{2} = 3
+\end{aligned}
+$$
+
+De un punto al otro hay medio período: $4 - 1 = 3$. El período es 6 y $k = \frac{2\pi}{6} = \frac{\pi}{3}$. En $x = 1$ una rama tiene su punto más bajo, así que sirve una secante con $b = 1$. Esa rama se abre hacia arriba, y por eso $a = 3$, positivo:
+
+$$
+y = 3\sec \frac{\pi}{3}(x - 1) + 2
+$$
+
+Las asíntotas a los lados de la segunda rama son $x = \frac{5}{2}$ y $x = \frac{11}{2}$. La distancia entre ellas es 3, medio período, y da el mismo $k$. Comprobación en $x = 4$, donde lo de dentro vale $\pi$:
+
+$$
+3\sec \pi + 2 = 3(-1) + 2 = -1
+$$
+
+Otras ecuaciones dan estas mismas curvas, como pasaba con las [de la L13](l13_concept_graficas_trig.qmd#c3-leer).
+
+## 4. Hasta dónde sirve la fórmula
+
+[]{#c4-camara}**La cámara: la respuesta.** ¿A qué altura mira la cámara del [comienzo](#por-que-importa)? Toma un número $t$ entre 0 y $\frac{\pi}{2}$, y la recta que va del origen a su punto terminal, $(\cos t, \operatorname{sen} t)$. Mientras avanza $\cos t$, esa recta sube $\operatorname{sen} t$. Por cada metro que avanza, entonces, sube $\frac{\operatorname{sen} t}{\cos t}$ metros, que es $\tan t$. La mirada de la cámara es una recta así: avanza 50 m hasta la torre, y sube $50\tan t$.
+
+Falta saber cuál es $t$ en cada segundo. La cámara gira siempre igual de rápido, y $t$ pasa de 0, a nivel, a $\frac{\pi}{2}$, hacia arriba, en 30 segundos. En cada segundo aumenta $\frac{\pi}{2} \div 30 = \frac{\pi}{60}$, y después de $x$ segundos es $t = \frac{\pi}{60}x$. La altura, en metros, es
+
+$$
+y = 50\tan \frac{\pi}{60}x
+$$
+
+El período de esta curva es $\pi \div \frac{\pi}{60} = 60$, y su primera asíntota a la derecha de 0 está medio período después, en $x = 30$. Esa es la respuesta: **en el segundo 30 la cámara no mira a ninguna altura**, por alta que sea la pared. Ante una pared tan alta como haga falta, la fórmula sirve para $0 \leq x < 30$.
+
+![La altura a la que mira la cámara, en metros, contra el tiempo, en segundos.](assets/l14_camara_grafica.svg){#fig-l14-camara-grafica width="100%" fig-alt="Gráfica de y = 50 tan de pi sesentavos de x, en rojo, con el tiempo de 0 a 30 segundos y la altura de 0 a 1000 metros. La curva sale del origen, sube despacio hasta el segundo 20 y luego cada vez más rápido, pegada a la recta vertical de rayas x = 30. Tiene cuatro puntos negros, en los segundos 10, 20, 28 y 29; los dos primeros quedan muy por debajo de los otros dos. Una recta horizontal marrón, de rayas, marca los 200 metros de la torre, y la curva la cruza entre los segundos 20 y 28."}
+
+La tabla del comienzo son cuatro puntos de esta gráfica. En un solo segundo, del 28 al 29, la mirada sube más que en los diez primeros juntos, porque está al lado de la asíntota.
+
+**Ante la torre.** La torre no es tan alta como haga falta: mide 200 m. En el segundo 25 la cámara mira a 186.6 m, y en el 26 miraría a 235.2 m. La mirada pasa por encima de la punta poco después del segundo 25, y para la torre la fórmula sirve solo hasta ahí. Es la misma fórmula con dos intervalos distintos, porque son dos situaciones distintas.
+
+**Después de la asíntota.** Poco antes de ella, en 29.9 segundos, la fórmula da 9549 m. Un segundo después de ella, en 31, da $-954.1$. Si la cámara sigue girando, en ese momento ya mira hacia atrás, donde no hay torre, y esa altura negativa no significa nada.
+
+::: {.callout-important}
+**La fórmula sigue; la situación, no.** Para saber en qué intervalo sirve una fórmula con asíntotas, pregunta qué puede pasar en la situación. La fórmula sola no lo dice.
+:::
+
+## Para leer después {#leer-despues}
+
+### ¿Cuatro gráficas o dos?
+
+Un cuarto de vuelta lleva el punto $(\cos x, \operatorname{sen} x)$ al punto $(-\operatorname{sen} x, \cos x)$ (está en la [L13](l13_concept_graficas_trig.qmd#c1-simetria)). Leído en las dos coordenadas:
+
+$$
+\begin{aligned}
+\operatorname{sen}\left(x + \frac{\pi}{2}\right) &= \cos x \\[6pt]
+\cos\left(x + \frac{\pi}{2}\right) &= -\operatorname{sen} x
+\end{aligned}
+$$
+
+**La secante es una cosecante movida.** El recíproco de la primera igualdad es
+
+$$
+\csc\left(x + \frac{\pi}{2}\right) = \sec x
+$$
+
+La gráfica de la secante es la de la cosecante movida $\frac{\pi}{2}$ hacia la izquierda. Por ejemplo, en $x = \frac{\pi}{3}$ la secante vale 2. Un cuarto de vuelta después está $\frac{5\pi}{6}$, y allí la cosecante vale 2.
+
+**La cotangente es una tangente movida y reflejada.** El cociente de las dos igualdades es
+
+$$
+\tan\left(x + \frac{\pi}{2}\right) = \frac{\cos x}{-\operatorname{sen} x} = -\cot x
+$$
+
+y, al cambiar el signo de los dos lados,
+
+$$
+\cot x = -\tan\left(x + \frac{\pi}{2}\right)
+$$
+
+La gráfica de la cotangente es la de la tangente movida $\frac{\pi}{2}$ hacia la izquierda y reflejada en el eje $x$. La reflexión hace falta: las ramas de la tangente suben y las de la cotangente bajan, y mover una curva no cambia eso.
+
+Así que con dos gráficas basta. Y una curva cambiada tiene ecuaciones con cualquiera de las dos funciones de su pareja: tangente y cotangente, o cosecante y secante.
+
+## Errores comunes {#errores-comunes}
+
+- **Usar $\frac{2\pi}{k}$ en una tangente.** El período de $y = 2\tan \frac{\pi}{6}x$ es $\pi \div \frac{\pi}{6} = 6$, no 12. La tangente y la cotangente se repiten cada media vuelta, y su período es $\frac{\pi}{k}$.
+
+- **Darle a la cosecante el rango de su guía.** El rango de $y = 3\csc \frac{\pi}{4}x$ es $\left(-\infty, -3\right] \cup \left[3, \infty\right)$, no $[-3, 3]$. La altura 3 es la más baja de una rama que se abre hacia arriba, no un máximo de la curva.
+
+- **Unir dos ramas a través de la asíntota,** como si la tangente bajara de $\infty$ a $-\infty$. En $x = \frac{\pi}{2}$ la tangente no tiene ninguna altura. Una rama se va hacia arriba a un lado y otra viene desde abajo al otro, sin línea que las una.
+
+- **Poner una asíntota en el desfase de una tangente.** En $y = \tan\left(x - \frac{\pi}{3}\right)$ el desfase es $\frac{\pi}{3}$, y ahí la altura es 0: es el punto del medio. Las asíntotas a sus lados son $x = -\frac{\pi}{6}$ y $x = \frac{5\pi}{6}$. Entre las dos funciones, la que tiene una asíntota en su desfase es la cotangente.
+
+## Pregunta frecuente {#pregunta-frecuente}
+
+**¿Por qué mi graficador dibuja una línea en la asíntota?** Un graficador halla la altura en muchos números $x$, uno al lado del otro, y algunos unen cada punto con el siguiente. Si uno de esos números cae antes de $\frac{\pi}{2}$ y el siguiente cae después, el graficador une un punto muy alto con uno muy bajo. En 1.56, por ejemplo, la tangente vale 92.62, y en 1.58 vale $-108.6$.
+
+Esa línea casi vertical no es parte de la gráfica. Tampoco es una asíntota dibujada a propósito. Cuando veas una, mira en qué $x$ está y pregunta si el denominador vale 0 entre los dos puntos. Aquí es el coseno, que vale 0 en $\frac{\pi}{2}$.
+
+## Ejercicios
+
+- En la [página de ejercicios](l14_exercises_mas_graficas_trig.qmd):
+    - [Asíntotas y gráficas básicas](l14_exercises_mas_graficas_trig.qmd#sec-asintotas) (Ejercicios 1 a 3): quién tiene una asíntota, hacia arriba o hacia abajo, y rectas que cortan las gráficas.
+    - [Tangente y cotangente](l14_exercises_mas_graficas_trig.qmd#sec-tangente) (Ejercicios 4 a 6): dos asíntotas y tres puntos, curvas movidas, y dos curvas sin ecuación.
+    - [Cosecante y secante](l14_exercises_mas_graficas_trig.qmd#sec-secante) (Ejercicios 7 a 9): sobre la curva guía, curvas movidas, y una ecuación desde una rama y desde un rango.
+    - [Comparar curvas](l14_exercises_mas_graficas_trig.qmd#sec-comparar) (Ejercicios 10 a 12): un signo dentro y un valor absoluto, si dos ecuaciones dan la misma curva, y curvas que se tocan y curvas que no.
+    - [Situaciones](l14_exercises_mas_graficas_trig.qmd#sec-situaciones) (Ejercicios 13 y 14): la distancia que hay que enfocar, y cruzar el canal.
+    - [Juicio](l14_exercises_mas_graficas_trig.qmd#sec-juicio) (Ejercicio 15): ocho afirmaciones.
+    - [Casos especiales y errores comunes](l14_exercises_mas_graficas_trig.qmd#sec-casos).
+- **Ejercicios del texto:** sección 5.4, impares 1-57.
+
+## Resumen
+
+En la tabla, $n$ es un número entero, $a \neq 0$ y $k > 0$. La curva cambiada tiene la función de su fila: en la primera, $y = a\tan k(x - b) + c$.
+
+| Función | Período | Asíntotas | Rango | Un período de la curva cambiada |
+|---|---|---|---|---|
+| $\tan x$ | $\pi$ | ${x = \dfrac{\pi}{2} + n\pi}$ | todos los números reales | entre ${x = b - \frac{\pi}{2k}}$ y ${x = b + \frac{\pi}{2k}}$ |
+| $\cot x$ | $\pi$ | ${x = n\pi}$ | todos los números reales | entre ${x = b}$ y ${x = b + \frac{\pi}{k}}$ |
+| $\csc x$ | $2\pi$ | ${x = n\pi}$ | ${\left(-\infty, -1\right] \cup \left[1, \infty\right)}$ | de ${x = b}$ a ${x = b + \frac{2\pi}{k}}$, sobre la guía |
+| $\sec x$ | $2\pi$ | ${x = \dfrac{\pi}{2} + n\pi}$ | ${\left(-\infty, -1\right] \cup \left[1, \infty\right)}$ | de ${x = b}$ a ${x = b + \frac{2\pi}{k}}$, sobre la guía |
+
+- **Distancia entre dos asíntotas seguidas:** $\frac{\pi}{k}$ en las cuatro. Es el período en la tangente y la cotangente, y la mitad del período en la cosecante y la secante.
+
+- **Las flechas:** $f(x) \to \infty$ cuando $x \to p^-$ dice que $f(x)$ crece sin límite cuando $x$ se acerca a $p$ por la izquierda. Con $p^+$, por la derecha; con $-\infty$, baja sin límite.
+
+## Ideas clave
+
+- La tangente y la secante tienen una asíntota vertical donde el coseno vale 0; la cotangente y la cosecante, donde el seno vale 0. A cada lado de la asíntota la función crece sin límite o baja sin límite, y el signo del cociente dice cuál de las dos. $\infty$ no es un valor de la función: en la asíntota no está definida.
+- La tangente y la cotangente tienen período $\pi$ y rango de todos los números reales. En $y = a\tan k(x - b) + c$ y en $y = a\cot k(x - b) + c$, con $a \neq 0$ y $k > 0$, el período es $\frac{\pi}{k}$. Un período se dibuja con dos asíntotas y tres puntos: la tangente tiene su punto medio en $x = b$; la cotangente, una asíntota.
+- La cosecante y la secante tienen período $2\pi$, y sus alturas son las recíprocas de las del seno y del coseno. Para dibujar $y = a\csc k(x - b) + c$ o $y = a\sec k(x - b) + c$, con $a \neq 0$ y $k > 0$, se traza primero la curva guía, con seno o con coseno: hay asíntotas donde corta su línea central, y ramas que la tocan en sus máximos y mínimos. El período es $\frac{2\pi}{k}$ y el rango, $\left(-\infty, c - |a|\right] \cup \left[c + |a|, \infty\right)$.
+- En las cuatro funciones, dos asíntotas seguidas están a distancia $\frac{\pi}{k}$. En la tangente y la cotangente esa distancia es el período; en la cosecante y la secante, la mitad del período.
+- Una fórmula con una de estas cuatro funciones puede dar números donde la situación ya no existe. El intervalo en que sirve se decide con la situación. La fórmula de la cámara sirve hasta la asíntota, sin llegar a ella, ante una pared tan alta como haga falta; ante la torre de 200 m, solo hasta que la mirada pasa la punta, que es antes. Justo después de la asíntota da alturas negativas que no significan nada.
+
+## Lecturas adicionales
+
+- **Texto del curso:** Stewart, Redlin y Watson, *Precálculo*, sexta edición, sección 5.4 (gráficas de tangente, cotangente, cosecante y secante).

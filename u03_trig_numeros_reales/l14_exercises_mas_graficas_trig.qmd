@@ -1,0 +1,1809 @@
+---
+title: "Gráficas de tangente, cotangente, cosecante y secante: ejercicios"
+unit: "C"
+lesson: 14
+type: exercises
+tags: [tangente, cotangente, cosecante, secante, asíntota vertical, período, curva guía]
+difficulty: introductory
+---
+
+# Gráficas de tangente, cotangente, cosecante y secante: ejercicios
+
+> **Página de conceptos:** [Gráficas de tangente, cotangente, cosecante y secante](l14_concept_mas_graficas_trig.qmd). Léela primero.
+
+En esta página, $n$ es un número entero, y en $y = a\tan k(x - b) + c$ y en las otras tres curvas de esa forma se toma $a \neq 0$ y
+$k > 0$, salvo donde el ejercicio diga otra cosa. *Los tres puntos* de una tangente o una cotangente y la *curva guía* de una cosecante o
+una secante son los de la [sección 3 de la página de conceptos](l14_concept_mas_graficas_trig.qmd#c3-tangente). El punto terminal de $x$ es
+$(\cos x, \operatorname{sen} x)$: su primera coordenada y su altura. Las respuestas se dan exactas, salvo donde aparece $\approx$. Un valor
+redondeado lleva varias cifras significativas: aquí, 4. Usa la calculadora solo donde el ejercicio lo pida, en modo de radianes. Intenta
+cada ejercicio antes de abrir la solución.
+
+## Asíntotas y gráficas básicas {#sec-asintotas}
+
+La [sección 1 de la página de conceptos](l14_concept_mas_graficas_trig.qmd#c1-tangente) saca del punto terminal las gráficas de la tangente
+y de la cotangente, y la [sección 2 de la página de conceptos](l14_concept_mas_graficas_trig.qmd#c2-ramas), las de la cosecante y la secante.
+
+#### Ejercicio 1 (Básico)
+
+**(a)** En cada uno de los números $-3\pi$, $\frac{5\pi}{2}$ y $\frac{7\pi}{4}$, ¿cuáles de las funciones $\tan$, $\cot$, $\csc$ y $\sec$
+tienen una asíntota vertical, y por qué? Da el valor de las que no la tienen.
+
+**(b)** ¿Cuántas asíntotas verticales tiene cada una de las cuatro en el intervalo $[0, 3\pi]$? ¿Cuáles son?
+
+::: {.solucion}
+**Respuesta:** (a) En $-3\pi$, la cotangente y la cosecante; en $\frac{5\pi}{2}$, la tangente y la secante; en $\frac{7\pi}{4}$, ninguna. Los
+otros valores están en la tabla. (b) La tangente y la secante, 3; la cotangente y la cosecante, 4.
+
+**(a) Los puntos terminales.** El número $-3\pi$ es una vuelta y media: termina en $(-1, 0)$. El número $\frac{5\pi}{2}$ es una vuelta y un
+cuarto: termina en $(0, 1)$. A $\frac{7\pi}{4}$ le falta $\frac{\pi}{4}$ para una vuelta: termina en
+$\left(\frac{\sqrt{2}}{2}, -\frac{\sqrt{2}}{2}\right)$.
+
+**Dónde hay asíntota.** La tangente y la secante dividen entre la primera coordenada: tienen una asíntota donde esa coordenada es 0. La
+cotangente y la cosecante dividen entre la altura: tienen una asíntota donde la altura es 0.
+
+- En $-3\pi$ la altura es 0: asíntota de la cotangente y de la cosecante.
+
+- En $\frac{5\pi}{2}$ la primera coordenada es 0: asíntota de la tangente y de la secante.
+
+- En $\frac{7\pi}{4}$ ninguna coordenada es 0, y no hay asíntotas.
+
+**Los valores.** En $-3\pi$:
+
+$$
+\begin{aligned}
+\tan(-3\pi) &= \frac{0}{-1} \\
+&= 0
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\sec(-3\pi) &= \frac{1}{-1} \\
+&= -1
+\end{aligned}
+$$
+
+En $\frac{5\pi}{2}$:
+
+$$
+\begin{aligned}
+\cot \frac{5\pi}{2} &= \frac{0}{1} \\
+&= 0
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\csc \frac{5\pi}{2} &= \frac{1}{1} \\
+&= 1
+\end{aligned}
+$$
+
+En $\frac{7\pi}{4}$ las dos coordenadas son opuestas, así que la tangente y la cotangente valen $-1$. Las otras dos son recíprocos:
+
+$$
+\begin{aligned}
+\csc \frac{7\pi}{4} &= \frac{1}{-\sqrt{2}/2} \\[12pt]
+&= -\sqrt{2}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\sec \frac{7\pi}{4} &= \frac{1}{\sqrt{2}/2} \\[12pt]
+&= \sqrt{2}
+\end{aligned}
+$$
+
+| $x$ | Punto terminal | $\tan x$ | $\cot x$ | $\csc x$ | $\sec x$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| $-3\pi$ | $(-1, 0)$ | $0$ | asíntota | asíntota | $-1$ |
+| $\frac{5\pi}{2}$ | $(0, 1)$ | asíntota | $0$ | $1$ | asíntota |
+| $\frac{7\pi}{4}$ | $\left(\frac{\sqrt{2}}{2}, -\frac{\sqrt{2}}{2}\right)$ | $-1$ | $-1$ | $-\sqrt{2}$ | $\sqrt{2}$ |
+
+**(b)** Desde $0$ hasta $3\pi$ el punto terminal da una vuelta y media.
+
+- Su primera coordenada es 0 en $\frac{\pi}{2}$, $\frac{3\pi}{2}$ y $\frac{5\pi}{2}$: la tangente y la secante tienen 3 asíntotas,
+  $x = \frac{\pi}{2}$, $x = \frac{3\pi}{2}$ y $x = \frac{5\pi}{2}$.
+
+- Su altura es 0 en $0$, $\pi$, $2\pi$ y $3\pi$: la cotangente y la cosecante tienen 4 asíntotas, $x = 0$, $x = \pi$, $x = 2\pi$ y $x = 3\pi$.
+:::
+
+::: {.error-comun}
+Buscar una asíntota de la tangente donde la tangente es 0. En $-3\pi$:
+
+$$
+\begin{aligned}
+\tan(-3\pi) &= \frac{-1}{0} && \text{Incorrecto: se dividió entre la altura}
+\end{aligned}
+$$
+
+La altura es el numerador de la tangente. Donde el numerador es 0, el cociente es 0:
+
+$$
+\begin{aligned}
+\tan(-3\pi) &= \frac{0}{-1} \\
+&= 0
+\end{aligned}
+$$
+
+La asíntota está donde el denominador, la primera coordenada, es 0.
+:::
+
+#### Ejercicio 2 (Intermedio)
+
+**(a)** Sin calculadora, di si cada función va a $\infty$ o a $-\infty$. Explícalo con los signos del seno y del coseno.
+
+- $\csc x$ cuando $x \to (2\pi)^+$
+
+- $\csc x$ cuando $x \to \pi^+$
+
+- $\tan x$ cuando $x \to \left(\frac{3\pi}{2}\right)^-$
+
+- $\sec x$ cuando $x \to \left(\frac{3\pi}{2}\right)^-$
+
+- $\cot x$ cuando $x \to 0^-$
+
+**(b)** Con una calculadora, ¿es $\cot x$ mayor que 1000 en $x = 0.02$? ¿Y en $x = 0.0004$? ¿Hay un $x$ en que $\cot x$ sea mayor que 1000000 (un millón)?
+
+::: {.solucion}
+**Respuesta:** (a) $\infty$, $-\infty$, $\infty$, $-\infty$ y $-\infty$, en ese orden. (b) No, sí y sí.
+
+**(a)** En cada caso, el denominador se acerca a 0 y el numerador no. La función crece o baja sin límite, y el signo del cociente dice cuál de
+las dos.
+
+| Función y lado | $\operatorname{sen} x$ | $\cos x$ | Cociente | Va a |
+|:---|:---|:---|:---:|:---:|
+| $\csc x$, $x \to (2\pi)^+$ | cerca de 0, positivo | | $\frac{1}{\operatorname{sen} x} > 0$ | $\infty$ |
+| $\csc x$, $x \to \pi^+$ | cerca de 0, negativo | | $\frac{1}{\operatorname{sen} x} < 0$ | $-\infty$ |
+| $\tan x$, $x \to \left(\frac{3\pi}{2}\right)^-$ | cerca de $-1$ | cerca de 0, negativo | $\frac{\operatorname{sen} x}{\cos x} > 0$ | $\infty$ |
+| $\sec x$, $x \to \left(\frac{3\pi}{2}\right)^-$ | | cerca de 0, negativo | $\frac{1}{\cos x} < 0$ | $-\infty$ |
+| $\cot x$, $x \to 0^-$ | cerca de 0, negativo | cerca de 1 | $\frac{\cos x}{\operatorname{sen} x} < 0$ | $-\infty$ |
+
+Un poco después de $2\pi$, el punto terminal ha pasado por $(1, 0)$ y está encima del eje. Un poco después de $\pi$, ha pasado por $(-1, 0)$ y
+está debajo. Contestar lo mismo para las dos cosecantes, porque las dos van por la derecha, es un error común: el lado solo no decide, decide el
+signo del seno.
+
+**(b)** Con la calculadora, $\cot x$ se halla como $\frac{\cos x}{\operatorname{sen} x}$:
+
+$$
+\begin{aligned}
+\cot 0.02 &\approx 49.99
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\cot 0.0004 &\approx 2500
+\end{aligned}
+$$
+
+La primera no pasa de 1000; la segunda, sí. Más cerca de 0, a su derecha, la cotangente es mayor: en $x = 0.0000005$ ya pasa de 1000000. Y así
+con cualquier otro número: basta tomar $x$ positivo y bastante cerca de 0. Eso dice $\cot x \to \infty$ cuando $x \to 0^+$. El símbolo $\infty$
+no es un número, ni una altura a la que la gráfica llegue.
+:::
+
+#### Ejercicio 3 (Avanzado)
+
+**(a)** Para $0 \leq x \leq 4\pi$, ¿cuántas veces corta cada recta horizontal a su gráfica?
+
+- la recta $y = 100$ y la gráfica de $y = \tan x$
+
+- la recta $y = 0$ y la gráfica de $y = \cot x$
+
+- la recta $y = 1$ y la gráfica de $y = \csc x$
+
+- la recta $y = -3$ y la gráfica de $y = \csc x$
+
+- la recta $y = \frac{1}{2}$ y la gráfica de $y = \sec x$
+
+**(b)** ¿Tiene la tangente la misma altura en $x$ y en $x + 5\pi$, para todo $x$ en que está definida? ¿Y la secante? Explícalo con el punto terminal.
+
+**(c)** ¿Cuál de las cuatro gráficas es simétrica respecto al eje $y$? ¿Y las otras tres? Explícalo con los puntos terminales de $x$ y de $-x$.
+
+::: {.solucion title="Pista"}
+En la parte (a), pregúntate primero cuántas veces la corta en un período.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) 4, 4, 2, 4 y 0 veces, en ese orden. (b) La tangente, sí; la secante, no. (c) La de la secante. Las otras tres son simétricas
+respecto al origen.
+
+**(a)** De $0$ a $4\pi$ hay cuatro períodos de la tangente y de la cotangente, y dos de la cosecante y de la secante.
+
+- $\tan x = 100$: la tangente pasa por cada altura una vez en cada período. Son 4. Contestar que no la corta, porque el dibujo no llega tan
+  arriba, es un error común: la tangente toma todas las alturas.
+
+- $\cot x = 0$: también una vez en cada período. Son 4.
+
+- $\csc x = 1$: solo donde el seno es 1, una vez en cada vuelta. Son 2.
+
+- $\csc x = -3$: en cada vuelta hay una rama que abre hacia abajo, desde la altura $-1$. La recta $y = -3$ la corta por sus dos lados. Son 4.
+
+- $\sec x = \frac{1}{2}$: el rango de la secante no tiene números entre $-1$ y $1$. No la corta.
+
+**(b)** Sumar $5\pi$ es dar dos vueltas y media: el punto terminal de $x + 5\pi$ es el opuesto del de $x$, y las dos coordenadas cambian de signo.
+En la tangente, los signos se cancelan:
+
+$$
+\begin{aligned}
+\tan(x + 5\pi) &= \frac{-\operatorname{sen} x}{-\cos x} \\[6pt]
+&= \tan x
+\end{aligned}
+$$
+
+En la secante, no:
+
+$$
+\begin{aligned}
+\sec(x + 5\pi) &= \frac{1}{-\cos x} \\[6pt]
+&= -\sec x
+\end{aligned}
+$$
+
+La secante nunca es 0, así que las dos alturas son siempre distintas.
+
+**(c)** El punto terminal de $-x$ tiene la misma primera coordenada que el de $x$ y la altura opuesta. La secante solo usa la primera coordenada:
+
+$$
+\begin{aligned}
+\sec(-x) &= \frac{1}{\cos x} \\[6pt]
+&= \sec x
+\end{aligned}
+$$
+
+Es una función par, y su gráfica es simétrica respecto al eje $y$. Las otras tres usan la altura una vez, como numerador o como denominador, y
+cambian de signo con ella:
+
+$$
+\begin{aligned}
+\tan(-x) &= \frac{-\operatorname{sen} x}{\cos x} \\[6pt]
+&= -\tan x
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\cot(-x) &= \frac{\cos x}{-\operatorname{sen} x} \\[6pt]
+&= -\cot x
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\csc(-x) &= \frac{1}{-\operatorname{sen} x} \\[6pt]
+&= -\csc x
+\end{aligned}
+$$
+
+Son funciones impares, y sus gráficas son simétricas respecto al origen.
+:::
+
+## Tangente y cotangente {#sec-tangente}
+
+La [sección 3 de la página de conceptos](l14_concept_mas_graficas_trig.qmd#c3-tangente) dibuja un período de una tangente o una cotangente
+cambiada con dos asíntotas y tres puntos.
+
+#### Ejercicio 4 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Halla el período de la curva $y = 4\tan \frac{\pi}{8}x$ y dos asíntotas seguidas: las que quedan a los lados de $x = 0$. Dibuja el período
+que hay entre ellas, con sus tres puntos.
+
+::: {.guiado}
+El período es [$8$]{.casilla} y la asíntota de la derecha es $x =$ [$4$]{.casilla}
+
+::: {.paso}
+Las alturas de los tres puntos, de izquierda a derecha, son
+
+- $4, \; 0, \; -4$
+
+  Así serían si $a$ fuera negativo. Aquí $a = 4$, y la curva sube, como la tangente.
+
+- [$-4, \; 0, \; 4$]{.correcta}
+
+- $-1, \; 0, \; 1$
+
+  Esas son las alturas de $y = \tan \frac{\pi}{8}x$. Falta multiplicarlas por 4.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** el período es $8$ y las asíntotas son $x = -4$ y $x = 4$.
+
+Los tres puntos son $(-2, -4)$, $(0, 0)$ y $(2, 4)$.
+
+**Período.** Es $\pi$ dividido entre $k = \frac{\pi}{8}$:
+
+$$
+\begin{aligned}
+\frac{\pi}{\pi/8} &= \pi \cdot \frac{8}{\pi} \\[6pt]
+&= 8
+\end{aligned}
+$$
+
+**Asíntotas.** La curva no tiene desfase: $b = 0$. Las asíntotas de la tangente quedan a medio período de $b$, una a cada lado. Medio período es 4:
+
+$$
+\begin{aligned}
+0 - 4 &= -4
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+0 + 4 &= 4
+\end{aligned}
+$$
+
+**Punto del medio.** Está en $x = 0$, a la altura $c = 0$: el punto $(0, 0)$.
+
+**Los otros dos puntos.** Están a mitad de camino entre el del medio y cada asíntota, en $x = -2$ y $x = 2$. Allí la tangente vale $-1$ y $1$:
+
+$$
+\begin{aligned}
+4\tan\left(\frac{\pi}{8} \cdot (-2)\right) &= 4\tan\left(-\frac{\pi}{4}\right) \\[6pt]
+&= -4
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+4\tan\left(\frac{\pi}{8} \cdot 2\right) &= 4\tan \frac{\pi}{4} \\[6pt]
+&= 4
+\end{aligned}
+$$
+
+**La curva.** Sube de izquierda a derecha por los tres puntos y se acerca a cada asíntota sin tocarla.
+
+![Un período de $y = 4\tan \frac{\pi}{8}x$, entre dos asíntotas seguidas.](assets/l14_exercises_ej4.svg){#fig-l14-ej4 width="100%" fig-alt="Una curva roja que sube entre dos rectas verticales de rayas, x = -4 y x = 4, y pasa por tres puntos negros: (-2, -4), (0, 0) y (2, 4). Junto a x = -4 baja sin límite; junto a x = 4 crece sin límite."}
+:::
+
+::: {.error-comun}
+Poner las asíntotas en $x = -8$ y $x = 8$, a un período entero de $x = 0$:
+
+$$
+\begin{aligned}
+0 + \frac{8}{2} &= 8 && \text{Incorrecto: no se dividió el período entre 2}
+\end{aligned}
+$$
+
+El período es la distancia entre las dos asíntotas, y $x = 0$ está en el medio. A cada lado queda medio período:
+
+$$
+\begin{aligned}
+0 + \frac{8}{2} &= 4
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Halla el período de la curva $y = -2\cot \frac{\pi}{3}x$ y dos asíntotas seguidas: la de $x = 0$ y la siguiente. Dibuja el período que hay
+entre ellas, con sus tres puntos.
+
+::: {.guiado}
+El período es [$3$]{.casilla} y el punto del medio está en $x =$ [$1.5$]{.casilla}
+
+::: {.paso}
+Las alturas de los tres puntos, de izquierda a derecha, son
+
+- $2, \; 0, \; -2$
+
+  Así serían si $a$ fuera positivo: la cotangente baja. Aquí $a = -2$, y la curva sube.
+
+- $-1, \; 0, \; 1$
+
+  Esas son las alturas de $y = -\cot \frac{\pi}{3}x$. Falta multiplicarlas por 2.
+
+- [$-2, \; 0, \; 2$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** el período es $3$ y las asíntotas son $x = 0$ y $x = 3$.
+
+Los tres puntos son $\left(\frac{3}{4}, -2\right)$, $\left(\frac{3}{2}, 0\right)$ y $\left(\frac{9}{4}, 2\right)$.
+
+**Período.** Es $\pi$ dividido entre $k = \frac{\pi}{3}$:
+
+$$
+\begin{aligned}
+\frac{\pi}{\pi/3} &= \pi \cdot \frac{3}{\pi} \\[6pt]
+&= 3
+\end{aligned}
+$$
+
+**Asíntotas.** La curva no tiene desfase: $b = 0$. Un período de la cotangente empieza en una asíntota, $x = 0$, y termina en la siguiente:
+
+$$
+\begin{aligned}
+0 + 3 &= 3
+\end{aligned}
+$$
+
+**Punto del medio.** Está a la altura $c = 0$, a mitad de camino entre las dos asíntotas:
+
+$$
+\begin{aligned}
+\frac{0 + 3}{2} &= \frac{3}{2} \\[6pt]
+&= 1.5
+\end{aligned}
+$$
+
+**Los otros dos puntos.** Están a mitad de camino entre el del medio y cada asíntota, en $x = \frac{3}{4}$ y $x = \frac{9}{4}$. Allí la
+cotangente vale $1$ y $-1$:
+
+$$
+\begin{aligned}
+-2\cot\left(\frac{\pi}{3} \cdot \frac{3}{4}\right) &= -2\cot \frac{\pi}{4} \\[6pt]
+&= -2
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+-2\cot\left(\frac{\pi}{3} \cdot \frac{9}{4}\right) &= -2\cot \frac{3\pi}{4} \\[6pt]
+&= 2
+\end{aligned}
+$$
+
+**La curva.** Con $a$ negativo, sube de izquierda a derecha.
+
+![Un período de $y = -2\cot \frac{\pi}{3}x$, entre dos asíntotas seguidas.](assets/l14_exercises_ej4_v2.svg){#fig-l14-ej4-v2 width="100%" fig-alt="Una curva roja que sube entre dos rectas verticales de rayas, x = 0 (el eje y) y x = 3, y pasa por tres puntos negros: (3/4, -2), (3/2, 0) y (9/4, 2). Junto a x = 0 baja sin límite; junto a x = 3 crece sin límite."}
+:::
+::::
+
+:::: {.variante}
+Halla el período de la curva $y = -\frac{1}{2}\tan 5x$ y dos asíntotas seguidas: las que quedan a los lados de $x = 0$. Dibuja el período
+que hay entre ellas, con sus tres puntos.
+
+::: {.guiado}
+En decimales, el período es aproximadamente [$\frac{\pi}{5} \approx 0.6283$]{.casilla} y la asíntota de la derecha está aproximadamente en
+$x =$ [$\frac{\pi}{10} \approx 0.3142$]{.casilla}
+
+::: {.paso}
+Las alturas de los tres puntos, de izquierda a derecha, son
+
+- [$\frac{1}{2}, \; 0, \; -\frac{1}{2}$]{.correcta}
+
+- $-\frac{1}{2}, \; 0, \; \frac{1}{2}$
+
+  Así serían si $a$ fuera positivo. Aquí $a = -\frac{1}{2}$, y la curva baja.
+
+- $1, \; 0, \; -1$
+
+  Esas son las alturas de $y = -\tan 5x$. Falta multiplicarlas por $\frac{1}{2}$.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** el período es $\frac{\pi}{5}$ y las asíntotas son $x = -\frac{\pi}{10}$ y $x = \frac{\pi}{10}$.
+
+Los tres puntos son $\left(-\frac{\pi}{20}, \frac{1}{2}\right)$, $(0, 0)$ y $\left(\frac{\pi}{20}, -\frac{1}{2}\right)$.
+
+**Período.** Es $\pi$ dividido entre $k = 5$:
+
+$$
+\begin{aligned}
+\frac{\pi}{5} &\approx 0.6283
+\end{aligned}
+$$
+
+**Asíntotas.** La curva no tiene desfase: $b = 0$. Las asíntotas de la tangente quedan a medio período de $b$, una a cada lado. Medio período es
+$\frac{\pi}{10}$:
+
+$$
+\begin{aligned}
+0 - \frac{\pi}{10} &= -\frac{\pi}{10}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+0 + \frac{\pi}{10} &= \frac{\pi}{10} \\[6pt]
+&\approx 0.3142
+\end{aligned}
+$$
+
+**Punto del medio.** Está en $x = 0$, a la altura $c = 0$: el punto $(0, 0)$.
+
+**Los otros dos puntos.** Están a mitad de camino entre el del medio y cada asíntota, en $x = -\frac{\pi}{20}$ y $x = \frac{\pi}{20}$. Allí la
+tangente vale $-1$ y $1$:
+
+$$
+\begin{aligned}
+-\frac{1}{2}\tan\left(5 \cdot \left(-\frac{\pi}{20}\right)\right) &= -\frac{1}{2}\tan\left(-\frac{\pi}{4}\right) \\[6pt]
+&= \frac{1}{2}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+-\frac{1}{2}\tan\left(5 \cdot \frac{\pi}{20}\right) &= -\frac{1}{2}\tan \frac{\pi}{4} \\[6pt]
+&= -\frac{1}{2}
+\end{aligned}
+$$
+
+**La curva.** Con $a$ negativo, baja de izquierda a derecha.
+
+![Un período de $y = -\frac{1}{2}\tan 5x$, entre dos asíntotas seguidas.](assets/l14_exercises_ej4_v3.svg){#fig-l14-ej4-v3 width="100%" fig-alt="Una curva roja que baja entre dos rectas verticales de rayas, x = -pi/10 y x = pi/10, y pasa por tres puntos negros: (-pi/20, 1/2), (0, 0) y (pi/20, -1/2). Junto a x = -pi/10 crece sin límite; junto a x = pi/10 baja sin límite."}
+:::
+::::
+:::::
+
+#### Ejercicio 5 (Intermedio)
+
+Escribe cada curva con $k$ como factor, da su período y dos asíntotas seguidas, y dibuja el período que hay entre ellas, con sus tres puntos.
+
+**(a)** $y = 2\tan\left(3x - \frac{\pi}{4}\right)$
+
+**(b)** $y = -\cot\left(\frac{\pi}{2}x + \frac{\pi}{4}\right)$
+
+**(c)** $y = 5\tan\left(\frac{1}{4}x + \frac{\pi}{8}\right) - 3$
+
+::: {.solucion}
+**Respuesta:**
+
+- **(a)** $y = 2\tan 3\left(x - \frac{\pi}{12}\right)$; período $\frac{\pi}{3}$; asíntotas $x = -\frac{\pi}{12}$ y $x = \frac{\pi}{4}$.
+
+- **(b)** $y = -\cot \frac{\pi}{2}\left(x + \frac{1}{2}\right)$; período $2$; asíntotas $x = -\frac{1}{2}$ y $x = \frac{3}{2}$.
+
+- **(c)** $y = 5\tan \frac{1}{4}\left(x + \frac{\pi}{2}\right) - 3$; período $4\pi$; asíntotas $x = -\frac{5\pi}{2}$ y $x = \frac{3\pi}{2}$.
+
+Otras dos asíntotas seguidas de la misma curva también son una respuesta correcta.
+
+**(a)** Primero, el factor:
+
+$$
+\begin{aligned}
+y &= 2\tan\left(3x - \frac{\pi}{4}\right) \\[6pt]
+&= 2\tan 3\left(x - \frac{\pi}{12}\right)
+\end{aligned}
+$$
+
+El período es $\frac{\pi}{3}$ y el desfase es $\frac{\pi}{12}$. Las asíntotas quedan a medio período, $\frac{\pi}{6}$, a cada lado del desfase:
+
+$$
+\begin{aligned}
+\frac{\pi}{12} - \frac{\pi}{6} &= -\frac{\pi}{12}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{\pi}{12} + \frac{\pi}{6} &= \frac{\pi}{4}
+\end{aligned}
+$$
+
+El punto del medio está en el desfase. Los otros dos quedan a un cuarto de período, $\frac{\pi}{12}$, a cada lado, en $x = 0$ y $x = \frac{\pi}{6}$:
+
+| $x$ | $0$ | $\frac{\pi}{12}$ | $\frac{\pi}{6}$ |
+|:---:|:---:|:---:|:---:|
+| $\tan 3\left(x - \frac{\pi}{12}\right)$ | $-1$ | $0$ | $1$ |
+| $y$ | $-2$ | $0$ | $2$ |
+
+**(b)** El factor:
+
+$$
+\begin{aligned}
+y &= -\cot\left(\frac{\pi}{2}x + \frac{\pi}{4}\right) \\[6pt]
+&= -\cot \frac{\pi}{2}\left(x + \frac{1}{2}\right)
+\end{aligned}
+$$
+
+El desfase es $-\frac{1}{2}$ y el período es
+
+$$
+\begin{aligned}
+\frac{\pi}{\pi/2} &= 2
+\end{aligned}
+$$
+
+Un período de la cotangente empieza en una asíntota, $x = -\frac{1}{2}$, y termina en la siguiente:
+
+$$
+\begin{aligned}
+-\frac{1}{2} + 2 &= \frac{3}{2}
+\end{aligned}
+$$
+
+El punto del medio está en $x = \frac{1}{2}$, y los otros dos quedan a un cuarto de período, $\frac{1}{2}$, a cada lado:
+
+| $x$ | $0$ | $\frac{1}{2}$ | $1$ |
+|:---:|:---:|:---:|:---:|
+| $\cot \frac{\pi}{2}\left(x + \frac{1}{2}\right)$ | $1$ | $0$ | $-1$ |
+| $y$ | $-1$ | $0$ | $1$ |
+
+Con $a = -1$, la cotangente sube.
+
+**(c)** El factor. Sacar $\frac{1}{4}$ es dividir entre $\frac{1}{4}$, o sea, multiplicar por 4:
+
+$$
+\begin{aligned}
+y &= 5\tan\left(\frac{1}{4}x + \frac{\pi}{8}\right) - 3 \\[6pt]
+&= 5\tan \frac{1}{4}\left(x + \frac{\pi}{2}\right) - 3
+\end{aligned}
+$$
+
+El desfase es $-\frac{\pi}{2}$ y el período es
+
+$$
+\begin{aligned}
+\frac{\pi}{1/4} &= 4\pi
+\end{aligned}
+$$
+
+Las asíntotas quedan a medio período, $2\pi$, a cada lado del desfase:
+
+$$
+\begin{aligned}
+-\frac{\pi}{2} - 2\pi &= -\frac{5\pi}{2}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+-\frac{\pi}{2} + 2\pi &= \frac{3\pi}{2}
+\end{aligned}
+$$
+
+El punto del medio está a la altura $c = -3$. Los otros dos quedan a un cuarto de período, $\pi$, a cada lado:
+
+| $x$ | $-\frac{3\pi}{2}$ | $-\frac{\pi}{2}$ | $\frac{\pi}{2}$ |
+|:---:|:---:|:---:|:---:|
+| $\tan \frac{1}{4}\left(x + \frac{\pi}{2}\right)$ | $-1$ | $0$ | $1$ |
+| $y$ | $-8$ | $-3$ | $2$ |
+
+![Un período de cada curva, entre dos asíntotas seguidas.](assets/l14_exercises_ej5.svg){#fig-l14-ej5 width="100%" fig-alt="Tres paneles, cada uno con una curva roja que sube entre dos asíntotas de rayas y tres puntos negros. Panel (a): asíntotas x = -pi/12 y x = pi/4; puntos (0, -2), (pi/12, 0) y (pi/6, 2). Panel (b): asíntotas x = -1/2 y x = 3/2; puntos (0, -1), (1/2, 0) y (1, 1). Panel (c): asíntotas x = -5 pi/2 y x = 3 pi/2; puntos (-3 pi/2, -8), (-pi/2, -3) y (pi/2, 2)."}
+:::
+
+::: {.error-comun}
+En (a), poner una asíntota en el desfase:
+
+$$
+\begin{aligned}
+x &= \frac{\pi}{12} && \text{Incorrecto: ahí la tangente es 0}
+\end{aligned}
+$$
+
+En el desfase de una tangente está el punto del medio:
+
+$$
+\begin{aligned}
+2\tan 3\left(\frac{\pi}{12} - \frac{\pi}{12}\right) &= 2\tan 0 \\
+&= 0
+\end{aligned}
+$$
+
+Las asíntotas quedan a medio período de él. En la cotangente es distinto: en su desfase sí hay una asíntota.
+:::
+
+#### Ejercicio 6 (Intermedio)
+
+La figura muestra un poco más de un período de dos curvas, con dos asíntotas seguidas y dos puntos de cada una.
+
+![Dos curvas, con dos asíntotas y dos puntos en cada una.](assets/l14_exercises_ej6.svg){#fig-l14-ej6 width="100%" fig-alt="Dos paneles, cada uno con una curva roja, dos asíntotas verticales seguidas de rayas y dos puntos negros con sus coordenadas. Panel (a): asíntotas x = 1 y x = 6; entre ellas la curva baja y pasa por (9/4, 2) y (7/2, 0). Panel (b): asíntotas x = -pi/8 y x = 3 pi/8; entre ellas la curva sube y pasa por (pi/8, -1) y (pi/4, 3)."}
+
+**(a)** Escribe la primera curva como $y = a\cot k(x - b)$.
+
+**(b)** Escribe la segunda como $y = a\tan k(x - b) + c$.
+
+**(c)** Escribe la primera también con la tangente.
+
+::: {.solucion}
+**Respuesta:**
+
+- **(a)** $y = 2\cot \frac{\pi}{5}(x - 1)$
+
+- **(b)** $y = 4\tan 2\left(x - \frac{\pi}{8}\right) - 1$
+
+- **(c)** $y = -2\tan \frac{\pi}{5}\left(x - \frac{7}{2}\right)$
+
+En las tres también sirve un $b$ que esté a un número entero de períodos del que se da aquí.
+
+**(a)** El período es la distancia entre las dos asíntotas seguidas:
+
+$$
+\begin{aligned}
+6 - 1 &= 5
+\end{aligned}
+$$
+
+Entonces $k = \frac{\pi}{5}$. Un período de la cotangente empieza en una asíntota: $b = 1$. La curva baja, como la cotangente, así que $a$ es
+positivo. El punto $\left(\frac{9}{4}, 2\right)$ está a mitad de camino entre la asíntota $x = 1$ y el punto del medio,
+$\left(\frac{7}{2}, 0\right)$. Allí la cotangente vale 1, y la altura es $a = 2$. Se comprueba el punto:
+
+$$
+\begin{aligned}
+2\cot \frac{\pi}{5}\left(\frac{9}{4} - 1\right) &= 2\cot \frac{\pi}{4} \\[6pt]
+&= 2
+\end{aligned}
+$$
+
+**(b)** El período:
+
+$$
+\begin{aligned}
+\frac{3\pi}{8} - \left(-\frac{\pi}{8}\right) &= \frac{\pi}{2}
+\end{aligned}
+$$
+
+y $k$ es $\pi$ dividido entre el período:
+
+$$
+\begin{aligned}
+\frac{\pi}{\pi/2} &= 2
+\end{aligned}
+$$
+
+El punto del medio de una tangente está a mitad de camino entre las asíntotas:
+
+$$
+\begin{aligned}
+\frac{1}{2}\left(-\frac{\pi}{8} + \frac{3\pi}{8}\right) &= \frac{\pi}{8}
+\end{aligned}
+$$
+
+Es el punto $\left(\frac{\pi}{8}, -1\right)$ de la figura: $b = \frac{\pi}{8}$ y $c = -1$. El otro punto, en $x = \frac{\pi}{4}$, está a mitad
+de camino entre el del medio y la asíntota de la derecha. Del punto del medio a él, la curva sube
+
+$$
+\begin{aligned}
+3 - (-1) &= 4
+\end{aligned}
+$$
+
+y $a = 4$. Contestar $a = 3$ es un error común: la altura se mide desde el punto del medio, que está en $-1$, y no desde el eje $x$. Se comprueba
+el punto:
+
+$$
+\begin{aligned}
+4\tan 2\left(\frac{\pi}{4} - \frac{\pi}{8}\right) - 1 &= 4\tan \frac{\pi}{4} - 1 \\[6pt]
+&= 3
+\end{aligned}
+$$
+
+**(c)** El período no cambia, ni $k$. El punto del medio es $\left(\frac{7}{2}, 0\right)$: ahora $b = \frac{7}{2}$ y $c = 0$. La tangente sube y
+esta curva baja: $a = -2$. Se comprueba el otro punto:
+
+$$
+\begin{aligned}
+-2\tan \frac{\pi}{5}\left(\frac{9}{4} - \frac{7}{2}\right) &= -2\tan\left(-\frac{\pi}{4}\right) \\[6pt]
+&= 2
+\end{aligned}
+$$
+:::
+
+## Cosecante y secante {#sec-secante}
+
+La [sección 3 de la página de conceptos](l14_concept_mas_graficas_trig.qmd#c3-secante) dibuja una cosecante o una secante cambiada sobre su
+curva guía: la curva seno o coseno con los mismos $a$, $k$, $b$ y $c$.
+
+#### Ejercicio 7 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Dibuja con rayas la curva guía de $y = 2\sec \frac{\pi}{3}x$ desde $x = 0$, y sobre ella un período completo de la curva. Da su período, sus
+asíntotas en ese período, los puntos donde toca la guía y su rango.
+
+::: {.guiado}
+El período es [$6$]{.casilla} y la primera asíntota con $x > 0$ es $x =$ [$1.5$]{.casilla}
+
+::: {.paso}
+El rango de la curva es
+
+- $[-2, 2]$
+
+  Ese es el rango de la curva guía. La secante está fuera de esa franja: solo toca sus bordes.
+
+- $(-\infty, -1] \cup [1, \infty)$
+
+  Ese es el rango de $y = \sec \frac{\pi}{3}x$. Falta multiplicar las alturas por 2.
+
+- [$(-\infty, -2] \cup [2, \infty)$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** el período es $6$; las asíntotas son $x = \frac{3}{2}$ y $x = \frac{9}{2}$; el rango es $(-\infty, -2] \cup [2, \infty)$.
+
+La curva toca la guía en $(0, 2)$, $(3, -2)$ y $(6, 2)$.
+
+**Curva guía.** Es $y = 2\cos \frac{\pi}{3}x$. El período de las dos curvas es $2\pi$ dividido entre $k = \frac{\pi}{3}$:
+
+$$
+\begin{aligned}
+\frac{2\pi}{\pi/3} &= 2\pi \cdot \frac{3}{\pi} \\[6pt]
+&= 6
+\end{aligned}
+$$
+
+Un cuarto del período es $\frac{3}{2}$. Los cinco puntos de la guía son
+
+| $x$ | $0$ | $\frac{3}{2}$ | $3$ | $\frac{9}{2}$ | $6$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| $2\cos \frac{\pi}{3}x$ | $2$ | $0$ | $-2$ | $0$ | $2$ |
+
+**Asíntotas.** Están donde la guía cruza su línea central, el eje $x$: ahí el coseno es 0. La primera está a un cuarto de período de $x = 0$, y
+la otra, a tres cuartos:
+
+$$
+\begin{aligned}
+0 + \frac{3}{2} &= 1.5
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+0 + 3 \cdot \frac{3}{2} &= \frac{9}{2}
+\end{aligned}
+$$
+
+**Puntos comunes.** La curva toca la guía donde la guía tiene un máximo o un mínimo: $(0, 2)$, $(3, -2)$ y $(6, 2)$.
+
+**Las ramas.** De cada punto común sale una rama que se aleja de la línea central: hacia arriba desde los máximos de la guía, hacia abajo desde el
+mínimo. En los bordes, $x = 0$ y $x = 6$, se ve media rama.
+
+**Rango.** Las ramas de arriba empiezan en la altura 2 y las de abajo, en $-2$: el rango es $(-\infty, -2] \cup [2, \infty)$.
+
+![Un período de $y = 2\sec \frac{\pi}{3}x$, en rojo, sobre su curva guía, de rayas azules.](assets/l14_exercises_ej7.svg){#fig-l14-ej7 width="100%" fig-alt="Una curva guía coseno de rayas azules desde x = 0 hasta x = 6, entre las alturas -2 y 2, y sobre ella la secante en rojo. Asíntotas de rayas grises en x = 3/2 y x = 9/2. Media rama roja sube desde (0, 2), una rama abre hacia abajo desde (3, -2) y otra media rama sube hacia la izquierda desde (6, 2)."}
+:::
+
+::: {.error-comun}
+Poner las asíntotas en $x = 0$ y $x = 3$, donde la guía tiene su máximo y su mínimo:
+
+$$
+\begin{aligned}
+\cos\left(\frac{\pi}{3} \cdot 0\right) &= 0 && \text{Incorrecto: el coseno de 0 es 1}
+\end{aligned}
+$$
+
+En $x = 0$ no se divide entre 0, y la secante está definida:
+
+$$
+\begin{aligned}
+2\sec\left(\frac{\pi}{3} \cdot 0\right) &= 2
+\end{aligned}
+$$
+
+En los máximos y los mínimos de la guía las dos curvas se tocan. Las asíntotas están donde la guía cruza su línea central.
+:::
+::::
+
+:::: {.variante}
+Dibuja con rayas la curva guía de $y = -3\csc \frac{\pi}{5}x$ desde $x = 0$, y sobre ella un período completo de la curva. Da su período, sus
+asíntotas en ese período, los puntos donde toca la guía y su rango.
+
+::: {.guiado}
+El período es [$10$]{.casilla} y la primera asíntota con $x > 0$ es $x =$ [$5$]{.casilla}
+
+::: {.paso}
+El rango de la curva es
+
+- [$(-\infty, -3] \cup [3, \infty)$]{.correcta}
+
+- $[-3, 3]$
+
+  Ese es el rango de la curva guía. La cosecante está fuera de esa franja: solo toca sus bordes.
+
+- $(-\infty, -1] \cup [1, \infty)$
+
+  Ese es el rango de $y = -\csc \frac{\pi}{5}x$. Falta multiplicar las alturas por 3.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** el período es $10$; las asíntotas son $x = 0$, $x = 5$ y $x = 10$; el rango es $(-\infty, -3] \cup [3, \infty)$.
+
+La curva toca la guía en $\left(\frac{5}{2}, -3\right)$ y $\left(\frac{15}{2}, 3\right)$.
+
+**Curva guía.** Es $y = -3\operatorname{sen} \frac{\pi}{5}x$. El período de las dos curvas es $2\pi$ dividido entre $k = \frac{\pi}{5}$:
+
+$$
+\begin{aligned}
+\frac{2\pi}{\pi/5} &= 2\pi \cdot \frac{5}{\pi} \\[6pt]
+&= 10
+\end{aligned}
+$$
+
+Un cuarto del período es $\frac{5}{2}$. Los cinco puntos de la guía son
+
+| $x$ | $0$ | $\frac{5}{2}$ | $5$ | $\frac{15}{2}$ | $10$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| $-3\operatorname{sen} \frac{\pi}{5}x$ | $0$ | $-3$ | $0$ | $3$ | $0$ |
+
+**Asíntotas.** Están donde la guía cruza su línea central, el eje $x$: ahí el seno es 0. La primera está en $x = 0$, y cada una de las otras, a
+medio período de la anterior:
+
+$$
+\begin{aligned}
+0 + 5 &= 5
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+5 + 5 &= 10
+\end{aligned}
+$$
+
+**Puntos comunes.** La curva toca la guía donde la guía tiene un mínimo o un máximo: $\left(\frac{5}{2}, -3\right)$ y
+$\left(\frac{15}{2}, 3\right)$.
+
+**Las ramas.** Desde el mínimo de la guía sale una rama hacia abajo; desde el máximo, una hacia arriba.
+
+**Rango.** La rama de arriba empieza en la altura 3 y la de abajo, en $-3$: el rango es $(-\infty, -3] \cup [3, \infty)$.
+
+![Un período de $y = -3\csc \frac{\pi}{5}x$, en rojo, sobre su curva guía, de rayas azules.](assets/l14_exercises_ej7_v2.svg){#fig-l14-ej7-v2 width="100%" fig-alt="Una curva guía seno, reflejada, de rayas azules desde x = 0 hasta x = 10, entre las alturas -3 y 3, y sobre ella la cosecante en rojo. Asíntotas de rayas grises en x = 0, x = 5 y x = 10. Una rama roja abre hacia abajo desde (5/2, -3) y otra abre hacia arriba desde (15/2, 3)."}
+:::
+::::
+
+:::: {.variante}
+Dibuja con rayas la curva guía de $y = \frac{3}{2}\sec 6x$ desde $x = 0$, y sobre ella un período completo de la curva. Da su período, sus
+asíntotas en ese período, los puntos donde toca la guía y su rango.
+
+::: {.guiado}
+En decimales, el período es aproximadamente [$\frac{\pi}{3} \approx 1.047$]{.casilla} y la primera asíntota con $x > 0$ está
+aproximadamente en $x =$ [$\frac{\pi}{12} \approx 0.2618$]{.casilla}
+
+::: {.paso}
+El rango de la curva es
+
+- $\left[-\frac{3}{2}, \frac{3}{2}\right]$
+
+  Ese es el rango de la curva guía. La secante está fuera de esa franja: solo toca sus bordes.
+
+- [$\left(-\infty, -\frac{3}{2}\right] \cup \left[\frac{3}{2}, \infty\right)$]{.correcta}
+
+- $(-\infty, -1] \cup [1, \infty)$
+
+  Ese es el rango de $y = \sec 6x$. Falta multiplicar las alturas por $\frac{3}{2}$.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** el período es $\frac{\pi}{3}$; las asíntotas son $x = \frac{\pi}{12}$ y $x = \frac{\pi}{4}$; el rango es
+$\left(-\infty, -\frac{3}{2}\right] \cup \left[\frac{3}{2}, \infty\right)$.
+
+La curva toca la guía en $\left(0, \frac{3}{2}\right)$, $\left(\frac{\pi}{6}, -\frac{3}{2}\right)$ y
+$\left(\frac{\pi}{3}, \frac{3}{2}\right)$.
+
+**Curva guía.** Es $y = \frac{3}{2}\cos 6x$. El período de las dos curvas es $2\pi$ dividido entre $k = 6$:
+
+$$
+\begin{aligned}
+\frac{2\pi}{6} &= \frac{\pi}{3} \\[6pt]
+&\approx 1.047
+\end{aligned}
+$$
+
+Un cuarto del período es $\frac{\pi}{12}$. Los cinco puntos de la guía son
+
+| $x$ | $0$ | $\frac{\pi}{12}$ | $\frac{\pi}{6}$ | $\frac{\pi}{4}$ | $\frac{\pi}{3}$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| $\frac{3}{2}\cos 6x$ | $\frac{3}{2}$ | $0$ | $-\frac{3}{2}$ | $0$ | $\frac{3}{2}$ |
+
+**Asíntotas.** Están donde la guía cruza su línea central, el eje $x$: ahí el coseno es 0. La primera está a un cuarto de período de $x = 0$, y
+la otra, a tres cuartos:
+
+$$
+\begin{aligned}
+0 + \frac{\pi}{12} &= \frac{\pi}{12} \\[6pt]
+&\approx 0.2618
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+0 + 3 \cdot \frac{\pi}{12} &= \frac{\pi}{4}
+\end{aligned}
+$$
+
+**Puntos comunes.** La curva toca la guía donde la guía tiene un máximo o un mínimo: $\left(0, \frac{3}{2}\right)$,
+$\left(\frac{\pi}{6}, -\frac{3}{2}\right)$ y $\left(\frac{\pi}{3}, \frac{3}{2}\right)$.
+
+**Las ramas.** Hacia arriba desde los máximos de la guía, hacia abajo desde el mínimo. En los bordes, $x = 0$ y $x = \frac{\pi}{3}$, se ve media rama.
+
+**Rango.** Las ramas de arriba empiezan en la altura $\frac{3}{2}$ y las de abajo, en $-\frac{3}{2}$: el rango es
+$\left(-\infty, -\frac{3}{2}\right] \cup \left[\frac{3}{2}, \infty\right)$.
+
+![Un período de $y = \frac{3}{2}\sec 6x$, en rojo, sobre su curva guía, de rayas azules.](assets/l14_exercises_ej7_v3.svg){#fig-l14-ej7-v3 width="100%" fig-alt="Una curva guía coseno de rayas azules desde x = 0 hasta x = pi/3, entre las alturas -3/2 y 3/2, y sobre ella la secante en rojo. Asíntotas de rayas grises en x = pi/12 y x = pi/4. Media rama roja sube desde (0, 3/2), una rama abre hacia abajo desde (pi/6, -3/2) y otra media rama sube hacia la izquierda desde (pi/3, 3/2)."}
+:::
+::::
+:::::
+
+#### Ejercicio 8 (Intermedio)
+
+Escribe cada curva con $k$ como factor, y dibuja sobre su guía un período completo que empiece en su desfase. Da su período, sus asíntotas en ese
+período, los puntos donde toca la guía y su rango.
+
+**(a)** $y = 2\csc\left(3x + \frac{\pi}{4}\right)$
+
+**(b)** $y = -4\sec\left(\frac{\pi}{2}x - \frac{\pi}{2}\right)$
+
+**(c)** $y = 2\sec\left(\frac{1}{3}x + \frac{\pi}{4}\right) + 1$
+
+::: {.solucion}
+**Respuesta:**
+
+| | (a) | (b) | (c) |
+|:---|:---:|:---:|:---:|
+| Desfase | $-\frac{\pi}{12}$ | $1$ | $-\frac{3\pi}{4}$ |
+| Período | $\frac{2\pi}{3}$ | $4$ | $6\pi$ |
+| Asíntotas, $x =$ | $-\frac{\pi}{12}$, $\frac{\pi}{4}$, $\frac{7\pi}{12}$ | $2$, $4$ | $\frac{3\pi}{4}$, $\frac{15\pi}{4}$ |
+| Rango | $(-\infty, -2] \cup [2, \infty)$ | $(-\infty, -4] \cup [4, \infty)$ | $(-\infty, -1] \cup [3, \infty)$ |
+
+Los factores y los puntos donde cada curva toca su guía están en los pasos.
+
+**(a)** Primero, el factor:
+
+$$
+\begin{aligned}
+y &= 2\csc\left(3x + \frac{\pi}{4}\right) \\[6pt]
+&= 2\csc 3\left(x + \frac{\pi}{12}\right)
+\end{aligned}
+$$
+
+La guía es $y = 2\operatorname{sen} 3\left(x + \frac{\pi}{12}\right)$. Su desfase es $-\frac{\pi}{12}$, su período es $\frac{2\pi}{3}$ y un
+cuarto de su período es $\frac{\pi}{6}$. Los cinco puntos:
+
+| $x$ | $-\frac{\pi}{12}$ | $\frac{\pi}{12}$ | $\frac{\pi}{4}$ | $\frac{5\pi}{12}$ | $\frac{7\pi}{12}$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| guía | $0$ | $2$ | $0$ | $-2$ | $0$ |
+
+Donde la guía cruza el eje $x$, su línea central, hay asíntotas. La curva toca la guía en $\left(\frac{\pi}{12}, 2\right)$ y
+$\left(\frac{5\pi}{12}, -2\right)$.
+
+**(b)** El factor:
+
+$$
+\begin{aligned}
+y &= -4\sec\left(\frac{\pi}{2}x - \frac{\pi}{2}\right) \\[6pt]
+&= -4\sec \frac{\pi}{2}(x - 1)
+\end{aligned}
+$$
+
+La guía es $y = -4\cos \frac{\pi}{2}(x - 1)$. Su desfase es $1$ y su período es
+
+$$
+\begin{aligned}
+\frac{2\pi}{\pi/2} &= 4
+\end{aligned}
+$$
+
+Un cuarto de su período es 1. Los cinco puntos:
+
+| $x$ | $1$ | $2$ | $3$ | $4$ | $5$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| guía | $-4$ | $0$ | $4$ | $0$ | $-4$ |
+
+Las asíntotas son $x = 2$ y $x = 4$. La curva toca la guía en $(1, -4)$, $(3, 4)$ y $(5, -4)$. Con $a$ negativo, el período empieza con media
+rama hacia abajo.
+
+**(c)** El factor. Sacar $\frac{1}{3}$ es multiplicar por 3 lo que queda dentro:
+
+$$
+\begin{aligned}
+y &= 2\sec\left(\frac{1}{3}x + \frac{\pi}{4}\right) + 1 \\[6pt]
+&= 2\sec \frac{1}{3}\left(x + \frac{3\pi}{4}\right) + 1
+\end{aligned}
+$$
+
+La guía es $y = 2\cos \frac{1}{3}\left(x + \frac{3\pi}{4}\right) + 1$. Su desfase es $-\frac{3\pi}{4}$, su línea central es $y = 1$ y su período es
+
+$$
+\begin{aligned}
+\frac{2\pi}{1/3} &= 6\pi
+\end{aligned}
+$$
+
+Un cuarto de su período es $\frac{3\pi}{2}$. Los cinco puntos:
+
+| $x$ | $-\frac{3\pi}{4}$ | $\frac{3\pi}{4}$ | $\frac{9\pi}{4}$ | $\frac{15\pi}{4}$ | $\frac{21\pi}{4}$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| guía | $3$ | $1$ | $-1$ | $1$ | $3$ |
+
+Las asíntotas son $x = \frac{3\pi}{4}$ y $x = \frac{15\pi}{4}$, donde la guía está a la altura 1. La curva toca la guía en
+$\left(-\frac{3\pi}{4}, 3\right)$, $\left(\frac{9\pi}{4}, -1\right)$ y $\left(\frac{21\pi}{4}, 3\right)$. Las ramas de arriba empiezan en 3 y la de
+abajo, en $-1$.
+
+![Un período de cada curva, en rojo, sobre su curva guía, de rayas azules.](assets/l14_exercises_ej8.svg){#fig-l14-ej8 width="100%" fig-alt="Tres paneles, cada uno con una curva guía de rayas azules, una curva roja y asíntotas de rayas grises. Panel (a): asíntotas x = -pi/12, x = pi/4 y x = 7 pi/12; una rama hacia arriba desde (pi/12, 2) y otra hacia abajo desde (5 pi/12, -2). Panel (b): asíntotas x = 2 y x = 4; media rama hacia abajo desde (1, -4), una rama hacia arriba desde (3, 4) y media hacia abajo desde (5, -4). Panel (c): línea central de rayas y = 1; asíntotas x = 3 pi/4 y x = 15 pi/4; media rama hacia arriba desde (-3 pi/4, 3), una rama hacia abajo desde (9 pi/4, -1) y media hacia arriba desde (21 pi/4, 3)."}
+:::
+
+::: {.error-comun}
+En (c), poner las asíntotas donde la guía corta el eje $x$. Allí la altura de la guía es 0:
+
+$$
+\begin{aligned}
+2(0) + 1 &= 0 && \text{Incorrecto: donde el coseno es 0, la altura de la guía es 1}
+\end{aligned}
+$$
+
+La asíntota está donde el coseno es 0, y en ese lugar la guía cruza su línea central:
+
+$$
+\begin{aligned}
+2(0) + 1 &= 1
+\end{aligned}
+$$
+
+Con $c = 1$, la línea central es $y = 1$ y no el eje $x$.
+:::
+
+#### Ejercicio 9 (Intermedio)
+
+**(a)** La figura muestra una rama de una curva, parte de las dos ramas vecinas y las dos asíntotas que las separan. Escribe la curva como
+$y = a\csc k(x - b)$, y después con la secante, las dos veces con $a > 0$.
+
+![Una curva, dos de sus asíntotas y el punto más bajo de una rama.](assets/l14_exercises_ej9.svg){#fig-l14-ej9 width="100%" fig-alt="Una curva roja y dos asíntotas verticales seguidas de rayas, x = -4 y x = 2. Entre ellas, una rama abre hacia arriba y su punto más bajo es (-1, 5). A cada lado se ve parte de una rama que abre hacia abajo."}
+
+**(b)** La curva $y = a\sec kx + c$, con $a > 0$, tiene rango $(-\infty, 1] \cup [7, \infty)$, y la distancia entre dos asíntotas seguidas es
+$\frac{\pi}{6}$. Halla su ecuación.
+
+**(c)** Da la ecuación de otra curva con ese mismo rango y esa misma distancia.
+
+::: {.solucion}
+**Respuesta:**
+
+- **(a)** $y = 5\csc \frac{\pi}{6}(x + 4)$ y $y = 5\sec \frac{\pi}{6}(x + 1)$
+
+- **(b)** $y = 3\sec 6x + 4$
+
+- **(c)** Por ejemplo, $y = -3\sec 6x + 4$
+
+**(a)** Entre dos asíntotas seguidas de una cosecante o una secante hay medio período:
+
+$$
+\begin{aligned}
+2 - (-4) &= 6
+\end{aligned}
+$$
+
+El período es 12, y $k$ es
+
+$$
+\begin{aligned}
+\frac{2\pi}{12} &= \frac{\pi}{6}
+\end{aligned}
+$$
+
+Tomar 6 por el período, y escribir $k = \frac{\pi}{3}$, es un error común: un período tiene una rama hacia arriba y otra hacia abajo, y entre las
+dos asíntotas hay una sola.
+
+La rama abre hacia arriba y su punto más bajo está a la altura 5: $a = 5$. Después de su desfase, una cosecante con $a > 0$ tiene primero una
+rama hacia arriba. Esa rama empieza en la asíntota $x = -4$: $b = -4$. Una secante con $a > 0$ tiene en su desfase el punto más bajo de
+una rama: $b = -1$. Se comprueba el punto en la cosecante:
+
+$$
+\begin{aligned}
+5\csc \frac{\pi}{6}(-1 + 4) &= 5\csc \frac{\pi}{2} \\[6pt]
+&= 5
+\end{aligned}
+$$
+
+También sirve un $b$ que esté a un número entero de períodos.
+
+**(b)** El rango deja una franja sin alturas, entre 1 y 7. Su centro es $c$ y la mitad de su ancho es $a$:
+
+$$
+\begin{aligned}
+\frac{1 + 7}{2} &= 4
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{7 - 1}{2} &= 3
+\end{aligned}
+$$
+
+La distancia entre las asíntotas es medio período:
+
+$$
+\begin{aligned}
+2 \cdot \frac{\pi}{6} &= \frac{\pi}{3}
+\end{aligned}
+$$
+
+y $k$ es
+
+$$
+\begin{aligned}
+\frac{2\pi}{\pi/3} &= 6
+\end{aligned}
+$$
+
+**(c)** Cambiar el signo de $a$ no cambia el rango ni las asíntotas. Es otra curva, porque en $x = 0$ su altura es otra:
+
+$$
+\begin{aligned}
+-3\sec 0 + 4 &= 1
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+3\sec 0 + 4 &= 7
+\end{aligned}
+$$
+
+También sirve mover la primera curva a un lado, si el desplazamiento no es un número entero de períodos.
+:::
+
+## Comparar curvas {#sec-comparar}
+
+Los períodos de las cuatro funciones están en la [sección 1](l14_concept_mas_graficas_trig.qmd#c1-periodo) y la
+[sección 2](l14_concept_mas_graficas_trig.qmd#c2-ramas) de la página de conceptos: $\pi$ para la tangente y la cotangente, $2\pi$ para la
+cosecante y la secante.
+
+#### Ejercicio 10 (Avanzado)
+
+**(a)** Escribe cada función con $k > 0$ y da su período: $y = 2\tan(-3x)$ y $y = -\sec(-5x)$.
+
+**(b)** Halla el rango y el período de $y = |\csc x|$. ¿Es su período el de $y = \csc x$? Explica.
+
+**(c)** Halla el rango y el período de $y = |\tan x|$. ¿Es su período el de $y = \tan x$? Explica.
+
+::: {.solucion title="Pista"}
+En (b) y en (c), compara la altura en $x$ con la que hay medio período más adelante.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $y = -2\tan 3x$, de período $\frac{\pi}{3}$, y $y = -\sec 5x$, de período $\frac{2\pi}{5}$. (b) Rango $[1, \infty)$ y período
+$\pi$: la mitad del de $y = \csc x$. (c) Rango $[0, \infty)$ y período $\pi$: el mismo de $y = \tan x$.
+
+**(a)** La tangente es impar y el signo sale fuera:
+
+$$
+\begin{aligned}
+y &= 2\tan(-3x) \\
+&= -2\tan 3x
+\end{aligned}
+$$
+
+La secante es par y el signo de dentro desaparece:
+
+$$
+\begin{aligned}
+y &= -\sec(-5x) \\
+&= -\sec 5x
+\end{aligned}
+$$
+
+Los períodos son $\pi$ entre 3 y $2\pi$ entre 5.
+
+**(b)** Las alturas de la cosecante son los números desde 1 hacia arriba y desde $-1$ hacia abajo. El valor absoluto refleja las de abajo, y
+queda $[1, \infty)$. Media vuelta después, el seno es el opuesto, y la cosecante también:
+
+$$
+\begin{aligned}
+|\csc(x + \pi)| &= |-\csc x| \\
+&= |\csc x|
+\end{aligned}
+$$
+
+Así que $\pi$ repite la gráfica. Ningún número positivo menor la repite: la altura 1 está en $\frac{\pi}{2}$ y no vuelve hasta
+$\frac{3\pi}{2}$, porque solo aparece en los números $\frac{\pi}{2} + n\pi$.
+
+**(c)** La tangente toma todas las alturas; con el valor absoluto quedan las de $[0, \infty)$. El número $\pi$ repite la tangente, y también su
+valor absoluto. Ningún número positivo menor lo repite: la altura 0 solo aparece en los números $n\pi$.
+
+Dividir el período entre 2 porque así fue en (b) es un error común. Medio período de la tangente después, la altura no es la opuesta. Por ejemplo,
+en $x = \frac{\pi}{6}$:
+
+$$
+\begin{aligned}
+\left|\tan \frac{\pi}{6}\right| &= \frac{\sqrt{3}}{3}
+\end{aligned}
+$$
+
+y en $\frac{\pi}{6} + \frac{\pi}{2} = \frac{2\pi}{3}$:
+
+$$
+\begin{aligned}
+\left|\tan \frac{2\pi}{3}\right| &= \sqrt{3}
+\end{aligned}
+$$
+
+![En azul, lo que está dentro del valor absoluto; en rojo, el resultado. Donde las dos coinciden, solo se ve la roja.](assets/l14_exercises_ej10.svg){#fig-l14-ej10 width="100%" fig-alt="Dos paneles, con x de -pi a 2 pi. Panel (b): en azul, la cosecante; en rojo, su valor absoluto, tres ramas iguales que abren hacia arriba desde la altura 1, separadas por las asíntotas x = 0 y x = pi. Panel (c): en azul, la tangente; en rojo, su valor absoluto, que toca el eje x en los múltiplos de pi y crece a los dos lados de cada asíntota: x = -pi/2, x = pi/2 y x = 3 pi/2."}
+:::
+
+#### Ejercicio 11 (Avanzado)
+
+¿Dan las dos ecuaciones la misma curva? Si la dan, di por qué; si no, da un $x$ en que las alturas sean distintas.
+
+**(1)** $y = \tan(x + 3\pi)$ y $y = \tan x$
+
+**(2)** $y = \csc(x + 3\pi)$ y $y = \csc x$
+
+**(3)** $y = 3\tan x$ y $y = \tan 3x$
+
+**(4)** $y = \csc\left(5x + \frac{\pi}{2}\right)$ y $y = \sec 5x$
+
+**(5)** $y = 2\cot(4x + \pi)$ y $y = 2\cot 4x$
+
+**(6)** $y = -\sec x$ y $y = \sec(-x)$
+
+::: {.solucion title="Pista"}
+Donde haya un desfase, compáralo con el período de esa función.
+:::
+
+::: {.solucion}
+**Respuesta:** (1) sí, (2) no, (3) no, (4) sí, (5) sí, (6) no.
+
+**(1) Sí.** El desplazamiento, $3\pi$, son tres períodos enteros de la tangente.
+
+**(2) No.** El período de la cosecante es $2\pi$, y $3\pi$ es una vuelta y media: la cosecante cambia de signo. Contestar que sí, con el período de
+la tangente, es un error común. En $x = \frac{\pi}{2}$, la primera altura es
+
+$$
+\begin{aligned}
+\csc\left(\frac{\pi}{2} + 3\pi\right) &= -1
+\end{aligned}
+$$
+
+y la segunda es
+
+$$
+\begin{aligned}
+\csc \frac{\pi}{2} &= 1
+\end{aligned}
+$$
+
+**(3) No.** El 3 de fuera alarga la curva en dirección vertical; el de dentro la hace más estrecha. En $x = \frac{\pi}{4}$, la primera altura es
+
+$$
+\begin{aligned}
+3\tan \frac{\pi}{4} &= 3
+\end{aligned}
+$$
+
+y la segunda es
+
+$$
+\begin{aligned}
+\tan \frac{3\pi}{4} &= -1
+\end{aligned}
+$$
+
+**(4) Sí.** Las guías son la misma curva, porque un cuarto de vuelta después el seno es el coseno:
+
+$$
+\begin{aligned}
+\csc\left(5x + \frac{\pi}{2}\right) &= \frac{1}{\operatorname{sen}\left(5x + \frac{\pi}{2}\right)} \\[6pt]
+&= \frac{1}{\cos 5x} \\[6pt]
+&= \sec 5x
+\end{aligned}
+$$
+
+**(5) Sí.** Se saca el factor:
+
+$$
+\begin{aligned}
+y &= 2\cot(4x + \pi) \\
+&= 2\cot 4\left(x + \frac{\pi}{4}\right)
+\end{aligned}
+$$
+
+El desfase es $-\frac{\pi}{4}$ y el período es $\frac{\pi}{4}$: la curva se mueve un período entero a la izquierda.
+
+**(6) No.** La secante es par, así que la segunda es $y = \sec x$, y la primera es su reflexión en el eje $x$. En $x = 0$, la primera altura es
+
+$$
+\begin{aligned}
+-\sec 0 &= -1
+\end{aligned}
+$$
+
+y la segunda es
+
+$$
+\begin{aligned}
+\sec 0 &= 1
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 12 (Avanzado)
+
+**(a)** Demuestra que las gráficas de $y = \csc x$ y $y = \operatorname{sen} x$ tienen un punto común solo donde el seno es $1$ o $-1$. ¿Cuáles son
+esos puntos para $0 \leq x \leq 2\pi$?
+
+**(b)** Demuestra que las gráficas de $y = \tan x$ y $y = \sec x$ no tienen ningún punto común.
+
+**(c)** Entre $-\frac{\pi}{2}$ y $\frac{\pi}{2}$, ¿cuál de las dos gráficas de (b) está más arriba? ¿Por qué?
+
+::: {.solucion title="Pista"}
+En (b), supón que se encuentran, y mira el $x$ que resulta.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) Son $\left(\frac{\pi}{2}, 1\right)$ y $\left(\frac{3\pi}{2}, -1\right)$. (b) La igualdad pide $\operatorname{sen} x = 1$, y
+ahí ninguna de las dos está definida. (c) La secante.
+
+**(a)** Supón que en $x$ las dos tienen la misma altura. La cosecante está definida en $x$, así que $\operatorname{sen} x \neq 0$. De
+$\frac{1}{\operatorname{sen} x} = \operatorname{sen} x$, al multiplicar los dos lados por $\operatorname{sen} x$, sale
+$1 = \operatorname{sen}^{2} x$. Los números cuyo cuadrado es 1 son $1$ y $-1$: el seno es $1$ o $-1$.
+
+Donde el seno es $1$ o $-1$ sí hay un punto común, porque cada uno de esos números es su propio recíproco. Para $0 \leq x \leq 2\pi$, el seno es
+1 en $\frac{\pi}{2}$ y $-1$ en $\frac{3\pi}{2}$.
+
+La [sección 2 de la página de conceptos](l14_concept_mas_graficas_trig.qmd#c2-ramas) dice que la cosecante toca al seno en sus máximos y mínimos.
+Ahora se sabe que no lo encuentra en ningún otro lugar.
+
+**(b)** Supón que en $x$ las dos tienen la misma altura. Las dos están definidas en $x$, así que $\cos x \neq 0$. De
+$\frac{\operatorname{sen} x}{\cos x} = \frac{1}{\cos x}$, al multiplicar los dos lados por $\cos x$, sale $\operatorname{sen} x = 1$. Pero donde el
+seno es 1 el punto terminal es $(0, 1)$, y el coseno es 0. Eso contradice $\cos x \neq 0$: no hay tal $x$.
+
+Contestar que se encuentran en $x = \frac{\pi}{2}$ es un error común. Ese número sale de la cuenta, pero hay que volver a las dos funciones, y ninguna
+está definida en él. Las dos gráficas tienen las mismas asíntotas y no se encuentran nunca.
+
+**(c)** Se restan las dos alturas:
+
+$$
+\begin{aligned}
+\sec x - \tan x &= \frac{1}{\cos x} - \frac{\operatorname{sen} x}{\cos x} \\[6pt]
+&= \frac{1 - \operatorname{sen} x}{\cos x}
+\end{aligned}
+$$
+
+Entre $-\frac{\pi}{2}$ y $\frac{\pi}{2}$ el coseno es positivo y el seno es menor que 1. El cociente es positivo, y la secante está más arriba.
+
+![La secante, en azul, y la tangente, en rojo, entre $-\frac{\pi}{2}$ y $\frac{\pi}{2}$.](assets/l14_exercises_ej12.svg){#fig-l14-ej12 width="100%" fig-alt="Dos curvas entre las asíntotas x = -pi/2 y x = pi/2. La secante, en azul, es una rama que abre hacia arriba desde (0, 1). La tangente, en rojo, sube desde muy abajo, pasa por el origen y queda siempre por debajo de la secante; cerca de x = pi/2 las dos crecen sin límite y casi se juntan."}
+:::
+
+## Situaciones {#sec-situaciones}
+
+#### Ejercicio 13 (Intermedio)
+
+La cámara de la [sección 4 de la página de conceptos](l14_concept_mas_graficas_trig.qmd#c4-camara) está en el suelo, a 50 m de una pared
+vertical, tan alta como haga falta. Empieza mirando al pie de la pared, a nivel, y sube la mirada girando siempre igual de rápido; a los 30 s mira
+directamente hacia arriba. A los $x$ segundos, la distancia de la cámara al punto que mira es de $y$ metros, con
+
+$$
+y = 50\sec \frac{\pi}{60}x
+$$
+
+Da cada valor exacto y, si no es un número entero, también redondeado, con la calculadora.
+
+**(a)** Halla la distancia a los 0, a los 10 y a los 15 segundos, y di qué significa la primera. ¿Qué pasa cuando $x \to 30^-$?
+
+**(b)** Un compañero pone $x = 40$ en la fórmula. ¿Qué da, y qué dice eso de la cámara? ¿Para qué valores de $x$ sirve la fórmula?
+
+**(c)** El lente enfoca hasta 100 m. ¿Hasta qué segundo está enfocado el punto que mira? ¿A qué altura mira entonces?
+
+::: {.solucion}
+**Respuesta:** (a) 50 m, que es la distancia al pie de la pared; $\frac{100\sqrt{3}}{3} \approx 57.74$ m; $50\sqrt{2} \approx 70.71$ m. Cuando
+$x \to 30^-$, crece sin límite. (b) Da $-100$, y no dice nada de la cámara. La fórmula sirve para $0 \leq x < 30$. (c) Hasta el segundo 20, cuando mira a
+$50\sqrt{3} \approx 86.60$ m de altura.
+
+**De dónde sale la fórmula.** Con $t = \frac{\pi}{60}x$, la mirada va hacia el punto terminal $(\cos t, \operatorname{sen} t)$; la distancia por
+$\cos t$ son los 50 m que la mirada avanza hasta la pared, así que la distancia es $50\sec t$.
+
+**(a)** A los 0 segundos:
+
+$$
+\begin{aligned}
+50\sec 0 &= 50
+\end{aligned}
+$$
+
+La cámara mira al pie de la pared, y esos son los 50 m que las separan. A los 10 segundos:
+
+$$
+\begin{aligned}
+50\sec\left(\frac{\pi}{60} \cdot 10\right) &= 50\sec \frac{\pi}{6} \\[6pt]
+&= \frac{100\sqrt{3}}{3} \\[12pt]
+&\approx 57.74
+\end{aligned}
+$$
+
+A los 15 segundos:
+
+$$
+\begin{aligned}
+50\sec\left(\frac{\pi}{60} \cdot 15\right) &= 50\sec \frac{\pi}{4} \\[6pt]
+&= 50\sqrt{2} \\
+&\approx 70.71
+\end{aligned}
+$$
+
+Cuando $x \to 30^-$, $t$ se acerca a $\frac{\pi}{2}$ por la izquierda. El coseno se acerca a 0 y es positivo: la distancia crece sin límite.
+
+**(b)** El número:
+
+$$
+\begin{aligned}
+50\sec\left(\frac{\pi}{60} \cdot 40\right) &= 50\sec \frac{2\pi}{3} \\[6pt]
+&= -100
+\end{aligned}
+$$
+
+Una distancia no es negativa. El segundo 40 está después de la asíntota $x = 30$, y allí la fórmula ya no describe la cámara. Contestar "100 metros, sin el
+signo" es un error común: la cámara ya no mira hacia la pared, y no hay distancia que medir. La fórmula sirve en $[0, 30)$, desde que empieza el
+giro hasta la asíntota, sin llegar a ella.
+
+**(c)** La distancia es 100 donde $\sec t = 2$, o sea, donde $\cos t = \frac{1}{2}$. En la tabla de valores exactos, entre $0$ y $\frac{\pi}{2}$, eso
+pasa en $t = \frac{\pi}{3}$. Como $t = \frac{\pi}{60}x$, el segundo es
+
+$$
+\begin{aligned}
+\frac{\pi}{3} \cdot \frac{60}{\pi} &= 20
+\end{aligned}
+$$
+
+De 0 a 30 la distancia solo crece, así que antes del segundo 20 es menor que 100. La altura es la de la tangente de la
+[sección 4 de la página de conceptos](l14_concept_mas_graficas_trig.qmd#c4-camara), con el mismo giro:
+
+$$
+\begin{aligned}
+50\tan \frac{\pi}{3} &= 50\sqrt{3} \\
+&\approx 86.60
+\end{aligned}
+$$
+
+![La distancia al punto que mira la cámara, y el segundo en que llega a 100 m.](assets/l14_exercises_ej13.svg){#fig-l14-ej13 width="100%" fig-alt="Una curva roja con los segundos en el eje horizontal y los metros en el vertical. Empieza en la altura 50, sube despacio, llega al punto (20, 100), sobre la recta horizontal de rayas y = 100, y después crece sin límite junto a la asíntota de rayas x = 30."}
+:::
+
+#### Ejercicio 14 (Avanzado)
+
+Un bote sale del origen y cruza en línea recta, sin corriente, un canal de 60 metros de ancho. La orilla de donde sale es el eje $x$ y la otra es la
+recta $y = 60$. Sale del origen hacia el punto $P(\cos t, \operatorname{sen} t)$, el punto terminal de $t$, y sigue derecho en ese sentido: ese es su
+rumbo.
+
+**(a)** ¿Por qué número se multiplican las coordenadas de $P$ para llegar a la otra orilla? Escribe con $t$ la distancia que recorre el bote y a cuántos
+metros a la derecha del origen llega.
+
+**(b)** Halla las dos cantidades para $t$ igual a $\frac{\pi}{2}$, $\frac{\pi}{3}$, $\frac{\pi}{6}$ y $\frac{3\pi}{4}$. Da cada valor exacto y, si
+no es un número entero, también redondeado, con la calculadora.
+
+**(c)** ¿Con cuáles de los rumbos que cruzan recorre a lo más el doble del ancho? Da sus $t$ en $[0, 2\pi)$.
+
+**(d)** ¿Qué les pasa a las dos cantidades cuando $t \to 0^+$? ¿Qué da la primera fórmula para $t = \frac{3\pi}{2}$? ¿Para qué $t$ de $[0, 2\pi)$
+describen las fórmulas un cruce?
+
+::: {.solucion title="Pista"}
+En (a), la altura del punto de llegada es 60.
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+- **(a)** Por $\frac{60}{\operatorname{sen} t}$. Recorre $60\csc t$ metros y llega $60\cot t$ metros a la derecha.
+
+- **(b)** Las ocho cantidades están en la tabla de los pasos.
+
+- **(c)** Con $\frac{\pi}{6} \leq t \leq \frac{5\pi}{6}$.
+
+- **(d)** Las dos crecen sin límite. La primera da $-60$, que no es una distancia. Las fórmulas describen un cruce solo para $0 < t < \pi$.
+
+**(a)** El punto de llegada tiene altura 60, y la altura de $P$ es $\operatorname{sen} t$. El número que lleva una a la otra es
+$\frac{60}{\operatorname{sen} t}$. El punto $P$ está a distancia 1 del origen. Al multiplicar sus coordenadas por ese número, su distancia también
+se multiplica, y el bote recorre
+
+$$
+\begin{aligned}
+1 \cdot \frac{60}{\operatorname{sen} t} &= 60\csc t
+\end{aligned}
+$$
+
+La primera coordenada del punto de llegada es
+
+$$
+\begin{aligned}
+\cos t \cdot \frac{60}{\operatorname{sen} t} &= 60\cot t
+\end{aligned}
+$$
+
+**(b)** Los metros de cada cantidad:
+
+| $t$ | Recorre, $60\csc t$ | A la derecha, $60\cot t$ |
+|:---:|:---:|:---:|
+| $\frac{\pi}{2}$ | $60$ | $0$ |
+| $\frac{\pi}{3}$ | $40\sqrt{3} \approx 69.28$ | $20\sqrt{3} \approx 34.64$ |
+| $\frac{\pi}{6}$ | $120$ | $60\sqrt{3} \approx 103.9$ |
+| $\frac{3\pi}{4}$ | $60\sqrt{2} \approx 84.85$ | $-60$ |
+
+Por ejemplo, con $t = \frac{\pi}{3}$ recorre
+
+$$
+\begin{aligned}
+60\csc \frac{\pi}{3} &= 60 \cdot \frac{2}{\sqrt{3}} \\[12pt]
+&= 40\sqrt{3} \\
+&\approx 69.28
+\end{aligned}
+$$
+
+y llega a la derecha
+
+$$
+\begin{aligned}
+60\cot \frac{\pi}{3} &= 60 \cdot \frac{1}{\sqrt{3}} \\[12pt]
+&= 20\sqrt{3} \\
+&\approx 34.64
+\end{aligned}
+$$
+
+Con $t = \frac{3\pi}{4}$ el segundo número es negativo: llega 60 m a la izquierda del origen.
+
+![El canal y los cuatro cruces, a escala.](assets/l14_exercises_ej14.svg){#fig-l14-ej14 width="100%" fig-alt="Un canal visto desde arriba, de 60 m de ancho, con la orilla de salida abajo y la otra arriba. Desde el origen salen cuatro segmentos rojos hasta la otra orilla. De izquierda a derecha: t = 3 pi/4 llega a (-60, 60), t = pi/2 llega a (0, 60), t = pi/3 llega a (20 raíz de 3, 60) y t = pi/6 llega a (60 raíz de 3, 60)."}
+
+**(c)** El doble del ancho son 120 m. La condición $60\csc t \leq 120$ es $\csc t \leq 2$. En un rumbo que cruza el seno es positivo, y entonces la
+condición dice $\operatorname{sen} t \geq \frac{1}{2}$. Entre $0$ y $\pi$, el seno es $\frac{1}{2}$ en $\frac{\pi}{6}$ y en $\frac{5\pi}{6}$, y es
+mayor entre los dos.
+
+**(d)** Cuando $t \to 0^+$, el seno se acerca a 0 y es positivo, y el coseno se acerca a 1. Las dos cantidades crecen sin límite: el bote va casi a lo largo
+de la orilla. Para $t = \frac{3\pi}{2}$:
+
+$$
+\begin{aligned}
+60\csc \frac{3\pi}{2} &= -60
+\end{aligned}
+$$
+
+Tomar ese $-60$ por un viaje de 60 m es un error común. El punto $P$ es $(0, -1)$: ese rumbo se aleja de la otra orilla. El número de (a) es
+negativo, y para llegar a la recta $y = 60$ habría que ir en sentido contrario. Lo mismo pasa con todo $t$ entre $\pi$ y $2\pi$, donde el seno es
+negativo. En $t = 0$ y en $t = \pi$ las fórmulas no están definidas: el bote va por la orilla y no cruza. Quedan los $t$ con $0 < t < \pi$.
+:::
+
+## Juicio {#sec-juicio}
+
+#### Ejercicio 15 (Intermedio)
+
+Di si cada afirmación es verdadera o falsa, y por qué.
+
+**(1)** Si $x_1 < x_2$ y la tangente está definida en los dos, entonces $\tan x_1 < \tan x_2$.
+
+**(2)** La tangente es un cociente de dos funciones de período $2\pi$, así que su período es $2\pi$.
+
+**(3)** Ningún $x$ cumple $\csc x = -\frac{2}{3}$.
+
+**(4)** Donde $\csc x$ está definida, tiene el mismo signo que $\operatorname{sen} x$.
+
+**(5)** La amplitud de $y = 8\sec x$ es 8.
+
+**(6)** $y = 7\tan 2x$ y $y = \tan 2x$ tienen las mismas asíntotas.
+
+**(7)** En $y = \csc 5x$, la distancia entre dos asíntotas seguidas es el período.
+
+**(8)** $y = \tan x + 4$ y $y = \tan(x + 4)$ tienen las mismas asíntotas.
+
+::: {.solucion}
+**Respuesta:** (1) F, (2) F, (3) V, (4) V, (5) F, (6) V, (7) F, (8) F.
+
+**(1) Falsa.** La tangente sube entre dos asíntotas seguidas, pero no de una rama a la siguiente. Aunque $\frac{\pi}{4} < \frac{3\pi}{4}$, la
+altura en $\frac{\pi}{4}$ es
+
+$$
+\begin{aligned}
+\tan \frac{\pi}{4} &= 1
+\end{aligned}
+$$
+
+y en $\frac{3\pi}{4}$ es
+
+$$
+\begin{aligned}
+\tan \frac{3\pi}{4} &= -1
+\end{aligned}
+$$
+
+Contestar "verdadera" es mirar una sola rama de la gráfica.
+
+**(2) Falsa.** El número $2\pi$ repite la tangente, pero $\pi$ es menor y también la repite: media vuelta después las dos coordenadas cambian de signo, y
+el cociente no.
+
+**(3) Verdadera.** El rango de la cosecante no tiene números entre $-1$ y $1$, y $-\frac{2}{3}$ es uno de ellos.
+
+**(4) Verdadera.** La cosecante es el recíproco del seno, y un número y su recíproco tienen el mismo signo.
+
+**(5) Falsa.** La curva no tiene un máximo ni un mínimo, y no tiene amplitud. El 8 es la amplitud de su guía, $y = 8\cos x$.
+
+**(6) Verdadera.** Las dos tienen una asíntota donde $\cos 2x$ es 0. Multiplicar las alturas por 7 no cambia esos números.
+
+**(7) Falsa.** Es la mitad del período: en cada período hay una rama hacia arriba y otra hacia abajo.
+
+**(8) Falsa.** Sumar 4 fuera sube la gráfica, y las asíntotas quedan donde estaban. Sumar 4 dentro mueve la gráfica 4 unidades a la izquierda, y 4 no es
+un número entero de períodos. La recta $x = \frac{\pi}{2}$ es asíntota de la primera, pero la segunda está definida ahí:
+
+$$
+\begin{aligned}
+\tan\left(\frac{\pi}{2} + 4\right) &\approx -0.8637
+\end{aligned}
+$$
+:::
+
+## Casos especiales y errores comunes {#sec-casos}
+
+::: {.error-comun}
+**Usar $\cot x = \frac{1}{\tan x}$ donde la tangente no está definida.** En $x = \frac{\pi}{2}$, alguien concluye que la cotangente tampoco está definida:
+
+$$
+\begin{aligned}
+\cot \frac{\pi}{2} &= \frac{1}{0} && \text{Incorrecto: ese 0 es el denominador de la tangente}
+\end{aligned}
+$$
+
+La cotangente es el coseno entre el seno, y en $\frac{\pi}{2}$ el denominador es 1:
+
+$$
+\begin{aligned}
+\cot \frac{\pi}{2} &= \frac{0}{1} \\
+&= 0
+\end{aligned}
+$$
+
+La igualdad del recíproco es cierta solo donde sus dos lados están definidos.
+:::
+
+::: {.error-comun}
+**Buscar las asíntotas donde la guía corta el eje $x$.** La curva $y = 2\csc x + 3$ tiene la guía $y = 2\operatorname{sen} x + 3$, que va de la altura 1 a la
+altura 5 y nunca corta el eje $x$. Alguien concluye que no hay asíntotas, porque busca dónde es 0 la guía:
+
+$$
+\begin{aligned}
+2\operatorname{sen} x + 3 &= 0 && \text{Incorrecto: hay que buscar dónde es 0 el seno, no la guía}
+\end{aligned}
+$$
+
+Una asíntota está donde el seno es 0, no donde la guía es 0. En esos números la guía cruza su línea central, $y = 3$:
+
+$$
+\begin{aligned}
+2(0) + 3 &= 3
+\end{aligned}
+$$
+
+Desde $0$ hasta $2\pi$, las asíntotas son $x = 0$, $x = \pi$ y $x = 2\pi$.
+:::
+
+::: {.error-comun}
+**Escribir la flecha sin el lado:** "$\tan x \to \infty$ cuando $x \to \frac{\pi}{2}$". Eso dice que la tangente crece sin límite también por la derecha de
+$\frac{\pi}{2}$. En $x = 1.58$, un poco después de $\frac{\pi}{2}$, la altura sería entonces un número grande y positivo:
+
+$$
+\begin{aligned}
+\tan 1.58 &\approx 108.6 && \text{Incorrecto: es negativa}
+\end{aligned}
+$$
+
+La calculadora da $\tan 1.58 \approx -108.6$; por la izquierda, $\tan 1.56 \approx 92.62$.
+
+Cerca de $\frac{\pi}{2}$ el seno es positivo a los dos lados, pero el coseno es positivo por la izquierda y negativo por la derecha. Hacen falta dos flechas:
+
+- $\tan x \to \infty$ cuando $x \to \left(\frac{\pi}{2}\right)^-$
+
+- $\tan x \to -\infty$ cuando $x \to \left(\frac{\pi}{2}\right)^+$
+:::
+
+::: {.error-comun}
+**Confundir el 3 de dentro con el de fuera.**
+
+$$
+\begin{aligned}
+\csc 3x &= 3\csc x && \text{Incorrecto: el 3 está dentro de la función}
+\end{aligned}
+$$
+
+En $x = \frac{\pi}{6}$, las dos alturas son distintas. La primera es
+
+$$
+\begin{aligned}
+\csc\left(3 \cdot \frac{\pi}{6}\right) &= \csc \frac{\pi}{2} \\[6pt]
+&= 1
+\end{aligned}
+$$
+
+y la segunda es
+
+$$
+\begin{aligned}
+3\csc \frac{\pi}{6} &= 3 \cdot 2 \\
+&= 6
+\end{aligned}
+$$
+
+La curva $y = \csc 3x$ es más estrecha que $y = \csc x$; en $y = 3\csc x$, las ramas quedan más lejos del eje $x$.
+:::
