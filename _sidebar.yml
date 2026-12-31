@@ -48,3 +48,9 @@ website:
         href: u02_sucesiones_series/l10_concept_teorema_binomio.qmd
       - text: <span class="nav-lnum">L10 · </span>Ejercicios
         href: u02_sucesiones_series/l10_exercises_teorema_binomio.qmd
+    - section: Unidad III — Funciones trigonométricas de números reales (L11)
+      contents:
+      - text: L11 · La circunferencia unitaria
+        href: u03_trig_numeros_reales/l11_concept_circulo_unitario.qmd
+      - text: <span class="nav-lnum">L11 · </span>Ejercicios
+        href: u03_trig_numeros_reales/l11_exercises_circulo_unitario.qmd

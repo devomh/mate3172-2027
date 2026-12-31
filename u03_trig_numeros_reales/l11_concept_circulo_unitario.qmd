@@ -1,0 +1,611 @@
+---
+title: "La circunferencia unitaria: puntos terminales y números de referencia"
+unit: "C"
+lesson: 11
+type: concept
+tags: [circunferencia unitaria, punto terminal, número de referencia, cuadrantes, simetría, vueltas]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Objetivos de aprendizaje
+
+Al terminar esta lección podrás:
+
+- **Usar** la ecuación $x^2 + y^2 = 1$ para (a) decidir si un punto está en la circunferencia unitaria; (b) hallar una coordenada que falta. *(Aplicar)*
+- **Explicar** (a) cómo un número real $t$ determina su punto terminal; (b) qué números tienen el mismo punto, y cuáles tienen sus reflexiones; (c) de dónde salen los puntos exactos de $\frac{\pi}{4}$, $\frac{\pi}{6}$ y $\frac{\pi}{3}$. *(Comprender)*
+- **Hallar** el número de referencia de (a) un múltiplo de $\pi$; (b) un número escrito en decimales. *(Aplicar)*
+- **Hallar** (a) el punto terminal de un múltiplo de $\frac{\pi}{2}$; (b) el de un número de cualquier tamaño o signo cuya referencia esté en la tabla; (c) los números de un punto dado. *(Aplicar)*
+- **Resolver** una situación en una circunferencia de cualquier radio: (a) hallar la posición después de recorrer una distancia; (b) hallar las distancias que llevan a una posición. *(Aplicar)*
+- **Juzgar** (a) afirmaciones sobre puntos terminales y sus coordenadas; (b) si un $\pi$ redondeado basta para un criterio dado. *(Evaluar)*
+
+> **Dónde encaja:** La [L10](../u02_sucesiones_series/l10_concept_teorema_binomio.qmd) cerró el módulo B, sobre sucesiones y series. Esta lección abre el módulo C, sobre funciones trigonométricas de números reales.
+> Aquí se prepara el terreno: a cada número real le toca un punto de una circunferencia. La L12 les pone nombre a las dos coordenadas de ese punto.
+
+> **Práctica:** [Ejercicios resueltos](l11_exercises_circulo_unitario.qmd)
+
+> **En clase y después.** La clase recorre Por qué importa y las secciones de la 1 a la 5. Lo
+> marcado **Para leer después** amplía la lección. Los errores comunes, la pregunta frecuente y los
+> ejercicios son para repasar.
+
+## Por qué importa {#por-que-importa}
+
+**¿Por dónde va el corredor?** Una vereda circular rodea una laguna. Su radio mide 100 m. Una pasarela recta cruza la laguna de oeste a este y pasa por el centro. Un corredor sale del extremo este de la pasarela y corre por la vereda en sentido contrario a las manecillas del reloj. Se detiene cuando ha corrido 2000 m.
+
+![La vereda, la pasarela y la salida del corredor.](assets/l11_laguna.svg){#fig-l11-laguna width="100%" fig-alt="Una circunferencia gris, la vereda, con un diámetro horizontal marrón, la pasarela. En el extremo derecho de la pasarela, al este, un punto rojo dice salida. Junto a él, una flecha azul corta sube por fuera de la vereda, en sentido contrario a las manecillas del reloj. Un radio de rayas va del centro hacia el noroeste y mide 100 m. En una esquina, dos flechas señalan el norte, hacia arriba, y el este, hacia la derecha."}
+
+La figura muestra la salida y el sentido de la carrera, pero no dónde se detuvo. ¿Quedó al norte o al sur de la pasarela? ¿Qué distancia lo separa de ella, si vuelve por la vereda?
+
+La distancia recorrida es un número, como los de la recta. La posición es un punto de una circunferencia. Para pasar de una a la otra, esta lección enrolla la recta de los números alrededor de la circunferencia. Y para que una sola circunferencia sirva para todos los radios, la unidad es el radio: en la laguna, 100 m es 1. La [sección 5](#c5-laguna) contesta las dos preguntas.
+
+## 1. Los puntos a distancia 1
+
+[]{#c1-ecuacion}La **circunferencia unitaria** es el conjunto de los puntos del plano que están a distancia 1 del origen. Una vez dicho el nombre completo, la llamamos *la circunferencia*.
+
+La distancia del origen al punto $(x, y)$ es $\sqrt{x^2 + y^2}$. Como no es negativa, es 1 exactamente cuando su cuadrado es 1. Así, un punto $(x, y)$ está en la circunferencia unitaria si y solo si
+
+$$
+x^2 + y^2 = 1
+$$
+
+La misma suma sitúa a los demás puntos. Si es menor que 1, el punto está dentro de la circunferencia; si es mayor que 1, está fuera.
+
+Probemos con $\left(\frac{8}{17}, -\frac{15}{17}\right)$. La suma de los cuadrados de sus coordenadas es:
+
+$$
+\left(\frac{8}{17}\right)^2 + \left(-\frac{15}{17}\right)^2 = \frac{64}{289} + \frac{225}{289} = \frac{289}{289} = 1
+$$
+
+El punto está en la circunferencia. Probemos ahora con $\left(\frac{1}{2}, \frac{1}{2}\right)$. Sus coordenadas suman 1, pero lo que tiene que dar 1 es la suma de los cuadrados:
+
+$$
+\left(\frac{1}{2}\right)^2 + \left(\frac{1}{2}\right)^2 = \frac{1}{4} + \frac{1}{4} = \frac{1}{2}
+$$
+
+Como $\frac{1}{2}$ es menor que 1, este punto está dentro.
+
+![Un punto en la circunferencia unitaria y otro dentro de ella.](assets/l11_ecuacion.svg){#fig-l11-ecuacion width="100%" fig-alt="La circunferencia unitaria, en gris, con los ejes x e y. Los cuadrantes llevan los números I, arriba a la derecha; II, arriba a la izquierda; III, abajo a la izquierda; y IV, abajo a la derecha. Un punto rojo en el cuadrante IV, sobre la circunferencia, tiene las coordenadas (8/17, -15/17); un radio de rayas de longitud 1 lo une con el origen. Un punto negro en el cuadrante I, dentro de la circunferencia, tiene las coordenadas (1/2, 1/2)."}
+
+El primer punto queda en el extremo de un radio de longitud 1. El segundo no llega a la circunferencia. La figura también numera los cuatro **cuadrantes**, del I al IV, en sentido contrario a las manecillas del reloj.
+
+### La coordenada que falta {#c1-coordenada}
+
+Si se conoce una coordenada de un punto de la circunferencia, la ecuación da el cuadrado de la otra. De ese cuadrado salen dos raíces, una opuesta de la otra, salvo que la coordenada buscada sea 0. Si el punto no está en un eje, el cuadrante decide cuál de las dos es:
+
+| Cuadrante | Signo de $x$ | Signo de $y$ |
+|:---:|:---:|:---:|
+| I | $+$ | $+$ |
+| II | $-$ | $+$ |
+| III | $-$ | $-$ |
+| IV | $+$ | $-$ |
+
+Los puntos de los ejes no están en ningún cuadrante.
+
+Por ejemplo, un punto de la circunferencia está en el cuadrante II y tiene $y = \frac{1}{4}$. El cuadrado de $x$ es:
+
+$$
+1 - \left(\frac{1}{4}\right)^2 = 1 - \frac{1}{16} = \frac{15}{16}
+$$
+
+Dos números tienen ese cuadrado, y son opuestos. En el cuadrante II, $x$ es negativa:
+
+$$
+x = -\sqrt{\frac{15}{16}} = -\frac{\sqrt{15}}{4}
+$$
+
+## 2. Un número, un punto
+
+[]{#c2-recorrer}Vamos a darle a cada número real un punto de la circunferencia. Toma un número real $t$ cualquiera. Empieza en $(1, 0)$ y recorre la distancia $|t|$ sobre la circunferencia:
+
+- en sentido contrario a las manecillas del reloj, si $t > 0$;
+- en el sentido de las manecillas, si $t < 0$;
+- si $t = 0$, quédate donde estás.
+
+::: {.callout-note title="Punto terminal"}
+El lugar de llegada, $P(x, y)$, es el **punto terminal** determinado por $t$. Decimos también *el punto terminal de $t$*. Cada número real tiene uno solo.
+:::
+
+Es como enrollar la recta de los números alrededor de la circunferencia, con su 0 en $(1, 0)$. La parte positiva se enrolla en un sentido, y la negativa en el otro.
+
+![Los recorridos de $t = 2$ y de $t = -1$, y sus puntos terminales.](assets/l11_recorrer.svg){#fig-l11-recorrer width="100%" fig-alt="Dos circunferencias unitarias con sus ejes. En la de la izquierda, un arco azul con flecha sale de (1, 0) en sentido contrario a las manecillas del reloj, dice t = 2 y termina en un punto rojo P(x, y) del cuadrante II, poco después del eje y. En la de la derecha, un arco azul con flecha, la mitad de largo, sale de (1, 0) en el sentido de las manecillas, dice t = -1 y termina en un punto rojo P(x, y) del cuadrante IV."}
+
+El arco de $t = 2$ mide dos radios, y el de $t = -1$ mide un radio, hacia el otro lado. El número $t$ es una longitud medida sobre la circunferencia, no en línea recta, y su unidad es el radio.
+
+### Vueltas y cuartos de vuelta {#c2-cuartos}
+
+Una circunferencia de radio $r$ mide $2\pi r$. Con $r = 1$, una **vuelta** completa mide $2\pi$; media vuelta, $\pi$; y un cuarto de vuelta, $\frac{\pi}{2}$. Contando cuartos de vuelta desde $(1, 0)$ se hallan los puntos de los ejes:
+
+| $t$ | Punto terminal |
+|:---:|:---:|
+| $0$ | $(1, 0)$ |
+| $\dfrac{\pi}{2}$ | $(0, 1)$ |
+| $\pi$ | $(-1, 0)$ |
+| $\dfrac{3\pi}{2}$ | $(0, -1)$ |
+
+![Los cuatro puntos de los ejes, a un cuarto de vuelta uno del siguiente.](assets/l11_cuartos.svg){#fig-l11-cuartos width="100%" fig-alt="La circunferencia unitaria con cuatro puntos rojos en los ejes. A la derecha, (1, 0), con los números 0 y 2 pi. Arriba, (0, 1), con pi/2. A la izquierda, (-1, 0), con pi. Abajo, (0, -1), con 3 pi/2. Entre ellos están los cuadrantes I, II, III y IV, en sentido contrario a las manecillas del reloj."}
+
+Entre esos puntos están los cuadrantes. Con $t$ entre 0 y $\frac{\pi}{2}$, el punto terminal está en el I; entre $\frac{\pi}{2}$ y $\pi$, en el II; entre $\pi$ y $\frac{3\pi}{2}$, en el III; y entre $\frac{3\pi}{2}$ y $2\pi$, en el IV. Los extremos no cuentan, porque caen en un eje.
+
+Para situar un número escrito sin $\pi$, se compara con esos extremos, redondeados. Una página escoge cuántas cifras significativas muestra (aquí, 4) y avisa cuando muestra otra cantidad:
+
+$$
+\frac{\pi}{2} \approx 1.571 \qquad \pi \approx 3.142 \qquad \frac{3\pi}{2} \approx 4.712 \qquad 2\pi \approx 6.283
+$$
+
+El número 2 está entre 1.571 y 3.142. Por eso su punto terminal está en el cuadrante II, como en la figura de los dos recorridos.
+
+Con un número negativo se cuentan los cuartos de vuelta en el sentido de las manecillas. Para $t = -\frac{3\pi}{2}$ son tres: de $(1, 0)$ a $(0, -1)$, de ahí a $(-1, 0)$, y de ahí a
+
+$$
+P = (0, 1)
+$$
+
+Es el mismo punto terminal de $\frac{\pi}{2}$.
+
+### El mismo punto, otra vez {#c2-vueltas}
+
+Una vuelta más, en cualquiera de los dos sentidos, termina en el mismo lugar. Con $k$ un número entero, tienen el mismo punto terminal
+
+$$
+t \quad \text{y} \quad t + 2\pi k
+$$
+
+Ningún otro número lo tiene, porque en menos de una vuelta no se repite ningún lugar. Así, cada punto de la circunferencia tiene exactamente un número en $[0, 2\pi)$. Por eso, para hallar un punto terminal conviene empezar por llevar $t$ a ese intervalo: se quitan vueltas o se añaden.
+
+**Quitar vueltas.** El número $7\pi$ está entre $6\pi$, que son tres vueltas, y $8\pi$, que son cuatro. Se quitan tres:
+
+$$
+7\pi - 3 \cdot 2\pi = 7\pi - 6\pi = \pi
+$$
+
+Queda $\pi$, media vuelta:
+
+$$
+P = (-1, 0)
+$$
+
+**Añadir vueltas.** Con $-\frac{9\pi}{2}$, dos vueltas no bastan: $-\frac{9\pi}{2} + 4\pi = -\frac{\pi}{2}$ todavía es negativo. Se añaden tres:
+
+$$
+-\frac{9\pi}{2} + 3 \cdot 2\pi = -\frac{9\pi}{2} + \frac{12\pi}{2} = \frac{3\pi}{2}
+$$
+
+Quedan tres cuartos de vuelta:
+
+$$
+P = (0, -1)
+$$
+
+::: {.callout-warning title="Media vuelta no es una vuelta"}
+Una vuelta es dos veces $\pi$. Si se quita un número impar de $\pi$, se termina en el punto opuesto. Quitarle $7\pi$ a $7\pi$ deja 0, cuyo punto terminal es $(1, 0)$, no $(-1, 0)$.
+:::
+
+## 3. Tres puntos exactos
+
+[]{#c3-mitad}Los cuartos de vuelta dan los puntos de los ejes. Dentro del cuadrante I hay tres puntos cuyas coordenadas exactas salen de una simetría y de un hexágono. El primero es el de $\frac{\pi}{4}$, que está en la mitad del arco que va de $(1, 0)$ a $(0, 1)$.
+
+La reflexión en la recta $y = x$ intercambia las coordenadas de cada punto. Lleva la circunferencia sobre sí misma e intercambia los dos extremos de ese arco, así que deja su mitad donde está. Un punto que no cambia cuando se intercambian sus coordenadas tiene $x = y$.
+
+Con $y = x$, la ecuación de la circunferencia queda así:
+
+$$
+\begin{aligned}
+x^2 + x^2 &= 1 \\
+2x^2 &= 1 \\
+x^2 &= \frac{1}{2}
+\end{aligned}
+$$
+
+En el cuadrante I, $x$ es positiva. Al final se multiplica arriba y abajo por $\sqrt{2}$:
+
+$$
+x = \sqrt{\frac{1}{2}} = \frac{1}{\sqrt{2}} = \frac{\sqrt{2}}{2} \approx 0.7071
+$$
+
+Las dos coordenadas son iguales. El punto terminal de $\frac{\pi}{4}$ es
+
+$$
+P = \left(\frac{\sqrt{2}}{2}, \frac{\sqrt{2}}{2}\right)
+$$
+
+### La sexta parte de una vuelta {#c3-hexagono}
+
+El segundo punto es el de $\frac{\pi}{6}$. Llamémoslo $P(x, y)$. El recorrido de $-\frac{\pi}{6}$ es el mismo, al otro lado del eje $x$, así que termina en $(x, -y)$. El arco entre los dos puntos mide $\frac{\pi}{6} + \frac{\pi}{6} = \frac{\pi}{3}$. Es la sexta parte de una vuelta, porque $6 \cdot \frac{\pi}{3} = 2\pi$.
+
+![El hexágono que forman seis arcos de $\frac{\pi}{3}$, y uno de sus seis triángulos.](assets/l11_hexagono.svg){#fig-l11-hexagono width="100%" fig-alt="La circunferencia unitaria con un hexágono de lados iguales, de rayas, que tiene dos vértices sobre el eje y, y un lado vertical a la derecha y otro a la izquierda. El triángulo formado por el origen y los dos vértices de la derecha está sombreado, y cada uno de sus tres lados mide 1. El vértice de arriba es P(x, y), y el de abajo es (x, -y), los dos en rojo. Un arco azul con flecha va de (1, 0) a P y mide pi/6."}
+
+Seis arcos como ese dan la vuelta completa, y sus extremos son los vértices de un hexágono. Al unir los vértices con el centro se forman seis triángulos iguales. Miremos el que está sombreado:
+
+1. Dos de sus lados son radios: miden 1.
+2. En el centro, los seis triángulos se reparten $360^\circ$ en partes iguales. A cada uno le tocan $60^\circ$.
+3. Los otros dos ángulos del triángulo son iguales, porque están frente a lados iguales. Entre los dos suman $120^\circ$, así que cada uno mide también $60^\circ$.
+4. Un triángulo con los tres ángulos iguales tiene los tres lados iguales. El lado vertical también mide 1.
+
+Ese lado vertical va de $(x, -y)$ a $(x, y)$, y su longitud es $2y$. De $2y = 1$ sale $y = \frac{1}{2}$. La otra coordenada sale de la ecuación. El cuadrado de $x$ es:
+
+$$
+1 - \left(\frac{1}{2}\right)^2 = 1 - \frac{1}{4} = \frac{3}{4}
+$$
+
+En el cuadrante I, $x$ es positiva:
+
+$$
+x = \sqrt{\frac{3}{4}} = \frac{\sqrt{3}}{2} \approx 0.8660
+$$
+
+El punto terminal de $\frac{\pi}{6}$ es
+
+$$
+P = \left(\frac{\sqrt{3}}{2}, \frac{1}{2}\right)
+$$
+
+El tercer punto, el de $\frac{\pi}{3}$, ya no necesita otra figura. Está tan lejos de $(0, 1)$ como el de $\frac{\pi}{6}$ de $(1, 0)$:
+
+$$
+\frac{\pi}{2} - \frac{\pi}{6} = \frac{3\pi}{6} - \frac{\pi}{6} = \frac{\pi}{3}
+$$
+
+La reflexión en $y = x$ lleva un punto al otro, e intercambia las coordenadas. El punto terminal de $\frac{\pi}{3}$ es
+
+$$
+P = \left(\frac{1}{2}, \frac{\sqrt{3}}{2}\right)
+$$
+
+### La tabla del primer cuadrante {#c3-tabla}
+
+Los tres puntos, con los dos extremos del cuarto de vuelta, forman *la tabla* que usa el resto de la lección:
+
+| $t$ | Punto terminal |
+|:---:|:---:|
+| $0$ | $(1, 0)$ |
+| $\dfrac{\pi}{6}$ | ${\left(\dfrac{\sqrt{3}}{2}, \dfrac{1}{2}\right)}$ |
+| $\dfrac{\pi}{4}$ | ${\left(\dfrac{\sqrt{2}}{2}, \dfrac{\sqrt{2}}{2}\right)}$ |
+| $\dfrac{\pi}{3}$ | ${\left(\dfrac{1}{2}, \dfrac{\sqrt{3}}{2}\right)}$ |
+| $\dfrac{\pi}{2}$ | $(0, 1)$ |
+
+![Los cinco puntos de la tabla en el primer cuarto de vuelta.](assets/l11_tabla.svg){#fig-l11-tabla width="100%" fig-alt="El primer cuarto de la circunferencia unitaria, con cinco puntos rojos. Desde el eje x hasta el eje y: t = 0 en (1, 0); pi/6 en (raíz de 3 sobre 2, 1/2); pi/4 en (raíz de 2 sobre 2, raíz de 2 sobre 2); pi/3 en (1/2, raíz de 3 sobre 2); y pi/2 en (0, 1)."}
+
+Hay una manera de recordarla. De $t = 0$ a $t = \frac{\pi}{2}$, las $y$ son
+
+$$
+\frac{\sqrt{0}}{2}, \quad \frac{\sqrt{1}}{2}, \quad \frac{\sqrt{2}}{2}, \quad \frac{\sqrt{3}}{2}, \quad \frac{\sqrt{4}}{2}
+$$
+
+y las $x$ son los mismos cinco números en el orden contrario. La figura ayuda a no confundir $\frac{\pi}{6}$ con $\frac{\pi}{3}$: al subir por el primer cuarto de vuelta, $y$ crece y $x$ baja. El punto de $\frac{\pi}{6}$ está más abajo, y su $y$ es la menor de las dos, $\frac{1}{2}$.
+
+## 4. El número de referencia
+
+[]{#c4-simetria}Un punto de la tabla da también puntos de los otros cuadrantes. Sea $(x, y)$ el punto terminal de un número $t$ cualquiera, y miremos tres recorridos parecidos al suyo.
+
+- **El de $-t$** es el mismo recorrido en el otro sentido. Su punto es la reflexión en el eje $x$.
+- **El de $\pi - t$** llega primero a $(-1, 0)$, y desde ahí recorre lo mismo que $t$, pero en el otro sentido. Su punto es la reflexión en el eje $y$.
+- **El de $\pi + t$** es el de $t$ con media vuelta más. Su punto es el opuesto.
+
+$$
+\begin{aligned}
+\text{punto terminal de } {-t} &: \quad (x, -y) \\
+\text{punto terminal de } \pi - t &: \quad (-x, y) \\
+\text{punto terminal de } \pi + t &: \quad (-x, -y)
+\end{aligned}
+$$
+
+Desde $\frac{\pi}{3}$, cuyo punto es $\left(\frac{1}{2}, \frac{\sqrt{3}}{2}\right)$, se obtienen otros tres:
+
+| Número | Punto terminal |
+|:---:|:---:|
+| $-\dfrac{\pi}{3}$ | ${\left(\dfrac{1}{2}, -\dfrac{\sqrt{3}}{2}\right)}$ |
+| ${\pi - \dfrac{\pi}{3} = \dfrac{2\pi}{3}}$ | ${\left(-\dfrac{1}{2}, \dfrac{\sqrt{3}}{2}\right)}$ |
+| ${\pi + \dfrac{\pi}{3} = \dfrac{4\pi}{3}}$ | ${\left(-\dfrac{1}{2}, -\dfrac{\sqrt{3}}{2}\right)}$ |
+
+![El punto terminal de $\frac{\pi}{3}$ y sus tres reflexiones.](assets/l11_simetria.svg){#fig-l11-simetria width="100%" fig-alt="La circunferencia unitaria con cuatro puntos rojos, uno en cada cuadrante, unidos por un rectángulo de rayas. Arriba a la derecha, pi/3 en (1/2, raíz de 3 sobre 2). Arriba a la izquierda, 2 pi/3 en (-1/2, raíz de 3 sobre 2). Abajo a la izquierda, 4 pi/3 en (-1/2, -raíz de 3 sobre 2). Abajo a la derecha, -pi/3 en (1/2, -raíz de 3 sobre 2)."}
+
+Los cuatro puntos son los vértices de un rectángulo. Sin los signos, las dos coordenadas son las mismas en los cuatro. Para usar la tabla en otro cuadrante falta saber qué número de ella le toca a $t$.
+
+### Cuánto falta para el eje x {#c4-referencia}
+
+::: {.callout-note title="Número de referencia"}
+El **número de referencia** de $t$, escrito $\bar{t}$, es la distancia más corta, sobre la circunferencia, entre el punto terminal de $t$ y el eje $x$.
+:::
+
+Va de 0 a $\frac{\pi}{2}$. Es 0 en $(1, 0)$ y en $(-1, 0)$, que están en el eje $x$, y es $\frac{\pi}{2}$ en $(0, 1)$ y en $(0, -1)$. Con $t$ en $[0, 2\pi)$, el cuadrante dice cómo hallarlo:
+
+$$
+\bar{t} =
+\begin{cases}
+t & \text{en el cuadrante I} \\
+\pi - t & \text{en el cuadrante II} \\
+t - \pi & \text{en el cuadrante III} \\
+2\pi - t & \text{en el cuadrante IV}
+\end{cases}
+$$
+
+Cada fórmula vale también en los extremos de su cuarto de vuelta. En 0, $\frac{\pi}{2}$, $\pi$ y $\frac{3\pi}{2}$ dan 0, $\frac{\pi}{2}$, 0 y $\frac{\pi}{2}$.
+
+![El número de referencia en cada cuadrante. El arco rojo se dibuja un poco hacia dentro para que no se confunda con el azul.](assets/l11_referencia.svg){#fig-l11-referencia width="100%" fig-alt="Cuatro circunferencias unitarias, cada una con un arco azul que sale de (1, 0) en sentido contrario a las manecillas del reloj, un punto rojo al final y un arco rojo, con la etiqueta t barra, desde ese punto hasta el eje x. Con t = 0.8, el punto está en el cuadrante I y el arco rojo baja hasta el lado derecho del eje. Con t = 2.7, está en el II y el arco rojo baja hasta el lado izquierdo. Con t = 4, está en el III y el arco rojo sube hasta el lado izquierdo. Con t = 5.5, está en el IV y el arco rojo sube hasta el lado derecho."}
+
+En la figura, el arco azul es el recorrido de $t$ y el rojo es $\bar{t}$. El rojo termina siempre en el eje $x$, nunca en el eje $y$, por el lado que quede más cerca. Las cuatro referencias son:
+
+| $t$ | Cuadrante | $\bar{t}$ |
+|:---:|:---:|:---:|
+| $0.8$ | I | $0.8$ |
+| $2.7$ | II | ${\pi - 2.7 \approx 0.4416}$ |
+| $4$ | III | ${4 - \pi \approx 0.8584}$ |
+| $5.5$ | IV | ${2\pi - 5.5 \approx 0.7832}$ |
+
+Con múltiplos de $\pi$ el resultado es exacto. Si el número no está en $[0, 2\pi)$, primero se le quitan o se le añaden vueltas:
+
+| $t$ | En $[0, 2\pi)$ | Cuadrante | $\bar{t}$ |
+|:---:|:---:|:---:|:---:|
+| $\dfrac{4\pi}{3}$ | $\dfrac{4\pi}{3}$ | III | ${\dfrac{4\pi}{3} - \pi = \dfrac{\pi}{3}}$ |
+| $-\dfrac{7\pi}{4}$ | ${-\dfrac{7\pi}{4} + \dfrac{8\pi}{4} = \dfrac{\pi}{4}}$ | I | $\dfrac{\pi}{4}$ |
+| $-\dfrac{11\pi}{9}$ | ${-\dfrac{11\pi}{9} + \dfrac{18\pi}{9} = \dfrac{7\pi}{9}}$ | II | ${\pi - \dfrac{7\pi}{9} = \dfrac{2\pi}{9}}$ |
+| $\dfrac{12\pi}{7}$ | $\dfrac{12\pi}{7}$ | IV | ${2\pi - \dfrac{12\pi}{7} = \dfrac{2\pi}{7}}$ |
+
+El número $-4$ necesita una vuelta: $-4 + 2\pi \approx 2.283$, en el cuadrante II. Su distancia al eje $x$ es:
+
+$$
+\pi - (-4 + 2\pi) = 4 - \pi \approx 0.8584
+$$
+
+Es la misma referencia de 4, porque los puntos terminales de 4 y de $-4$ son reflexiones uno del otro en el eje $x$.
+
+### Tres pasos para cualquier número {#c4-puntos}
+
+Ya están todas las piezas para hallar el punto terminal de un número de cualquier tamaño y signo.
+
+::: {.callout-important title="Del número al punto"}
+Para hallar el punto terminal de $t$:
+
+1. **Vuelta.** Lleva $t$ a $[0, 2\pi)$, quitando o añadiendo vueltas, y di en qué cuadrante está su punto.
+2. **Referencia.** Halla $\bar{t}$.
+3. **Tabla y signos.** Busca el punto de $\bar{t}$ en la tabla, si $\bar{t}$ está en ella, y ponle los signos del cuadrante.
+
+Si el punto cae en un eje, no hay cuadrante: el punto se lee directamente.
+:::
+
+Funciona porque el punto terminal de $t$ es el de $\bar{t}$ o una de sus reflexiones: las coordenadas, sin los signos, son las mismas. Estos pasos dan coordenadas exactas solo si $\bar{t}$ está en la tabla. En los ejemplos conviene escribir la vuelta con el denominador de $t$: $2\pi = \frac{12\pi}{6} = \frac{8\pi}{4} = \frac{6\pi}{3}$.
+
+**Primer ejemplo: $t = \frac{19\pi}{6}$.** Se quita una vuelta:
+
+$$
+\frac{19\pi}{6} - \frac{12\pi}{6} = \frac{7\pi}{6}
+$$
+
+Está entre $\pi$ y $\frac{3\pi}{2}$: cuadrante III. Ahí se resta $\pi$:
+
+$$
+\frac{7\pi}{6} - \pi = \frac{\pi}{6}
+$$
+
+La referencia es $\bar{t} = \frac{\pi}{6}$, y su punto en la tabla es $\left(\frac{\sqrt{3}}{2}, \frac{1}{2}\right)$. En el cuadrante III las dos coordenadas son negativas:
+
+$$
+P = \left(-\frac{\sqrt{3}}{2}, -\frac{1}{2}\right)
+$$
+
+**Segundo ejemplo: $t = -\frac{13\pi}{4}$.** Se añaden dos vueltas:
+
+$$
+-\frac{13\pi}{4} + \frac{16\pi}{4} = \frac{3\pi}{4}
+$$
+
+Está entre $\frac{\pi}{2}$ y $\pi$: cuadrante II. Ahí se resta de $\pi$:
+
+$$
+\pi - \frac{3\pi}{4} = \frac{\pi}{4}
+$$
+
+La referencia es $\bar{t} = \frac{\pi}{4}$. En el cuadrante II, $x$ es negativa; $y$, positiva:
+
+$$
+P = \left(-\frac{\sqrt{2}}{2}, \frac{\sqrt{2}}{2}\right)
+$$
+
+**Tercer ejemplo: $t = \frac{23\pi}{3}$.** Se quitan tres vueltas:
+
+$$
+\frac{23\pi}{3} - \frac{18\pi}{3} = \frac{5\pi}{3}
+$$
+
+Está entre $\frac{3\pi}{2}$ y $2\pi$: cuadrante IV. Ahí se resta de $2\pi$:
+
+$$
+2\pi - \frac{5\pi}{3} = \frac{\pi}{3}
+$$
+
+La referencia es $\bar{t} = \frac{\pi}{3}$. En el cuadrante IV, $x$ es positiva; $y$, negativa:
+
+$$
+P = \left(\frac{1}{2}, -\frac{\sqrt{3}}{2}\right)
+$$
+
+### Del punto al número {#c4-regreso}
+
+Los mismos pasos se recorren al revés. Si las coordenadas de un punto, sin los signos, están en la tabla, dan $\bar{t}$. El cuadrante da entonces el número en $[0, 2\pi)$. Si el punto está en un eje, no hay cuadrante, y ese número se lee directamente: 0, $\frac{\pi}{2}$, $\pi$ o $\frac{3\pi}{2}$. En los dos casos, al sumarle $2\pi k$, con $k$ entero, salen todos los demás.
+
+**Desde las dos coordenadas.** El punto $\left(-\frac{\sqrt{2}}{2}, -\frac{\sqrt{2}}{2}\right)$, sin los signos, es el de $\frac{\pi}{4}$ en la tabla: $\bar{t} = \frac{\pi}{4}$. Los dos signos negativos dicen que está en el cuadrante III. Allí el número es media vuelta más la referencia:
+
+$$
+\pi + \frac{\pi}{4} = \frac{5\pi}{4}
+$$
+
+Todos los números con ese punto terminal son $\frac{5\pi}{4} + 2\pi k$. Con una vuelta menos sale el que está en $[-2\pi, 0)$:
+
+$$
+\frac{5\pi}{4} - \frac{8\pi}{4} = -\frac{3\pi}{4}
+$$
+
+**Desde una sola coordenada.** ¿Qué números de $[0, 2\pi)$ tienen un punto terminal con $x = \frac{1}{2}$? En la tabla, esa es la $x$ de $\frac{\pi}{3}$. Como $x$ es positiva, el punto puede estar en el cuadrante I o en el IV. En el I, el número es $\frac{\pi}{3}$. En el IV es:
+
+$$
+2\pi - \frac{\pi}{3} = \frac{5\pi}{3}
+$$
+
+Una coordenada sola no basta para saber cuál es el punto: dos puntos de la circunferencia la tienen, salvo que sea 1 o $-1$.
+
+## 5. De vuelta a la laguna
+
+[]{#c5-laguna}En una circunferencia de radio $R$, con el centro en el origen, se toma el radio como unidad. Recorrer una distancia $d$ es entonces recorrer $\frac{d}{R}$ en la circunferencia unitaria. Si el movimiento empieza en $(R, 0)$ y va en sentido contrario a las manecillas del reloj, como el del corredor, el número es
+
+$$
+t = \frac{d}{R}
+$$
+
+Si no es así, se halla primero el número del punto de partida. A ese número se le suma $\frac{d}{R}$, o se le resta si el movimiento va en el sentido de las manecillas.
+
+Para volver a las medidas reales se multiplica por $R$. Las coordenadas del punto terminal, multiplicadas por $R$, dan la posición desde el centro. En la laguna, donde el eje $x$ es la pasarela, el número de referencia multiplicado por $R$ da el camino más corto hasta ella por la vereda.
+
+**¿Dónde se detuvo?** El corredor recorrió $d = 2000$ m, con $R = 100$ m:
+
+$$
+t = \frac{2000}{100} = 20
+$$
+
+Para saber cuántas vueltas hay en 20, se divide entre $2\pi$: $\frac{20}{2\pi} \approx 3.183$. Son 3 vueltas completas y algo más. Lo que queda es:
+
+$$
+20 - 3 \cdot 2\pi = 20 - 6\pi \approx 1.150
+$$
+
+Es menos que $\frac{\pi}{2} \approx 1.571$, así que el punto está en el cuadrante I. **El corredor quedó al norte de la pasarela.** En ese cuadrante la referencia es lo mismo que queda. En metros:
+
+$$
+100(20 - 6\pi) \approx 115.0
+$$
+
+**Lo separan de la pasarela unos 115.0 m por la vereda,** hasta el extremo este, de donde salió.
+
+Su punto exacto no está en la tabla, pero la tabla lo encierra. Lo que queda, 1.150, está entre $\frac{\pi}{3} \approx 1.047$ y $\frac{\pi}{2}$. El punto de $\frac{\pi}{3}$ corresponde a $100 \cdot \frac{1}{2} = 50$ m al este del centro y $100 \cdot \frac{\sqrt{3}}{2} \approx 86.60$ m al norte. El corredor pasó de ahí, y al subir por el cuadrante I, $y$ crece y $x$ baja. Está a menos de 50 m al este del centro y a más de 86.60 m al norte.
+
+**Un punto que sí está en la tabla.** ¿Dónde estaba después de una vuelta y un tercio? Un tercio de vuelta es $\frac{2\pi}{3}$:
+
+$$
+t = 2\pi + \frac{2\pi}{3} = \frac{8\pi}{3}
+$$
+
+Había corrido $100 \cdot \frac{8\pi}{3} \approx 837.8$ m. Sin la vuelta queda $\frac{2\pi}{3}$, en el cuadrante II, con referencia $\frac{\pi}{3}$:
+
+$$
+P = \left(-\frac{1}{2}, \frac{\sqrt{3}}{2}\right)
+$$
+
+Multiplicadas por 100, las coordenadas dicen que estaba 50 m al oeste del centro y unos 86.60 m al norte.
+
+**De la posición a la distancia.** ¿Cuándo pasó por el punto más al norte de la vereda? Ese es el punto $(0, 1)$ de la circunferencia unitaria, y sus números son $t = \frac{\pi}{2} + 2\pi k$. Las distancias son $d = 100t$. En las primeras tres vueltas, $k$ es 0, 1 y 2:
+
+$$
+\begin{aligned}
+100 \cdot \frac{\pi}{2} &\approx 157.1 \\[6pt]
+100 \cdot \frac{5\pi}{2} &\approx 785.4 \\[6pt]
+100 \cdot \frac{9\pi}{2} &\approx 1414
+\end{aligned}
+$$
+
+Pasó por allí a los 157.1 m, a los 785.4 m y a los 1414 m, aproximadamente.
+
+### Lo que cuesta redondear $\pi$ {#c5-redondear}
+
+¿Qué pasa si desde el principio se usa 3.14 en lugar de $\pi$? La vuelta queda un poco corta. Con más cifras, para que se note:
+
+| Una vuelta | Una vuelta con 3.14 | Lo que falta |
+|:---:|:---:|:---:|
+| ${2\pi \approx 6.283185}$ | ${2 \cdot 3.14 = 6.28}$ | $0.003185$ |
+
+En una vuelta parece poco. Pero en $k$ vueltas falta $k$ veces eso, y todo va a parar a lo que queda. Comparemos los 2000 m del corredor con los 100 km de toda una temporada, contados seguidos. La diferencia, en metros, se calcula sin redondear antes.
+
+| $d$ (m) | $t$ | Vueltas | Lo que queda | Lo que queda con 3.14 | Diferencia en la vereda (m) |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| 2000 | 20 | 3 | $1.150$ | ${20 - 3 \cdot 6.28 = 1.16}$ | $0.9556$ |
+| ${100\,000}$ | 1000 | 159 | $0.9735$ | ${1000 - 159 \cdot 6.28 = 1.48}$ | $50.65$ |
+
+En la segunda fila queda menos que en la primera, y sin embargo la diferencia es mucho mayor. El error no viene del tamaño de lo que queda, sino de las vueltas que se quitaron: 159 en lugar de 3.
+
+¿Es mucho o poco? Lo decide un criterio. Si se permite un error de menos de 5 m, 3.14 sirve para los 2000 m, donde el error es 0.9556 m, y no sirve para los 100 km, donde es 50.65 m. Lo seguro es dejar $\pi$ escrito hasta el último paso y usar entonces el de la calculadora.
+
+## Para leer después {#leer-despues}
+
+### ¿Termina alguna vez en la salida?
+
+Supongamos que el corredor de la laguna se detiene siempre después de un número entero de cientos de metros. Como el radio es 100 m, $t$ es entonces un número entero. ¿Se detendrá alguna vez exactamente en la salida?
+
+Para eso, $t$ tiene que ser un número entero de vueltas: $t = 2\pi k$. Si $k = 0$, no ha corrido. Si $k \neq 0$, se puede despejar $\pi$:
+
+$$
+\pi = \frac{t}{2k}
+$$
+
+Eso sería una fracción de números enteros, y $\pi$ no es una fracción así. Es un hecho conocido, que aquí se usa sin demostrarlo. Así que ningún número entero, salvo 0, termina en la salida. Tampoco hay dos números enteros distintos con el mismo punto terminal, porque su diferencia sería un número entero de la forma $2\pi k$, con $k \neq 0$.
+
+Pero se acerca. La fracción $\frac{22}{7} \approx 3.143$ está cerca de $\pi$, así que 44 está cerca de 7 vueltas, que son $14\pi$:
+
+$$
+44 - 14\pi \approx 0.01770
+$$
+
+Después de correr 4400 m, se detiene a unos 1.770 m de la salida, ya pasada. La fracción $\frac{355}{113}$ está más cerca todavía, y con ella 710 queda cerca de 113 vueltas, que son $226\pi$. Con una sola cifra:
+
+$$
+710 - 226\pi \approx 0.00006
+$$
+
+En la vereda son unos 6 milímetros. Después de 71 km, se pasa de la salida por menos del ancho de un dedo.
+
+## Errores comunes {#errores-comunes}
+
+1. **Medir la referencia hasta el eje $y$.** El punto terminal de $\frac{2\pi}{3}$ está en el cuadrante II, y su referencia es $\pi - \frac{2\pi}{3} = \frac{\pi}{3}$. La distancia al eje $y$ es $\frac{2\pi}{3} - \frac{\pi}{2} = \frac{\pi}{6}$, y no es la referencia.
+
+2. **Recorrer un número negativo en sentido contrario a las manecillas del reloj.** El punto terminal de $-\frac{3\pi}{2}$ es $(0, 1)$. En el sentido equivocado se llega a $(0, -1)$, que es el de $\frac{3\pi}{2}$.
+
+3. **Intercambiar las coordenadas de $\frac{\pi}{6}$ y de $\frac{\pi}{3}$.** El punto terminal de $\frac{\pi}{6}$ es $\left(\frac{\sqrt{3}}{2}, \frac{1}{2}\right)$, no $\left(\frac{1}{2}, \frac{\sqrt{3}}{2}\right)$. De los dos, $\frac{\pi}{6}$ está más cerca de $(1, 0)$, y por eso su $x$ es la mayor.
+
+4. **Tomar $\pi$ por una vuelta.** Si a $\frac{23\pi}{3}$ se le quitan $7\pi$, queda $\frac{23\pi}{3} - 7\pi = \frac{2\pi}{3}$, cuyo punto es $\left(-\frac{1}{2}, \frac{\sqrt{3}}{2}\right)$. El correcto es $\left(\frac{1}{2}, -\frac{\sqrt{3}}{2}\right)$. Con un número impar de $\pi$ se termina en el punto opuesto.
+
+## Pregunta frecuente {#pregunta-frecuente}
+
+**¿No sería más fácil contar vueltas?** "Un cuarto de vuelta" se entiende mejor que $\frac{\pi}{2}$. ¿Para qué medir con $\pi$?
+
+Porque $t$ es una longitud. Cuando el radio es 1, $\frac{\pi}{2}$ es lo que se camina en un cuarto de vuelta. Así, una distancia recorrida se lleva a la circunferencia con solo dividirla entre el radio, como en la [sección 5](#c5-laguna): el resultado ya es la longitud recorrida en la circunferencia unitaria. Para contar vueltas habría que dividirlo además entre $2\pi$.
+
+Y se puede pasar de una medida a la otra en cualquier momento: el número de vueltas es $\frac{t}{2\pi}$.
+
+Conviene recordar además que $\pi$ es un número, un poco mayor que 3. Tanto $t = \pi$ como $t = 3$ son números reales, y sus puntos terminales están cerca uno del otro.
+
+## Ejercicios
+
+- En la [página de ejercicios](l11_exercises_circulo_unitario.qmd):
+    - [La circunferencia unitaria](l11_exercises_circulo_unitario.qmd#sec-circunferencia) (Ejercicios 1 a 3): hallar la coordenada que falta, decidir si un punto está en ella, dentro o fuera, y ver dónde la corta una recta.
+    - [Del número al punto](l11_exercises_circulo_unitario.qmd#sec-numero-punto) (Ejercicios 4 a 6): contar cuartos de vuelta, leer marcas en la circunferencia, y otro camino hasta el punto de $\frac{\pi}{3}$.
+    - [El número de referencia](l11_exercises_circulo_unitario.qmd#sec-referencia) (Ejercicios 7 a 10): medir hasta el eje $x$, con vueltas y con decimales, y hallar los números que comparten una referencia.
+    - [El punto terminal de cualquier número](l11_exercises_circulo_unitario.qmd#sec-cualquier) (Ejercicios 11 a 14): vuelta, referencia y signos; del punto a sus números; y un punto que no está en la tabla.
+    - [Posiciones en un círculo real](l11_exercises_circulo_unitario.qmd#sec-situaciones) (Ejercicios 15 y 16): una estrella de feria y una cinta alrededor de una lata.
+    - [Juicio y transferencia](l11_exercises_circulo_unitario.qmd#sec-juicio) (Ejercicios 17 a 19): ocho afirmaciones, si basta con 3.14, y la punta de un minutero.
+    - [Casos especiales y errores comunes](l11_exercises_circulo_unitario.qmd#sec-casos).
+- **Ejercicios del texto:** sección 5.1, impares 1-51.
+
+## Resumen
+
+| Idea | Notación | Qué dice |
+|---|---|---|
+| circunferencia unitaria | ${x^2 + y^2 = 1}$ | los puntos a distancia 1 del origen; con una suma menor que 1 el punto está dentro, y con una mayor, fuera |
+| punto terminal de $t$ | ${P(x, y)}$ | adonde se llega desde ${(1, 0)}$ al recorrer ${\lvert t \rvert}$: en sentido contrario a las manecillas del reloj si ${t > 0}$, en el de las manecillas si ${t < 0}$ |
+| una vuelta | ${t + 2\pi k}$, $k$ entero | mide ${2\pi}$; estos números, y ningún otro, tienen el punto terminal de $t$ |
+| punto de $\dfrac{\pi}{6}$ | ${\left(\dfrac{\sqrt{3}}{2}, \dfrac{1}{2}\right)}$ | sale del hexágono |
+| punto de $\dfrac{\pi}{4}$ | ${\left(\dfrac{\sqrt{2}}{2}, \dfrac{\sqrt{2}}{2}\right)}$ | la mitad del cuarto de vuelta: ${x = y}$ |
+| punto de $\dfrac{\pi}{3}$ | ${\left(\dfrac{1}{2}, \dfrac{\sqrt{3}}{2}\right)}$ | el de $\dfrac{\pi}{6}$, reflejado en ${y = x}$ |
+| simetría en el eje $x$ | ${-t}$ | su punto es ${(x, -y)}$ |
+| simetría en el eje $y$ | ${\pi - t}$ | su punto es ${(-x, y)}$ |
+| punto opuesto | ${\pi + t}$ | su punto es ${(-x, -y)}$ |
+| número de referencia, con $t$ en ${[0, 2\pi)}$ | $\bar{t}$ | la distancia más corta, sobre la circunferencia, hasta el eje $x$: $t$ en I, ${\pi - t}$ en II, ${t - \pi}$ en III, ${2\pi - t}$ en IV |
+| punto terminal por $\bar{t}$ | vuelta, $\bar{t}$, tabla y signos | si $\bar{t}$ está en la tabla, su punto con los signos del cuadrante; en un eje, se lee directamente |
+| radio $R$, distancia $d$ | ${t = \dfrac{d}{R}}$ | desde ${(R, 0)}$ y en sentido contrario a las manecillas del reloj; si no, el número del punto de partida más o menos $\dfrac{d}{R}$ |
+
+## Ideas clave
+
+- La circunferencia unitaria tiene centro en el origen y radio 1: un punto $(x, y)$ está en ella si y solo si $x^2 + y^2 = 1$. Una coordenada da el cuadrado de la otra y, si el punto no está en un eje, el cuadrante decide el signo.
+- El punto terminal de $t$ es adonde se llega desde $(1, 0)$ al recorrer la distancia $|t|$ sobre la circunferencia: en sentido contrario a las manecillas del reloj si $t > 0$, en el sentido de las manecillas si $t < 0$. Una vuelta mide $2\pi$, así que $t$ y $t + 2\pi k$, con $k$ entero, tienen el mismo punto terminal, y ningún otro número lo tiene.
+- El número de referencia $\bar{t}$ es la distancia más corta, sobre la circunferencia, entre el punto terminal de $t$ y el eje $x$; nunca pasa de $\frac{\pi}{2}$. Con $t$ en $[0, 2\pi)$ es $t$ en el cuadrante I, $\pi - t$ en el II, $t - \pi$ en el III y $2\pi - t$ en el IV; cada fórmula vale también en los extremos de su cuarto de vuelta.
+- Para hallar un punto terminal se quitan o se añaden vueltas hasta quedar en $[0, 2\pi)$, se halla $\bar{t}$, se busca su punto en la tabla, si $\bar{t}$ está en ella, y se le ponen los signos del cuadrante. Si se cae en un eje, el punto se lee directamente.
+
+## Lecturas adicionales
+
+- **Texto del curso:** Stewart, Redlin y Watson, *Precálculo*, sexta edición, sección 5.1 (la circunferencia unitaria).

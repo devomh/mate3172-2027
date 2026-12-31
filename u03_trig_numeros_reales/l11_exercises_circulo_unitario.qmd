@@ -1,0 +1,2432 @@
+---
+title: "La circunferencia unitaria: puntos terminales y números de referencia: ejercicios"
+unit: "C"
+lesson: 11
+type: exercises
+tags: [circunferencia unitaria, punto terminal, número de referencia, simetría]
+difficulty: introductory
+---
+
+# La circunferencia unitaria: puntos terminales y números de referencia: ejercicios
+
+> **Página de conceptos:** [La circunferencia unitaria: puntos terminales y números de referencia](l11_concept_circulo_unitario.qmd). Léela primero.
+
+En esta página, $t$ es un número real, $P(x, y)$ es el punto terminal determinado por $t$ y $\bar{t}$ es su número de referencia. Los
+cuadrantes son I, II, III y IV; un punto sobre un eje no está en ningún cuadrante. Las respuestas se dan exactas, salvo donde aparece
+$\approx$. Un valor redondeado lleva varias cifras significativas: aquí, 4, salvo donde se muestran más o menos a propósito. El valor de $\pi$ es el de la
+calculadora, salvo donde el ejercicio diga otra cosa. Intenta cada ejercicio antes de abrir la solución.
+
+## La circunferencia unitaria {#sec-circunferencia}
+
+La [sección 1 de la página de conceptos](l11_concept_circulo_unitario.qmd#c1-ecuacion) da la ecuación $x^2 + y^2 = 1$ y muestra
+[cómo hallar una coordenada que falta](l11_concept_circulo_unitario.qmd#c1-coordenada).
+
+#### Ejercicio 1 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Un punto de la circunferencia unitaria tiene $x = \frac{3}{8}$ y está en el cuadrante IV. Halla su otra coordenada.
+
+::: {.guiado}
+La otra coordenada tiene una raíz arriba y un 8 abajo, y su signo lo decide el cuadrante. El número bajo la raíz es [$55$]{.casilla}
+
+::: {.paso}
+El denominador de $x^2$ es [$64$]{.casilla}
+:::
+
+::: {.paso}
+La otra coordenada es
+
+- $\dfrac{\sqrt{55}}{8}$
+
+  Se perdió el signo: en el cuadrante IV, $y$ es negativa.
+
+- [$-\dfrac{\sqrt{55}}{8}$]{.correcta}
+
+- $-\dfrac{5}{8}$
+
+  La raíz de una resta no se toma término a término: $\sqrt{1 - x^2}$ no es $1 - x$.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $y = -\frac{\sqrt{55}}{8}$
+
+De la ecuación $x^2 + y^2 = 1$ sale $y^2 = 1 - x^2$:
+
+$$
+\begin{aligned}
+1 - \left(\frac{3}{8}\right)^2 &= 1 - \frac{9}{64} \\[6pt]
+&= \frac{55}{64}
+\end{aligned}
+$$
+
+Los números de esa fracción son:
+
+$$
+\begin{aligned}
+8^2 &= 64
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+64 - 9 &= 55
+\end{aligned}
+$$
+
+En el cuadrante IV, $y$ es negativa:
+
+$$
+\begin{aligned}
+y &= -\sqrt{\frac{55}{64}} \\[12pt]
+&= -\frac{\sqrt{55}}{8}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Olvidar el cuadrado de la coordenada:
+
+$$
+\begin{aligned}
+1 - \left(\frac{3}{8}\right)^2 &= 1 - \frac{3}{8} && \text{Incorrecto: falta elevar } \tfrac{3}{8} \text{ al cuadrado}
+\end{aligned}
+$$
+
+La ecuación tiene $x^2$, no $x$:
+
+$$
+\begin{aligned}
+1 - \left(\frac{3}{8}\right)^2 &= 1 - \frac{9}{64}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Un punto de la circunferencia unitaria tiene $y = \frac{1}{6}$ y está en el cuadrante II. Halla su otra coordenada.
+
+::: {.guiado}
+La otra coordenada tiene una raíz arriba y un 6 abajo, y su signo lo decide el cuadrante. El número bajo la raíz es [$35$]{.casilla}
+
+::: {.paso}
+El denominador de $y^2$ es [$36$]{.casilla}
+:::
+
+::: {.paso}
+La otra coordenada es
+
+- $-\dfrac{5}{6}$
+
+  La raíz de una resta no se toma término a término: $\sqrt{1 - y^2}$ no es $1 - y$.
+
+- $\dfrac{\sqrt{35}}{6}$
+
+  Se perdió el signo: en el cuadrante II, $x$ es negativa.
+
+- [$-\dfrac{\sqrt{35}}{6}$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $x = -\frac{\sqrt{35}}{6}$
+
+De la ecuación sale $x^2 = 1 - y^2$:
+
+$$
+\begin{aligned}
+1 - \left(\frac{1}{6}\right)^2 &= 1 - \frac{1}{36} \\[6pt]
+&= \frac{35}{36}
+\end{aligned}
+$$
+
+Los números de esa fracción son:
+
+$$
+\begin{aligned}
+6^2 &= 36
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+36 - 1 &= 35
+\end{aligned}
+$$
+
+En el cuadrante II, $x$ es negativa:
+
+$$
+\begin{aligned}
+x &= -\sqrt{\frac{35}{36}} \\[12pt]
+&= -\frac{\sqrt{35}}{6}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Un punto de la circunferencia unitaria tiene $x = -\frac{2}{9}$ y está en el cuadrante III. Halla su otra coordenada.
+
+::: {.guiado}
+La otra coordenada tiene una raíz arriba y un 9 abajo, y su signo lo decide el cuadrante. El número bajo la raíz es [$77$]{.casilla}
+
+::: {.paso}
+El denominador de $x^2$ es [$81$]{.casilla}
+:::
+
+::: {.paso}
+La otra coordenada es
+
+- [$-\dfrac{\sqrt{77}}{9}$]{.correcta}
+
+- $-\dfrac{7}{9}$
+
+  La raíz de una resta no se toma término a término: $\sqrt{1 - \frac{4}{81}}$ no es $1 - \frac{2}{9}$.
+
+- $\dfrac{\sqrt{77}}{9}$
+
+  Se perdió el signo: en el cuadrante III, $y$ es negativa.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $y = -\frac{\sqrt{77}}{9}$
+
+De la ecuación sale $y^2 = 1 - x^2$:
+
+$$
+\begin{aligned}
+1 - \left(-\frac{2}{9}\right)^2 &= 1 - \frac{4}{81} \\[6pt]
+&= \frac{77}{81}
+\end{aligned}
+$$
+
+Los números de esa fracción son:
+
+$$
+\begin{aligned}
+9^2 &= 81
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+81 - 4 &= 77
+\end{aligned}
+$$
+
+En el cuadrante III, $y$ es negativa:
+
+$$
+\begin{aligned}
+y &= -\sqrt{\frac{77}{81}} \\[12pt]
+&= -\frac{\sqrt{77}}{9}
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 2 (Intermedio)
+
+**(a)** ¿Cuáles de estos puntos están en la circunferencia unitaria, cuáles dentro de ella y cuáles fuera?
+
+- A $\left(\frac{20}{29}, -\frac{21}{29}\right)$
+
+- B $\left(\frac{9}{10}, \frac{1}{2}\right)$
+
+- C $\left(-\frac{\sqrt{3}}{4}, \frac{\sqrt{13}}{4}\right)$
+
+- D $\left(-\frac{3}{4}, \frac{3}{5}\right)$
+
+**(b)** Halla todos los valores de $c$ para los que el punto $(c, 3c)$ está en la circunferencia unitaria. ¿En qué cuadrantes están esos puntos?
+
+::: {.solucion}
+**Respuesta:** (a) A y C están en ella; B, fuera; D, dentro. (b) $c = \frac{\sqrt{10}}{10}$ o $c = -\frac{\sqrt{10}}{10}$; en los cuadrantes I y III.
+
+**(a)** Se suman los cuadrados de las coordenadas y se compara con 1. Para A:
+
+$$
+\begin{aligned}
+\left(\frac{20}{29}\right)^2 + \left(-\frac{21}{29}\right)^2 &= \frac{400 + 441}{841} \\[6pt]
+&= 1
+\end{aligned}
+$$
+
+Para B:
+
+$$
+\begin{aligned}
+\left(\frac{9}{10}\right)^2 + \left(\frac{1}{2}\right)^2 &= 0.81 + 0.25 \\[6pt]
+&= 1.06
+\end{aligned}
+$$
+
+Para C:
+
+$$
+\begin{aligned}
+\left(-\frac{\sqrt{3}}{4}\right)^2 + \left(\frac{\sqrt{13}}{4}\right)^2 &= \frac{3 + 13}{16} \\[6pt]
+&= 1
+\end{aligned}
+$$
+
+Para D:
+
+$$
+\begin{aligned}
+\left(-\frac{3}{4}\right)^2 + \left(\frac{3}{5}\right)^2 &= 0.5625 + 0.36 \\[6pt]
+&= 0.9225
+\end{aligned}
+$$
+
+La suma es el cuadrado de la distancia al origen. Con 1 el punto está en la circunferencia, con más de 1 está fuera y con menos de 1, dentro.
+
+**(b)** Se ponen $x = c$ y $y = 3c$ en la ecuación:
+
+$$
+\begin{aligned}
+c^2 + (3c)^2 &= 1 \\
+10c^2 &= 1 \\
+c = \frac{\sqrt{10}}{10} \quad &\text{o} \quad c = -\frac{\sqrt{10}}{10}
+\end{aligned}
+$$
+
+Con el valor positivo, las dos coordenadas son positivas: cuadrante I. Con el negativo, las dos son negativas: cuadrante III. Dar solo el
+valor positivo pierde el segundo punto.
+:::
+
+#### Ejercicio 3 (Avanzado)
+
+Halla los puntos de la circunferencia unitaria que también están en la recta.
+
+**(a)** $y = 2x$; da solo el punto del cuadrante III.
+
+**(b)** $y = x + 1$
+
+**(c)** $x + y = 2$. ¿Qué dice el resultado sobre la recta y la circunferencia?
+
+::: {.solucion title="Pista"}
+Pon la $y$ de la recta en $x^2 + y^2 = 1$.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $\left(-\frac{\sqrt{5}}{5}, -\frac{2\sqrt{5}}{5}\right)$. (b) $(-1, 0)$ y $(0, 1)$. (c) No hay puntos: la recta no toca la circunferencia.
+
+**(a)** Con $y = 2x$:
+
+$$
+\begin{aligned}
+x^2 + (2x)^2 &= 1 \\
+5x^2 &= 1 \\
+x^2 &= \frac{1}{5}
+\end{aligned}
+$$
+
+En el cuadrante III, $x$ es negativa:
+
+$$
+\begin{aligned}
+x &= -\sqrt{\frac{1}{5}} \\[12pt]
+&= -\frac{\sqrt{5}}{5}
+\end{aligned}
+$$
+
+Con $y = 2x$, el punto es:
+
+$$
+\begin{aligned}
+P &= \left(-\frac{\sqrt{5}}{5}, -\frac{2\sqrt{5}}{5}\right)
+\end{aligned}
+$$
+
+**(b)** Con $y = x + 1$:
+
+$$
+\begin{aligned}
+x^2 + (x + 1)^2 &= 1 \\
+2x^2 + 2x &= 0 \\
+2x(x + 1) &= 0 \\
+x = 0 \quad &\text{o} \quad x = -1
+\end{aligned}
+$$
+
+Si $x = 0$, $y = 1$. Si $x = -1$, $y = 0$. Los puntos son $(-1, 0)$ y $(0, 1)$.
+
+**(c)** Con $y = 2 - x$:
+
+$$
+\begin{aligned}
+x^2 + (2 - x)^2 &= 1 \\
+2x^2 - 4x + 3 &= 0
+\end{aligned}
+$$
+
+El discriminante es negativo:
+
+$$
+\begin{aligned}
+(-4)^2 - 4 \cdot 2 \cdot 3 &= 16 - 24 \\
+&= -8
+\end{aligned}
+$$
+
+La ecuación no tiene soluciones reales. Entonces la recta y la circunferencia no tienen puntos en común.
+:::
+
+::: {.error-comun}
+En (b), dividir entre $x$ los dos lados de la ecuación:
+
+$$
+\begin{aligned}
+2x^2 + 2x &= 0 \\
+2x + 2 &= 0 && \text{Incorrecto: se pierde la solución } x = 0
+\end{aligned}
+$$
+
+Dividir entre $x$ supone que $x$ no es 0. Se factoriza:
+
+$$
+\begin{aligned}
+2x^2 + 2x &= 0 \\
+2x(x + 1) &= 0
+\end{aligned}
+$$
+:::
+
+## Del número al punto {#sec-numero-punto}
+
+La [sección 2 de la página de conceptos](l11_concept_circulo_unitario.qmd#c2-recorrer) explica cómo un número $t$ lleva a un punto. También
+trata [los cuartos de vuelta](l11_concept_circulo_unitario.qmd#c2-cuartos) y
+[los números que comparten un punto](l11_concept_circulo_unitario.qmd#c2-vueltas). El Ejercicio 6 usa la
+[sección 3 de la página de conceptos](l11_concept_circulo_unitario.qmd#c3-mitad).
+
+#### Ejercicio 4 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Halla el punto terminal de $t = \frac{9\pi}{2}$.
+
+::: {.guiado}
+Las coordenadas del punto terminal son $x =$ [$0$]{.casilla}, $y =$ [$1$]{.casilla}
+
+::: {.paso}
+Un cuarto de vuelta mide $\frac{\pi}{2}$. En $|t|$ hay [$9$]{.casilla} cuartos de vuelta.
+:::
+
+::: {.paso}
+Sin las vueltas enteras quedan [$1$]{.casilla} cuartos.
+:::
+
+::: {.paso}
+Con esos cuartos, en el sentido que dice el signo de $t$, se llega a
+
+- $(0, -1)$
+
+  Ese es el otro sentido: $t$ es positivo y se recorre en sentido contrario a las manecillas del reloj.
+
+- $(-1, 0)$
+
+  Es un cuarto de más.
+
+- [$(0, 1)$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $(0, 1)$
+
+Se cuentan los cuartos de vuelta:
+
+$$
+\begin{aligned}
+\frac{9\pi}{2} &= 9 \cdot \frac{\pi}{2}
+\end{aligned}
+$$
+
+Son 9 cuartos. Una vuelta tiene 4, así que hay dos vueltas enteras y queda un cuarto:
+
+$$
+\begin{aligned}
+4 \cdot 2 + 1 &= 9
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+9 - 8 &= 1
+\end{aligned}
+$$
+
+Desde $(1, 0)$, un cuarto de vuelta en sentido contrario a las manecillas del reloj:
+
+$$
+\begin{aligned}
+P &= (0, 1)
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Tomar $4\pi$ por cuatro vueltas:
+
+$$
+\begin{aligned}
+4\pi &= 4 \cdot 2\pi && \text{Incorrecto: una vuelta mide } 2\pi \text{, no } \pi
+\end{aligned}
+$$
+
+En $4\pi$ hay dos vueltas:
+
+$$
+\begin{aligned}
+4\pi &= 2 \cdot 2\pi
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Halla el punto terminal de $t = -3\pi$.
+
+::: {.guiado}
+Las coordenadas del punto terminal son $x =$ [$-1$]{.casilla}, $y =$ [$0$]{.casilla}
+
+::: {.paso}
+Un cuarto de vuelta mide $\frac{\pi}{2}$. En $|t|$ hay [$6$]{.casilla} cuartos de vuelta.
+:::
+
+::: {.paso}
+Sin las vueltas enteras quedan [$2$]{.casilla} cuartos.
+:::
+
+::: {.paso}
+Con esos cuartos, en el sentido que dice el signo de $t$, se llega a
+
+- [$(-1, 0)$]{.correcta}
+
+- $(0, 1)$
+
+  Ahí llevan tres cuartos de vuelta. El 3 de $3\pi$ no cuenta cuartos: en cada $\pi$ hay dos.
+
+- $(1, 0)$
+
+  Eso toma $\pi$ por una vuelta entera, y es media.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $(-1, 0)$
+
+Se cuentan los cuartos de vuelta:
+
+$$
+\begin{aligned}
+3\pi &= 6 \cdot \frac{\pi}{2}
+\end{aligned}
+$$
+
+Son 6 cuartos: una vuelta entera y dos cuartos más.
+
+$$
+\begin{aligned}
+4 \cdot 1 + 2 &= 6
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+6 - 4 &= 2
+\end{aligned}
+$$
+
+Desde $(1, 0)$, dos cuartos de vuelta en el sentido de las manecillas:
+
+$$
+\begin{aligned}
+P &= (-1, 0)
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Halla el punto terminal de $t = \frac{11\pi}{2}$.
+
+::: {.guiado}
+Las coordenadas del punto terminal son $x =$ [$0$]{.casilla}, $y =$ [$-1$]{.casilla}
+
+::: {.paso}
+Un cuarto de vuelta mide $\frac{\pi}{2}$. En $|t|$ hay [$11$]{.casilla} cuartos de vuelta.
+:::
+
+::: {.paso}
+Sin las vueltas enteras quedan [$3$]{.casilla} cuartos.
+:::
+
+::: {.paso}
+Con esos cuartos, en el sentido que dice el signo de $t$, se llega a
+
+- $(0, 1)$
+
+  Ese es el otro sentido: $t$ es positivo y se recorre en sentido contrario a las manecillas del reloj.
+
+- [$(0, -1)$]{.correcta}
+
+- $(-1, 0)$
+
+  Falta un cuarto.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $(0, -1)$
+
+Se cuentan los cuartos de vuelta:
+
+$$
+\begin{aligned}
+\frac{11\pi}{2} &= 11 \cdot \frac{\pi}{2}
+\end{aligned}
+$$
+
+Son 11 cuartos: dos vueltas enteras y tres cuartos más.
+
+$$
+\begin{aligned}
+4 \cdot 2 + 3 &= 11
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+11 - 8 &= 3
+\end{aligned}
+$$
+
+Desde $(1, 0)$, tres cuartos de vuelta en sentido contrario a las manecillas del reloj:
+
+$$
+\begin{aligned}
+P &= (0, -1)
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 5 (Intermedio)
+
+Los dos círculos de la figura son circunferencias unitarias. Las marcas dividen la primera en 12 partes iguales y la segunda en 8.
+
+![Dos circunferencias unitarias con marcas a distancias iguales y cuatro puntos.](assets/l11_exercises_ej5.svg){#fig-l11-ej5 width="100%" fig-alt="Dos circunferencias unitarias, una al lado de la otra, cada una con sus ejes x, y; en el eje x está escrito el 1. Las dos tienen una marca en cada cruce con los ejes. En la primera hay además dos marcas dentro de cada cuadrante; en la segunda, una. En la primera, el punto A está en el cuadrante II, en la marca más cercana al eje y, y el punto C está en el cuadrante IV, en la marca más cercana al eje x. En la segunda, el punto B está en la marca del cuadrante III y el punto D, en la marca del cuadrante II."}
+
+**(a)** ¿Cuánto mide el arco entre dos marcas vecinas en cada circunferencia?
+
+**(b)** ¿Qué número de $[0, 2\pi)$ tiene cada uno de los puntos A, B, C y D como punto terminal?
+
+**(c)** ¿Qué número negativo, el más cercano a 0, tiene cada uno? ¿Qué relación hay con el de (b), y por qué?
+
+**(d)** Si se pone una circunferencia sobre la otra, ¿qué marcas coinciden? Da sus números en $[0, 2\pi)$.
+
+::: {.solucion}
+**Respuesta:** (a) $\frac{\pi}{6}$ y $\frac{\pi}{4}$. (b) A: $\frac{2\pi}{3}$; B: $\frac{5\pi}{4}$; C: $\frac{11\pi}{6}$; D: $\frac{3\pi}{4}$. (c) A: $-\frac{4\pi}{3}$; B: $-\frac{3\pi}{4}$; C: $-\frac{\pi}{6}$; D: $-\frac{5\pi}{4}$; cada uno es el de (b) menos $2\pi$. (d) $0$, $\frac{\pi}{2}$, $\pi$ y $\frac{3\pi}{2}$.
+
+**(a)** Una vuelta, $2\pi$, entre 12 partes y entre 8:
+
+$$
+\begin{aligned}
+\frac{2\pi}{12} &= \frac{\pi}{6}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{2\pi}{8} &= \frac{\pi}{4}
+\end{aligned}
+$$
+
+**(b)** Se cuentan los arcos desde $(1, 0)$ en sentido contrario a las manecillas del reloj. La marca de $(1, 0)$ es la del número 0: no se
+cuenta como la primera. A está a 4 arcos:
+
+$$
+\begin{aligned}
+4 \cdot \frac{\pi}{6} &= \frac{2\pi}{3}
+\end{aligned}
+$$
+
+B está a 5 arcos de los de la segunda, C está a 11 de los de la primera y D está a 3 de los de la segunda. Sus números son $\frac{5\pi}{4}$, $\frac{11\pi}{6}$ y $\frac{3\pi}{4}$.
+
+**(c)** Se quita una vuelta a cada número de (b). Para A y B:
+
+$$
+\begin{aligned}
+\frac{2\pi}{3} - 2\pi &= -\frac{4\pi}{3}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{5\pi}{4} - 2\pi &= -\frac{3\pi}{4}
+\end{aligned}
+$$
+
+Para C y D:
+
+$$
+\begin{aligned}
+\frac{11\pi}{6} - 2\pi &= -\frac{\pi}{6}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{3\pi}{4} - 2\pi &= -\frac{5\pi}{4}
+\end{aligned}
+$$
+
+Los dos recorridos salen de $(1, 0)$ y llegan al mismo punto, uno en cada sentido. Juntos completan una vuelta, $2\pi$.
+
+**(d)** Se mide todo en partes de $\frac{\pi}{12}$. Las marcas de la primera están cada 2 partes y las de la segunda, cada 3. Coinciden cada 6 partes:
+
+$$
+\begin{aligned}
+6 \cdot \frac{\pi}{12} &= \frac{\pi}{2}
+\end{aligned}
+$$
+
+Son los cuatro puntos sobre los ejes.
+:::
+
+#### Ejercicio 6 (Avanzado)
+
+Un hexágono de lados iguales tiene sus seis vértices en la circunferencia unitaria. Uno de ellos es $(1, 0)$.
+
+**(a)** ¿Por qué el vértice siguiente, en sentido contrario a las manecillas del reloj, es el punto terminal de $t = \frac{\pi}{3}$? ¿A qué distancia en
+línea recta está de $(1, 0)$? Usa lo que la [sección 3 de la página de conceptos](l11_concept_circulo_unitario.qmd#c3-hexagono) halló sobre el hexágono.
+
+**(b)** Con esa distancia y la ecuación de la circunferencia, halla las coordenadas de ese vértice, sin usar la recta $y = x$.
+
+**(c)** Refleja la circunferencia en la recta $y = x$, que intercambia $(1, 0)$ y $(0, 1)$. ¿Adónde van los puntos terminales de $\frac{\pi}{3}$ y de
+$\frac{\pi}{4}$? Con la ecuación, ¿qué coordenadas da eso para otros dos puntos de la tabla, y por qué?
+
+::: {.solucion title="Pista"}
+En (b), la distancia de $(x, y)$ a $(1, 0)$ es $\sqrt{(x - 1)^2 + y^2}$. Desarrolla $(x - 1)^2$ y resta una ecuación de la otra.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) Es la sexta parte de una vuelta; la distancia es 1. (b) $\left(\frac{1}{2}, \frac{\sqrt{3}}{2}\right)$. (c) El de $\frac{\pi}{3}$ va al de $\frac{\pi}{6}$, que es $\left(\frac{\sqrt{3}}{2}, \frac{1}{2}\right)$; el de $\frac{\pi}{4}$ se queda en su lugar y es
+$\left(\frac{\sqrt{2}}{2}, \frac{\sqrt{2}}{2}\right)$.
+
+**(a)** Los lados iguales cortan arcos iguales. Los seis arcos completan una vuelta, y cada uno mide:
+
+$$
+\begin{aligned}
+\frac{2\pi}{6} &= \frac{\pi}{3}
+\end{aligned}
+$$
+
+El primer arco comienza en $(1, 0)$, así que el vértice siguiente es el punto terminal de $\frac{\pi}{3}$. Por la
+[sección 3 de la página de conceptos](l11_concept_circulo_unitario.qmd#c3-hexagono), el lado de este hexágono es igual al radio. Entonces la distancia en
+línea recta es 1. No es $\frac{\pi}{3}$: esa es la distancia sobre la circunferencia.
+
+**(b)** El vértice $(x, y)$ cumple dos ecuaciones. Está a distancia 1 de $(1, 0)$: $(x - 1)^2 + y^2 = 1$. Está en la circunferencia:
+$x^2 + y^2 = 1$. Se desarrolla la primera:
+
+$$
+\begin{aligned}
+(x - 1)^2 + y^2 &= x^2 - 2x + 1 + y^2
+\end{aligned}
+$$
+
+Al restar la segunda se van $x^2$ y $y^2$:
+
+$$
+\begin{aligned}
+-2x + 1 &= 0 \\
+x &= \frac{1}{2}
+\end{aligned}
+$$
+
+Falta $y$. Un arco de $\frac{\pi}{3}$ es menor que un cuarto de vuelta, así que el vértice está en el cuadrante I y $y > 0$:
+
+$$
+\begin{aligned}
+y &= \sqrt{1 - \left(\frac{1}{2}\right)^2} \\[12pt]
+&= \sqrt{\frac{3}{4}} \\[12pt]
+&= \frac{\sqrt{3}}{2}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+P &= \left(\frac{1}{2}, \frac{\sqrt{3}}{2}\right)
+\end{aligned}
+$$
+
+**(c)** La reflexión lleva $(x, y)$ a $(y, x)$ y conserva la longitud de los arcos. Un recorrido que sale de $(1, 0)$ en sentido contrario a las manecillas se
+convierte en uno igual de largo que sale de $(0, 1)$ en el sentido de las manecillas. El de $\frac{\pi}{3}$ termina entonces en el número:
+
+$$
+\begin{aligned}
+\frac{\pi}{2} - \frac{\pi}{3} &= \frac{\pi}{6}
+\end{aligned}
+$$
+
+El punto terminal de $\frac{\pi}{6}$ es el de (b) con las coordenadas intercambiadas:
+
+$$
+\begin{aligned}
+P &= \left(\frac{\sqrt{3}}{2}, \frac{1}{2}\right)
+\end{aligned}
+$$
+
+El punto terminal de $\frac{\pi}{4}$ está en la mitad del arco de $(1, 0)$ a $(0, 1)$, y la reflexión lo deja donde está. Es el argumento de la
+[sección 3 de la página de conceptos](l11_concept_circulo_unitario.qmd#c3-mitad): ahí $x = y$, y la ecuación queda con una sola incógnita.
+
+$$
+\begin{aligned}
+x^2 + x^2 &= 1 \\
+2x^2 &= 1 \\
+x^2 &= \frac{1}{2}
+\end{aligned}
+$$
+
+En el cuadrante I, $x$ es positiva:
+
+$$
+\begin{aligned}
+x &= \sqrt{\frac{1}{2}} \\[12pt]
+&= \frac{\sqrt{2}}{2}
+\end{aligned}
+$$
+
+El punto terminal de $\frac{\pi}{4}$ es:
+
+$$
+\begin{aligned}
+P &= \left(\frac{\sqrt{2}}{2}, \frac{\sqrt{2}}{2}\right)
+\end{aligned}
+$$
+:::
+
+## El número de referencia {#sec-referencia}
+
+La [sección 4 de la página de conceptos](l11_concept_circulo_unitario.qmd#c4-referencia) define $\bar{t}$, la distancia sobre la circunferencia desde el
+punto terminal de $t$ hasta el eje $x$, por el camino más corto.
+
+#### Ejercicio 7 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Halla el número de referencia de $t = \frac{7\pi}{5}$.
+
+::: {.guiado}
+En $\bar{t}$, con denominador 5, el número que multiplica a $\pi$ arriba es [$2$]{.casilla}
+
+::: {.paso}
+El punto terminal de $t$ está en el cuadrante
+
+- II
+
+  En el cuadrante II, $t$ sería menor que $\pi$, y $\frac{7\pi}{5}$ es mayor.
+
+- [III]{.correcta}
+
+- IV
+
+  En el cuadrante IV, $t$ sería mayor que $\frac{3\pi}{2}$, y $\frac{7\pi}{5}$ es menor.
+:::
+
+::: {.paso}
+El número de referencia sale de
+
+- $2\pi - t$
+
+  Da $\frac{3\pi}{5}$: es la distancia hasta $(1, 0)$, y $(-1, 0)$ está más cerca.
+
+- $\dfrac{3\pi}{2} - t$
+
+  Da $\frac{\pi}{10}$: es la distancia hasta el eje $y$.
+
+- [$t - \pi$]{.correcta}
+
+  Da $\frac{2\pi}{5}$.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\frac{2\pi}{5}$
+
+Como $\pi < \frac{7\pi}{5} < \frac{3\pi}{2}$, el punto terminal está en el cuadrante III. El lugar más cercano del eje $x$ es $(-1, 0)$, el punto terminal
+de $\pi$. Como $\pi = \frac{5\pi}{5}$, arriba queda:
+
+$$
+\begin{aligned}
+7 - 5 &= 2
+\end{aligned}
+$$
+
+La resta completa es:
+
+$$
+\begin{aligned}
+\frac{7\pi}{5} - \pi &= \frac{7\pi}{5} - \frac{5\pi}{5} \\[6pt]
+&= \frac{2\pi}{5}
+\end{aligned}
+$$
+
+Entonces $\bar{t} = \frac{2\pi}{5}$.
+:::
+
+::: {.error-comun}
+Medir hasta el eje $y$, con $\frac{3\pi}{2} - t$:
+
+$$
+\begin{aligned}
+\frac{7\pi}{5} - \pi &= \frac{3\pi}{2} - \frac{7\pi}{5} && \text{Incorrecto: el lado derecho llega al eje } y
+\end{aligned}
+$$
+
+El número de referencia es la distancia al eje $x$:
+
+$$
+\begin{aligned}
+\frac{7\pi}{5} - \pi &= \frac{2\pi}{5}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Halla el número de referencia de $t = \frac{5\pi}{8}$.
+
+::: {.guiado}
+En $\bar{t}$, con denominador 8, el número que multiplica a $\pi$ arriba es [$3$]{.casilla}
+
+::: {.paso}
+El punto terminal de $t$ está en el cuadrante
+
+- [II]{.correcta}
+
+- III
+
+  En el cuadrante III, $t$ sería mayor que $\pi$, y $\frac{5\pi}{8}$ es menor.
+
+- IV
+
+  En el cuadrante IV, $t$ sería mayor que $\frac{3\pi}{2}$, y $\frac{5\pi}{8}$ es menor.
+:::
+
+::: {.paso}
+El número de referencia sale de
+
+- $t$
+
+  Da $\frac{5\pi}{8}$: es la distancia desde $(1, 0)$, y $(-1, 0)$ está más cerca.
+
+- [$\pi - t$]{.correcta}
+
+  Da $\frac{3\pi}{8}$.
+
+- $t - \dfrac{\pi}{2}$
+
+  Da $\frac{\pi}{8}$: es la distancia hasta el eje $y$.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\frac{3\pi}{8}$
+
+Como $\frac{\pi}{2} < \frac{5\pi}{8} < \pi$, el punto terminal está en el cuadrante II. El lugar más cercano del eje $x$ es $(-1, 0)$.
+
+Como $\pi = \frac{8\pi}{8}$, arriba queda:
+
+$$
+\begin{aligned}
+8 - 5 &= 3
+\end{aligned}
+$$
+
+La resta completa es:
+
+$$
+\begin{aligned}
+\pi - \frac{5\pi}{8} &= \frac{8\pi}{8} - \frac{5\pi}{8} \\[6pt]
+&= \frac{3\pi}{8}
+\end{aligned}
+$$
+
+Entonces $\bar{t} = \frac{3\pi}{8}$.
+:::
+::::
+
+:::: {.variante}
+Halla el número de referencia de $t = \frac{14\pi}{9}$.
+
+::: {.guiado}
+En $\bar{t}$, con denominador 9, el número que multiplica a $\pi$ arriba es [$4$]{.casilla}
+
+::: {.paso}
+El punto terminal de $t$ está en el cuadrante
+
+- II
+
+  En el cuadrante II, $t$ sería menor que $\pi$, y $\frac{14\pi}{9}$ es mayor.
+
+- III
+
+  En el cuadrante III, $t$ sería menor que $\frac{3\pi}{2}$, y $\frac{14\pi}{9}$ es mayor.
+
+- [IV]{.correcta}
+:::
+
+::: {.paso}
+El número de referencia sale de
+
+- [$2\pi - t$]{.correcta}
+
+  Da $\frac{4\pi}{9}$.
+
+- $t - \pi$
+
+  Da $\frac{5\pi}{9}$: es la distancia desde $(-1, 0)$, y $(1, 0)$ está más cerca.
+
+- $t - \dfrac{3\pi}{2}$
+
+  Da $\frac{\pi}{18}$: es la distancia hasta el eje $y$.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\frac{4\pi}{9}$
+
+Como $\frac{3\pi}{2} < \frac{14\pi}{9} < 2\pi$, el punto terminal está en el cuadrante IV. El lugar más cercano del eje $x$ es $(1, 0)$, donde termina la
+vuelta. Como $2\pi = \frac{18\pi}{9}$, arriba queda:
+
+$$
+\begin{aligned}
+18 - 14 &= 4
+\end{aligned}
+$$
+
+La resta completa es:
+
+$$
+\begin{aligned}
+2\pi - \frac{14\pi}{9} &= \frac{18\pi}{9} - \frac{14\pi}{9} \\[6pt]
+&= \frac{4\pi}{9}
+\end{aligned}
+$$
+
+Entonces $\bar{t} = \frac{4\pi}{9}$.
+:::
+::::
+:::::
+
+#### Ejercicio 8 (Intermedio)
+
+Para cada número, di el cuadrante de su punto terminal y halla su número de referencia. Si el número tiene $\pi$, da la referencia exacta.
+
+**(a)** $\frac{17\pi}{7}$
+
+**(b)** $-\frac{12\pi}{5}$
+
+**(c)** $7.5$
+
+**(d)** $-2.5$
+
+::: {.solucion title="Pista"}
+En (d) hay un camino sin añadir vueltas: $-t$ y $t$ tienen el mismo número de referencia.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) cuadrante I, $\frac{3\pi}{7}$. (b) cuadrante IV, $\frac{2\pi}{5}$. (c) cuadrante I, $\approx 1.217$. (d) cuadrante III, $\approx 0.6416$.
+
+**(a)** Se quita una vuelta, $2\pi = \frac{14\pi}{7}$:
+
+$$
+\begin{aligned}
+\frac{17\pi}{7} - \frac{14\pi}{7} &= \frac{3\pi}{7}
+\end{aligned}
+$$
+
+Queda menos de $\frac{\pi}{2}$: cuadrante I. Ahí la referencia es el mismo número que queda.
+
+**(b)** Se añaden dos vueltas, $4\pi = \frac{20\pi}{5}$:
+
+$$
+\begin{aligned}
+-\frac{12\pi}{5} + \frac{20\pi}{5} &= \frac{8\pi}{5}
+\end{aligned}
+$$
+
+Está entre $\frac{3\pi}{2}$ y $2\pi$: cuadrante IV. Lo que falta para $2\pi$ es:
+
+$$
+\begin{aligned}
+2\pi - \frac{8\pi}{5} &= \frac{2\pi}{5}
+\end{aligned}
+$$
+
+**(c)** Se quita una vuelta:
+
+$$
+\begin{aligned}
+7.5 - 2\pi &\approx 1.217
+\end{aligned}
+$$
+
+Es menos de $\frac{\pi}{2} \approx 1.571$: cuadrante I, y esa es la referencia.
+
+**(d)** Se añade una vuelta:
+
+$$
+\begin{aligned}
+-2.5 + 2\pi &\approx 3.783
+\end{aligned}
+$$
+
+Está entre $\pi \approx 3.142$ y $\frac{3\pi}{2} \approx 4.712$: cuadrante III. Entonces se quita $\pi$:
+
+$$
+\begin{aligned}
+(-2.5 + 2\pi) - \pi &\approx 0.6416
+\end{aligned}
+$$
+
+Con la pista: $2.5$ está en el cuadrante II, y $\pi - 2.5$ da lo mismo. Responder 2.5, el número sin su signo, no puede ser: un
+número de referencia nunca pasa de $\frac{\pi}{2} \approx 1.571$.
+:::
+
+#### Ejercicio 9 (Intermedio)
+
+**(a)** Halla todos los números de $[0, 2\pi)$ cuyo número de referencia es $\frac{\pi}{5}$.
+
+**(b)** ¿Cuáles de $[0, 2\pi)$ tienen referencia 0? ¿Y cuáles tienen referencia $\frac{\pi}{2}$?
+
+**(c)** ¿Cuántos números con referencia $\frac{\pi}{5}$ hay en $[0, 6\pi)$?
+
+**(d)** ¿Hay algún número con referencia $\frac{3\pi}{5}$?
+
+::: {.solucion}
+**Respuesta:** (a) $\frac{\pi}{5}$, $\frac{4\pi}{5}$, $\frac{6\pi}{5}$ y $\frac{9\pi}{5}$. (b) Referencia 0: $0$ y $\pi$; referencia $\frac{\pi}{2}$: $\frac{\pi}{2}$ y
+$\frac{3\pi}{2}$. (c) $12$. (d) No.
+
+**(a)** Hay uno en cada cuadrante, a $\frac{\pi}{5}$ del eje $x$. En el I es $\frac{\pi}{5}$. En el II y en el III se mide desde $\pi$:
+
+$$
+\begin{aligned}
+\pi - \frac{\pi}{5} &= \frac{4\pi}{5}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\pi + \frac{\pi}{5} &= \frac{6\pi}{5}
+\end{aligned}
+$$
+
+En el IV se mide desde $2\pi$:
+
+$$
+\begin{aligned}
+2\pi - \frac{\pi}{5} &= \frac{9\pi}{5}
+\end{aligned}
+$$
+
+**(b)** Con referencia 0 el punto está sobre el eje $x$: $(1, 0)$ o $(-1, 0)$. Con referencia $\frac{\pi}{2}$ está sobre el eje $y$: $(0, 1)$ o $(0, -1)$.
+
+**(c)** En $[0, 6\pi)$ hay tres vueltas, y en cada una hay cuatro números:
+
+$$
+\begin{aligned}
+3 \cdot 4 &= 12
+\end{aligned}
+$$
+
+**(d)** No. Como $\frac{3\pi}{5} > \frac{\pi}{2}$, haría falta un punto a más de un cuarto de vuelta del eje $x$. Desde cualquier punto de la circunferencia hay un camino más
+corto que ese.
+:::
+
+::: {.error-comun}
+En (a), sumar la referencia a $\frac{\pi}{2}$ para llegar al cuadrante II:
+
+$$
+\begin{aligned}
+\pi - \left(\frac{\pi}{2} + \frac{\pi}{5}\right) &= \frac{\pi}{5} && \text{Incorrecto: da } \tfrac{3\pi}{10}
+\end{aligned}
+$$
+
+La distancia se mide hasta el eje $x$, no desde el eje $y$. El número es $\frac{4\pi}{5}$:
+
+$$
+\begin{aligned}
+\pi - \frac{4\pi}{5} &= \frac{\pi}{5}
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 10 (Avanzado)
+
+Aquí $t$ está en $[0, 2\pi)$.
+
+**(a)** ¿Para qué valores de $t$ es $\bar{t} = \frac{t}{2}$?
+
+**(b)** ¿Para qué valores de $t$ es $\bar{t} = \frac{t}{5}$?
+
+En cada cuarto de vuelta, con sus extremos, resuelve una ecuación y verifica que su solución está ahí.
+
+::: {.solucion title="Pista"}
+En el segundo cuarto de vuelta, la ecuación de (a) es $\pi - t = \frac{t}{2}$.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $\left\{0, \frac{2\pi}{3}\right\}$. (b) $\left\{0, \frac{5\pi}{6}, \frac{5\pi}{4}, \frac{5\pi}{3}\right\}$.
+
+En cada cuarto de vuelta $\bar{t}$ sale de otra fórmula, y por eso hay cuatro ecuaciones. La solución de cada una es una candidata, como en la
+[sección 3 de la L05](../u01_exponenciales_logaritmos/l05_concept_ecuaciones_exp_log.qmd#c3-combinar): sirve si está en el cuarto de vuelta de su ecuación.
+
+**(a)** Primer cuarto, $\left[0, \frac{\pi}{2}\right]$, donde $\bar{t} = t$:
+
+$$
+\begin{aligned}
+t &= \frac{t}{2} \\[6pt]
+t &= 0
+\end{aligned}
+$$
+
+Sirve. Segundo cuarto, $\left[\frac{\pi}{2}, \pi\right]$, donde $\bar{t} = \pi - t$:
+
+$$
+\begin{aligned}
+\pi - t &= \frac{t}{2} \\[6pt]
+\pi &= \frac{3t}{2} \\[6pt]
+t &= \frac{2\pi}{3}
+\end{aligned}
+$$
+
+Sirve. Tercer cuarto, $\left[\pi, \frac{3\pi}{2}\right]$, donde $\bar{t} = t - \pi$:
+
+$$
+\begin{aligned}
+t - \pi &= \frac{t}{2} \\[6pt]
+t &= 2\pi
+\end{aligned}
+$$
+
+No sirve: $2\pi$ es mayor que $\frac{3\pi}{2}$. Último cuarto, $\left[\frac{3\pi}{2}, 2\pi\right)$, donde $\bar{t} = 2\pi - t$:
+
+$$
+\begin{aligned}
+2\pi - t &= \frac{t}{2} \\[6pt]
+t &= \frac{4\pi}{3}
+\end{aligned}
+$$
+
+No sirve: $\frac{4\pi}{3}$ es menor que $\frac{3\pi}{2}$. Quedan $0$ y $\frac{2\pi}{3}$.
+
+**(b)** Las mismas cuatro fórmulas, ahora iguales a $\frac{t}{5}$. En el primer cuarto, $t = \frac{t}{5}$ da $t = 0$. En el segundo:
+
+$$
+\begin{aligned}
+\pi - t &= \frac{t}{5} \\[6pt]
+t &= \frac{5\pi}{6}
+\end{aligned}
+$$
+
+En el tercero:
+
+$$
+\begin{aligned}
+t - \pi &= \frac{t}{5} \\[6pt]
+t &= \frac{5\pi}{4}
+\end{aligned}
+$$
+
+En el último:
+
+$$
+\begin{aligned}
+2\pi - t &= \frac{t}{5} \\[6pt]
+t &= \frac{5\pi}{3}
+\end{aligned}
+$$
+
+Cada una está en su cuarto de vuelta, y las cuatro sirven.
+:::
+
+::: {.error-comun}
+En (a), quedarse con las cuatro candidatas. Con $t = \frac{4\pi}{3}$, del cuadrante III, la mitad de $t$ es $\frac{2\pi}{3}$:
+
+$$
+\begin{aligned}
+\frac{4\pi}{3} - \pi &= \frac{2\pi}{3} && \text{Incorrecto: la referencia no es la mitad de } t
+\end{aligned}
+$$
+
+Su número de referencia es:
+
+$$
+\begin{aligned}
+\frac{4\pi}{3} - \pi &= \frac{\pi}{3}
+\end{aligned}
+$$
+:::
+
+## El punto terminal de cualquier número {#sec-cualquier}
+
+El orden de cada solución es el de los
+[tres pasos de la sección 4 de la página de conceptos](l11_concept_circulo_unitario.qmd#c4-puntos): vueltas y cuadrante, número de referencia, y punto de
+[la tabla](l11_concept_circulo_unitario.qmd#c3-tabla) con los signos del cuadrante. El Ejercicio 13 va
+[del punto al número](l11_concept_circulo_unitario.qmd#c4-regreso) y el Ejercicio 14 usa
+[las simetrías](l11_concept_circulo_unitario.qmd#c4-simetria).
+
+#### Ejercicio 11 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Halla el punto terminal exacto de $t = \frac{17\pi}{6}$.
+
+::: {.guiado}
+En decimales, sus coordenadas, primero $x$ y después $y$, son [$x \approx -0.8660$]{.casilla} y [$y = 0.5$]{.casilla}
+
+::: {.paso}
+Después de quitar una vuelta, con denominador 6, el número que multiplica a $\pi$ arriba es [$5$]{.casilla}
+:::
+
+::: {.paso}
+El punto exacto es
+
+- [$\left(-\dfrac{\sqrt{3}}{2}, \dfrac{1}{2}\right)$]{.correcta}
+
+- $\left(\dfrac{\sqrt{3}}{2}, \dfrac{1}{2}\right)$
+
+  Faltan los signos: en el cuadrante II, $x$ es negativa.
+
+- $\left(-\dfrac{1}{2}, \dfrac{\sqrt{3}}{2}\right)$
+
+  Las coordenadas están intercambiadas: esas son las de la referencia $\frac{\pi}{3}$.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\left(-\frac{\sqrt{3}}{2}, \frac{1}{2}\right)$
+
+Primero, las vueltas. Una vuelta es $2\pi = \frac{12\pi}{6}$. Se quita una:
+
+$$
+\begin{aligned}
+\frac{17\pi}{6} - \frac{12\pi}{6} &= \frac{5\pi}{6}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+17 - 12 &= 5
+\end{aligned}
+$$
+
+Está entre $\frac{\pi}{2}$ y $\pi$: cuadrante II.
+
+Después, el número de referencia. En el cuadrante II se resta de $\pi$:
+
+$$
+\begin{aligned}
+\pi - \frac{5\pi}{6} &= \frac{\pi}{6}
+\end{aligned}
+$$
+
+Entonces $\bar{t} = \frac{\pi}{6}$.
+
+Por último, el punto y sus signos. En la tabla, el punto terminal de $\frac{\pi}{6}$ es $\left(\frac{\sqrt{3}}{2}, \frac{1}{2}\right)$. En el cuadrante II, $x$ es negativa y $y$ es positiva. La primera
+coordenada, en decimales, es:
+
+$$
+\begin{aligned}
+-\frac{\sqrt{3}}{2} &\approx -0.8660
+\end{aligned}
+$$
+
+La segunda es exacta:
+
+$$
+\begin{aligned}
+\frac{1}{2} &= 0.5
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+P &= \left(-\frac{\sqrt{3}}{2}, \frac{1}{2}\right)
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Dejar los signos del cuadrante I:
+
+$$
+\begin{aligned}
+\left(-\frac{\sqrt{3}}{2}, \frac{1}{2}\right) &= \left(\frac{\sqrt{3}}{2}, \frac{1}{2}\right) && \text{Incorrecto: el derecho es el punto de } \tfrac{\pi}{6}
+\end{aligned}
+$$
+
+La tabla da los tamaños de las coordenadas y el cuadrante da los signos:
+
+$$
+\begin{aligned}
+P &= \left(-\frac{\sqrt{3}}{2}, \frac{1}{2}\right)
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Halla el punto terminal exacto de $t = \frac{15\pi}{4}$.
+
+::: {.guiado}
+En decimales, sus coordenadas, primero $x$ y después $y$, son [$x \approx 0.7071$]{.casilla} y [$y \approx -0.7071$]{.casilla}
+
+::: {.paso}
+Después de quitar una vuelta, con denominador 4, el número que multiplica a $\pi$ arriba es [$7$]{.casilla}
+:::
+
+::: {.paso}
+El punto exacto es
+
+- $\left(\dfrac{\sqrt{2}}{2}, \dfrac{\sqrt{2}}{2}\right)$
+
+  Faltan los signos: en el cuadrante IV, $y$ es negativa.
+
+- $\left(-\dfrac{\sqrt{2}}{2}, -\dfrac{\sqrt{2}}{2}\right)$
+
+  Esos son los signos del cuadrante III.
+
+- [$\left(\dfrac{\sqrt{2}}{2}, -\dfrac{\sqrt{2}}{2}\right)$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\left(\frac{\sqrt{2}}{2}, -\frac{\sqrt{2}}{2}\right)$
+
+Primero, las vueltas. Una vuelta es $2\pi = \frac{8\pi}{4}$. Se quita una:
+
+$$
+\begin{aligned}
+\frac{15\pi}{4} - \frac{8\pi}{4} &= \frac{7\pi}{4}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+15 - 8 &= 7
+\end{aligned}
+$$
+
+Está entre $\frac{3\pi}{2}$ y $2\pi$: cuadrante IV.
+
+Después, el número de referencia. En el cuadrante IV se resta de $2\pi$:
+
+$$
+\begin{aligned}
+2\pi - \frac{7\pi}{4} &= \frac{\pi}{4}
+\end{aligned}
+$$
+
+Entonces $\bar{t} = \frac{\pi}{4}$.
+
+Por último, el punto y sus signos. Las dos coordenadas del punto terminal de $\frac{\pi}{4}$ son $\frac{\sqrt{2}}{2}$. En el cuadrante IV, $x$ es positiva y $y$ es negativa. En decimales:
+
+$$
+\begin{aligned}
+\frac{\sqrt{2}}{2} &\approx 0.7071
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+-\frac{\sqrt{2}}{2} &\approx -0.7071
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+P &= \left(\frac{\sqrt{2}}{2}, -\frac{\sqrt{2}}{2}\right)
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Halla el punto terminal exacto de $t = \frac{10\pi}{3}$.
+
+::: {.guiado}
+En decimales, sus coordenadas, primero $x$ y después $y$, son [$x = -0.5$]{.casilla} y [$y \approx -0.8660$]{.casilla}
+
+::: {.paso}
+Después de quitar una vuelta, con denominador 3, el número que multiplica a $\pi$ arriba es [$4$]{.casilla}
+:::
+
+::: {.paso}
+El punto exacto es
+
+- $\left(-\dfrac{\sqrt{3}}{2}, -\dfrac{1}{2}\right)$
+
+  Las coordenadas están intercambiadas: esas son las de la referencia $\frac{\pi}{6}$.
+
+- [$\left(-\dfrac{1}{2}, -\dfrac{\sqrt{3}}{2}\right)$]{.correcta}
+
+- $\left(\dfrac{1}{2}, \dfrac{\sqrt{3}}{2}\right)$
+
+  Faltan los signos: en el cuadrante III las dos coordenadas son negativas.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\left(-\frac{1}{2}, -\frac{\sqrt{3}}{2}\right)$
+
+Primero, las vueltas. Una vuelta es $2\pi = \frac{6\pi}{3}$. Se quita una:
+
+$$
+\begin{aligned}
+\frac{10\pi}{3} - \frac{6\pi}{3} &= \frac{4\pi}{3}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+10 - 6 &= 4
+\end{aligned}
+$$
+
+Está entre $\pi$ y $\frac{3\pi}{2}$: cuadrante III.
+
+Después, el número de referencia. En el cuadrante III se quita $\pi$:
+
+$$
+\begin{aligned}
+\frac{4\pi}{3} - \pi &= \frac{\pi}{3}
+\end{aligned}
+$$
+
+Entonces $\bar{t} = \frac{\pi}{3}$.
+
+Por último, el punto y sus signos. El punto terminal de $\frac{\pi}{3}$ es $\left(\frac{1}{2}, \frac{\sqrt{3}}{2}\right)$. En el cuadrante III las dos coordenadas son negativas. En decimales:
+
+$$
+\begin{aligned}
+-\frac{1}{2} &= -0.5
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+-\frac{\sqrt{3}}{2} &\approx -0.8660
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+P &= \left(-\frac{1}{2}, -\frac{\sqrt{3}}{2}\right)
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 12 (Intermedio)
+
+Halla el punto terminal exacto de cada número.
+
+**(a)** $-\frac{25\pi}{6}$
+
+**(b)** $\frac{35\pi}{4}$
+
+**(c)** $-\frac{17\pi}{3}$
+
+**(d)** $\frac{100\pi}{3}$
+
+::: {.solucion title="Pista"}
+En (d), $100 = 96 + 4$, y $\frac{96\pi}{3} = 32\pi$ son vueltas enteras.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $\left(\frac{\sqrt{3}}{2}, -\frac{1}{2}\right)$. (b) $\left(-\frac{\sqrt{2}}{2}, \frac{\sqrt{2}}{2}\right)$. (c) $\left(\frac{1}{2}, \frac{\sqrt{3}}{2}\right)$. (d) $\left(-\frac{1}{2}, -\frac{\sqrt{3}}{2}\right)$.
+
+**(a)** Se añaden 3 vueltas, $3 \cdot \frac{12\pi}{6} = \frac{36\pi}{6}$:
+
+$$
+\begin{aligned}
+-\frac{25\pi}{6} + \frac{36\pi}{6} &= \frac{11\pi}{6}
+\end{aligned}
+$$
+
+Cuadrante IV, con $\bar{t} = \frac{\pi}{6}$: $x$ positiva, $y$ negativa.
+
+$$
+\begin{aligned}
+P &= \left(\frac{\sqrt{3}}{2}, -\frac{1}{2}\right)
+\end{aligned}
+$$
+
+**(b)** Se quitan 4 vueltas, $4 \cdot \frac{8\pi}{4} = \frac{32\pi}{4}$:
+
+$$
+\begin{aligned}
+\frac{35\pi}{4} - \frac{32\pi}{4} &= \frac{3\pi}{4}
+\end{aligned}
+$$
+
+Cuadrante II, con $\bar{t} = \frac{\pi}{4}$: $x$ negativa, $y$ positiva.
+
+$$
+\begin{aligned}
+P &= \left(-\frac{\sqrt{2}}{2}, \frac{\sqrt{2}}{2}\right)
+\end{aligned}
+$$
+
+**(c)** Se añaden 3 vueltas, $3 \cdot \frac{6\pi}{3} = \frac{18\pi}{3}$:
+
+$$
+\begin{aligned}
+-\frac{17\pi}{3} + \frac{18\pi}{3} &= \frac{\pi}{3}
+\end{aligned}
+$$
+
+Cuadrante I: el punto está en la tabla.
+
+$$
+\begin{aligned}
+P &= \left(\frac{1}{2}, \frac{\sqrt{3}}{2}\right)
+\end{aligned}
+$$
+
+**(d)** Se quitan 16 vueltas, $16 \cdot \frac{6\pi}{3} = \frac{96\pi}{3}$:
+
+$$
+\begin{aligned}
+\frac{100\pi}{3} - \frac{96\pi}{3} &= \frac{4\pi}{3}
+\end{aligned}
+$$
+
+Cuadrante III, con $\bar{t} = \frac{\pi}{3}$: las dos coordenadas son negativas.
+
+$$
+\begin{aligned}
+P &= \left(-\frac{1}{2}, -\frac{\sqrt{3}}{2}\right)
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (d), quitar $\frac{99\pi}{3} = 33\pi$ porque 99 es divisible entre 3:
+
+$$
+\begin{aligned}
+33\pi &= 16 \cdot 2\pi && \text{Incorrecto: son 16 vueltas y media}
+\end{aligned}
+$$
+
+Las vueltas enteras son múltiplos de $2\pi$, así que el número de $\pi$ que se quita tiene que ser par:
+
+$$
+\begin{aligned}
+32\pi &= 16 \cdot 2\pi
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 13 (Intermedio)
+
+**(a)** ¿Qué número de $[0, 2\pi)$ tiene $\left(-\frac{\sqrt{3}}{2}, -\frac{1}{2}\right)$ como punto terminal?
+
+**(b)** Escribe todos los números cuyo punto terminal es $\left(\frac{\sqrt{2}}{2}, -\frac{\sqrt{2}}{2}\right)$. ¿Cuál de ellos está entre 20 y 25?
+
+**(c)** ¿Para qué números de $[0, 2\pi)$ tiene el punto terminal $y = -\frac{\sqrt{3}}{2}$?
+
+::: {.solucion}
+**Respuesta:** (a) $\frac{7\pi}{6}$. (b) $\frac{7\pi}{4} + 2\pi k$, con $k$ entero; entre 20 y 25 está $\frac{31\pi}{4} \approx 24.35$. (c) $\frac{4\pi}{3}$ y $\frac{5\pi}{3}$.
+
+**(a)** Sin los signos, el punto es el de $\frac{\pi}{6}$ en la tabla: $\bar{t} = \frac{\pi}{6}$. Las dos coordenadas son negativas: cuadrante III. Desde $\pi$ se avanza la referencia:
+
+$$
+\begin{aligned}
+\pi + \frac{\pi}{6} &= \frac{7\pi}{6}
+\end{aligned}
+$$
+
+**(b)** Aquí $\bar{t} = \frac{\pi}{4}$, y con $x$ positiva y $y$ negativa el cuadrante es el IV. En $[0, 2\pi)$ el número es:
+
+$$
+\begin{aligned}
+2\pi - \frac{\pi}{4} &= \frac{7\pi}{4}
+\end{aligned}
+$$
+
+Los demás se diferencian de él en vueltas enteras: $\frac{7\pi}{4} + 2\pi k$, con $k$ entero. Con $k = 3$:
+
+$$
+\begin{aligned}
+\frac{7\pi}{4} + 6\pi &= \frac{31\pi}{4} \\[6pt]
+&\approx 24.35
+\end{aligned}
+$$
+
+Con $k = 2$ el número es menor que 20 y con $k = 4$ es mayor que 25.
+
+**(c)** En la tabla, $y = \frac{\sqrt{3}}{2}$ es del punto terminal de $\frac{\pi}{3}$. La coordenada $y$ es negativa en los cuadrantes III y IV, y hay un número en cada uno:
+
+$$
+\begin{aligned}
+\pi + \frac{\pi}{3} &= \frac{4\pi}{3}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+2\pi - \frac{\pi}{3} &= \frac{5\pi}{3}
+\end{aligned}
+$$
+
+Dar uno solo es el error común: dos puntos de la circunferencia tienen esa altura.
+:::
+
+#### Ejercicio 14 (Avanzado)
+
+El punto terminal de un número $t$ es $\left(-\frac{9}{41}, \frac{40}{41}\right)$. Contesta sin hallar $t$.
+
+**(a)** Halla los puntos terminales de $-t$, de $t + 5\pi$ y de $\pi - t$.
+
+**(b)** Halla el de $\frac{\pi}{2} - t$ y di qué reflexión lo da.
+
+**(c)** Halla el de $t + \frac{\pi}{2}$: escríbelo primero como $\frac{\pi}{2} - (-t)$. ¿Qué le hace un cuarto de vuelta a las coordenadas de cualquier punto?
+
+::: {.solucion title="Pista"}
+En (b), ¿cómo salió el punto terminal de $\frac{\pi}{3}$ del de $\frac{\pi}{6}$?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $\left(-\frac{9}{41}, -\frac{40}{41}\right)$, $\left(\frac{9}{41}, -\frac{40}{41}\right)$ y $\left(\frac{9}{41}, \frac{40}{41}\right)$. (b) $\left(\frac{40}{41}, -\frac{9}{41}\right)$, por la reflexión en la recta $y = x$. (c) $\left(-\frac{40}{41}, -\frac{9}{41}\right)$; lleva $(x, y)$ a $(-y, x)$.
+
+**(a)** El de $-t$ es la reflexión en el eje $x$: cambia el signo de $y$.
+
+$$
+\begin{aligned}
+P_1 &= \left(-\frac{9}{41}, -\frac{40}{41}\right)
+\end{aligned}
+$$
+
+En $5\pi$ hay dos vueltas y media:
+
+$$
+\begin{aligned}
+5\pi &= 2 \cdot 2\pi + \pi
+\end{aligned}
+$$
+
+Entonces $t + 5\pi$ termina donde $t + \pi$, en el punto opuesto: cambian los dos signos.
+
+$$
+\begin{aligned}
+P_2 &= \left(\frac{9}{41}, -\frac{40}{41}\right)
+\end{aligned}
+$$
+
+El de $\pi - t$ es la reflexión en el eje $y$: cambia el signo de $x$.
+
+$$
+\begin{aligned}
+P_3 &= \left(\frac{9}{41}, \frac{40}{41}\right)
+\end{aligned}
+$$
+
+**(b)** La reflexión en la recta $y = x$ convierte el recorrido de $t$, que sale de $(1, 0)$, en uno que sale de $(0, 1)$ en el otro sentido. El punto $(0, 1)$ es el de
+$\frac{\pi}{2}$, así que ese recorrido termina en el punto terminal de $\frac{\pi}{2} - t$. La reflexión intercambia las coordenadas:
+
+$$
+\begin{aligned}
+P &= \left(\frac{40}{41}, -\frac{9}{41}\right)
+\end{aligned}
+$$
+
+**(c)** Como $t + \frac{\pi}{2} = \frac{\pi}{2} - (-t)$, se usa (b) con $-t$ en lugar de $t$. El punto terminal de $-t$ es $(x, -y)$, y al intercambiar sus coordenadas queda $(-y, x)$:
+
+$$
+\begin{aligned}
+P &= \left(-\frac{40}{41}, -\frac{9}{41}\right)
+\end{aligned}
+$$
+
+En esos pasos no se usó de qué punto se trata. Un cuarto de vuelta en sentido contrario a las manecillas lleva cualquier punto $(x, y)$ de la circunferencia a $(-y, x)$.
+:::
+
+::: {.error-comun}
+En (a), dejar el punto como está para $t + 5\pi$:
+
+$$
+\begin{aligned}
+5\pi &= 2 \cdot 2\pi && \text{Incorrecto: sobra media vuelta}
+\end{aligned}
+$$
+
+El 5 es impar, así que $5\pi$ no es un número entero de vueltas:
+
+$$
+\begin{aligned}
+5\pi &= 2 \cdot 2\pi + \pi
+\end{aligned}
+$$
+:::
+
+## Posiciones en un círculo real {#sec-situaciones}
+
+En los dos ejercicios, el origen está en el centro de un círculo de radio $R$. El movimiento comienza en el extremo derecho, $(R, 0)$, y va en sentido contrario a las manecillas del reloj.
+Por eso, a una distancia recorrida $d$ le corresponde $t = \frac{d}{R}$. Las coordenadas del punto terminal, multiplicadas por $R$, dan la posición desde el centro. Lo explica la [sección 5 de la página de conceptos](l11_concept_circulo_unitario.qmd#c5-laguna).
+
+#### Ejercicio 15 (Intermedio)
+
+Una estrella de feria tiene un radio de 12 m, y su centro está a 14 m del suelo. Una cabina comienza en el extremo derecho, a la altura del centro, y se mueve en
+sentido contrario a las manecillas del reloj. ¿A qué altura está, y a cuántos metros a la derecha o a la izquierda del centro, cuando ha recorrido
+
+**(a)** $8\pi$ m?
+
+**(b)** $70\pi$ m?
+
+**(c)** Durante las primeras dos vueltas, ¿después de cuántos metros está a 20 m de altura?
+
+::: {.solucion}
+**Respuesta:** (a) A $14 + 6\sqrt{3} \approx 24.39$ m de altura y $6$ m a la izquierda. (b) A $8$ m de altura y $6\sqrt{3} \approx 10.39$ m a la derecha. (c) Después de $2\pi$, $10\pi$, $26\pi$ y $34\pi$ m, es decir, aproximadamente 6.283, 31.42, 81.68 y 106.8 m.
+
+**(a)** La distancia se divide entre el radio:
+
+$$
+\begin{aligned}
+\frac{8\pi}{12} &= \frac{2\pi}{3}
+\end{aligned}
+$$
+
+Cuadrante II, con $\bar{t} = \frac{\pi}{3}$:
+
+$$
+\begin{aligned}
+P &= \left(-\frac{1}{2}, \frac{\sqrt{3}}{2}\right)
+\end{aligned}
+$$
+
+La altura es la del centro más 12 veces $y$:
+
+$$
+\begin{aligned}
+14 + 12 \cdot \frac{\sqrt{3}}{2} &= 14 + 6\sqrt{3} \\
+&\approx 24.39
+\end{aligned}
+$$
+
+La coordenada $x$ es negativa: la cabina está a la izquierda.
+
+$$
+\begin{aligned}
+12 \cdot \frac{1}{2} &= 6
+\end{aligned}
+$$
+
+**(b)** De nuevo se divide entre el radio, y se quitan dos vueltas:
+
+$$
+\begin{aligned}
+\frac{70\pi}{12} &= \frac{35\pi}{6}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{35\pi}{6} - \frac{24\pi}{6} &= \frac{11\pi}{6}
+\end{aligned}
+$$
+
+Cuadrante IV, con $\bar{t} = \frac{\pi}{6}$:
+
+$$
+\begin{aligned}
+P &= \left(\frac{\sqrt{3}}{2}, -\frac{1}{2}\right)
+\end{aligned}
+$$
+
+La altura y los metros a la derecha son:
+
+$$
+\begin{aligned}
+14 + 12 \cdot \left(-\frac{1}{2}\right) &= 8
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+12 \cdot \frac{\sqrt{3}}{2} &= 6\sqrt{3} \\
+&\approx 10.39
+\end{aligned}
+$$
+
+**(c)** La altura es $14 + 12y$. De $14 + 12y = 20$ sale $y$:
+
+$$
+\begin{aligned}
+y &= \frac{20 - 14}{12} \\[6pt]
+&= \frac{1}{2}
+\end{aligned}
+$$
+
+En la primera vuelta, $y = \frac{1}{2}$ en $t = \frac{\pi}{6}$ y en $t = \frac{5\pi}{6}$. En la segunda, una vuelta después: $\frac{13\pi}{6}$ y $\frac{17\pi}{6}$. Cada número se
+multiplica por el radio:
+
+$$
+\begin{aligned}
+12 \cdot \frac{\pi}{6} &= 2\pi \\
+&\approx 6.283
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+12 \cdot \frac{5\pi}{6} &= 10\pi \\
+&\approx 31.42
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+12 \cdot \frac{13\pi}{6} &= 26\pi \\
+&\approx 81.68
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+12 \cdot \frac{17\pi}{6} &= 34\pi \\
+&\approx 106.8
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (a), olvidar la altura del centro:
+
+$$
+\begin{aligned}
+14 + 12 \cdot \frac{\sqrt{3}}{2} &= 12 \cdot \frac{\sqrt{3}}{2} && \text{Incorrecto: el derecho se mide desde el centro}
+\end{aligned}
+$$
+
+El origen está en el centro de la estrella, no en el suelo:
+
+$$
+\begin{aligned}
+14 + 12 \cdot \frac{\sqrt{3}}{2} &= 14 + 6\sqrt{3}
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 16 (Intermedio)
+
+Una cinta de 60 cm se enrolla alrededor de una lata de 4 cm de radio. Comienza en una marca, en el extremo derecho, y va en sentido contrario a las manecillas del
+reloj. El grosor de la cinta no se cuenta.
+
+**(a)** ¿Cuántas vueltas enteras da, y en qué cuadrante termina?
+
+**(b)** ¿Entre qué dos números de la tabla está la referencia de su extremo final? Entonces, ¿entre qué dos alturas sobre la línea horizontal del centro está ese extremo?
+
+**(c)** ¿Cuánta cinta más hace falta para terminar exactamente en la marca?
+
+::: {.solucion}
+**Respuesta:** (a) $2$ vueltas enteras; cuadrante II. (b) Entre $\frac{\pi}{6}$ y $\frac{\pi}{4}$; entre $2$ cm y $2\sqrt{2} \approx 2.828$ cm. (c) $24\pi - 60 \approx 15.40$ cm.
+
+**(a)** La longitud se divide entre el radio:
+
+$$
+\begin{aligned}
+\frac{60}{4} &= 15
+\end{aligned}
+$$
+
+Dos vueltas son $4\pi \approx 12.57$ y tres son $6\pi \approx 18.85$. Hay dos vueltas enteras en $t = 15$, y queda:
+
+$$
+\begin{aligned}
+15 - 4\pi &\approx 2.434
+\end{aligned}
+$$
+
+Está entre $\frac{\pi}{2} \approx 1.571$ y $\pi \approx 3.142$: cuadrante II.
+
+**(b)** En el cuadrante II se resta de $\pi$:
+
+$$
+\begin{aligned}
+\pi - (15 - 4\pi) &= 5\pi - 15 \\
+&\approx 0.7080
+\end{aligned}
+$$
+
+En la tabla, $\frac{\pi}{6} \approx 0.5236$ y $\frac{\pi}{4} \approx 0.7854$: la referencia está entre los dos números. El punto terminal de $t = 15$, en el cuadrante II, tiene la misma altura que el de $\bar{t}$, porque los dos son reflexiones uno del otro en el eje $y$. En el primer cuarto de vuelta, la altura crece con $t$. Por eso la altura del punto terminal de $t = 15$ está entre la del punto de $\frac{\pi}{6}$ y la del punto de $\frac{\pi}{4}$. La del extremo de la cinta está entre esas dos, multiplicadas por el radio:
+
+$$
+\begin{aligned}
+4 \cdot \frac{1}{2} &= 2
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+4 \cdot \frac{\sqrt{2}}{2} &= 2\sqrt{2} \\
+&\approx 2.828
+\end{aligned}
+$$
+
+**(c)** La tercera vuelta termina en $6\pi$. Lo que falta, por el radio, es:
+
+$$
+\begin{aligned}
+4(6\pi - 15) &= 24\pi - 60 \\
+&\approx 15.40
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (c), responder $6\pi - 15$:
+
+$$
+\begin{aligned}
+4(6\pi - 15) &= 6\pi - 15 && \text{Incorrecto: el lado derecho está en radios, no en centímetros}
+\end{aligned}
+$$
+
+Cada radio de la lata son 4 cm:
+
+$$
+\begin{aligned}
+4(6\pi - 15) &= 24\pi - 60
+\end{aligned}
+$$
+:::
+
+## Juicio y transferencia {#sec-juicio}
+
+Aquí se juzgan afirmaciones y se lleva la idea a otras situaciones. El Ejercicio 18 usa
+[lo que cuesta redondear $\pi$](l11_concept_circulo_unitario.qmd#c5-redondear).
+
+#### Ejercicio 17 (Intermedio)
+
+Di si cada afirmación es verdadera o falsa, y da la razón.
+
+**(1)** Si las dos coordenadas de un punto están entre $-1$ y 1, el punto está en la circunferencia unitaria o dentro de ella.
+
+**(2)** Si dos números tienen el mismo punto terminal, su diferencia es un entero por $2\pi$.
+
+**(3)** $t$ y $t + \pi$ tienen el mismo número de referencia, para todo $t$.
+
+**(4)** Con $t$ de 0 a $2\pi$, mientras mayor es $t$, más alto está su punto terminal.
+
+**(5)** Si el punto terminal de $t$ tiene $x = -\frac{1}{2}$, entonces $t = \frac{2\pi}{3}$.
+
+**(6)** El punto terminal de $t = 10$ está debajo del eje $x$.
+
+**(7)** Las coordenadas del punto terminal de $2t$ son el doble de las del punto terminal de $t$.
+
+**(8)** El punto terminal de $\frac{\pi}{4}$ es $(0.7, 0.7)$.
+
+::: {.solucion}
+**Respuesta:** (1) falsa; (2) verdadera; (3) verdadera; (4) falsa; (5) falsa; (6) verdadera; (7) falsa; (8) falsa.
+
+**(1) Falsa.** El punto $\left(\frac{9}{10}, \frac{9}{10}\right)$ tiene las dos coordenadas entre $-1$ y 1, y está fuera:
+
+$$
+\begin{aligned}
+\left(\frac{9}{10}\right)^2 + \left(\frac{9}{10}\right)^2 &= 1.62
+\end{aligned}
+$$
+
+Lo decide la suma de los cuadrados: tiene que ser 1 o menos.
+
+**(2) Verdadera.** Si a cada número se le quitan o se le añaden vueltas hasta que esté en $[0, 2\pi)$, los dos llegan al mismo número, porque en menos de una vuelta no se repite ningún lugar.
+Entonces la diferencia entre ellos está hecha de vueltas enteras.
+
+**(3) Verdadera.** Los puntos terminales de $t$ y de $t + \pi$ son opuestos: $(x, y)$ y $(-x, -y)$. Los dos están a la misma distancia del eje $x$. También si están sobre un eje.
+
+**(4) Falsa.** De $\frac{\pi}{2}$ a $\pi$ el número crece y la altura baja: $y = 1$ en el primero y $y = 0$ en el segundo. La altura sube de $0$ a $\frac{\pi}{2}$, baja hasta
+$\frac{3\pi}{2}$ y vuelve a subir.
+
+**(5) Falsa.** El punto terminal de $\frac{4\pi}{3}$, que es también el de $-\frac{2\pi}{3}$, tiene $x = -\frac{1}{2}$. Con más vueltas hay otros. Lo cierto es que $\frac{2\pi}{3}$ es uno de esos números.
+
+**(6) Verdadera.** Se quita una vuelta:
+
+$$
+\begin{aligned}
+10 - 2\pi &\approx 3.717
+\end{aligned}
+$$
+
+Está entre $\pi \approx 3.142$ y $\frac{3\pi}{2} \approx 4.712$: cuadrante III, donde $y$ es negativa.
+
+**(7) Falsa,** para todo $t$. El punto $(2x, 2y)$ está a distancia 2 del origen, y un punto terminal está a distancia 1. Lo que se duplica es la distancia recorrida.
+
+**(8) Falsa.** El punto $(0.7, 0.7)$ está cerca, pero no está en la circunferencia:
+
+$$
+\begin{aligned}
+0.7^2 + 0.7^2 &= 0.98
+\end{aligned}
+$$
+
+El punto exacto es $\left(\frac{\sqrt{2}}{2}, \frac{\sqrt{2}}{2}\right)$, y $0.7$ es solo un redondeo de $\frac{\sqrt{2}}{2}$.
+:::
+
+#### Ejercicio 18 (Avanzado)
+
+Una correa hace girar, sin resbalar, una rueda de 1 m de radio en sentido contrario a las manecillas del reloj. Una marca en el borde comienza en $(1, 0)$. Cuando han pasado $t$ metros de correa, la marca está en el punto
+terminal de $t$. Hay tres trabajos:
+
+- A: pasan 17 m de correa.
+- B: pasan 500 m.
+- C: pasan 21.99 m.
+
+Un trabajador usa 3.14 en todo lugar donde hace falta $\pi$, también para decidir el cuadrante.
+
+**(a)** Para cada trabajo, halla las vueltas enteras, lo que queda y el cuadrante, con el $\pi$ de la calculadora y como lo hace el trabajador. Halla también la diferencia entre lo que queda en los dos casos.
+
+**(b)** Criterio 1: el cuadrante tiene que ser el correcto. ¿Qué trabajos lo cumplen?
+
+**(c)** Criterio 2: la marca se tiene que colocar con menos de 1 cm de error sobre el borde. ¿Qué trabajos lo cumplen?
+
+**(d)** Con el $\pi$ del trabajador, ¿hasta cuántas vueltas se pueden quitar y cumplir el criterio 2? ¿Y con 3.1416?
+
+**(e)** ¿Cumplir un criterio asegura el otro?
+
+::: {.solucion title="Pista"}
+En (d), cada vuelta que se quita añade la misma diferencia.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) La tabla de abajo. (b) A y B. (c) A y C. (d) Hasta $3$ vueltas; con 3.1416, hasta $680$. (e) No.
+
+**(a)** Con el $\pi$ de la calculadora una vuelta mide $2\pi$; para el trabajador mide $2 \cdot 3.14 = 6.28$. En A se quitan 2 vueltas:
+
+$$
+\begin{aligned}
+17 - 2 \cdot 2\pi &\approx 4.434
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+17 - 2 \cdot 6.28 &= 4.44
+\end{aligned}
+$$
+
+En B se quitan 79:
+
+$$
+\begin{aligned}
+500 - 79 \cdot 2\pi &\approx 3.628
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+500 - 79 \cdot 6.28 &= 3.88
+\end{aligned}
+$$
+
+En C se quitan 3. Aquí se muestran más cifras, porque lo que queda está muy cerca de $\pi$:
+
+$$
+\begin{aligned}
+21.99 - 3 \cdot 2\pi &\approx 3.14044
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+21.99 - 3 \cdot 6.28 &= 3.15
+\end{aligned}
+$$
+
+La tabla lo resume. La diferencia, en metros, se calcula sin redondear antes.
+
+| Trabajo | Vueltas | Queda | Cuadrante | Queda, con 3.14 | Cuadrante, con 3.14 | Diferencia |
+|:--|:--|:--|:--|:--|:--|:--|
+| A | 2 | 4.434 | III | 4.44 | III | 0.006371 |
+| B | 79 | 3.628 | III | 3.88 | III | 0.2516 |
+| C | 3 | 3.14044 | II | 3.15 | III | 0.009556 |
+
+El cuadrante III va de $\pi$ a $\frac{3\pi}{2}$. En C, con la calculadora, $3.14044$ es menor que $\pi \approx 3.14159$: cuadrante II. El trabajador compara 3.15 con su 3.14, y le sale el III.
+
+**(b)** A y B: el cuadrante es el mismo en las dos cuentas. En C no lo es. Para saber qué responde el trabajador en C hay que comparar con su 3.14, no con el $\pi$ de la calculadora: él usa 3.14 en todo.
+
+**(c)** 1 cm es 0.01 m. Las diferencias de A y de C son menores que eso; la de B pasa de 25 cm. Cumplen A y C.
+
+**(d)** Cada vuelta que se quita añade la diferencia entre $2\pi$ y 6.28. Con 3 vueltas y con 4:
+
+$$
+\begin{aligned}
+3(2\pi - 6.28) &\approx 0.009556
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+4(2\pi - 6.28) &\approx 0.01274
+\end{aligned}
+$$
+
+Con 4 ya pasa de 0.01: sirve hasta 3 vueltas. Con 3.1416, la diferencia de cada vuelta es:
+
+$$
+\begin{aligned}
+2 \cdot 3.1416 - 2\pi &\approx 0.0000147
+\end{aligned}
+$$
+
+Se divide 0.01 entre esa diferencia, sin redondearla antes:
+
+$$
+\begin{aligned}
+\frac{0.01}{2 \cdot 3.1416 - 2\pi} &\approx 680.6
+\end{aligned}
+$$
+
+Sirve hasta 680 vueltas.
+
+**(e)** No. B cumple solo el primero: su marca queda lejos de los ejes, y un error de 25 cm no la saca del cuadrante. C cumple solo el segundo: su marca está a poco más de 1 mm del eje $x$, y un error de menos de 1 cm
+lo cruza. Que un redondeo baste o no depende del criterio: con otro, el veredicto puede ser otro.
+:::
+
+#### Ejercicio 19 (Avanzado)
+
+En un reloj de pared se pone el origen en el centro y se toma como unidad el largo del minutero. En el minuto 0 la punta del minutero está en $(0, 1)$, y gira en el sentido de las manecillas.
+
+**(a)** ¿Qué número de $[0, 2\pi)$ tiene la punta como punto terminal en el minuto 0? ¿Qué arco recorre en 5 minutos? Escribe un número cuyo punto terminal sea la punta en el minuto $m$.
+
+**(b)** Halla la posición exacta de la punta en los minutos 20 y 55.
+
+**(c)** Alguien dice: "en los primeros 15 minutos la punta baja 1, así que en cada 5 minutos baja un tercio". ¿Cuánto baja en cada uno de los tres intervalos de 5 minutos? ¿Es correcta la afirmación? ¿Por qué?
+
+**(d)** ¿En qué minutos está la punta a una altura de $\frac{1}{2}$? ¿Durante cuántos minutos de la hora está más alta que eso?
+
+::: {.solucion title="Pista"}
+En (a), el minutero da una vuelta entera en una hora: ¿qué parte de una hora son 5 minutos? ¿Y gira en el sentido en que crece $t$?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $\frac{\pi}{2}$; $\frac{\pi}{6}$; $\frac{\pi}{2} - \frac{\pi m}{30}$. (b) En el minuto 20, $\left(\frac{\sqrt{3}}{2}, -\frac{1}{2}\right)$; en el 55, $\left(-\frac{1}{2}, \frac{\sqrt{3}}{2}\right)$. (c) Baja aproximadamente 0.1340, 0.3660 y 0.5000; la afirmación es falsa. (d) En los minutos 10 y 50; durante 20 minutos.
+
+**(a)** En el minuto 0 la punta está en $(0, 1)$, el punto terminal de $\frac{\pi}{2}$. Cinco minutos son la doceava parte de una hora:
+
+$$
+\begin{aligned}
+\frac{2\pi}{12} &= \frac{\pi}{6}
+\end{aligned}
+$$
+
+En un minuto recorre la quinta parte, $\frac{\pi}{30}$. El minutero gira en el sentido de las manecillas y $t$ crece en el otro, así que se resta: en el minuto $m$, un número es $\frac{\pi}{2} - \frac{\pi m}{30}$.
+
+**(b)** En el minuto 20:
+
+$$
+\begin{aligned}
+\frac{\pi}{2} - \frac{20\pi}{30} &= \frac{3\pi}{6} - \frac{4\pi}{6} \\[6pt]
+&= -\frac{\pi}{6}
+\end{aligned}
+$$
+
+Es la reflexión en el eje $x$ del punto terminal de $\frac{\pi}{6}$:
+
+$$
+\begin{aligned}
+P_{20} &= \left(\frac{\sqrt{3}}{2}, -\frac{1}{2}\right)
+\end{aligned}
+$$
+
+En el minuto 55:
+
+$$
+\begin{aligned}
+\frac{\pi}{2} - \frac{55\pi}{30} &= \frac{3\pi}{6} - \frac{11\pi}{6} \\[6pt]
+&= -\frac{4\pi}{3}
+\end{aligned}
+$$
+
+Se añade una vuelta:
+
+$$
+\begin{aligned}
+-\frac{4\pi}{3} + \frac{6\pi}{3} &= \frac{2\pi}{3}
+\end{aligned}
+$$
+
+Cuadrante II, con $\bar{t} = \frac{\pi}{3}$:
+
+$$
+\begin{aligned}
+P_{55} &= \left(-\frac{1}{2}, \frac{\sqrt{3}}{2}\right)
+\end{aligned}
+$$
+
+**(c)** En los minutos 0, 5, 10 y 15, los números son $\frac{\pi}{2}$, $\frac{\pi}{3}$, $\frac{\pi}{6}$ y $0$. Las alturas son $1$, $\frac{\sqrt{3}}{2}$, $\frac{1}{2}$ y $0$. En cada intervalo baja:
+
+$$
+\begin{aligned}
+1 - \frac{\sqrt{3}}{2} &\approx 0.1340
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{\sqrt{3}}{2} - \frac{1}{2} &\approx 0.3660
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{1}{2} - 0 &= 0.5000
+\end{aligned}
+$$
+
+La afirmación es falsa: en total baja 1, pero no en partes iguales, y donde más baja es en el último intervalo. Cerca de $(0, 1)$ la punta se mueve casi de lado; cerca del eje $x$, casi derecho hacia abajo. Los arcos son iguales y los cambios de altura no lo son.
+
+**(d)** La altura $\frac{1}{2}$ es la de $\frac{\pi}{6}$ y la de $\frac{5\pi}{6}$. Para el primero:
+
+$$
+\begin{aligned}
+\frac{\pi}{2} - \frac{\pi m}{30} &= \frac{\pi}{6} \\[6pt]
+\frac{\pi m}{30} &= \frac{\pi}{3} \\[6pt]
+m &= 10
+\end{aligned}
+$$
+
+Para el segundo, el número que cae dentro de la hora es el de una vuelta menos, $\frac{5\pi}{6} - 2\pi = -\frac{7\pi}{6}$:
+
+$$
+\begin{aligned}
+\frac{\pi}{2} - \frac{\pi m}{30} &= -\frac{7\pi}{6} \\[6pt]
+\frac{\pi m}{30} &= \frac{5\pi}{3} \\[6pt]
+m &= 50
+\end{aligned}
+$$
+
+La punta está más alta que $\frac{1}{2}$ desde el minuto 50 hasta el minuto 10 de la hora siguiente:
+
+$$
+\begin{aligned}
+(60 - 50) + 10 &= 20
+\end{aligned}
+$$
+
+De cada hora, son 20 minutos.
+:::
+
+::: {.error-comun}
+En (a), sumar el arco en lugar de restarlo. En el minuto 20:
+
+$$
+\begin{aligned}
+\frac{\pi}{2} - \frac{20\pi}{30} &= \frac{\pi}{2} + \frac{20\pi}{30} && \text{Incorrecto: la suma va en el sentido contrario al del reloj}
+\end{aligned}
+$$
+
+También es un error comenzar en $(1, 0)$, el punto terminal de 0. La punta comienza en $(0, 1)$ y gira al revés de como crece $t$:
+
+$$
+\begin{aligned}
+\frac{\pi}{2} - \frac{20\pi}{30} &= -\frac{\pi}{6}
+\end{aligned}
+$$
+:::
+
+## Casos especiales y errores comunes {#sec-casos}
+
+La página de conceptos tiene [otros cuatro errores](l11_concept_circulo_unitario.qmd#errores-comunes).
+
+::: {.error-comun}
+**Tomar la raíz término a término.** Un punto del cuadrante I tiene $x = \frac{12}{37}$, y se busca $y$:
+
+$$
+\begin{aligned}
+\sqrt{1 - \left(\frac{12}{37}\right)^2} &= 1 - \frac{12}{37} && \text{Incorrecto: la raíz de una resta no es la resta de las raíces}
+\end{aligned}
+$$
+
+Eso daría $\frac{25}{37}$. Primero se resta y después se toma la raíz:
+
+$$
+\begin{aligned}
+\sqrt{1 - \left(\frac{12}{37}\right)^2} &= \sqrt{\frac{1225}{1369}} \\[12pt]
+&= \frac{35}{37}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Buscar los signos de un cuadrante cuando el punto está sobre un eje.** Para $t = 15\pi$ se quitan siete vueltas:
+
+$$
+\begin{aligned}
+15\pi - 14\pi &= \pi
+\end{aligned}
+$$
+
+Lo que queda es justo $\pi$. Quien busca un cuadrante puede tomar el II:
+
+$$
+\begin{aligned}
+P &= (-, +) && \text{Incorrecto: esos signos son del cuadrante II, y } P \text{ no está en él}
+\end{aligned}
+$$
+
+El punto no está en ningún cuadrante y no hay signos que buscar. Se lee directamente, y su número de referencia es 0:
+
+$$
+\begin{aligned}
+P &= (-1, 0)
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Usar $2\pi - t$ en el cuadrante III.** Para $t = \frac{9\pi}{8}$:
+
+$$
+\begin{aligned}
+\frac{9\pi}{8} - \pi &= 2\pi - \frac{9\pi}{8} && \text{Incorrecto: el lado derecho es } \tfrac{7\pi}{8}
+\end{aligned}
+$$
+
+El resultado $\frac{7\pi}{8}$ pasa de $\frac{\pi}{2}$, y eso delata el error: un número de referencia no puede ser tan grande. En el cuadrante III se quita $\pi$:
+
+$$
+\begin{aligned}
+\frac{9\pi}{8} - \pi &= \frac{\pi}{8}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Leer un número sin $\pi$ como si lo tuviera.** Para hallar la referencia de $t = 3$:
+
+$$
+\begin{aligned}
+3 &= 3\pi && \text{Incorrecto: son dos números distintos}
+\end{aligned}
+$$
+
+El punto terminal de $3\pi$ está sobre el eje $x$, y su referencia es 0. En cambio, 3 está entre $\frac{\pi}{2} \approx 1.571$ y $\pi \approx 3.142$: cuadrante II. Su referencia es:
+
+$$
+\begin{aligned}
+\pi - 3 &\approx 0.1416
+\end{aligned}
+$$
+:::
