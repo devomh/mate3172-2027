@@ -1,0 +1,2173 @@
+---
+title: "Las funciones trigonométricas de números reales: seis valores desde un punto: ejercicios"
+unit: "C"
+lesson: 12
+type: exercises
+tags: [funciones trigonométricas, punto terminal, número de referencia, identidades pitagóricas]
+difficulty: introductory
+---
+
+# Las funciones trigonométricas de números reales: seis valores desde un punto: ejercicios
+
+> **Página de conceptos:** [Las funciones trigonométricas de números reales: seis valores desde un punto](l12_concept_funciones_trig_reales.qmd). Léela primero.
+
+En esta página, $t$ es un número real, $P(x, y)$ es su punto terminal, $\bar{t}$ es su número de referencia y $k$ es un número entero.
+Los seis valores se dan siempre en el mismo orden: $\operatorname{sen}$, $\cos$, $\tan$, $\csc$, $\sec$, $\cot$. *La tabla* es
+[la de la página de conceptos](l12_concept_funciones_trig_reales.qmd#c1-tabla). Las respuestas se dan exactas y sin raíces en el
+denominador, salvo donde aparece $\approx$. Un valor redondeado lleva varias cifras significativas: aquí, 4. Los valores de calculadora
+se hallan en modo de radianes, salvo donde el ejercicio diga otra cosa. Intenta cada ejercicio antes de abrir la solución.
+
+## Del punto a las seis funciones {#sec-punto}
+
+La [sección 1 de la página de conceptos](l12_concept_funciones_trig_reales.qmd#c1-nombres) define las seis funciones con las coordenadas
+del punto terminal.
+
+#### Ejercicio 1 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+El punto terminal de $t$ es $P\left(\frac{28}{53}, -\frac{45}{53}\right)$. Halla los seis valores.
+
+::: {.guiado}
+En decimales, $\tan t \approx$ [$-\frac{45}{28} \approx -1.607$]{.casilla} y $\sec t \approx$ [$\frac{53}{28} \approx 1.893$]{.casilla}
+
+::: {.paso}
+El valor exacto de $\operatorname{sen} t$ es
+
+- $\dfrac{28}{53}$
+
+  Esa es la primera coordenada, $x$: es el coseno.
+
+- [$-\dfrac{45}{53}$]{.correcta}
+
+- $-\dfrac{45}{28}$
+
+  Ese es el cociente $\dfrac{y}{x}$: es la tangente.
+:::
+
+::: {.paso}
+El valor exacto de $\csc t$ es
+
+- $\dfrac{53}{28}$
+
+  Ese es el recíproco de $x$: es la secante.
+
+- $\dfrac{53}{45}$
+
+  Se perdió el signo: el recíproco de un número negativo es negativo.
+
+- [$-\dfrac{53}{45}$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\operatorname{sen} t = -\frac{45}{53}$, $\cos t = \frac{28}{53}$, $\tan t = -\frac{45}{28}$,
+$\csc t = -\frac{53}{45}$, $\sec t = \frac{53}{28}$, $\cot t = -\frac{28}{45}$
+
+El seno es la segunda coordenada y el coseno es la primera: $\operatorname{sen} t = y = -\frac{45}{53}$ y $\cos t = x = \frac{28}{53}$.
+
+La tangente es $\frac{y}{x}$:
+
+$$
+\begin{aligned}
+\tan t &= \frac{-45/53}{28/53} \\[12pt]
+&= -\frac{45}{28}
+\end{aligned}
+$$
+
+La cosecante es $\frac{1}{y}$:
+
+$$
+\begin{aligned}
+\csc t &= \frac{1}{-45/53} \\[12pt]
+&= -\frac{53}{45}
+\end{aligned}
+$$
+
+La secante es $\frac{1}{x}$:
+
+$$
+\begin{aligned}
+\sec t &= \frac{1}{28/53} \\[12pt]
+&= \frac{53}{28}
+\end{aligned}
+$$
+
+La cotangente es $\frac{x}{y}$:
+
+$$
+\begin{aligned}
+\cot t &= \frac{28/53}{-45/53} \\[12pt]
+&= -\frac{28}{45}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Leer el seno en la primera coordenada:
+
+$$
+\begin{aligned}
+\operatorname{sen} t &= \frac{28}{53} && \text{Incorrecto: esa es la } x \text{, que es el coseno}
+\end{aligned}
+$$
+
+El punto terminal es $(\cos t, \operatorname{sen} t)$, con el coseno primero. Lo correcto es $\operatorname{sen} t = -\frac{45}{53}$, la segunda coordenada.
+:::
+::::
+
+:::: {.variante}
+El punto terminal de $t$ es $P\left(-\frac{60}{61}, \frac{11}{61}\right)$. Halla los seis valores.
+
+::: {.guiado}
+En decimales, $\tan t \approx$ [$-\frac{11}{60} \approx -0.1833$]{.casilla} y $\sec t \approx$ [$-\frac{61}{60} \approx -1.017$]{.casilla}
+
+::: {.paso}
+El valor exacto de $\operatorname{sen} t$ es
+
+- [$\dfrac{11}{61}$]{.correcta}
+
+- $-\dfrac{60}{61}$
+
+  Esa es la primera coordenada, $x$: es el coseno.
+
+- $-\dfrac{11}{60}$
+
+  Ese es el cociente $\dfrac{y}{x}$: es la tangente.
+:::
+
+::: {.paso}
+El valor exacto de $\csc t$ es
+
+- $-\dfrac{61}{60}$
+
+  Ese es el recíproco de $x$: es la secante.
+
+- [$\dfrac{61}{11}$]{.correcta}
+
+- $-\dfrac{61}{11}$
+
+  Cambió el signo: el recíproco de un número positivo es positivo.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\operatorname{sen} t = \frac{11}{61}$, $\cos t = -\frac{60}{61}$, $\tan t = -\frac{11}{60}$,
+$\csc t = \frac{61}{11}$, $\sec t = -\frac{61}{60}$, $\cot t = -\frac{60}{11}$
+
+El seno es la segunda coordenada y el coseno es la primera: $\operatorname{sen} t = y = \frac{11}{61}$ y $\cos t = x = -\frac{60}{61}$. Los otros
+cuatro son $\frac{y}{x}$, $\frac{1}{y}$, $\frac{1}{x}$ y $\frac{x}{y}$:
+
+$$
+\begin{aligned}
+\tan t &= \frac{11/61}{-60/61} \\[12pt]
+&= -\frac{11}{60}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\csc t &= \frac{1}{11/61} \\[12pt]
+&= \frac{61}{11}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\sec t &= \frac{1}{-60/61} \\[12pt]
+&= -\frac{61}{60}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\cot t &= \frac{-60/61}{11/61} \\[12pt]
+&= -\frac{60}{11}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+El punto terminal de $t$ es $P\left(-\frac{33}{65}, -\frac{56}{65}\right)$. Halla los seis valores.
+
+::: {.guiado}
+En decimales, $\tan t \approx$ [$\frac{56}{33} \approx 1.697$]{.casilla} y $\sec t \approx$ [$-\frac{65}{33} \approx -1.970$]{.casilla}
+
+::: {.paso}
+El valor exacto de $\operatorname{sen} t$ es
+
+- $-\dfrac{33}{65}$
+
+  Esa es la primera coordenada, $x$: es el coseno.
+
+- $\dfrac{56}{33}$
+
+  Ese es el cociente $\dfrac{y}{x}$: es la tangente.
+
+- [$-\dfrac{56}{65}$]{.correcta}
+:::
+
+::: {.paso}
+El valor exacto de $\csc t$ es
+
+- [$-\dfrac{65}{56}$]{.correcta}
+
+- $-\dfrac{65}{33}$
+
+  Ese es el recíproco de $x$: es la secante.
+
+- $\dfrac{65}{56}$
+
+  Se perdió el signo: el recíproco de un número negativo es negativo.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\operatorname{sen} t = -\frac{56}{65}$, $\cos t = -\frac{33}{65}$, $\tan t = \frac{56}{33}$,
+$\csc t = -\frac{65}{56}$, $\sec t = -\frac{65}{33}$, $\cot t = \frac{33}{56}$
+
+El seno es la segunda coordenada y el coseno es la primera: $\operatorname{sen} t = y = -\frac{56}{65}$ y $\cos t = x = -\frac{33}{65}$. Los otros
+cuatro son $\frac{y}{x}$, $\frac{1}{y}$, $\frac{1}{x}$ y $\frac{x}{y}$:
+
+$$
+\begin{aligned}
+\tan t &= \frac{-56/65}{-33/65} \\[12pt]
+&= \frac{56}{33}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\csc t &= \frac{1}{-56/65} \\[12pt]
+&= -\frac{65}{56}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\sec t &= \frac{1}{-33/65} \\[12pt]
+&= -\frac{65}{33}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\cot t &= \frac{-33/65}{-56/65} \\[12pt]
+&= \frac{33}{56}
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 2 (Intermedio)
+
+El punto terminal de $t$ está en el cuadrante II, sobre la recta $y = -\frac{5x}{2}$.
+
+**(a)** Halla el punto y los valores de las seis funciones en $t$.
+
+**(b)** La recta corta la circunferencia unitaria en otro punto. ¿Cuáles de las seis funciones tienen allí el mismo valor que en $t$, y qué
+les pasa a las demás? Di por qué.
+
+::: {.solucion}
+**Respuesta:** **(a)** El punto es $\left(-\frac{2\sqrt{29}}{29}, \frac{5\sqrt{29}}{29}\right)$.
+
+Los seis valores son $\operatorname{sen} t = \frac{5\sqrt{29}}{29}$,
+$\cos t = -\frac{2\sqrt{29}}{29}$, $\tan t = -\frac{5}{2}$, $\csc t = \frac{\sqrt{29}}{5}$, $\sec t = -\frac{\sqrt{29}}{2}$,
+$\cot t = -\frac{2}{5}$.
+
+**(b)** La tangente y la cotangente tienen el mismo valor; las otras cuatro cambian de signo.
+
+**(a)** El punto está en la recta y en la circunferencia, así que se sustituye $y = -\frac{5x}{2}$ en $x^2 + y^2 = 1$:
+
+$$
+\begin{aligned}
+x^2 + \left(-\frac{5x}{2}\right)^2 &= 1 \\[6pt]
+x^2 + \frac{25}{4}x^2 &= 1 \\[6pt]
+\frac{29}{4}x^2 &= 1 \\[6pt]
+x^2 &= \frac{4}{29}
+\end{aligned}
+$$
+
+Hay dos raíces, y el cuadrante decide el signo: en II, $x$ es negativa.
+
+$$
+\begin{aligned}
+x &= -\sqrt{\frac{4}{29}} \\[12pt]
+&= -\frac{2}{\sqrt{29}} \\[12pt]
+&= -\frac{2\sqrt{29}}{29}
+\end{aligned}
+$$
+
+La recta da la otra coordenada:
+
+$$
+\begin{aligned}
+y &= -\frac{5}{2}\left(-\frac{2\sqrt{29}}{29}\right) \\[12pt]
+&= \frac{5\sqrt{29}}{29}
+\end{aligned}
+$$
+
+Así, $\cos t = x$ y $\operatorname{sen} t = y$. La tangente es $\frac{y}{x}$, que en esta recta vale $-\frac{5}{2}$, y la cotangente es
+$\frac{x}{y}$, que vale $-\frac{2}{5}$. Faltan los recíprocos de $y$ y de $x$:
+
+$$
+\begin{aligned}
+\csc t &= \frac{29}{5\sqrt{29}} \\[12pt]
+&= \frac{\sqrt{29}}{5}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\sec t &= -\frac{29}{2\sqrt{29}} \\[12pt]
+&= -\frac{\sqrt{29}}{2}
+\end{aligned}
+$$
+
+**(b)** La recta pasa por el origen, así que el otro punto es el opuesto, $(-x, -y)$. En un cociente de las dos coordenadas los dos signos
+se cancelan:
+
+$$
+\begin{aligned}
+\frac{-y}{-x} &= \frac{y}{x}
+\end{aligned}
+$$
+
+Por eso la tangente no cambia, y tampoco la cotangente. El seno, el coseno, la cosecante y la secante usan una sola coordenada, y su signo
+cambia con el de ella.
+:::
+
+::: {.error-comun}
+Tomar $x = -2$ y $y = 5$ porque la recta pasa por $(-2, 5)$:
+
+$$
+\begin{aligned}
+(-2)^2 + 5^2 &= 1 && \text{Incorrecto: ese punto está en la recta, no en la circunferencia}
+\end{aligned}
+$$
+
+La suma de los cuadrados es otra:
+
+$$
+\begin{aligned}
+(-2)^2 + 5^2 &= 29
+\end{aligned}
+$$
+
+Con las coordenadas de un punto que no está en la circunferencia unitaria no se leen el seno y el coseno.
+:::
+
+#### Ejercicio 3 (Avanzado)
+
+Escribe cada igualdad con la $x$ y la $y$ del punto terminal, y halla los números de $[0, 2\pi)$ donde se cumple.
+
+**(a)** $\tan t = \cot t$
+
+**(b)** $\sec t = \csc t$
+
+**(c)** $\operatorname{sen} t = \sec t$: muestra que ningún $t$ la cumple.
+
+::: {.solucion title="Pista"}
+En (c), ¿qué tan grandes pueden ser $x$ y $y$ en la circunferencia unitaria?
+:::
+
+::: {.solucion}
+**Respuesta:** **(a)** $\frac{\pi}{4}$, $\frac{3\pi}{4}$, $\frac{5\pi}{4}$ y $\frac{7\pi}{4}$. **(b)** $\frac{\pi}{4}$ y $\frac{5\pi}{4}$.
+**(c)** Ninguno.
+
+**(a)** La igualdad es $\frac{y}{x} = \frac{x}{y}$, con $x$ y $y$ distintas de 0. Al multiplicar los dos lados por $xy$ queda $y^2 = x^2$, y esto
+tiene dos casos: $y = x$ o $y = -x$.
+
+- Con $y = x$, los puntos están en los cuadrantes I y III, con número de referencia $\frac{\pi}{4}$: $\frac{\pi}{4}$ y $\frac{5\pi}{4}$.
+- Con $y = -x$, están en los cuadrantes II y IV, con la misma referencia: $\frac{3\pi}{4}$ y $\frac{7\pi}{4}$.
+
+Quedarse solo con $y = x$ pierde dos de los cuatro números.
+
+**(b)** La igualdad es $\frac{1}{x} = \frac{1}{y}$, con $x$ y $y$ distintas de 0. Dos números con el mismo recíproco son iguales, así que $y = x$: es el primer caso de (a),
+$\frac{\pi}{4}$ y $\frac{5\pi}{4}$.
+
+**(c)** La igualdad es $y = \frac{1}{x}$, es decir, $xy = 1$. En la circunferencia unitaria ninguna coordenada pasa de 1 en tamaño. Si una de
+las dos fuera menor que 1 en tamaño, el producto también lo sería, así que las dos tendrían tamaño 1. Pero entonces
+
+$$
+\begin{aligned}
+x^2 + y^2 &= 1 + 1 \\
+&= 2
+\end{aligned}
+$$
+
+y en la circunferencia unitaria esa suma es 1. Ningún punto cumple las dos cosas, y ningún $t$ cumple la igualdad.
+:::
+
+## Dominio y signos {#sec-dominio-signos}
+
+La [sección 2 de la página de conceptos](l12_concept_funciones_trig_reales.qmd#c2-dominio) dice dónde está definida cada función y
+[qué signo tiene en cada cuadrante](l12_concept_funciones_trig_reales.qmd#c2-signos).
+
+#### Ejercicio 4 (Básico)
+
+Los puntos terminales de estos cuatro números están en los ejes:
+
+$$
+6\pi, \qquad -\frac{7\pi}{2}, \qquad 9\pi, \qquad -\frac{5\pi}{2}
+$$
+
+Haz una tabla con el punto terminal y los seis valores de cada uno. Donde una función no está definida, di qué denominador es 0.
+
+::: {.solucion}
+**Respuesta:** en la tabla, la raya significa que la función no está definida en ese número.
+
+| $t$ | $P$ | $\operatorname{sen} t$ | $\cos t$ | $\tan t$ | $\csc t$ | $\sec t$ | $\cot t$ |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| $6\pi$ | $(1, 0)$ | $0$ | $1$ | $0$ | — | $1$ | — |
+| $-\frac{7\pi}{2}$ | $(0, 1)$ | $1$ | $0$ | — | $1$ | — | $0$ |
+| $9\pi$ | $(-1, 0)$ | $0$ | $-1$ | $0$ | — | $-1$ | — |
+| $-\frac{5\pi}{2}$ | $(0, -1)$ | $-1$ | $0$ | — | $-1$ | — | $0$ |
+
+Primero se quitan o se suman vueltas, hasta llegar a un número de $[0, 2\pi)$. $6\pi$ son tres vueltas completas: su punto es el de 0,
+$(1, 0)$. Los otros tres:
+
+$$
+\begin{aligned}
+-\frac{7\pi}{2} + 4\pi &= \frac{\pi}{2}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+9\pi - 8\pi &= \pi
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+-\frac{5\pi}{2} + 4\pi &= \frac{3\pi}{2}
+\end{aligned}
+$$
+
+Después se leen los seis valores de cada punto.
+
+- En el eje $x$, con $6\pi$ y $9\pi$, la $y$ es 0. Es el denominador de $\csc t = \frac{1}{y}$ y de $\cot t = \frac{x}{y}$, que no están
+  definidas.
+- En el eje $y$, con $-\frac{7\pi}{2}$ y $-\frac{5\pi}{2}$, la $x$ es 0. Es el denominador de $\tan t = \frac{y}{x}$ y de
+  $\sec t = \frac{1}{x}$, que no están definidas.
+
+Un 0 arriba da el valor 0, como en $\cot\left(-\frac{7\pi}{2}\right) = \frac{0}{1} = 0$. Un 0 abajo no da ningún valor: escribir 0 en lugar
+de la raya es el error común de este ejercicio.
+:::
+
+#### Ejercicio 5 (Intermedio)
+
+En (a), (b) y (c), ¿en qué cuadrante o cuadrantes está el punto terminal de $t$? Explícalo con los signos de $x$ y de $y$.
+
+**(a)** $\sec t < 0$ y $\cot t > 0$
+
+**(b)** $\csc t < 0$ y $\cos t > 0$
+
+**(c)** $\operatorname{sen} t \tan t > 0$
+
+**(d)** Sin calculadora, di el signo de $\cos 3.5$, de $\tan(-2)$ y de $\csc 8$, y por qué.
+
+::: {.solucion}
+**Respuesta:** **(a)** III. **(b)** IV. **(c)** I o IV. **(d)** $\cos 3.5$ es negativo, $\tan(-2)$ es positiva y $\csc 8$ es positiva.
+
+**(a)** $\sec t = \frac{1}{x}$ tiene el signo de $x$, así que $x < 0$. $\cot t = \frac{x}{y}$ es positiva cuando $x$ y $y$ tienen el mismo signo,
+así que también $y < 0$. Las dos son negativas en el cuadrante III.
+
+**(b)** $\csc t = \frac{1}{y}$ tiene el signo de $y$, así que $y < 0$; $\cos t > 0$ dice que $x > 0$. Es el cuadrante IV.
+
+**(c)** El producto, con las coordenadas:
+
+$$
+\begin{aligned}
+y \cdot \frac{y}{x} &= \frac{y^2}{x}
+\end{aligned}
+$$
+
+Como el producto es mayor que 0, $y$ no es 0, así que $y^2 > 0$, y el producto tiene el signo de $x$. Es positivo donde $x > 0$: en los cuadrantes I y IV.
+
+**(d)** Se compara cada número con los de los ejes: $\frac{\pi}{2} \approx 1.571$, $\pi \approx 3.142$ y $\frac{3\pi}{2} \approx 4.712$.
+
+- 3.5 está entre $\pi$ y $\frac{3\pi}{2}$: cuadrante III, donde $x < 0$. El coseno es negativo.
+- $-2$ está entre $-\pi$ y $-\frac{\pi}{2}$: también cuadrante III. Allí $x$ y $y$ son negativas, y su cociente, la tangente, es positivo.
+- 8 pasa de una vuelta. Se quita una:
+
+  $$
+  \begin{aligned}
+  8 - 2\pi &\approx 1.717
+  \end{aligned}
+  $$
+
+  Queda entre $\frac{\pi}{2}$ y $\pi$: cuadrante II, donde $y > 0$. La cosecante es positiva.
+
+El signo de $t$ no es el de la función: $-2$ es negativo y su tangente es positiva. Lo que decide es el cuadrante.
+:::
+
+#### Ejercicio 6 (Avanzado)
+
+**(a)** ¿En qué números de $[0, 12]$ no está definida $\tan t$? ¿Y $\csc t$?
+
+**(b)** Halla el dominio de $f(t) = \tan t + \cot t$ y el de $g(t) = \frac{1}{1 + \cos t}$.
+
+**(c)** La calculadora da estas dos tangentes, redondeadas: $\tan 1.57 \approx 1256$ y $\tan 1.58 \approx -108.6$. ¿Cómo pueden dos números tan
+cercanos tener tangentes tan distintas, y qué dice eso de $\tan \frac{\pi}{2}$?
+
+::: {.solucion}
+**Respuesta:** **(a)** $\tan t$: $\frac{\pi}{2}$, $\frac{3\pi}{2}$, $\frac{5\pi}{2}$ y $\frac{7\pi}{2}$; $\csc t$: $0$, $\pi$, $2\pi$ y $3\pi$.
+**(b)** El dominio de $f$ son todos los números reales menos los $\frac{k\pi}{2}$; el de $g$, todos menos los $\pi + 2\pi k$. **(c)** $\frac{\pi}{2}$
+está entre los dos números, y sus puntos quedan a lados distintos del punto más alto de la circunferencia; $\tan \frac{\pi}{2}$ no está definida.
+
+**(a)** La tangente no está definida donde $x = 0$: en $\frac{\pi}{2}$ y cada media vuelta después. La cosecante, donde $y = 0$: en 0 y cada
+media vuelta después. El último número de cada lista está en $[0, 12]$, y el siguiente ya no:
+
+- tangente: $\frac{7\pi}{2} \approx 11.00$ y $\frac{9\pi}{2} \approx 14.14$;
+- cosecante: $3\pi \approx 9.425$ y $4\pi \approx 12.57$.
+
+**(b)** Para que $f(t)$ tenga valor, los dos términos tienen que estar definidos. La tangente pide $x \neq 0$ y la cotangente, $y \neq 0$: se
+quitan los números de los dos ejes, que son los $\frac{k\pi}{2}$.
+
+En $g$, el denominador es 0 donde $\cos t = -1$. El único punto de la circunferencia unitaria con $x = -1$ es $(-1, 0)$, el de $\pi$ y el
+de los números que están a vueltas completas de él: $\pi + 2\pi k$. Quitar todos los $k\pi$ es quitar de más, porque en 0 sí hay valor:
+
+$$
+\begin{aligned}
+g(0) &= \frac{1}{1 + 1} \\[6pt]
+&= \frac{1}{2}
+\end{aligned}
+$$
+
+**(c)** $\frac{\pi}{2} \approx 1.571$, así que 1.57 queda antes y 1.58, después. Sus puntos terminales están casi en $(0, 1)$, uno a cada lado: la $y$
+es casi 1, y la $x$ es muy pequeña, positiva en uno y negativa en el otro.
+
+$$
+\begin{aligned}
+\cos 1.57 &\approx 0.0007963
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\cos 1.58 &\approx -0.009204
+\end{aligned}
+$$
+
+Dividir un número cercano a 1 entre otro tan pequeño da un número grande en tamaño, con el signo de la $x$. En $\frac{\pi}{2}$ mismo, $x = 0$, y no
+hay división ni valor: $\tan \frac{\pi}{2}$ no está definida. Las tangentes de los números cercanos no se acercan a un valor que
+pudiera ponerse allí.
+:::
+
+## Valores exactos y con la calculadora {#sec-valores}
+
+La [sección 3 de la página de conceptos](l12_concept_funciones_trig_reales.qmd#c3-referencia) da los cuatro pasos de un valor exacto: la vuelta y
+el cuadrante, la referencia, el signo y el valor de la tabla. También explica
+[cómo se halla un valor con la calculadora](l12_concept_funciones_trig_reales.qmd#c3-calculadora).
+
+#### Ejercicio 7 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Halla el valor exacto de $\tan \frac{10\pi}{3}$.
+
+::: {.guiado}
+En decimales, $\tan \frac{10\pi}{3} \approx$ [$\sqrt{3} \approx 1.732$]{.casilla}
+
+::: {.paso}
+Sin las vueltas completas queda, en $[0, 2\pi)$, el número $\frac{n\pi}{3}$, con $n =$ [$4$]{.casilla}
+:::
+
+::: {.paso}
+El valor exacto es
+
+- [$\sqrt{3}$]{.correcta}
+
+- $-\sqrt{3}$
+
+  Un punto fuera del cuadrante I no da siempre un valor negativo: en III, $x$ y $y$ son negativas y su cociente es positivo.
+
+- $\dfrac{\sqrt{3}}{3}$
+
+  Esa es la tangente de $\dfrac{\pi}{6}$, y aquí la referencia es $\dfrac{\pi}{3}$.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\tan \frac{10\pi}{3} = \sqrt{3}$
+
+**Vuelta y cuadrante.** Una vuelta es $2\pi = \frac{6\pi}{3}$. Se quita una:
+
+$$
+\begin{aligned}
+\frac{10\pi}{3} - 2\pi &= \frac{4\pi}{3}
+\end{aligned}
+$$
+
+El número que multiplica a $\pi$ arriba es
+
+$$
+\begin{aligned}
+10 - 6 &= 4
+\end{aligned}
+$$
+
+$\frac{4\pi}{3}$ está entre $\pi$ y $\frac{3\pi}{2}$: cuadrante III.
+
+**Referencia.** En III es lo que el número pasa de $\pi$:
+
+$$
+\begin{aligned}
+\frac{4\pi}{3} - \pi &= \frac{\pi}{3}
+\end{aligned}
+$$
+
+**Signo.** En III, $x$ y $y$ son negativas, y la tangente es positiva.
+
+**Valor.** La tangente de $\frac{\pi}{3}$ es $\sqrt{3}$:
+
+$$
+\begin{aligned}
+\tan \frac{10\pi}{3} &= \tan \frac{\pi}{3} \\[6pt]
+&= \sqrt{3}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Poner un signo menos porque el punto no está en el cuadrante I:
+
+$$
+\begin{aligned}
+\tan \frac{10\pi}{3} &= -\sqrt{3} && \text{Incorrecto: en III la tangente es positiva}
+\end{aligned}
+$$
+
+También es un error copiar el valor de la tabla sin mirar el signo; aquí acierta por casualidad. El signo se busca siempre, con la función y el
+cuadrante:
+
+$$
+\begin{aligned}
+\tan \frac{10\pi}{3} &= \sqrt{3}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Halla el valor exacto de $\cos\left(-\frac{11\pi}{4}\right)$.
+
+::: {.guiado}
+En decimales, $\cos\left(-\frac{11\pi}{4}\right) \approx$ [$-\frac{\sqrt{2}}{2} \approx -0.7071$]{.casilla}
+
+::: {.paso}
+Al sumar las vueltas completas necesarias queda, en $[0, 2\pi)$, un número con denominador 4: $\frac{n\pi}{4}$, con $n =$ [$5$]{.casilla}
+:::
+
+::: {.paso}
+El valor exacto es
+
+- $\dfrac{\sqrt{2}}{2}$
+
+  Ese es el valor de la tabla, sin el signo: en el cuadrante III, $x$ es negativa.
+
+- $-\sqrt{2}$
+
+  Ese es el recíproco: es la secante.
+
+- [$-\dfrac{\sqrt{2}}{2}$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\cos\left(-\frac{11\pi}{4}\right) = -\frac{\sqrt{2}}{2}$
+
+**Vuelta y cuadrante.** Una vuelta es $2\pi = \frac{8\pi}{4}$. Se suman dos:
+
+$$
+\begin{aligned}
+-\frac{11\pi}{4} + 4\pi &= \frac{5\pi}{4}
+\end{aligned}
+$$
+
+El número que multiplica a $\pi$ arriba es
+
+$$
+\begin{aligned}
+-11 + 16 &= 5
+\end{aligned}
+$$
+
+$\frac{5\pi}{4}$ está entre $\pi$ y $\frac{3\pi}{2}$: cuadrante III.
+
+**Referencia.** En III es lo que el número pasa de $\pi$:
+
+$$
+\begin{aligned}
+\frac{5\pi}{4} - \pi &= \frac{\pi}{4}
+\end{aligned}
+$$
+
+**Signo.** En III, $x$ es negativa, y el coseno también.
+
+**Valor.** El coseno de $\frac{\pi}{4}$ es $\frac{\sqrt{2}}{2}$:
+
+$$
+\begin{aligned}
+\cos\left(-\frac{11\pi}{4}\right) &= -\cos \frac{\pi}{4} \\[6pt]
+&= -\frac{\sqrt{2}}{2}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Halla el valor exacto de $\csc \frac{17\pi}{6}$.
+
+::: {.guiado}
+En decimales, $\csc \frac{17\pi}{6} =$ [$2$]{.casilla}
+
+::: {.paso}
+Sin las vueltas completas queda, en $[0, 2\pi)$, el número $\frac{n\pi}{6}$, con $n =$ [$5$]{.casilla}
+:::
+
+::: {.paso}
+El valor exacto es
+
+- $\dfrac{2\sqrt{3}}{3}$
+
+  Esa es la cosecante de $\dfrac{\pi}{3}$, y aquí la referencia es $\dfrac{\pi}{6}$.
+
+- [$2$]{.correcta}
+
+- $-2$
+
+  Un punto fuera del cuadrante I no da siempre un valor negativo: en II, $y$ es positiva, y su recíproco también.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\csc \frac{17\pi}{6} = 2$
+
+**Vuelta y cuadrante.** Una vuelta es $2\pi = \frac{12\pi}{6}$. Se quita una:
+
+$$
+\begin{aligned}
+\frac{17\pi}{6} - 2\pi &= \frac{5\pi}{6}
+\end{aligned}
+$$
+
+El número que multiplica a $\pi$ arriba es
+
+$$
+\begin{aligned}
+17 - 12 &= 5
+\end{aligned}
+$$
+
+$\frac{5\pi}{6}$ está entre $\frac{\pi}{2}$ y $\pi$: cuadrante II.
+
+**Referencia.** En II es lo que falta para llegar a $\pi$:
+
+$$
+\begin{aligned}
+\pi - \frac{5\pi}{6} &= \frac{\pi}{6}
+\end{aligned}
+$$
+
+**Signo.** En II, $y$ es positiva, y el seno y la cosecante también.
+
+**Valor.** Primero el seno, y después su recíproco:
+
+$$
+\begin{aligned}
+\operatorname{sen} \frac{17\pi}{6} &= \operatorname{sen} \frac{\pi}{6} \\[6pt]
+&= \frac{1}{2}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\csc \frac{17\pi}{6} &= \frac{1}{1/2} \\[12pt]
+&= 2
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 8 (Intermedio)
+
+Halla el valor exacto.
+
+**(a)** $\operatorname{sen}\left(-\frac{17\pi}{4}\right)$
+
+**(b)** $\cot\left(-\frac{17\pi}{6}\right)$
+
+**(c)** $\csc\left(-\frac{16\pi}{3}\right)$
+
+**(d)** $\operatorname{sen} \frac{14\pi}{3} \cos \frac{25\pi}{6} - \tan \frac{9\pi}{4}$
+
+::: {.solucion}
+**Respuesta:** **(a)** $-\frac{\sqrt{2}}{2}$. **(b)** $\sqrt{3}$. **(c)** $\frac{2\sqrt{3}}{3}$. **(d)** $-\frac{1}{4}$.
+
+**(a)** Se suman tres vueltas:
+
+$$
+\begin{aligned}
+-\frac{17\pi}{4} + 6\pi &= \frac{7\pi}{4}
+\end{aligned}
+$$
+
+Cuadrante IV, referencia $\frac{\pi}{4}$. Allí el seno es negativo:
+
+$$
+\begin{aligned}
+\operatorname{sen}\left(-\frac{17\pi}{4}\right) &= -\operatorname{sen} \frac{\pi}{4} \\[6pt]
+&= -\frac{\sqrt{2}}{2}
+\end{aligned}
+$$
+
+**(b)** Se suman dos vueltas:
+
+$$
+\begin{aligned}
+-\frac{17\pi}{6} + 4\pi &= \frac{7\pi}{6}
+\end{aligned}
+$$
+
+Cuadrante III, referencia $\frac{\pi}{6}$. Allí la tangente es positiva, y la cotangente es su recíproco:
+
+$$
+\begin{aligned}
+\tan\left(-\frac{17\pi}{6}\right) &= \tan \frac{\pi}{6} \\[6pt]
+&= \frac{\sqrt{3}}{3}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\cot\left(-\frac{17\pi}{6}\right) &= \frac{3}{\sqrt{3}} \\[12pt]
+&= \sqrt{3}
+\end{aligned}
+$$
+
+**(c)** Se suman tres vueltas:
+
+$$
+\begin{aligned}
+-\frac{16\pi}{3} + 6\pi &= \frac{2\pi}{3}
+\end{aligned}
+$$
+
+Cuadrante II, referencia $\frac{\pi}{3}$. Allí el seno es positivo:
+
+$$
+\begin{aligned}
+\operatorname{sen}\left(-\frac{16\pi}{3}\right) &= \operatorname{sen} \frac{\pi}{3} \\[6pt]
+&= \frac{\sqrt{3}}{2}
+\end{aligned}
+$$
+
+Falta el recíproco. Quedarse en $\frac{\sqrt{3}}{2}$ es responder con el seno:
+
+$$
+\begin{aligned}
+\csc\left(-\frac{16\pi}{3}\right) &= \frac{2}{\sqrt{3}} \\[12pt]
+&= \frac{2\sqrt{3}}{3}
+\end{aligned}
+$$
+
+**(d)** Cada número, sin sus vueltas: $\frac{14\pi}{3} - 4\pi = \frac{2\pi}{3}$, en II; $\frac{25\pi}{6} - 4\pi = \frac{\pi}{6}$, en I;
+$\frac{9\pi}{4} - 2\pi = \frac{\pi}{4}$, en I. Los tres valores son positivos: $\frac{\sqrt{3}}{2}$, $\frac{\sqrt{3}}{2}$ y $1$.
+
+$$
+\begin{aligned}
+\operatorname{sen} \frac{14\pi}{3} \cos \frac{25\pi}{6} - \tan \frac{9\pi}{4} &= \frac{\sqrt{3}}{2} \cdot \frac{\sqrt{3}}{2} - 1 \\[6pt]
+&= \frac{3}{4} - 1 \\[6pt]
+&= -\frac{1}{4}
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 9 (Intermedio)
+
+Halla todos los números de $[0, 2\pi)$ que cumplen la condición.
+
+**(a)** $\cos t = -\frac{\sqrt{2}}{2}$
+
+**(b)** $\csc t = -2$
+
+**(c)** $\tan t = \sqrt{3}$ y $\operatorname{sen} t < 0$
+
+**(d)** $\sec t = -1$
+
+**(e)** $\operatorname{sen} t = \frac{5}{4}$
+
+::: {.solucion title="Pista"}
+En (a), (b) y (c), el valor, sin su signo, da $\bar{t}$ por la tabla, y el signo da los cuadrantes. En (d), ¿qué punto de la circunferencia tiene esa
+$x$?
+:::
+
+::: {.solucion}
+**Respuesta:** **(a)** $\frac{3\pi}{4}$ y $\frac{5\pi}{4}$. **(b)** $\frac{7\pi}{6}$ y $\frac{11\pi}{6}$. **(c)** $\frac{4\pi}{3}$. **(d)** $\pi$.
+**(e)** Ninguno.
+
+Es el camino del [Ejercicio 7](#ejercicio-7-básico) al revés: del valor a la referencia, y del signo a los cuadrantes. En la L11 se hizo con las coordenadas,
+[del punto a los números](l11_concept_circulo_unitario.qmd#c4-regreso).
+
+**(a)** En la tabla, $\frac{\sqrt{2}}{2}$ es el coseno de $\frac{\pi}{4}$: esa es la referencia. El coseno es negativo en II y en III:
+
+$$
+\begin{aligned}
+\pi - \frac{\pi}{4} &= \frac{3\pi}{4}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\pi + \frac{\pi}{4} &= \frac{5\pi}{4}
+\end{aligned}
+$$
+
+Son dos porque hay dos puntos con esa $x$, uno encima del otro. Dar uno solo es el error común en (a) y en (b).
+
+**(b)** El seno es el recíproco: $\operatorname{sen} t = -\frac{1}{2}$. La referencia es $\frac{\pi}{6}$, y el seno es negativo en III y en IV:
+
+$$
+\begin{aligned}
+\pi + \frac{\pi}{6} &= \frac{7\pi}{6}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+2\pi - \frac{\pi}{6} &= \frac{11\pi}{6}
+\end{aligned}
+$$
+
+**(c)** $\sqrt{3}$ es la tangente de $\frac{\pi}{3}$. La tangente es positiva en I y en III, y el seno es negativo en III y en IV: queda III.
+
+$$
+\begin{aligned}
+\pi + \frac{\pi}{3} &= \frac{4\pi}{3}
+\end{aligned}
+$$
+
+**(d)** Si $\frac{1}{x} = -1$, entonces $x = -1$. El único punto con esa $x$ es $(-1, 0)$, el de $\pi$.
+
+**(e)** El seno es una coordenada de un punto de la circunferencia unitaria, y no pasa de 1. Como $\frac{5}{4}$ es mayor que 1, no hay ningún número.
+:::
+
+#### Ejercicio 10 (Intermedio)
+
+Con la calculadora en modo de radianes, halla cada valor con 4 cifras significativas. Antes de cada uno, di el cuadrante y el signo.
+
+**(a)** $\operatorname{sen} 8.5$
+
+**(b)** $\cot(-1.9)$
+
+**(c)** $\csc 100$
+
+**(d)** $\sec \sqrt{2}$
+
+::: {.solucion}
+**Respuesta:** **(a)** II, positivo: $\operatorname{sen} 8.5 \approx 0.7985$. **(b)** III, positiva: $\cot(-1.9) \approx 0.3416$.
+**(c)** IV, negativa: $\csc 100 \approx -1.975$. **(d)** I, positiva: $\sec \sqrt{2} \approx 6.413$.
+
+El cuadrante sale de comparar lo que queda en $[0, 2\pi)$ con $\frac{\pi}{2} \approx 1.571$, $\pi \approx 3.142$ y $\frac{3\pi}{2} \approx 4.712$.
+
+**(a)** Se quita una vuelta, y queda un número del cuadrante II, donde el seno es positivo:
+
+$$
+\begin{aligned}
+8.5 - 2\pi &\approx 2.217
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\operatorname{sen} 8.5 &\approx 0.7985
+\end{aligned}
+$$
+
+**(b)** Se suma una vuelta, y queda un número del cuadrante III, donde la tangente y la cotangente son positivas:
+
+$$
+\begin{aligned}
+-1.9 + 2\pi &\approx 4.383
+\end{aligned}
+$$
+
+La calculadora da la tangente, y la cotangente es su recíproco:
+
+$$
+\begin{aligned}
+\tan(-1.9) &\approx 2.927
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\cot(-1.9) &= \frac{1}{\tan(-1.9)} \\[6pt]
+&\approx 0.3416
+\end{aligned}
+$$
+
+**(c)** Se quitan 15 vueltas, y queda un número del cuadrante IV, donde el seno y la cosecante son negativos:
+
+$$
+\begin{aligned}
+100 - 30\pi &\approx 5.752
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\operatorname{sen} 100 &\approx -0.5064
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\csc 100 &= \frac{1}{\operatorname{sen} 100} \\[6pt]
+&\approx -1.975
+\end{aligned}
+$$
+
+**(d)** $\sqrt{2} \approx 1.414$ es menor que $\frac{\pi}{2}$: cuadrante I, donde las seis son positivas.
+
+$$
+\begin{aligned}
+\cos \sqrt{2} &\approx 0.1559
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\sec \sqrt{2} &= \frac{1}{\cos \sqrt{2}} \\[12pt]
+&\approx 6.413
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Redondear el coseno y después tomar el recíproco:
+
+$$
+\begin{aligned}
+\sec \sqrt{2} &\approx 6.414 && \text{Incorrecto: es el recíproco de } 0.1559 \text{, ya redondeado}
+\end{aligned}
+$$
+
+El recíproco se toma del valor que la calculadora guarda, con todas sus cifras, y se redondea al final:
+
+$$
+\begin{aligned}
+\sec \sqrt{2} &\approx 6.413
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 11 (Avanzado)
+
+Un compañero copió estos cinco resultados de la pantalla:
+
+$$
+\cos 2.5 = 0.9990, \qquad \operatorname{sen} 7 = 0.6570, \qquad \tan 4 = 0.06993
+$$
+
+$$
+\sec 3 = -1.010, \qquad \csc 5 = -0.9589
+$$
+
+**(a)** Sin calculadora, decide cuáles no pueden estar bien, y da la razón: el signo, el tamaño o los valores de la tabla entre los que debe quedar.
+Datos: $\frac{\pi}{6} \approx 0.5236$, $\frac{\pi}{4} \approx 0.7854$ y $\frac{\pi}{3} \approx 1.047$.
+
+**(b)** Halla los valores correctos con la calculadora, y di qué pasó en cada uno de los malos.
+
+::: {.solucion}
+**Respuesta:** **(a)** No pueden estar bien $\cos 2.5$, $\tan 4$ y $\csc 5$. Los otros dos, $\operatorname{sen} 7$ y $\sec 3$, pueden estar bien, y (b) lo confirma. **(b)** En
+orden, los cinco valores son $-0.8011$, $0.6570$, $1.158$, $-1.010$ y $-1.043$. El primero y el tercero de los copiados se hallaron en modo de grados; el
+último es $\operatorname{sen} 5$, no su recíproco.
+
+**(a)** Se mira el cuadrante de cada número, y después su referencia. En el cuadrante I, al crecer el número crece la $y$ y baja la $x$. Por eso
+crecen el seno, la tangente y la secante, y una referencia entre dos números de la tabla da un valor entre los dos de la tabla.
+
+- **$\cos 2.5$: mal.** 2.5 está entre $\frac{\pi}{2}$ y $\pi$, cuadrante II, donde el coseno es negativo. El resultado copiado es positivo.
+
+- **$\operatorname{sen} 7$: puede estar bien.** Al quitar una vuelta queda $7 - 2\pi \approx 0.7168$, en el cuadrante I y entre $\frac{\pi}{6}$ y $\frac{\pi}{4}$. El seno
+  queda entre $\frac{1}{2}$ y $\frac{\sqrt{2}}{2} \approx 0.7071$, y 0.6570 cumple.
+
+- **$\tan 4$: mal.** 4 está en el cuadrante III, con referencia $4 - \pi \approx 0.8584$, entre $\frac{\pi}{4}$ y $\frac{\pi}{3}$. La tangente es positiva y queda
+  entre $1$ y $\sqrt{3}$. El signo de 0.06993 es el correcto, pero el tamaño no: el signo solo no basta para aceptarlo.
+
+- **$\sec 3$: puede estar bien.** 3 está en el cuadrante II, con referencia $\pi - 3 \approx 0.1416$, entre 0 y $\frac{\pi}{6}$. La secante es negativa y queda entre
+  $-\frac{2\sqrt{3}}{3} \approx -1.155$ y $-1$, y $-1.010$ cumple.
+
+- **$\csc 5$: mal.** 5 está en el cuadrante IV, y el signo es correcto. Pero la cosecante es el recíproco de un número que no pasa de 1 en tamaño: nunca está entre
+  $-1$ y $1$.
+
+**(b)** En modo de radianes:
+
+$$
+\begin{aligned}
+\cos 2.5 &\approx -0.8011
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\operatorname{sen} 7 &\approx 0.6570
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\tan 4 &\approx 1.158
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\sec 3 &= \frac{1}{\cos 3} \\[6pt]
+&\approx -1.010
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\csc 5 &= \frac{1}{\operatorname{sen} 5} \\[6pt]
+&\approx -1.043
+\end{aligned}
+$$
+
+En modo de grados, las mismas teclas dan 0.9990 para $\cos 2.5$ y 0.06993 para $\tan 4$: eso le pasó en esos dos. En $\csc 5$ faltó un paso, porque $-0.9589$ es
+$\operatorname{sen} 5$, sin tomar el recíproco. Estimar no prueba que un resultado esté bien, pero descubre muchos que están mal.
+:::
+
+## Par, impar e identidades {#sec-identidades}
+
+La [sección 4 de la página de conceptos](l12_concept_funciones_trig_reales.qmd#c4-par-impar) explica los valores en $-t$,
+[las identidades pitagóricas](l12_concept_funciones_trig_reales.qmd#c4-pitagoras) y
+[cómo un valor da los otros cinco](l12_concept_funciones_trig_reales.qmd#c4-todas).
+
+#### Ejercicio 12 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+$\operatorname{sen} t = \frac{3}{7}$ y el punto terminal de $t$ está en el cuadrante II. Halla los otros cinco valores.
+
+::: {.guiado}
+En decimales, $\cos t \approx$ [$-\frac{2\sqrt{10}}{7} \approx -0.9035$]{.casilla} y $\tan t \approx$ [$-\frac{3\sqrt{10}}{20} \approx -0.4743$]{.casilla}
+
+::: {.paso}
+El cuadrado del coseno es una fracción con denominador 49. Su numerador es [$40$]{.casilla}
+:::
+
+::: {.paso}
+El valor exacto de $\cos t$ es
+
+- $\dfrac{2\sqrt{10}}{7}$
+
+  Ese es el signo de otro cuadrante: en II, $x$ es negativa.
+
+- [$-\dfrac{2\sqrt{10}}{7}$]{.correcta}
+
+- $-\dfrac{4}{7}$
+
+  La raíz de una resta no se toma término a término: $\sqrt{1 - \operatorname{sen}^2 t}$ no es $1 - \operatorname{sen} t$.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\cos t = -\frac{2\sqrt{10}}{7}$, $\tan t = -\frac{3\sqrt{10}}{20}$, $\csc t = \frac{7}{3}$, $\sec t = -\frac{7\sqrt{10}}{20}$,
+$\cot t = -\frac{2\sqrt{10}}{3}$
+
+En el cuadrante II, $x$ es negativa y $y$ es positiva. La identidad que tiene el seno y el coseno es $\operatorname{sen}^2 t + \cos^2 t = 1$, y de ella sale
+$\cos^2 t = 1 - \operatorname{sen}^2 t$:
+
+$$
+\begin{aligned}
+1 - \left(\frac{3}{7}\right)^2 &= 1 - \frac{9}{49} \\[6pt]
+&= \frac{40}{49}
+\end{aligned}
+$$
+
+El numerador es
+
+$$
+\begin{aligned}
+49 - 9 &= 40
+\end{aligned}
+$$
+
+Hay dos raíces, y el cuadrante decide el signo:
+
+$$
+\begin{aligned}
+\cos t &= -\sqrt{\frac{40}{49}} \\[12pt]
+&= -\frac{2\sqrt{10}}{7}
+\end{aligned}
+$$
+
+La tangente es el cociente del seno entre el coseno:
+
+$$
+\begin{aligned}
+\tan t &= \frac{3/7}{-2\sqrt{10}/7} \\[12pt]
+&= -\frac{3}{2\sqrt{10}} \\[12pt]
+&= -\frac{3\sqrt{10}}{20}
+\end{aligned}
+$$
+
+Los otros tres son recíprocos: la cosecante, del seno; la secante, del coseno; la cotangente, de la tangente.
+
+$$
+\begin{aligned}
+\csc t &= \frac{1}{3/7} \\[12pt]
+&= \frac{7}{3}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\sec t &= -\frac{7}{2\sqrt{10}} \\[12pt]
+&= -\frac{7\sqrt{10}}{20}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\cot t &= -\frac{2\sqrt{10}}{3}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Restar el seno en lugar de su cuadrado:
+
+$$
+\begin{aligned}
+1 - \left(\frac{3}{7}\right)^2 &= 1 - \frac{3}{7} && \text{Incorrecto: la identidad es de los cuadrados}
+\end{aligned}
+$$
+
+$\cos t = 1 - \operatorname{sen} t$ no es una identidad. Primero se eleva al cuadrado, después se resta y al final se toma la raíz:
+
+$$
+\begin{aligned}
+1 - \left(\frac{3}{7}\right)^2 &= \frac{40}{49}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+$\cos t = \frac{2}{9}$ y el punto terminal de $t$ está en el cuadrante IV. Halla los otros cinco valores.
+
+::: {.guiado}
+En decimales, $\operatorname{sen} t \approx$ [$-\frac{\sqrt{77}}{9} \approx -0.9750$]{.casilla} y $\tan t \approx$ [$-\frac{\sqrt{77}}{2} \approx -4.387$]{.casilla}
+
+::: {.paso}
+El cuadrado del seno es una fracción con denominador 81. Su numerador es [$77$]{.casilla}
+:::
+
+::: {.paso}
+El valor exacto de $\operatorname{sen} t$ es
+
+- [$-\dfrac{\sqrt{77}}{9}$]{.correcta}
+
+- $-\dfrac{7}{9}$
+
+  La raíz de una resta no se toma término a término: $\sqrt{1 - \cos^2 t}$ no es $1 - \cos t$.
+
+- $\dfrac{\sqrt{77}}{9}$
+
+  Ese es el signo de otro cuadrante: en IV, $y$ es negativa.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\operatorname{sen} t = -\frac{\sqrt{77}}{9}$, $\tan t = -\frac{\sqrt{77}}{2}$, $\csc t = -\frac{9\sqrt{77}}{77}$, $\sec t = \frac{9}{2}$,
+$\cot t = -\frac{2\sqrt{77}}{77}$
+
+En el cuadrante IV, $x$ es positiva y $y$ es negativa. De $\operatorname{sen}^2 t + \cos^2 t = 1$ sale $\operatorname{sen}^2 t = 1 - \cos^2 t$:
+
+$$
+\begin{aligned}
+1 - \left(\frac{2}{9}\right)^2 &= 1 - \frac{4}{81} \\[6pt]
+&= \frac{77}{81}
+\end{aligned}
+$$
+
+El numerador es
+
+$$
+\begin{aligned}
+81 - 4 &= 77
+\end{aligned}
+$$
+
+Hay dos raíces, y el cuadrante decide el signo:
+
+$$
+\begin{aligned}
+\operatorname{sen} t &= -\sqrt{\frac{77}{81}} \\[12pt]
+&= -\frac{\sqrt{77}}{9}
+\end{aligned}
+$$
+
+Después, el cociente y los recíprocos:
+
+$$
+\begin{aligned}
+\tan t &= \frac{-\sqrt{77}/9}{2/9} \\[12pt]
+&= -\frac{\sqrt{77}}{2}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\csc t &= -\frac{9}{\sqrt{77}} \\[12pt]
+&= -\frac{9\sqrt{77}}{77}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\sec t &= \frac{1}{2/9} \\[12pt]
+&= \frac{9}{2}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\cot t &= -\frac{2}{\sqrt{77}} \\[12pt]
+&= -\frac{2\sqrt{77}}{77}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+$\operatorname{sen} t = -\frac{5}{8}$ y el punto terminal de $t$ está en el cuadrante III. Halla los otros cinco valores.
+
+::: {.guiado}
+En decimales, $\cos t \approx$ [$-\frac{\sqrt{39}}{8} \approx -0.7806$]{.casilla} y $\tan t \approx$ [$\frac{5\sqrt{39}}{39} \approx 0.8006$]{.casilla}
+
+::: {.paso}
+El cuadrado del coseno es una fracción con denominador 64. Su numerador es [$39$]{.casilla}
+:::
+
+::: {.paso}
+El valor exacto de $\cos t$ es
+
+- $-\dfrac{3}{8}$
+
+  La raíz de una resta no se toma término a término: la raíz de $1 - \dfrac{25}{64}$ no es $1 - \dfrac{5}{8}$.
+
+- $\dfrac{\sqrt{39}}{8}$
+
+  Ese es el signo de otro cuadrante: en III, $x$ es negativa.
+
+- [$-\dfrac{\sqrt{39}}{8}$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\cos t = -\frac{\sqrt{39}}{8}$, $\tan t = \frac{5\sqrt{39}}{39}$, $\csc t = -\frac{8}{5}$, $\sec t = -\frac{8\sqrt{39}}{39}$,
+$\cot t = \frac{\sqrt{39}}{5}$
+
+En el cuadrante III, $x$ y $y$ son negativas. De $\operatorname{sen}^2 t + \cos^2 t = 1$ sale $\cos^2 t = 1 - \operatorname{sen}^2 t$:
+
+$$
+\begin{aligned}
+1 - \left(-\frac{5}{8}\right)^2 &= 1 - \frac{25}{64} \\[6pt]
+&= \frac{39}{64}
+\end{aligned}
+$$
+
+El numerador es
+
+$$
+\begin{aligned}
+64 - 25 &= 39
+\end{aligned}
+$$
+
+Hay dos raíces, y el cuadrante decide el signo:
+
+$$
+\begin{aligned}
+\cos t &= -\sqrt{\frac{39}{64}} \\[12pt]
+&= -\frac{\sqrt{39}}{8}
+\end{aligned}
+$$
+
+Después, el cociente y los recíprocos:
+
+$$
+\begin{aligned}
+\tan t &= \frac{-5/8}{-\sqrt{39}/8} \\[12pt]
+&= \frac{5}{\sqrt{39}} \\[12pt]
+&= \frac{5\sqrt{39}}{39}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\csc t &= \frac{1}{-5/8} \\[12pt]
+&= -\frac{8}{5}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\sec t &= -\frac{8}{\sqrt{39}} \\[12pt]
+&= -\frac{8\sqrt{39}}{39}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\cot t &= \frac{\sqrt{39}}{5}
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 13 (Intermedio)
+
+Se sabe que $\operatorname{sen} t = \frac{44}{125}$ y $\cos t = -\frac{117}{125}$. Contesta sin hallar $t$.
+
+**(a)** Halla los seis valores en $-t$.
+
+**(b)** Halla $\operatorname{sen}(t - 4\pi)$, $\cos(t - 4\pi)$, $\operatorname{sen}(6\pi - t)$ y $\cos(6\pi - t)$.
+
+**(c)** Halla $\operatorname{sen}(\pi - t)$ y $\cos(\pi - t)$.
+
+**(d)** ¿Cuáles de los seis valores son iguales en $-t$ y en $t$, y por qué? Explícalo con los puntos terminales de $t$ y de $-t$.
+
+::: {.solucion}
+**Respuesta:** **(a)** $\operatorname{sen}(-t) = -\frac{44}{125}$, $\cos(-t) = -\frac{117}{125}$, $\tan(-t) = \frac{44}{117}$.
+
+$\csc(-t) = -\frac{125}{44}$, $\sec(-t) = -\frac{125}{117}$, $\cot(-t) = \frac{117}{44}$.
+
+**(b)** $\operatorname{sen}(t - 4\pi) = \frac{44}{125}$, $\cos(t - 4\pi) = -\frac{117}{125}$.
+
+$\operatorname{sen}(6\pi - t) = -\frac{44}{125}$, $\cos(6\pi - t) = -\frac{117}{125}$.
+
+**(c)** $\operatorname{sen}(\pi - t) = \frac{44}{125}$, $\cos(\pi - t) = \frac{117}{125}$.
+
+**(d)** El coseno y la secante.
+
+**(a)** El punto de $-t$ es el reflejo del de $t$ en el eje $x$: la misma $x$ y la $y$ opuesta. El seno cambia de signo y el coseno no. Con ellos:
+
+$$
+\begin{aligned}
+\tan(-t) &= \frac{-44/125}{-117/125} \\[12pt]
+&= \frac{44}{117}
+\end{aligned}
+$$
+
+Los recíprocos del seno, del coseno y de la tangente en $-t$ dan los otros tres: $-\frac{125}{44}$, $-\frac{125}{117}$ y $\frac{117}{44}$.
+
+**(b)** $4\pi$ son dos vueltas completas: $t - 4\pi$ tiene el mismo punto terminal que $t$, y los mismos valores. $6\pi$ son tres: $6\pi - t$ tiene el punto de
+$-t$, y sus valores son los de (a).
+
+**(c)** El punto de $\pi - t$ es [el reflejo del de $t$ en el eje $y$](l11_concept_circulo_unitario.qmd#c4-simetria): la misma $y$ y la $x$ opuesta. El seno
+queda igual y el coseno cambia de signo. $\pi$ no es una vuelta, sino media: tratarlo como una vuelta daría los valores de $-t$.
+
+**(d)** Los puntos de $t$ y de $-t$ están uno encima del otro: tienen la misma $x$, y sus $y$ son opuestas. El coseno, $x$, y la secante, $\frac{1}{x}$, solo
+usan la $x$, y por eso no cambian. Las otras cuatro usan la $y$ una vez, arriba o abajo, y cambian de signo.
+:::
+
+#### Ejercicio 14 (Intermedio)
+
+**(a)** $\tan t = -\frac{5}{4}$ y $\operatorname{sen} t > 0$. Halla el cuadrante y los seis valores.
+
+**(b)** $\csc t = -\frac{5}{2}$ y $\tan t > 0$. Halla el cuadrante y los seis valores.
+
+**(c)** ¿Hay algún $t$ con $\sec t = \frac{2}{3}$?
+
+::: {.solucion title="Pista"}
+En (a), ¿qué identidad pitagórica tiene la tangente? En (b), empieza por el recíproco.
+:::
+
+::: {.solucion}
+**Respuesta:** **(a)** Cuadrante II: $\operatorname{sen} t = \frac{5\sqrt{41}}{41}$, $\cos t = -\frac{4\sqrt{41}}{41}$, $\tan t = -\frac{5}{4}$.
+
+$\csc t = \frac{\sqrt{41}}{5}$, $\sec t = -\frac{\sqrt{41}}{4}$, $\cot t = -\frac{4}{5}$.
+
+**(b)** Cuadrante III: $\operatorname{sen} t = -\frac{2}{5}$, $\cos t = -\frac{\sqrt{21}}{5}$, $\tan t = \frac{2\sqrt{21}}{21}$.
+
+$\csc t = -\frac{5}{2}$, $\sec t = -\frac{5\sqrt{21}}{21}$, $\cot t = \frac{\sqrt{21}}{2}$.
+
+**(c)** No.
+
+**(a)** La tangente es negativa, así que $x$ y $y$ tienen signos distintos; como $y$ es positiva, $x$ es negativa: cuadrante II. La identidad que tiene la
+tangente es $1 + \tan^2 t = \sec^2 t$:
+
+$$
+\begin{aligned}
+1 + \left(-\frac{5}{4}\right)^2 &= 1 + \frac{25}{16} \\[6pt]
+&= \frac{41}{16}
+\end{aligned}
+$$
+
+Hay dos raíces, y el cuadrante decide el signo: en II, la secante es negativa.
+
+$$
+\begin{aligned}
+\sec t &= -\sqrt{\frac{41}{16}} \\[12pt]
+&= -\frac{\sqrt{41}}{4}
+\end{aligned}
+$$
+
+El coseno es su recíproco:
+
+$$
+\begin{aligned}
+\cos t &= -\frac{4}{\sqrt{41}} \\[12pt]
+&= -\frac{4\sqrt{41}}{41}
+\end{aligned}
+$$
+
+De $\tan t = \frac{\operatorname{sen} t}{\cos t}$ sale $\operatorname{sen} t = \tan t \cos t$:
+
+$$
+\begin{aligned}
+\operatorname{sen} t &= -\frac{5}{4}\left(-\frac{4\sqrt{41}}{41}\right) \\[12pt]
+&= \frac{5\sqrt{41}}{41}
+\end{aligned}
+$$
+
+Faltan dos recíprocos, el del seno y el de la tangente:
+
+$$
+\begin{aligned}
+\csc t &= \frac{41}{5\sqrt{41}} \\[12pt]
+&= \frac{\sqrt{41}}{5}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\cot t &= -\frac{4}{5}
+\end{aligned}
+$$
+
+**(b)** El recíproco de la cosecante es el seno: $\operatorname{sen} t = -\frac{2}{5}$. La tangente es positiva, así que $x$ tiene el mismo signo que $y$, negativo:
+cuadrante III.
+
+$$
+\begin{aligned}
+\cos t &= -\sqrt{1 - \left(-\frac{2}{5}\right)^2} \\[12pt]
+&= -\sqrt{\frac{21}{25}} \\[12pt]
+&= -\frac{\sqrt{21}}{5}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\tan t &= \frac{-2/5}{-\sqrt{21}/5} \\[12pt]
+&= \frac{2}{\sqrt{21}} \\[12pt]
+&= \frac{2\sqrt{21}}{21}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\sec t &= -\frac{5}{\sqrt{21}} \\[12pt]
+&= -\frac{5\sqrt{21}}{21}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\cot t &= \frac{\sqrt{21}}{2}
+\end{aligned}
+$$
+
+**(c)** Si $\sec t = \frac{2}{3}$, el coseno sería su recíproco, $\frac{3}{2}$, que es mayor que 1. El coseno es una coordenada de un punto de la circunferencia
+unitaria y no pasa de 1: no hay ningún $t$.
+:::
+
+::: {.error-comun}
+En (a), leer la tangente $-\frac{5}{4}$ como el punto $(-4, 5)$:
+
+$$
+\begin{aligned}
+(-4)^2 + 5^2 &= 1 && \text{Incorrecto: el punto terminal cumple } x^2 + y^2 = 1 \text{, y este no}
+\end{aligned}
+$$
+
+La tangente da el cociente de $y$ entre $x$, no las dos coordenadas:
+
+$$
+\begin{aligned}
+(-4)^2 + 5^2 &= 41
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 15 (Avanzado)
+
+**(a)** Con el punto terminal de $-t$, explica por qué $\cot t$ es una función impar.
+
+**(b)** Decide si cada función es par, impar o ninguna de las dos, y demuéstralo: $f(t) = \operatorname{sen} t \tan t$; $g(t) = t - \operatorname{sen} t$;
+$h(t) = 1 + \operatorname{sen} t$.
+
+**(c)** Si dos funciones con el mismo dominio son impares, ¿cómo es su producto?
+
+::: {.solucion title="Pista"}
+En (b), escribe $f(-t)$ y usa lo que sabes de cada parte.
+:::
+
+::: {.solucion}
+**Respuesta:** **(a)** El punto de $-t$ tiene la misma $x$ y la $y$ opuesta, y el cociente $\frac{x}{y}$ cambia de signo. **(b)** $f$ es par, $g$ es impar y $h$ no es
+ninguna de las dos. **(c)** Par.
+
+**(a)** Si el punto terminal de $t$ es $(x, y)$, el de $-t$ es $(x, -y)$. La cotangente es la primera coordenada entre la segunda, donde $y \neq 0$:
+
+$$
+\begin{aligned}
+\frac{x}{-y} &= -\frac{x}{y}
+\end{aligned}
+$$
+
+El lado izquierdo es $\cot(-t)$ y el derecho, $-\cot t$. Las dos están definidas en los mismos números, porque $-y$ es 0 solo donde $y$ es 0.
+
+**(b)** El seno y la tangente son impares, por la [sección 4 de la página de conceptos](l12_concept_funciones_trig_reales.qmd#c4-par-impar). Para cada $t$ del
+dominio de $f$:
+
+$$
+\begin{aligned}
+\operatorname{sen}(-t)\tan(-t) &= \left(-\operatorname{sen} t\right)\left(-\tan t\right) && \text{los dos son impares} \\
+&= \operatorname{sen} t \tan t && \text{los dos signos se cancelan}
+\end{aligned}
+$$
+
+Es decir, $f(-t) = f(t)$: $f$ es par. Para cada número real $t$:
+
+$$
+\begin{aligned}
+-t - \operatorname{sen}(-t) &= -t + \operatorname{sen} t && \text{el seno es impar} \\
+&= -\left(t - \operatorname{sen} t\right) && \text{factor común } {-1}
+\end{aligned}
+$$
+
+Es decir, $g(-t) = -g(t)$: $g$ es impar.
+
+Para $h$ basta un número y su opuesto, $\frac{\pi}{2}$ y $-\frac{\pi}{2}$:
+
+$$
+\begin{aligned}
+1 + \operatorname{sen} \frac{\pi}{2} &= 1 + 1 \\[6pt]
+&= 2
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+1 + \operatorname{sen}\left(-\frac{\pi}{2}\right) &= 1 - 1 \\[6pt]
+&= 0
+\end{aligned}
+$$
+
+Es decir, $h\left(\frac{\pi}{2}\right) = 2$ y $h\left(-\frac{\pi}{2}\right) = 0$. 2 y 0 no son iguales, así que $h$ no es par. Tampoco son opuestos, así que $h$ no es impar.
+
+Un solo número sirve para refutar, no para demostrar: que la igualdad se cumpla en un número no dice nada de los demás. Por eso $f$ y $g$ se tratan con una $t$
+cualquiera.
+
+**(c)** Si las dos funciones valen $a$ y $b$ en $t$, en $-t$ valen $-a$ y $-b$, porque son impares. El producto en $-t$ es
+
+$$
+\begin{aligned}
+(-a)(-b) &= ab
+\end{aligned}
+$$
+
+el mismo que en $t$: los dos signos se cancelan y el producto es par.
+:::
+
+#### Ejercicio 16 (Avanzado)
+
+**(a)** Demuestra, a partir de $\operatorname{sen}^2 t + \cos^2 t = 1$, que $1 + \cot^2 t = \csc^2 t$. ¿Para qué valores de $t$ se cumple?
+
+**(b)** Demuestra que $(\sec t + \tan t)(\sec t - \tan t) = 1$ donde las dos funciones están definidas.
+
+**(c)** Si $\sec t + \tan t = 6$, halla $\sec t$, $\tan t$, $\cos t$ y $\operatorname{sen} t$.
+
+::: {.solucion title="Pista"}
+En (c), con lo que demostraste en (b), ¿cuánto vale $\sec t - \tan t$? Después suma las dos igualdades.
+:::
+
+::: {.solucion}
+**Respuesta:** **(a)** Se cumple para todo $t$ que no sea de la forma $k\pi$. **(b)** El producto es $\sec^2 t - \tan^2 t$, que vale 1.
+**(c)** $\sec t = \frac{37}{12}$, $\tan t = \frac{35}{12}$, $\cos t = \frac{12}{37}$ y $\operatorname{sen} t = \frac{35}{37}$.
+
+**(a)** Se divide cada término entre $\operatorname{sen}^2 t$, lo que pide $\operatorname{sen} t \neq 0$:
+
+$$
+\frac{\operatorname{sen}^2 t}{\operatorname{sen}^2 t} + \frac{\cos^2 t}{\operatorname{sen}^2 t} = \frac{1}{\operatorname{sen}^2 t}
+$$
+
+El primer término es 1. El segundo es el cuadrado de $\frac{\cos t}{\operatorname{sen} t} = \cot t$, y el lado derecho, el de
+$\frac{1}{\operatorname{sen} t} = \csc t$. Queda $1 + \cot^2 t = \csc^2 t$.
+
+El seno es 0 en los $k\pi$. Allí no se puede dividir, y tampoco están definidas la cotangente ni la cosecante. Dividir sin preguntar dónde es 0 el
+divisor es el error común: la identidad se cumple para todos los demás números.
+
+**(b)** Es una suma por una diferencia, y da una diferencia de cuadrados:
+
+$$
+\begin{aligned}
+(\sec t + \tan t)(\sec t - \tan t) &= \sec^2 t - \tan^2 t && \text{los términos del medio se cancelan} \\
+&= 1 && \text{por } 1 + \tan^2 t = \sec^2 t
+\end{aligned}
+$$
+
+La segunda igualdad es [una de las identidades pitagóricas](l12_concept_funciones_trig_reales.qmd#c4-pitagoras), con la tangente al otro lado.
+
+**(c)** Por (b), $6(\sec t - \tan t) = 1$, y entonces $\sec t - \tan t = \frac{1}{6}$. Al sumar las dos igualdades, la tangente se cancela y queda dos veces la
+secante:
+
+$$
+\begin{aligned}
+2\sec t &= 6 + \frac{1}{6} \\[6pt]
+&= \frac{37}{6}
+\end{aligned}
+$$
+
+La secante es la mitad, $\sec t = \frac{37}{12}$. La tangente es lo que le falta para llegar a 6:
+
+$$
+\begin{aligned}
+\tan t &= 6 - \frac{37}{12} \\[6pt]
+&= \frac{35}{12}
+\end{aligned}
+$$
+
+El coseno es el recíproco de la secante, $\cos t = \frac{12}{37}$, y el seno es $\tan t \cos t$:
+
+$$
+\begin{aligned}
+\operatorname{sen} t &= \frac{35}{12} \cdot \frac{12}{37} \\[6pt]
+&= \frac{35}{37}
+\end{aligned}
+$$
+
+Aquí no hizo falta ninguna raíz ni saber el cuadrante. El seno y el coseno son positivos: es el I.
+:::
+
+## Situaciones {#sec-situaciones}
+
+En una circunferencia de radio $R$ con centro en el origen, el punto que corresponde a $t$ es $\left(R\cos t, R\operatorname{sen} t\right)$: lo explica la
+[sección 5 de la página de conceptos](l12_concept_funciones_trig_reales.qmd#c5-laguna).
+
+#### Ejercicio 17 (Intermedio)
+
+Una rueda de bicicleta tiene un radio de 35 cm y un reflector en su borde. Al principio el reflector está delante, a la altura del eje de la rueda. La
+bicicleta avanza 2 m hacia la derecha. La rueda no resbala, así que el reflector recorre alrededor del eje tanto como avanza la bicicleta. Toma el eje de la
+rueda como origen.
+
+![La rueda sobre el suelo, con el reflector en la posición inicial.](assets/l12_exercises_ej17.svg){#fig-l12-ej17 width="100%" fig-alt="Una rueda, dibujada como una circunferencia gris, apoyada en una línea horizontal que es el suelo. En el centro, un punto negro marca el eje de la rueda. Del centro sale hacia la derecha un segmento horizontal, el radio, con la etiqueta 35 cm, que termina en un punto rojo sobre la circunferencia: el reflector. A la derecha de la rueda, una flecha horizontal apunta hacia la derecha, con la etiqueta avance."}
+
+**(a)** ¿Cuál es la $t$ del reflector después de avanzar, y dónde está: a cuántos centímetros delante o detrás del eje de la rueda, y a qué altura sobre el
+suelo?
+
+**(b)** ¿Y si, desde la posición inicial, la bicicleta retrocede 2 m? ¿Qué cambia, qué no, y por qué?
+
+**(c)** Otra vez desde la posición inicial, ¿cuánto avanza la bicicleta hasta que el reflector toca el suelo por primera vez?
+
+::: {.solucion title="Pista"}
+En (a), al avanzar hacia la derecha, ¿la rueda gira en el sentido de las manecillas del reloj o en el contrario?
+:::
+
+::: {.solucion}
+**Respuesta:** **(a)** $t = -\frac{40}{7}$; el reflector está a unos 29.49 cm delante del eje de la rueda y a unos 53.85 cm del suelo. **(b)** Sigue a unos 29.49 cm
+delante, pero a unos 16.15 cm del suelo. **(c)** $\frac{35\pi}{2} \approx 54.98$ cm.
+
+**(a)** Al avanzar hacia la derecha, la rueda gira en el sentido de las manecillas del reloj, así que $t$ es negativo. El reflector recorre 2 m, que son 200 cm, sobre una
+circunferencia de radio 35 cm. En la circunferencia unitaria eso corresponde a dividir entre el radio:
+
+$$
+\begin{aligned}
+t &= -\frac{200}{35} \\[6pt]
+&= -\frac{40}{7}
+\end{aligned}
+$$
+
+Con la calculadora, $\cos t \approx 0.8425$ y $\operatorname{sen} t \approx 0.5387$. La posición, medida desde el eje de la rueda:
+
+$$
+\begin{aligned}
+35\cos\left(-\frac{40}{7}\right) &\approx 29.49
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+35\operatorname{sen}\left(-\frac{40}{7}\right) &\approx 18.85
+\end{aligned}
+$$
+
+La primera es positiva: está delante. La segunda dice cuánto está por encima del eje de la rueda, que a su vez está a 35 cm del suelo:
+
+$$
+\begin{aligned}
+35 + 35\operatorname{sen}\left(-\frac{40}{7}\right) &\approx 53.85
+\end{aligned}
+$$
+
+**(b)** Al retroceder, la rueda gira en el sentido contrario, y el número es el opuesto, $\frac{40}{7}$. El coseno es par: la distancia hacia delante no cambia. El seno
+es impar: el reflector queda por debajo del eje de la rueda tanto como en (a) quedaba por encima.
+
+$$
+\begin{aligned}
+35 + 35\operatorname{sen} \frac{40}{7} &\approx 16.15
+\end{aligned}
+$$
+
+**(c)** El reflector toca el suelo en el punto más bajo de la rueda, $(0, -1)$ en la circunferencia unitaria. Al girar en el sentido de las manecillas del reloj desde
+$(1, 0)$, llega allí por primera vez en $t = -\frac{\pi}{2}$, un cuarto de vuelta. La bicicleta avanza lo que recorre el reflector:
+
+$$
+\begin{aligned}
+35 \cdot \frac{\pi}{2} &= \frac{35\pi}{2} \\[6pt]
+&\approx 54.98
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Dividir los metros entre los centímetros:
+
+$$
+\begin{aligned}
+-\frac{200}{35} &= -\frac{2}{35} && \text{Incorrecto: 2 está en metros y 35, en centímetros}
+\end{aligned}
+$$
+
+Las dos longitudes van en la misma unidad antes de dividir:
+
+$$
+\begin{aligned}
+-\frac{200}{35} &= -\frac{40}{7}
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 18 (Avanzado)
+
+Una rampa recta sube 1 cm por cada 12 cm que avanza en horizontal. Con su pie en el origen y subiendo hacia la derecha, su recta corta la circunferencia unitaria en el punto
+terminal $P$ de un número $t$ del cuadrante I.
+
+![La rampa, con su pie en el origen, y la circunferencia unitaria. No está a escala.](assets/l12_exercises_ej18.svg){#fig-l12-ej18 width="100%" fig-alt="Ejes x, y con el arco de la circunferencia unitaria del cuadrante I, en gris; en el eje x está marcado el 1. Una rampa azul sale del origen y sube hacia la derecha con poca inclinación. Corta el arco en un punto rojo, P, y sigue más allá hasta su extremo superior. Desde ese extremo, una línea vertical discontinua baja hasta el eje x, con la etiqueta altura. A lo largo de la rampa está la etiqueta largo, y debajo del eje x, entre el origen y el pie de la línea vertical, la etiqueta avance. Una nota dice que el dibujo no está a escala."}
+
+La rampa tiene que subir 60 cm, y se admite un error de 1 cm como máximo en la altura.
+
+**(a)** ¿Por qué $\tan t$ es la pendiente de la rampa? Halla $\cos t$ y $\operatorname{sen} t$, exactos.
+
+**(b)** ¿Cuánto mide el largo de la rampa?
+
+**(c)** Un constructor dice: "sube 1 por cada 12, así que multiplico la altura por 12". ¿Qué largo obtiene y hasta qué altura llega? ¿Cumple el criterio?
+
+**(d)** Con la misma regla, la altura entre la pendiente, y el mismo criterio, corta la viga de un techo que tiene pendiente $\frac{8}{15}$ y sube 240 cm. ¿Es
+bastante buena la regla? ¿Qué confunde, y cuándo importa?
+
+::: {.solucion title="Pista"}
+En (a), ¿qué identidad pitagórica tiene la tangente? En (b), en una circunferencia de radio $L$, ¿qué coordenada es la altura?
+:::
+
+::: {.solucion}
+**Respuesta:** **(a)** Las dos son $\frac{y}{x}$; $\cos t = \frac{12\sqrt{145}}{145}$ y $\operatorname{sen} t = \frac{\sqrt{145}}{145}$. **(b)** $60\sqrt{145} \approx 722.5$ cm.
+**(c)** Obtiene 720 cm y llega a unos 59.79 cm: cumple. **(d)** No: corta 450 cm donde hacen falta 510 cm, y se queda a unos 28.24 cm de la altura. Confunde la tangente con el
+seno, e importa cuando la pendiente no es suave.
+
+**(a)** La recta pasa por el origen y por $P(x, y)$. Su pendiente es lo que sube entre lo que avanza, $\frac{y}{x}$, y eso es $\tan t$. Entonces $\tan t = \frac{1}{12}$, y
+la identidad $1 + \tan^2 t = \sec^2 t$ da la secante, positiva en I:
+
+$$
+\begin{aligned}
+\sec t &= \sqrt{1 + \left(\frac{1}{12}\right)^2} \\[12pt]
+&= \sqrt{\frac{145}{144}} \\[12pt]
+&= \frac{\sqrt{145}}{12}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\cos t &= \frac{12}{\sqrt{145}} \\[12pt]
+&= \frac{12\sqrt{145}}{145}
+\end{aligned}
+$$
+
+El seno es $\tan t \cos t$:
+
+$$
+\begin{aligned}
+\operatorname{sen} t &= \frac{1}{12} \cdot \frac{12\sqrt{145}}{145} \\[12pt]
+&= \frac{\sqrt{145}}{145}
+\end{aligned}
+$$
+
+**(b)** Una rampa de largo $L$ termina en el punto $\left(L\cos t, L\operatorname{sen} t\right)$ de la circunferencia de radio $L$. La altura es la segunda coordenada:
+
+$$
+\begin{aligned}
+L \cdot \frac{\sqrt{145}}{145} &= 60 \\[12pt]
+L &= \frac{60 \cdot 145}{\sqrt{145}} \\[12pt]
+L &= 60\sqrt{145}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+60\sqrt{145} &\approx 722.5
+\end{aligned}
+$$
+
+**(c)** El largo del constructor es $60 \cdot 12 = 720$ cm. Con ese largo, la altura es
+
+$$
+\begin{aligned}
+720 \cdot \frac{\sqrt{145}}{145} &\approx 59.79
+\end{aligned}
+$$
+
+y lo que falta para 60 cm es
+
+$$
+\begin{aligned}
+60 - 720 \cdot \frac{\sqrt{145}}{145} &\approx 0.2073
+\end{aligned}
+$$
+
+Es menos de 1 cm: cumple el criterio.
+
+**(d)** Ahora $\tan t = \frac{8}{15}$, otra vez en el cuadrante I:
+
+$$
+\begin{aligned}
+\sec t &= \sqrt{1 + \left(\frac{8}{15}\right)^2} \\[12pt]
+&= \sqrt{\frac{289}{225}} \\[12pt]
+&= \frac{17}{15}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\operatorname{sen} t &= \frac{8}{15} \cdot \frac{15}{17} \\[6pt]
+&= \frac{8}{17}
+\end{aligned}
+$$
+
+El largo correcto es la altura entre el seno. El de la regla es la altura entre la tangente:
+
+$$
+\begin{aligned}
+\frac{240}{8/17} &= 510
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{240}{8/15} &= 450
+\end{aligned}
+$$
+
+Con 450 cm, la altura y lo que falta son
+
+$$
+\begin{aligned}
+450 \cdot \frac{8}{17} &\approx 211.8
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+240 - 450 \cdot \frac{8}{17} &\approx 28.24
+\end{aligned}
+$$
+
+Falta mucho más de 1 cm: la regla no es bastante buena para el techo.
+
+El constructor toma lo que se sube por cada unidad de avance, que es la tangente, por lo que se sube por cada unidad de largo, que es el seno. Como
+$\operatorname{sen} t = \tan t \cos t$, los dos están cerca solo cuando $\cos t$ está cerca de 1, es decir, cuando la pendiente es suave. En la rampa lo es; en el techo, no.
+:::
+
+::: {.error-comun}
+Tomar el avance horizontal por el largo de la rampa:
+
+$$
+\begin{aligned}
+60\sqrt{145} &= 60 \cdot 12 && \text{Incorrecto: } 60 \cdot 12 \text{ es el avance horizontal}
+\end{aligned}
+$$
+
+Los 12 cm de la pendiente se miden en horizontal, no sobre la rampa. El largo es otro:
+
+$$
+\begin{aligned}
+60\sqrt{145} &\approx 722.5
+\end{aligned}
+$$
+:::
+
+## Juicio {#sec-juicio}
+
+Este ejercicio reúne lo de las cuatro primeras secciones de la [página de conceptos](l12_concept_funciones_trig_reales.qmd).
+
+#### Ejercicio 19 (Intermedio)
+
+¿Verdadero o falso? Da la razón.
+
+**(1)** $\operatorname{sen} t$ y $\cos t$ nunca son 0 los dos a la vez.
+
+**(2)** Si dos números de $[0, 2\pi)$ tienen el mismo seno, son el mismo número.
+
+**(3)** En el cuadrante III la tangente es positiva porque las dos coordenadas son negativas.
+
+**(4)** $\cos(-t) = -\cos t$ para todo $t$.
+
+**(5)** $\operatorname{sen}(2t) = 2\operatorname{sen} t$ para todo $t$.
+
+**(6)** Si $\operatorname{sen} t = \frac{1}{3}$ y $t$ está en el cuadrante I, entonces $\cos t = \frac{2}{3}$.
+
+**(7)** Donde la secante está definida, vale 1 o más, o vale $-1$ o menos.
+
+**(8)** $\operatorname{sen}^2 5 + \cos^2 5$ es exactamente 1, aunque ninguno de los dos valores es exacto en la calculadora.
+
+::: {.solucion}
+**Respuesta:** (1) verdadero; (2) falso; (3) verdadero; (4) falso; (5) falso; (6) falso; (7) verdadero; (8) verdadero.
+
+**(1) Verdadero.** Si los dos fueran 0, el punto terminal sería $(0, 0)$, y el origen no está en la circunferencia unitaria.
+
+**(2) Falso.** $\frac{\pi}{6}$ y $\frac{5\pi}{6}$ tienen el mismo seno, $\frac{1}{2}$. Lo cierto: tienen puntos terminales con la misma $y$, y puede haber dos puntos así.
+
+**(3) Verdadero.** La tangente es $\frac{y}{x}$, y el cociente de dos números negativos es positivo.
+
+**(4) Falso.** En $t = 0$, $\cos(-0) = 1$ y $-\cos 0 = -1$. Lo cierto es $\cos(-t) = \cos t$: el coseno es par.
+
+**(5) Falso.** En $t = \frac{\pi}{2}$, $\operatorname{sen}(2t) = \operatorname{sen} \pi = 0$ y $2\operatorname{sen} t = 2$. Duplicar el número no duplica la coordenada: el
+seno del doble hay que leerlo en su propio punto.
+
+**(6) Falso.** Se sumaron los valores, y la identidad es de los cuadrados. Con $\frac{1}{3}$ y $\frac{2}{3}$ no se cumple:
+
+$$
+\begin{aligned}
+\left(\frac{1}{3}\right)^2 + \left(\frac{2}{3}\right)^2 &= \frac{5}{9}
+\end{aligned}
+$$
+
+Lo cierto es que el cuadrado del coseno es $\frac{8}{9}$, y en I el coseno es positivo:
+
+$$
+\begin{aligned}
+\cos t &= \sqrt{1 - \left(\frac{1}{3}\right)^2} \\[12pt]
+&= \sqrt{\frac{8}{9}} \\[12pt]
+&= \frac{2\sqrt{2}}{3}
+\end{aligned}
+$$
+
+**(7) Verdadero.** La secante es $\frac{1}{x}$, con $x$ entre $-1$ y 1 y distinta de 0. El recíproco de un número así tiene tamaño 1 o mayor.
+
+**(8) Verdadero.** La identidad se cumple para todo $t$, también para 5. Lo que está redondeado es lo que muestra la pantalla, no los valores.
+:::
+
+## Casos especiales y errores comunes {#sec-casos}
+
+::: {.error-comun}
+**Tomar una división entre 0 por 0.** El punto terminal de $\frac{5\pi}{2}$ es $(0, 1)$, y su tangente sería $\frac{1}{0}$:
+
+$$
+\begin{aligned}
+\frac{1}{0} &= 0 && \text{Incorrecto: ningún número multiplicado por 0 da 1}
+\end{aligned}
+$$
+
+$\tan \frac{5\pi}{2}$ no está definida. El 0 arriba sí da 0, y es lo que pasa con la cotangente en el mismo punto:
+
+$$
+\begin{aligned}
+\frac{0}{1} &= 0
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Elevar al cuadrado el número en lugar del valor.** El exponente de $\operatorname{sen}^2 2$ es del seno, no del 2:
+
+$$
+\begin{aligned}
+\operatorname{sen}^2 2 &= \operatorname{sen}\left(2^2\right) && \text{Incorrecto: es el cuadrado de } \operatorname{sen} 2
+\end{aligned}
+$$
+
+En la calculadora se halla $\operatorname{sen} 2$ y después se eleva al cuadrado:
+
+$$
+\begin{aligned}
+\left(\operatorname{sen} 2\right)^2 &\approx 0.8268
+\end{aligned}
+$$
+
+El otro cálculo da el seno de 4:
+
+$$
+\begin{aligned}
+\operatorname{sen}\left(2^2\right) &\approx -0.7568
+\end{aligned}
+$$
+
+Es negativo, y el cuadrado de un número real no lo es: eso basta para ver que no puede ser $\operatorname{sen}^2 2$.
+:::
+
+::: {.error-comun}
+**Leer una tangente como un par de coordenadas.** $\tan t = \frac{3}{8}$, con $t$ en el cuadrante I, no dice que $\operatorname{sen} t = 3$ y $\cos t = 8$:
+
+$$
+\begin{aligned}
+3^2 + 8^2 &= 1 && \text{Incorrecto: ningún seno ni coseno pasa de 1}
+\end{aligned}
+$$
+
+La tangente da el cociente. El tamaño sale de la identidad $1 + \tan^2 t = \sec^2 t$, que aquí da $\sec t = \frac{\sqrt{73}}{8}$. El coseno es su
+recíproco, y el seno es la tangente por el coseno:
+
+$$
+\begin{aligned}
+\frac{8}{\sqrt{73}} &= \frac{8\sqrt{73}}{73}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{3}{8} \cdot \frac{8\sqrt{73}}{73} &= \frac{3\sqrt{73}}{73}
+\end{aligned}
+$$
+
+Así, $\operatorname{sen} t = \frac{3\sqrt{73}}{73}$ y $\cos t = \frac{8\sqrt{73}}{73}$.
+:::
+
+::: {.error-comun}
+**Sacar el signo menos del coseno.** El seno es impar y el coseno no:
+
+$$
+\begin{aligned}
+\cos\left(-\frac{5\pi}{6}\right) &= -\cos \frac{5\pi}{6} && \text{Incorrecto: el coseno es par, y esto da } \tfrac{\sqrt{3}}{2}
+\end{aligned}
+$$
+
+Los puntos de $\frac{5\pi}{6}$ y de $-\frac{5\pi}{6}$ tienen la misma $x$, que en los cuadrantes II y III es negativa:
+
+$$
+\begin{aligned}
+\cos\left(-\frac{5\pi}{6}\right) &= \cos \frac{5\pi}{6} \\[6pt]
+&= -\frac{\sqrt{3}}{2}
+\end{aligned}
+$$
+:::

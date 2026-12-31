@@ -1,0 +1,547 @@
+---
+title: "Las funciones trigonométricas de números reales: seis valores desde un punto"
+unit: "C"
+lesson: 12
+type: concept
+tags: [seno, coseno, tangente, funciones trigonométricas, dominio, signos, identidades pitagóricas, par e impar]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Objetivos de aprendizaje
+
+Al terminar esta lección podrás:
+
+- **Hallar** los valores de las seis funciones trigonométricas (a) desde un punto terminal; (b) de forma exacta, en un número de cualquier tamaño o signo cuya referencia esté en la tabla. *(Aplicar)*
+- **Explicar** (a) en qué números no está definida cada función, y por qué; (b) qué signo tiene cada función en cada cuadrante. *(Comprender)*
+- **Explicar**, desde el punto terminal, (a) por qué cada función es par o impar; (b) de dónde salen las identidades pitagóricas. *(Comprender)*
+- **Usar** las identidades para hallar (a) los valores en $-t$ a partir de los de $t$; (b) los otros cinco valores a partir de uno y del cuadrante. *(Aplicar)*
+- **Hallar** con la calculadora (a) el valor de cualquiera de las seis funciones; (b) una posición en una situación sobre una circunferencia de cualquier radio. *(Aplicar)*
+- **Juzgar** (a) afirmaciones sobre las funciones y sus identidades; (b) si un resultado de la calculadora puede ser correcto. *(Evaluar)*
+
+> **Dónde encaja:** En la [L11](l11_concept_circulo_unitario.qmd), a cada número real $t$ le tocó un punto de la circunferencia unitaria, su punto terminal.
+> Esta lección les pone nombre a las dos coordenadas de ese punto y forma con ellas seis funciones. La L13 dibuja sus gráficas.
+
+> **Práctica:** [Ejercicios resueltos](l12_exercises_funciones_trig_reales.qmd)
+
+> **En clase y después.** La clase recorre Por qué importa y las secciones de la 1 a la 5. Lo
+> marcado **Para leer después** amplía la lección. Los errores comunes, la pregunta frecuente y los
+> ejercicios son para repasar.
+
+## Por qué importa {#por-que-importa}
+
+**¿A cuántos metros de la pasarela?** Una vereda circular de 100 m de radio rodea una laguna, y una pasarela recta la cruza de oeste a este por el centro. Un corredor salió del extremo este de la pasarela, en sentido contrario a las manecillas del reloj, y se detuvo cuando había corrido 2000 m.
+
+![El corredor, en rojo, y la distancia que falta por hallar.](assets/l12_laguna.svg){#fig-l12-laguna width="100%" fig-alt="Una circunferencia gris, la vereda, con un diámetro horizontal marrón, la pasarela. En su extremo derecho, al este, un punto gris dice salida. El corredor es un punto rojo en la parte de arriba de la vereda, un poco a la derecha del centro. Una línea vertical de rayas baja de él a la pasarela y pregunta: ¿cuántos metros? Un radio de rayas va del centro hacia el noroeste y mide 100 m. En una esquina, dos flechas señalan el norte, hacia arriba, y el este, hacia la derecha."}
+
+La [L11](l11_concept_circulo_unitario.qmd#c5-laguna) contestó una parte. Con el radio como unidad, su número es $\frac{2000}{100} = 20$, y el punto terminal de 20 quedó al norte de la pasarela. La tabla solo dice que el corredor está a más de 86 m de ella, en línea recta. ¿A cuántos metros está?
+
+Faltan las dos coordenadas de su punto, y no están en la tabla. Esta lección les da un nombre, que sirve para cualquier número, y una tecla en la calculadora. La [sección 5](#c5-laguna) contesta la pregunta.
+
+## 1. Las coordenadas tienen nombre
+
+[]{#c1-nombres}Cada número real $t$ tiene un solo punto terminal $P(x, y)$. Por eso, al dar $t$ quedan fijas las dos coordenadas: cada una es una función de $t$. La $y$ del punto es el **seno** de $t$, y la $x$ es su **coseno**:
+
+$$
+\begin{aligned}
+\operatorname{sen} t &= y \\
+\cos t &= x
+\end{aligned}
+$$
+
+El punto terminal de $t$ es entonces $(\cos t, \operatorname{sen} t)$, en ese orden: primero el coseno, después el seno. Para recordarlo, el seno es la *altura* del punto, medida desde el eje $x$ y negativa si el punto está debajo.
+
+![El coseno y el seno de $t$ son las coordenadas de su punto terminal.](assets/l12_nombres.svg){#fig-l12-nombres width="100%" fig-alt="La circunferencia unitaria en gris, con los ejes x e y. Un arco azul con flecha, marcado t, sale de (1, 0) y sube hasta un punto rojo del primer cuadrante, marcado P(cos t, sen t). Un segmento verde horizontal, marcado cos t, va del origen hacia la derecha sobre el eje x. Desde su extremo, un segmento anaranjado vertical, marcado sen t, sube hasta el punto P."}
+
+En la figura, el segmento verde mide lo que el punto avanza a la derecha, $\cos t$, y el anaranjado, lo que sube, $\operatorname{sen} t$.
+
+Como el punto está a distancia 1 del origen, ninguna de sus coordenadas pasa de 1 ni baja de $-1$. Un seno o un coseno mayor que 1, o menor que $-1$, es siempre un error.
+
+**Ejemplo.** El punto terminal de $\frac{\pi}{2}$ es $(0, 1)$. Su $y$ es el seno y su $x$ es el coseno: $\operatorname{sen} \frac{\pi}{2} = 1$ y $\cos \frac{\pi}{2} = 0$.
+
+### Las otras cuatro {#c1-cuatro}
+
+Con las mismas dos coordenadas se forman cuatro cocientes, y cada uno tiene su nombre: **tangente**, **cosecante**, **secante** y **cotangente**. Si $P(x, y)$ es el punto terminal de $t$,
+
+$$
+\begin{aligned}
+\tan t &= \frac{y}{x} && \text{si } x \neq 0 \\[6pt]
+\csc t &= \frac{1}{y} && \text{si } y \neq 0 \\[6pt]
+\sec t &= \frac{1}{x} && \text{si } x \neq 0 \\[6pt]
+\cot t &= \frac{x}{y} && \text{si } y \neq 0
+\end{aligned}
+$$
+
+La condición es parte de la definición: donde el denominador es 0, la función **no está definida**.
+
+::: {.callout-warning title="La cosecante va con el seno, no con el coseno"}
+La **co**secante es el recíproco del seno, y la secante es el recíproco del **co**seno. La cotangente es el recíproco de la tangente cuando ninguna de las dos es 0.
+:::
+
+**Ejemplo.** El punto terminal de un número $t$ es $\left(-\frac{8}{17}, -\frac{15}{17}\right)$, en el cuadrante III. El seno es la $y$ y el coseno es la $x$: $\operatorname{sen} t = -\frac{15}{17}$ y $\cos t = -\frac{8}{17}$. Los otros cuatro son cocientes:
+
+$$
+\tan t = \frac{-15/17}{-8/17} = \frac{15}{8}
+$$
+
+$$
+\csc t = \frac{1}{-15/17} = -\frac{17}{15}
+$$
+
+$$
+\sec t = \frac{1}{-8/17} = -\frac{17}{8}
+$$
+
+$$
+\cot t = \frac{-8/17}{-15/17} = \frac{8}{15}
+$$
+
+Las dos coordenadas son negativas, y su cociente, la tangente, es positivo. No sabemos cuánto vale $t$, y no hace falta: el punto basta.
+
+### La tabla, con nombres nuevos {#c1-tabla}
+
+La [tabla de la L11](l11_concept_circulo_unitario.qmd#c3-tabla) ya tenía los senos y los cosenos: son la $y$ y la $x$ de cada punto. Lo único nuevo es la columna de la tangente, que se halla al dividirlos. Desde aquí, *la tabla* es esta; la raya quiere decir que la función no está definida.
+
+| $t$ | $\operatorname{sen} t$ | $\cos t$ | $\tan t$ |
+|:---:|:---:|:---:|:---:|
+| $0$ | $0$ | $1$ | $0$ |
+| $\dfrac{\pi}{6}$ | $\dfrac{1}{2}$ | $\dfrac{\sqrt{3}}{2}$ | $\dfrac{\sqrt{3}}{3}$ |
+| $\dfrac{\pi}{4}$ | $\dfrac{\sqrt{2}}{2}$ | $\dfrac{\sqrt{2}}{2}$ | $1$ |
+| $\dfrac{\pi}{3}$ | $\dfrac{\sqrt{3}}{2}$ | $\dfrac{1}{2}$ | $\sqrt{3}$ |
+| $\dfrac{\pi}{2}$ | $1$ | $0$ | — |
+
+La tangente de $\frac{\pi}{6}$, por ejemplo, es el seno entre el coseno:
+
+$$
+\tan \frac{\pi}{6} = \frac{1/2}{\sqrt{3}/2} = \frac{1}{\sqrt{3}} = \frac{\sqrt{3}}{3}
+$$
+
+En el último paso se multiplica arriba y abajo por $\sqrt{3}$, para no dejar una raíz en el denominador.
+
+Las otras tres no se memorizan: son los recíprocos de estas columnas. Donde un valor de la tabla es 0, su recíproco no está definido. Queda un caso aparte, la cotangente de $\frac{\pi}{2}$. Allí no hay tangente de la cual tomar el recíproco, así que se lee del punto $(0, 1)$: es $\frac{0}{1} = 0$.
+
+**Ejemplo.** Los seis valores en $\frac{\pi}{6}$. La tabla da tres: $\operatorname{sen} \frac{\pi}{6} = \frac{1}{2}$, $\cos \frac{\pi}{6} = \frac{\sqrt{3}}{2}$ y $\tan \frac{\pi}{6} = \frac{\sqrt{3}}{3}$. Los otros tres son sus recíprocos:
+
+$$
+\csc \frac{\pi}{6} = \frac{1}{1/2} = 2
+$$
+
+$$
+\sec \frac{\pi}{6} = \frac{1}{\sqrt{3}/2} = \frac{2}{\sqrt{3}} = \frac{2\sqrt{3}}{3}
+$$
+
+$$
+\cot \frac{\pi}{6} = \frac{1}{\sqrt{3}/3} = \frac{3}{\sqrt{3}} = \sqrt{3}
+$$
+
+## 2. Dónde están definidas y qué signo tienen
+
+[]{#c2-dominio}**Donde el denominador es 0.** El seno y el coseno están definidos para todo número real, porque todo $t$ tiene su punto. Las otras cuatro dividen entre una coordenada, y no están definidas donde esa coordenada es 0:
+
+- $x = 0$ en los dos puntos del eje $y$, $(0, 1)$ y $(0, -1)$. Están a media vuelta uno del otro, así que se llega a ellos en $t = \frac{\pi}{2} + k\pi$, con $k$ entero. Con $k = -1$, 0 y 1 salen $-\frac{\pi}{2}$, $\frac{\pi}{2}$ y $\frac{3\pi}{2}$, que caen por turnos en los dos puntos.
+- $y = 0$ en los dos puntos del eje $x$, $(1, 0)$ y $(-1, 0)$, también a media vuelta uno del otro. Se llega a ellos en $t = k\pi$, con $k$ entero. Con $k = -1$, 0 y 1 salen $-\pi$, $0$ y $\pi$, que también caen por turnos en los dos puntos.
+
+De ahí sale el **dominio** de cada función, con $k$ cualquier entero:
+
+| Funciones | Dividen entre | Dominio |
+|-------|:--------:|--------------------|
+| $\operatorname{sen}$, $\cos$ | nada | todos los números reales |
+| $\tan$, $\sec$ | $x$ | todos los números reales menos ${\dfrac{\pi}{2} + k\pi}$ |
+| $\csc$, $\cot$ | $y$ | todos los números reales menos ${k\pi}$ |
+
+En ningún $t$ fallan las cuatro a la vez, porque las dos coordenadas nunca son 0 al mismo tiempo: $x^2 + y^2 = 1$.
+
+**Ejemplo 1.** Los seis valores en $\frac{7\pi}{2}$. Se quita una vuelta y queda $\frac{7\pi}{2} - 2\pi = \frac{3\pi}{2}$, así que el punto es $(0, -1)$:
+
+- $\operatorname{sen} \frac{7\pi}{2} = -1$ y $\cos \frac{7\pi}{2} = 0$.
+- La tangente y la secante no están definidas, porque $x = 0$.
+- $\csc \frac{7\pi}{2} = \frac{1}{-1} = -1$ y $\cot \frac{7\pi}{2} = \frac{0}{-1} = 0$.
+
+**Ejemplo 2.** Los seis valores en $5\pi$. Se quitan dos vueltas y queda $5\pi - 4\pi = \pi$, así que el punto es $(-1, 0)$:
+
+- $\operatorname{sen} 5\pi = 0$ y $\cos 5\pi = -1$.
+- $\tan 5\pi = \frac{0}{-1} = 0$ y $\sec 5\pi = \frac{1}{-1} = -1$.
+- La cosecante y la cotangente no están definidas, porque $y = 0$.
+
+Un 0 arriba y un 0 abajo no son lo mismo: $\frac{0}{-1}$ es 0, y $\frac{-1}{0}$ no es un número.
+
+### El cuadrante decide el signo {#c2-signos}
+
+El seno tiene el signo de $y$, y el coseno, el de $x$. La tangente tiene el signo de su cociente: positivo si $x$ y $y$ tienen el mismo signo, negativo si tienen signos distintos. Y un recíproco tiene el signo de su número: $\csc$ sigue a $\operatorname{sen}$, $\sec$ a $\cos$ y $\cot$ a $\tan$. Basta entonces con saber el cuadrante:
+
+| Cuadrante | Signo de $x$ | Signo de $y$ | Son positivas |
+|:---:|:---:|:---:|---|
+| I | $+$ | $+$ | las seis |
+| II | $-$ | $+$ | $\operatorname{sen}$ y $\csc$ |
+| III | $-$ | $-$ | $\tan$ y $\cot$ |
+| IV | $+$ | $-$ | $\cos$ y $\sec$ |
+
+Las que no aparecen en una fila son negativas en ese cuadrante.
+
+![Las funciones positivas en cada cuadrante.](assets/l12_signos.svg){#fig-l12-signos width="100%" fig-alt="La circunferencia unitaria en gris, con los ejes x e y. En cada cuadrante están su número y las funciones positivas. Arriba a la derecha, I: las seis. Arriba a la izquierda, II: sen, csc. Abajo a la izquierda, III: tan, cot. Abajo a la derecha, IV: cos, sec."}
+
+En la figura, cada cuadrante, menos el I, tiene una sola pareja positiva: una función y su recíproca.
+
+**Ejemplo.** ¿Qué signos tienen las seis en $t = 5.5$? Como $\frac{3\pi}{2} \approx 4.712$ y $2\pi \approx 6.283$, el número 5.5 está entre los dos, en el cuadrante IV. El coseno y la secante son positivos, y los otros cuatro son negativos. Eso se sabe antes de tocar la calculadora. (En esta página, los valores redondeados llevan 4 cifras significativas.)
+
+**Al revés.** Si $\sec t < 0$ y $\tan t < 0$, ¿en qué cuadrante está el punto de $t$? La secante es negativa, así que $x < 0$. La tangente es negativa, así que $y$ tiene el signo contrario al de $x$: $y > 0$. El punto está en el cuadrante II.
+
+## 3. Valores exactos y valores de calculadora
+
+[]{#c3-referencia}**El valor exacto, en cuatro pasos.** El punto terminal de $t$ tiene las coordenadas del punto de su número de referencia $\bar{t}$, salvo los signos ([L11](l11_concept_circulo_unitario.qmd#c4-puntos)). Las seis funciones se forman con esas coordenadas. Por eso, si una función está definida en $t$, su valor es el que tiene en $\bar{t}$, salvo el signo, que lo decide el cuadrante. Si $\bar{t}$ está en la tabla, el valor es exacto:
+
+1. **Vuelta y cuadrante.** Se quitan o se añaden vueltas hasta quedar en $[0, 2\pi)$, y se mira en qué cuadrante se cae.
+2. **Referencia.** Se halla $\bar{t}$.
+3. **Signo.** El de la función en ese cuadrante.
+4. **Valor.** El de la tabla en $\bar{t}$, con ese signo.
+
+Para $\csc$, $\sec$ y $\cot$ hay un paso más: se halla primero $\operatorname{sen}$, $\cos$ o $\tan$, y al final se toma el recíproco. Si el número cae en un eje, no hacen falta la referencia, el signo ni la tabla: el valor se lee del punto.
+
+**Ejemplo 1.** $\operatorname{sen} \frac{4\pi}{3}$.
+
+1. El número ya está en $[0, 2\pi)$. Está entre $\pi$ y $\frac{3\pi}{2}$: cuadrante III.
+2. $\bar{t} = \frac{4\pi}{3} - \pi = \frac{\pi}{3}$.
+3. En III el seno es negativo.
+4. En la tabla, $\operatorname{sen} \frac{\pi}{3} = \frac{\sqrt{3}}{2}$. Con el signo,
+
+$$
+\operatorname{sen} \frac{4\pi}{3} = -\operatorname{sen} \frac{\pi}{3} = -\frac{\sqrt{3}}{2}
+$$
+
+**Ejemplo 2.** $\tan\left(-\frac{5\pi}{4}\right)$.
+
+1. Se añade una vuelta: $-\frac{5\pi}{4} + 2\pi = \frac{3\pi}{4}$. Está entre $\frac{\pi}{2}$ y $\pi$: cuadrante II.
+2. $\bar{t} = \pi - \frac{3\pi}{4} = \frac{\pi}{4}$.
+3. En II la tangente es negativa.
+4. En la tabla, $\tan \frac{\pi}{4} = 1$. Con el signo,
+
+$$
+\tan\left(-\frac{5\pi}{4}\right) = -\tan \frac{\pi}{4} = -1
+$$
+
+**Ejemplo 3.** $\sec \frac{29\pi}{6}$. Primero se halla el coseno.
+
+1. Se quitan dos vueltas: $\frac{29\pi}{6} - 4\pi = \frac{5\pi}{6}$. Está entre $\frac{\pi}{2}$ y $\pi$: cuadrante II.
+2. $\bar{t} = \pi - \frac{5\pi}{6} = \frac{\pi}{6}$.
+3. En II el coseno es negativo.
+4. En la tabla, $\cos \frac{\pi}{6} = \frac{\sqrt{3}}{2}$. Con el signo,
+
+$$
+\cos \frac{29\pi}{6} = -\cos \frac{\pi}{6} = -\frac{\sqrt{3}}{2}
+$$
+
+Y al final, el recíproco, sin dejar una raíz abajo:
+
+$$
+\sec \frac{29\pi}{6} = \frac{1}{-\sqrt{3}/2} = -\frac{2}{\sqrt{3}} = -\frac{2\sqrt{3}}{3}
+$$
+
+### El valor aproximado, con la calculadora {#c3-calculadora}
+
+Para la mayoría de los números no hay un valor exacto a mano. La referencia del número 2, por ejemplo, no está en la tabla. La calculadora da entonces un valor aproximado, si está en **modo de radianes**: el modo que lee el número como una longitud sobre la circunferencia unitaria, que es lo que $t$ ha sido hasta ahora. (El nombre se explica en la L17.) En *modo de grados* lee el mismo número de otra manera, que aquí no sirve.
+
+Tiene teclas para el seno, el coseno y la tangente. Las otras tres salen por recíprocos:
+
+$$
+\begin{aligned}
+\csc t &= \frac{1}{\operatorname{sen} t} \\[6pt]
+\sec t &= \frac{1}{\cos t} \\[6pt]
+\cot t &= \frac{1}{\tan t}
+\end{aligned}
+$$
+
+Valen donde sus dos lados están definidos. Donde la tangente no está definida, la última fórmula no sirve, pero la cotangente sí tiene valor: es 0, y se lee del punto.
+
+Conviene ir en este orden: primero el cuadrante y el signo, después la tecla. Así hay algo con que comparar lo que sale en la pantalla.
+
+- **$\operatorname{sen} 2$.** El número 2 está entre $\frac{\pi}{2}$ y $\pi$: cuadrante II, y el seno es positivo. La calculadora da $\operatorname{sen} 2 \approx 0.9093$.
+- **$\sec 5.5$.** Ya sabemos que 5.5 está en el cuadrante IV y que su secante es positiva. La tecla del coseno da $\cos 5.5 \approx 0.7087$, y su recíproco es $\sec 5.5 \approx 1.411$.
+- **$\cot(-3)$.** Con una vuelta más, $-3 + 2\pi \approx 3.283$ está entre $\pi$ y $\frac{3\pi}{2}$: cuadrante III, y la cotangente es positiva, aunque $-3$ es negativo. La calculadora da $\tan(-3) \approx 0.1425$, y su recíproco es $\cot(-3) \approx 7.015$.
+
+El recíproco se toma del valor que está en la calculadora, sin redondearlo antes. Se redondea una sola vez, al final.
+
+::: {.callout-important title="Antes de empezar, prueba el modo"}
+Pide $\operatorname{sen} \frac{\pi}{6}$. Tiene que dar 0.5. Si da 0.009138, la calculadora está en modo de grados.
+:::
+
+El signo no descubre todos los errores. En modo de grados, la tecla del seno muestra 0.03490 para el número 2: tiene el signo que toca y no es el seno de 2.
+
+## 4. Identidades: un valor da los demás
+
+[]{#c4-par-impar}**El valor en $-t$.** Cuando se le cambia el signo al número, el valor de cada una de las seis se queda igual o cambia por su opuesto. Los dos casos tienen nombre:
+
+::: {.callout-note title="Función par, función impar"}
+Una función $f$ es **par** si $f(-t) = f(t)$ para todo $t$ de su dominio, y es **impar** si $f(-t) = -f(t)$ para todo $t$ de su dominio.
+:::
+
+Si el punto terminal de $t$ es $(x, y)$, el de $-t$ es $(x, -y)$: se recorre la misma distancia en el otro sentido ([L11](l11_concept_circulo_unitario.qmd#c4-simetria)). La $x$ se queda igual y la $y$ cambia de signo.
+
+![Los puntos de $t$ y de $-t$: un mismo coseno y dos senos opuestos.](assets/l12_par.svg){#fig-l12-par width="100%" fig-alt="La circunferencia unitaria en gris, con los ejes x e y. Desde (1, 0) salen dos arcos azules con flecha, de igual longitud: uno sube, marcado t, y el otro baja, marcado menos t. Terminan en dos puntos rojos, uno justo encima del otro. Un solo segmento verde sobre el eje x, marcado cos t, sirve para los dos. De su extremo salen dos segmentos anaranjados de igual longitud: uno sube, marcado sen t, y el otro baja, marcado sen de menos t."}
+
+En la figura, el segmento verde es el mismo para los dos puntos, y los anaranjados miden lo mismo hacia lados opuestos. El coseno es par y el seno es impar. La tangente es impar, porque solo cambia de signo su numerador: $\frac{-y}{x} = -\frac{y}{x}$.
+
+En las otras tres se mira igual dónde está la $y$. La secante, $\frac{1}{x}$, no la tiene, y es par. La cosecante, $\frac{1}{y}$, y la cotangente, $\frac{x}{y}$, la tienen abajo, y son impares. Un recíproco conserva, pues, lo que hace su función. En cada número en que la función está definida:
+
+$$
+\begin{aligned}
+\operatorname{sen}(-t) &= -\operatorname{sen} t \\
+\cos(-t) &= \cos t \\
+\tan(-t) &= -\tan t \\
+\csc(-t) &= -\csc t \\
+\sec(-t) &= \sec t \\
+\cot(-t) &= -\cot t
+\end{aligned}
+$$
+
+**Ejemplo.** *Impar* no quiere decir *negativa*. Ya hallamos $\operatorname{sen} \frac{4\pi}{3} = -\frac{\sqrt{3}}{2}$. En el número opuesto, el seno es positivo:
+
+$$
+\operatorname{sen}\left(-\frac{4\pi}{3}\right) = -\left(-\frac{\sqrt{3}}{2}\right) = \frac{\sqrt{3}}{2}
+$$
+
+Lo mismo pasa con la tangente: de $\tan\left(-\frac{5\pi}{4}\right) = -1$ sale $\tan \frac{5\pi}{4} = 1$. En cambio, el coseno no cambia: $\cos(-5.5) = \cos 5.5 \approx 0.7087$.
+
+### La ecuación de la circunferencia, otra vez {#c4-pitagoras}
+
+Una **identidad** es una igualdad que es cierta para todo $t$ en que sus dos lados están definidos. Ya hay varias en la página. Las tres de los recíprocos son las **identidades recíprocas**. Y como $\operatorname{sen} t = y$ y $\cos t = x$, las definiciones de la tangente y la cotangente dan las de los **cocientes**:
+
+$$
+\begin{aligned}
+\tan t &= \frac{\operatorname{sen} t}{\cos t} \\[6pt]
+\cot t &= \frac{\cos t}{\operatorname{sen} t}
+\end{aligned}
+$$
+
+Faltan tres, las **pitagóricas**, que hablan de cuadrados. El cuadrado de un seno se escribe con el 2 junto al nombre: $\operatorname{sen}^2 t$ quiere decir $\left(\operatorname{sen} t\right)^2$, y lo mismo en las demás.
+
+**La primera.** El punto terminal $P(x, y)$ está en la circunferencia unitaria, así que $x^2 + y^2 = 1$. Con los nombres nuevos, $x = \cos t$ y $y = \operatorname{sen} t$, la misma ecuación dice, para todo $t$,
+
+$$
+\operatorname{sen}^2 t + \cos^2 t = 1
+$$
+
+**La segunda.** Si $\cos t \neq 0$, se divide cada término entre $\cos^2 t$:
+
+$$
+\frac{\operatorname{sen}^2 t}{\cos^2 t} + \frac{\cos^2 t}{\cos^2 t} = \frac{1}{\cos^2 t}
+$$
+
+El primer término es el cuadrado de $\frac{\operatorname{sen} t}{\cos t}$, que es la tangente. El segundo es 1. El de la derecha es el cuadrado de $\frac{1}{\cos t}$, que es la secante. Queda
+
+$$
+\tan^2 t + 1 = \sec^2 t
+$$
+
+**La tercera.** Si $\operatorname{sen} t \neq 0$, se divide entre $\operatorname{sen}^2 t$ y sale
+
+$$
+1 + \cot^2 t = \csc^2 t
+$$
+
+Sus pasos están en el [Ejercicio 16 de la página de ejercicios](l12_exercises_funciones_trig_reales.qmd#ejercicio-16-avanzado).
+
+Las recíprocas, las de los cocientes y las pitagóricas se llaman **identidades fundamentales**.
+
+**Ejemplo 1.** Con $t = 2$, la calculadora da $\operatorname{sen} 2 \approx 0.9093$ y $\cos 2 \approx -0.4161$. La suma de los cuadrados de estos valores redondeados es
+
+$$
+(0.9093)^2 + (-0.4161)^2 \approx 1.000
+$$
+
+**Ejemplo 2.** En el punto $\left(-\frac{8}{17}, -\frac{15}{17}\right)$ hallamos $\tan t = \frac{15}{8}$ y $\sec t = -\frac{17}{8}$. Sus cuadrados son
+
+$$
+\begin{aligned}
+\tan^2 t &= \frac{225}{64} \\[6pt]
+\sec^2 t &= \frac{289}{64}
+\end{aligned}
+$$
+
+El segundo pasa al primero por $\frac{64}{64} = 1$, como pide la segunda identidad.
+
+### De un valor, los otros cinco {#c4-todas}
+
+Con un valor y el cuadrante, las identidades permiten hallar los otros cinco, sin conocer $t$ ni su punto:
+
+1. Se mira en qué cuadrante está el punto de $t$.
+2. Se escoge la identidad pitagórica que tiene el valor conocido. Da el *cuadrado* de otro valor.
+3. Hay dos raíces, y el cuadrante decide el signo.
+4. Los demás salen por cocientes y recíprocos.
+
+El cuadrante hace falta: si $t$ no está en un eje, un valor sin el cuadrante deja dos respuestas posibles.
+
+**Ejemplo 1.** $\cos t = -\frac{5}{7}$, y el punto de $t$ está en el cuadrante II. La identidad que tiene el coseno es la primera:
+
+$$
+\operatorname{sen}^2 t = 1 - \cos^2 t = 1 - \left(-\frac{5}{7}\right)^2 = \frac{24}{49}
+$$
+
+Hay dos raíces, y el cuadrante decide el signo: en II el seno es positivo.
+
+$$
+\operatorname{sen} t = \sqrt{\frac{24}{49}} = \frac{2\sqrt{6}}{7}
+$$
+
+La tangente es el cociente, y los otros tres son recíprocos:
+
+$$
+\tan t = \frac{2\sqrt{6}/7}{-5/7} = -\frac{2\sqrt{6}}{5}
+$$
+
+$$
+\csc t = \frac{1}{2\sqrt{6}/7} = \frac{7}{2\sqrt{6}} = \frac{7\sqrt{6}}{12}
+$$
+
+$$
+\sec t = \frac{1}{-5/7} = -\frac{7}{5}
+$$
+
+$$
+\cot t = \frac{1}{-2\sqrt{6}/5} = -\frac{5}{2\sqrt{6}} = -\frac{5\sqrt{6}}{12}
+$$
+
+Los signos concuerdan con el cuadrante II: solo el seno y la cosecante son positivos.
+
+**Ejemplo 2.** $\tan t = \frac{2}{3}$ y $\operatorname{sen} t < 0$. La tangente es positiva, así que $x$ y $y$ tienen el mismo signo. Como $y < 0$, las dos son negativas: cuadrante III. La identidad que tiene la tangente es la segunda:
+
+$$
+\sec^2 t = \tan^2 t + 1 = \left(\frac{2}{3}\right)^2 + 1 = \frac{13}{9}
+$$
+
+Hay dos raíces, y el cuadrante decide el signo: en III la secante es negativa.
+
+$$
+\sec t = -\sqrt{\frac{13}{9}} = -\frac{\sqrt{13}}{3}
+$$
+
+El coseno es su recíproco. El seno sale del cociente $\tan t = \frac{\operatorname{sen} t}{\cos t}$, que da $\operatorname{sen} t = \tan t \cos t$:
+
+$$
+\cos t = \frac{1}{-\sqrt{13}/3} = -\frac{3}{\sqrt{13}} = -\frac{3\sqrt{13}}{13}
+$$
+
+$$
+\operatorname{sen} t = \frac{2}{3} \cdot \left(-\frac{3\sqrt{13}}{13}\right) = -\frac{2\sqrt{13}}{13}
+$$
+
+Faltan dos recíprocos:
+
+$$
+\csc t = \frac{1}{-2\sqrt{13}/13} = -\frac{13}{2\sqrt{13}} = -\frac{\sqrt{13}}{2}
+$$
+
+$$
+\cot t = \frac{1}{2/3} = \frac{3}{2}
+$$
+
+Que la tangente sea $\frac{2}{3}$ no quiere decir que $y = 2$ y $x = 3$. El punto $(3, 2)$ no está en la circunferencia unitaria: $3^2 + 2^2 = 13$, no 1. La tangente solo dice cuánto vale el cociente.
+
+## 5. De vuelta a la laguna
+
+[]{#c5-laguna}**La respuesta.** En una circunferencia de radio $R$ con centro en el origen, el lugar que corresponde al número $t$ tiene las coordenadas de su punto terminal multiplicadas por $R$. Ahora esas coordenadas tienen nombre, y el lugar es
+
+$$
+\left(R\cos t, R\operatorname{sen} t\right)
+$$
+
+El corredor de la laguna salió de $(100, 0)$ en sentido contrario a las manecillas del reloj, y su número es $t = \frac{2000}{100} = 20$. En modo de radianes, $\cos 20 \approx 0.4081$ y $\operatorname{sen} 20 \approx 0.9129$. Con $R = 100$, sus coordenadas en metros son
+
+$$
+100 \cos 20 \approx 40.81
+$$
+
+$$
+100 \operatorname{sen} 20 \approx 91.29
+$$
+
+Está a unos 40.81 m al este del centro y a unos 91.29 m al norte. La pasarela está sobre el eje $x$, así que la segunda coordenada es la respuesta: **el corredor está a unos 91.29 m de la pasarela, en línea recta.**
+
+**¿Concuerda con la tabla?** Sí. La L11 encontró que estaba a menos de 50 m al este del centro y a más de $50\sqrt{3} \approx 86.60$ m al norte.
+
+**¿Y en modo de grados?** La tecla del seno muestra 0.3420 para el número 20, y la respuesta sería 34.20 m. Es un número positivo y menor que el radio: a primera vista parece posible. La tabla lo descubre, porque el corredor está a más de 86.60 m de la pasarela.
+
+**¿Y si hubiera corrido en el otro sentido?** Su número sería $-20$. El coseno es par, así que seguiría a unos 40.81 m al este. El seno es impar, así que su segunda coordenada sería de unos $-91.29$ m: a la misma distancia de la pasarela, pero al sur.
+
+## Para leer después {#leer-despues}
+
+### ¿Por qué se llama tangente?
+
+La recta $x = 1$ toca la circunferencia unitaria en un solo punto, la salida $(1, 0)$: es *tangente* a ella. Sobre esa recta se puede ver el valor de $\tan t$.
+
+Sea $P(x, y)$ el punto terminal de $t$, con $x \neq 0$. La recta que pasa por el origen y por $P$ tiene pendiente $\frac{y}{x}$, que es $\tan t$. Por eso corta la recta $x = 1$ en el punto $(1, \tan t)$: desde el origen, avanza 1 y sube $\tan t$. La tangente de $t$ es la altura de ese corte, negativa si queda debajo del eje $x$.
+
+![La tangente como altura sobre la recta $x = 1$: a la izquierda, $t = \frac{\pi}{3}$; a la derecha, $t = \frac{3\pi}{4}$.](assets/l12_tangente.svg){#fig-l12-tangente width="100%" fig-alt="Dos paneles con la circunferencia unitaria en gris y la recta vertical x = 1 de rayas. A la izquierda, una recta sale del origen, pasa por el punto rojo P del primer cuadrante y llega a un punto negro de la recta x = 1, marcado (1, raíz de 3). Un segmento morado grueso, marcado tan t, sube de (1, 0) a ese punto. A la derecha, P está en el segundo cuadrante; la recta va de P al origen, sigue hacia el cuarto cuadrante y llega al punto negro (1, menos 1). El segmento morado, marcado tan t, baja de (1, 0) a ese punto."}
+
+La distancia del origen a ese corte también tiene nombre. Por la fórmula de la distancia y la segunda identidad pitagórica,
+
+$$
+\sqrt{1 + \tan^2 t} = \sqrt{\sec^2 t}
+$$
+
+y esa raíz es $\lvert \sec t \rvert$, el valor absoluto de la secante. La segunda identidad es, entonces, la fórmula de la distancia aplicada al punto $(1, \tan t)$.
+
+- **$t = \frac{\pi}{3}$**, con punto $\left(\frac{1}{2}, \frac{\sqrt{3}}{2}\right)$. Su recta corta a $x = 1$ en $(1, \sqrt{3})$, a distancia $\sqrt{1 + 3} = 2$ del origen. Y $\sec \frac{\pi}{3} = 2$.
+
+- **$t = \frac{3\pi}{4}$**, con punto $\left(-\frac{\sqrt{2}}{2}, \frac{\sqrt{2}}{2}\right)$, en el cuadrante II. Hay que prolongar la recta por el otro lado del origen, y corta a $x = 1$ en $(1, -1)$, a distancia $\sqrt{1 + 1} = \sqrt{2}$. La secante es negativa, $\sec \frac{3\pi}{4} = -\sqrt{2}$, y su valor absoluto es esa distancia.
+
+En $\frac{\pi}{2}$ la recta por el origen y el punto es vertical. Nunca corta a $x = 1$, y la tangente no está definida.
+
+## Errores comunes {#errores-comunes}
+
+- **Cambiar el seno por el coseno.** $\operatorname{sen} \frac{\pi}{6}$ es $\frac{1}{2}$, no $\frac{\sqrt{3}}{2}$. El seno es la altura, y el punto de $\frac{\pi}{6}$ está bajo: le toca el menor de los dos valores.
+
+- **Tomar la cosecante como recíproco del coseno.** $\csc \frac{\pi}{3}$ es $\frac{2\sqrt{3}}{3}$, el recíproco del seno. El valor 2 es el recíproco del coseno, y ese es el de la secante.
+
+- **Dejar la calculadora en modo de grados.** $\tan 1 \approx 1.557$; en modo de grados la pantalla muestra 0.01746. El número 1 está entre $\frac{\pi}{4}$ y $\frac{\pi}{3}$, así que su tangente está entre 1 y $\sqrt{3}$, y 0.01746 no puede ser.
+
+- **Sacar la raíz sin mirar el cuadrante.** Si $\operatorname{sen} t = \frac{3}{4}$ y el punto está en el cuadrante II, el coseno es $-\frac{\sqrt{7}}{4}$, no $\frac{\sqrt{7}}{4}$. La identidad da el cuadrado del coseno; el signo lo pone el cuadrante.
+
+## Pregunta frecuente {#pregunta-frecuente}
+
+**¿Para qué seis, si bastan dos?** Es verdad que con el seno y el coseno se pueden escribir las otras cuatro, y la calculadora solo trae teclas para tres. Tienen nombre porque esos cocientes aparecen solos. La tangente, por ejemplo, es la pendiente de la recta que va del origen a $P$, si la recta no es vertical. Y con los nombres las identidades quedan más cortas: compara $\tan^2 t + 1 = \sec^2 t$ con la misma igualdad escrita con senos y cosenos.
+
+No hacen falta seis tablas. Cuatro de las seis conviene aprenderlas como cocientes y recíprocos. De memoria hay que saber poco: el punto, la tabla y $x^2 + y^2 = 1$.
+
+## Ejercicios
+
+- En la [página de ejercicios](l12_exercises_funciones_trig_reales.qmd):
+    - [Del punto a las seis funciones](l12_exercises_funciones_trig_reales.qmd#sec-punto) (Ejercicios 1 a 3): los seis valores de un punto, un punto sobre una recta, y dos funciones con un mismo valor.
+    - [Dominio y signos](l12_exercises_funciones_trig_reales.qmd#sec-dominio-signos) (Ejercicios 4 a 6): los valores en los ejes, el cuadrante a partir de los signos, y dónde falla cada función.
+    - [Valores exactos y con la calculadora](l12_exercises_funciones_trig_reales.qmd#sec-valores) (Ejercicios 7 a 11): los cuatro pasos, números grandes y negativos, del valor a los números, los valores con la calculadora, y si un resultado copiado de la pantalla puede ser correcto.
+    - [Par, impar e identidades](l12_exercises_funciones_trig_reales.qmd#sec-identidades) (Ejercicios 12 a 16): los otros valores a partir de uno, los valores en $-t$, y la tercera identidad pitagórica.
+    - [Situaciones](l12_exercises_funciones_trig_reales.qmd#sec-situaciones) (Ejercicios 17 y 18): el reflector de una bicicleta, y una rampa y un techo.
+    - [Juicio](l12_exercises_funciones_trig_reales.qmd#sec-juicio) (Ejercicio 19): ocho afirmaciones.
+    - [Casos especiales y errores comunes](l12_exercises_funciones_trig_reales.qmd#sec-casos).
+- **Ejercicios del texto:** sección 5.2, impares 1-79.
+
+## Resumen
+
+En la tabla, $P(x, y)$ es el punto terminal de $t$ y $k$ es cualquier entero.
+
+| Idea | Notación | Qué dice |
+|---|---|---|
+| seno y coseno | ${\operatorname{sen} t = y}$, ${\cos t = x}$ | las coordenadas de $P$; definidos para todo $t$, entre $-1$ y 1 |
+| tangente | ${\tan t = \dfrac{y}{x}}$ | no está definida en ${\dfrac{\pi}{2} + k\pi}$, donde ${x = 0}$ |
+| cosecante | ${\csc t = \dfrac{1}{y}}$ | no está definida en ${k\pi}$, donde ${y = 0}$ |
+| secante | ${\sec t = \dfrac{1}{x}}$ | no está definida en ${\dfrac{\pi}{2} + k\pi}$, donde ${x = 0}$ |
+| cotangente | ${\cot t = \dfrac{x}{y}}$ | no está definida en ${k\pi}$, donde ${y = 0}$ |
+| signos | cuadrantes I, II, III, IV | positivas: en I, las seis; en II, $\operatorname{sen}$ y $\csc$; en III, $\tan$ y $\cot$; en IV, $\cos$ y $\sec$ |
+| valor exacto | vuelta, $\bar{t}$, signo y tabla | si $\bar{t}$ está en la tabla, el valor en $\bar{t}$ con el signo del cuadrante; en un eje, se lee del punto, si la función está definida |
+| calculadora | modo de radianes | tiene $\operatorname{sen}$, $\cos$ y $\tan$; $\csc$, $\sec$ y $\cot$ son ${1/\operatorname{sen} t}$, ${1/\cos t}$ y ${1/\tan t}$, donde los dos lados están definidos |
+| función par | ${f(-t) = f(t)}$ | $\cos$ y $\sec$ |
+| función impar | ${f(-t) = -f(t)}$ | $\operatorname{sen}$, $\tan$, $\csc$ y $\cot$ |
+| primera pitagórica | ${\operatorname{sen}^2 t + \cos^2 t = 1}$ | para todo $t$: es ${x^2 + y^2 = 1}$ |
+| segunda pitagórica | ${\tan^2 t + 1 = \sec^2 t}$ | si ${\cos t \neq 0}$ |
+| tercera pitagórica | ${1 + \cot^2 t = \csc^2 t}$ | si ${\operatorname{sen} t \neq 0}$ |
+| radio $R$ | ${\left(R\cos t, R\operatorname{sen} t\right)}$ | el lugar del número $t$ en una circunferencia de radio $R$ con centro en el origen |
+
+## Ideas clave
+
+- Si $P(x, y)$ es el punto terminal de $t$, entonces $\operatorname{sen} t = y$ y $\cos t = x$. Las otras cuatro son cocientes: $\tan t = \frac{y}{x}$, $\csc t = \frac{1}{y}$, $\sec t = \frac{1}{x}$ y $\cot t = \frac{x}{y}$. Cada una deja de estar definida donde su denominador es 0: $\tan$ y $\sec$ en $\frac{\pi}{2} + k\pi$, $\csc$ y $\cot$ en $k\pi$, con $k$ entero.
+- El valor exacto de una función en $t$ es el que tiene en el número de referencia $\bar{t}$, si $\bar{t}$ está en la tabla, con el signo del cuadrante. En I las seis son positivas; en II, solo $\operatorname{sen}$ y $\csc$; en III, solo $\tan$ y $\cot$; en IV, solo $\cos$ y $\sec$. En un eje, el valor se lee del punto, si la función está definida.
+- Para un número real, la calculadora va en modo de radianes. Tiene $\operatorname{sen}$, $\cos$ y $\tan$; las otras tres son recíprocas: $\csc t = \frac{1}{\operatorname{sen} t}$, $\sec t = \frac{1}{\cos t}$, $\cot t = \frac{1}{\tan t}$, donde los dos lados están definidos. Donde la tangente no está definida, la cotangente es 0. El cuadrante dice de antemano el signo.
+- Donde están definidas, el coseno y la secante valen lo mismo en $-t$ que en $t$: son pares. Las otras cuatro valen en $-t$ lo opuesto: son impares. De $x^2 + y^2 = 1$ sale $\operatorname{sen}^2 t + \cos^2 t = 1$, y de ahí, donde están definidas, $\tan^2 t + 1 = \sec^2 t$ y $1 + \cot^2 t = \csc^2 t$. Si $t$ no está en un eje, con un valor y el cuadrante se hallan los otros cinco.
+
+## Lecturas adicionales
+
+- **Texto del curso:** Stewart, Redlin y Watson, *Precálculo*, sexta edición, sección 5.2 (funciones trigonométricas de números reales).
