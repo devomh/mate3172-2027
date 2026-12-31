@@ -30,7 +30,7 @@
 - [L10 · Teorema del binomio](https://devomh.github.io/mate3172-2027/u02_sucesiones_series/l10_concept_teorema_binomio.md)
 - [L10 · Ejercicios](https://devomh.github.io/mate3172-2027/u02_sucesiones_series/l10_exercises_teorema_binomio.md)
 
-## Unidad III — Funciones trigonométricas de números reales (L11–L14)
+## Unidad III — Funciones trigonométricas de números reales (L11–L15)
 
 - [L11 · La circunferencia unitaria](https://devomh.github.io/mate3172-2027/u03_trig_numeros_reales/l11_concept_circulo_unitario.md)
 - [L11 · Ejercicios](https://devomh.github.io/mate3172-2027/u03_trig_numeros_reales/l11_exercises_circulo_unitario.md)
@@ -40,3 +40,5 @@
 - [L13 · Ejercicios](https://devomh.github.io/mate3172-2027/u03_trig_numeros_reales/l13_exercises_graficas_trig.md)
 - [L14 · Gráficas de tan, cot, csc y sec](https://devomh.github.io/mate3172-2027/u03_trig_numeros_reales/l14_concept_mas_graficas_trig.md)
 - [L14 · Ejercicios](https://devomh.github.io/mate3172-2027/u03_trig_numeros_reales/l14_exercises_mas_graficas_trig.md)
+- [L15 · Funciones trigonométricas inversas](https://devomh.github.io/mate3172-2027/u03_trig_numeros_reales/l15_concept_funciones_trig_inversas.md)
+- [L15 · Ejercicios](https://devomh.github.io/mate3172-2027/u03_trig_numeros_reales/l15_exercises_funciones_trig_inversas.md)

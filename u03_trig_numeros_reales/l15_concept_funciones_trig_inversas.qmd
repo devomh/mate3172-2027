@@ -1,0 +1,558 @@
+---
+title: "Funciones trigonométricas inversas"
+unit: "C"
+lesson: 15
+type: concept
+tags: [seno inverso, coseno inverso, tangente inversa, restringir el dominio, función inversa, composición, asíntota horizontal, despejar]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Objetivos de aprendizaje
+
+Al terminar esta lección podrás:
+
+- **Explicar** (a) por qué el seno, el coseno y la tangente necesitan un dominio restringido para tener inversa, y qué hace que un intervalo sirva; (b) el dominio, el rango y la gráfica de cada inversa, a partir de su función restringida. *(Comprender)*
+- **Hallar** un valor de $\operatorname{sen}^{-1}$, $\cos^{-1}$ o $\tan^{-1}$, o decir que no está definido: (a) exacto, con la tabla; (b) con la calculadora, comprobando que el número de la pantalla puede ser correcto. *(Aplicar)*
+- **Evaluar** una composición (a) de una función y su propia inversa, en los dos órdenes, decidiendo primero si se cancelan; (b) de una inversa y otra función. *(Analizar)*
+- **Despejar** en una fórmula lo que está dentro de su seno, su coseno o su tangente, y decir para qué números sirve el resultado. *(Aplicar)*
+- **Juzgar** (a) afirmaciones sobre las tres inversas; (b) si el número que da una inversa es el que pide una situación, y hallar el que pide. *(Evaluar)*
+
+> **Dónde encaja:** La [L14](l14_concept_mas_graficas_trig.qmd) calculó, con una tangente, a qué altura mira una cámara en cada segundo.
+> Esta lección hace el camino contrario: de la altura al segundo.
+
+> **Práctica:** [Ejercicios resueltos](l15_exercises_funciones_trig_inversas.qmd)
+
+> **En clase y después.** La clase recorre Por qué importa y las secciones de la 1 a la 4. Lo
+> marcado **Para leer después** amplía la lección. Los errores comunes, la pregunta frecuente y los
+> ejercicios son para repasar.
+
+## Por qué importa {#por-que-importa}
+
+**¿En qué segundo pasa la mirada por la punta?** La [cámara de la L14](l14_concept_mas_graficas_trig.qmd#c4-camara) está en el suelo, a 50 m de una torre vertical que mide 200 m de alto. Empieza a nivel y gira hacia arriba, siempre igual de rápido, hasta que a los 30 segundos mira directamente hacia arriba. En el segundo $x$ mira a una altura de $y$ metros:
+
+$$
+y = 50\tan \frac{\pi}{60}x
+$$
+
+En la L14 se daba el segundo, y la fórmula daba la altura. Ahora se da la altura, los 200 m de la punta, y se pide el segundo.
+
+![La altura a la que mira la cámara, y la altura de la torre.](assets/l15_torre.svg){#fig-l15-torre width="100%" fig-alt="Gráfica de y = 50 tan de pi sesentavos de x, en azul, con el tiempo de 0 a 30 segundos y la altura de 0 a 400 metros. La curva sale del origen y sube cada vez más rápido. Una recta horizontal marrón, de rayas, marca la altura de la torre, 200 metros. Desde donde corta la curva baja una línea vertical gris, de rayas, hasta el eje de los segundos, a la derecha del 20; debajo dice un signo de pregunta."}
+
+En la gráfica, el segundo que se pide está entre el 25 y el 26. Para decirlo mejor hace falta una función que vaya de la altura al segundo.
+
+La [L03](../u01_exponenciales_logaritmos/l03_concept_funciones_logaritmicas.qmd#c1-inversa) ya construyó una función así, para $a^x$: el logaritmo. Pero aquí hay un problema. La tangente completa repite sus alturas, y a una misma altura le tocan muchos números. ¿Cuál de ellos debe dar la función de vuelta? Las secciones 1 a 3 lo deciden para el seno, el coseno y la tangente, y la [sección 4](#c4-camara) contesta la pregunta de la cámara.
+
+## 1. El seno, de vuelta
+
+[]{#c1-pedazo}**Un pedazo que no repite.** Una función tiene inversa si es uno a uno: ninguna recta horizontal corta su gráfica más de una vez ([L03](../u01_exponenciales_logaritmos/l03_concept_funciones_logaritmicas.qmd#c1-inversa)). El seno no lo es. ¿Qué número tiene seno $\frac{\sqrt{2}}{2}$? Lo tiene $\frac{\pi}{4}$, y también $\frac{3\pi}{4}$, y una vuelta después del primero, $\frac{9\pi}{4}$. Hay muchos más: uno por cada corte de la recta de puntos con la curva.
+
+![La gráfica del seno y la recta $y = \frac{\sqrt{2}}{2}$. En trazo grueso, un pedazo que no repite ninguna altura.](assets/l15_seno_pedazo.svg){#fig-l15-seno-pedazo width="100%" fig-alt="Gráfica de y = sen x en azul fino, con x de menos 2 pi a 3 pi. El pedazo entre menos pi medios y pi medios está en trazo grueso y sube de menos 1 a 1. Una recta horizontal de puntos, a la altura raíz de 2 sobre 2, corta la curva en seis puntos negros; tres de ellos tienen su número marcado en el eje: pi cuartos, 3 pi cuartos y 9 pi cuartos. Solo uno de los seis, el de pi cuartos, está en el pedazo grueso."}
+
+La salida es quedarse con un pedazo de la gráfica. Eso es **restringir el dominio**: la misma función, con menos entradas. ¿Qué pedazo? Un intervalo sirve si cumple dos condiciones:
+
+1. en él, el seno no repite ningún valor;
+2. en él, el seno alcanza todos sus valores, de $-1$ a 1.
+
+Cada condición descarta intervalos:
+
+- En $\left[-\frac{\pi}{2}, \pi\right]$ el seno alcanza todas las alturas, pero repite: ahí están $\frac{\pi}{4}$ y $\frac{3\pi}{4}$. Falla la primera.
+
+- En $\left[0, \frac{\pi}{2}\right]$ el seno no repite, pero le faltan las alturas negativas. Falla la segunda.
+
+Entre $-\frac{\pi}{2}$ y $\frac{\pi}{2}$ el seno sube todo el camino, de $-1$ a 1. No repite y no le falta ninguna altura: ese intervalo sirve. Otros también servirían, pero todos usan este, por acuerdo. La función que queda es el **seno restringido**: $y = \operatorname{sen} x$ con $-\frac{\pi}{2} \leq x \leq \frac{\pi}{2}$.
+
+### El seno inverso {#c1-seno}
+
+El seno restringido es uno a uno, y tiene inversa. Se llama **seno inverso** y se escribe $\operatorname{sen}^{-1} x$. Se lee así: **el número entre $-\frac{\pi}{2}$ y $\frac{\pi}{2}$ cuyo seno es $x$.** En símbolos,
+
+$$
+\operatorname{sen}^{-1} x = y \iff \operatorname{sen} y = x \quad \text{y} \quad -\frac{\pi}{2} \leq y \leq \frac{\pi}{2}
+$$
+
+- **Dominio:** lo que entra es un seno, así que tiene que estar en $[-1, 1]$.
+- **Rango:** lo que sale es un número del intervalo, $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$. En esta página se llama *el intervalo de la inversa*.
+
+::: {.callout-important}
+**El $-1$ no es un exponente.** Es el mismo de $f^{-1}$: la marca de la función inversa. $\operatorname{sen}^{-1} x$ no es $\frac{1}{\operatorname{sen} x}$.
+:::
+
+**Un valor exacto** sale de la [tabla de la L12](l12_concept_funciones_trig_reales.qmd#c1-tabla), leída al revés: del valor al número. Con la entrada sin su signo, la tabla da un número de 0 a $\frac{\pi}{2}$. Si la entrada era negativa, la respuesta es el opuesto de ese número, porque [el seno es impar](l12_concept_funciones_trig_reales.qmd#c4-par-impar). Tres entradas:
+
+- $\frac{\sqrt{2}}{2}$ está entre $-1$ y 1. En la tabla, el número con ese seno es $\frac{\pi}{4}$, que está en el intervalo:
+
+$$
+\operatorname{sen}^{-1}\left(\frac{\sqrt{2}}{2}\right) = \frac{\pi}{4}
+$$
+
+- $-\frac{\sqrt{2}}{2}$ también está entre $-1$ y 1. Sin el signo, la tabla da $\frac{\pi}{4}$; con el signo, la respuesta es su opuesto:
+
+$$
+\operatorname{sen}^{-1}\left(-\frac{\sqrt{2}}{2}\right) = -\frac{\pi}{4}
+$$
+
+- $\frac{5}{4}$ es mayor que 1. Ningún número tiene ese seno, y $\operatorname{sen}^{-1}\left(\frac{5}{4}\right)$ no está definida.
+
+La comprobación se hace con el seno: $\operatorname{sen} \frac{\pi}{4} = \frac{\sqrt{2}}{2}$ y $\operatorname{sen}\left(-\frac{\pi}{4}\right) = -\frac{\sqrt{2}}{2}$. Pero no basta con ella. También $\frac{5\pi}{4}$ y $\frac{7\pi}{4}$ tienen seno $-\frac{\sqrt{2}}{2}$, y ninguno de los dos es la respuesta, porque están fuera del intervalo. Hay que mirar las dos cosas: el seno y el intervalo.
+
+Si dentro del seno inverso hay una expresión, esa expresión tiene que estar entre $-1$ y 1, incluidos los dos. $\operatorname{sen}^{-1}\left(3x\right)$, por ejemplo, está definida si $-1 \leq 3x \leq 1$, es decir, si $-\frac{1}{3} \leq x \leq \frac{1}{3}$. Con el logaritmo era parecido: lo de adentro [tenía que ser positivo](../u01_exponenciales_logaritmos/l03_concept_funciones_logaritmicas.qmd#c3-dominio).
+
+### La gráfica, reflejada {#c1-grafica}
+
+Si $(a, b)$ está en la gráfica del seno restringido, $(b, a)$ está en la del seno inverso. Cinco puntos del seno restringido:
+
+| $x$ | $-\dfrac{\pi}{2}$ | $-\dfrac{\pi}{4}$ | $0$ | $\dfrac{\pi}{4}$ | $\dfrac{\pi}{2}$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| $\operatorname{sen} x$ | $-1$ | $-\dfrac{\sqrt{2}}{2}$ | $0$ | $\dfrac{\sqrt{2}}{2}$ | $1$ |
+
+Con las filas intercambiadas, cinco puntos del seno inverso:
+
+| $x$ | $-1$ | $-\dfrac{\sqrt{2}}{2}$ | $0$ | $\dfrac{\sqrt{2}}{2}$ | $1$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| $\operatorname{sen}^{-1} x$ | $-\dfrac{\pi}{2}$ | $-\dfrac{\pi}{4}$ | $0$ | $\dfrac{\pi}{4}$ | $\dfrac{\pi}{2}$ |
+
+La gráfica entera se refleja en la recta $y = x$, como pasó con [la del logaritmo](../u01_exponenciales_logaritmos/l03_concept_funciones_logaritmicas.qmd#c2-reflejo).
+
+![El seno restringido (azul) y el seno inverso (rojo), reflejados en $y = x$.](assets/l15_seno_inverso.svg){#fig-l15-seno-inverso width="100%" fig-alt="Los dos ejes van de menos 2 a 2, con la misma escala. En azul, el seno restringido sube del punto (menos pi medios, menos 1) al punto (pi medios, 1). En rojo, el seno inverso sube del punto (menos 1, menos pi medios) al punto (1, pi medios). Las dos curvas pasan por el origen y son el reflejo una de la otra en la recta gris de rayas y = x. Cada una tiene cinco puntos negros."}
+
+La gráfica del seno inverso sube todo el camino, de $-\frac{\pi}{2}$ a $\frac{\pi}{2}$, y termina a los dos lados: fuera de $[-1, 1]$ no hay gráfica. También es simétrica respecto al origen, como la del seno restringido. Para todo $x$ de $[-1, 1]$,
+
+$$
+\operatorname{sen}^{-1}\left(-x\right) = -\operatorname{sen}^{-1} x
+$$
+
+Es lo que se usó con $-\frac{\sqrt{2}}{2}$: con la entrada opuesta sale el número opuesto.
+
+## 2. Coseno, tangente y calculadora
+
+[]{#c2-coseno}**El coseno inverso.** Para el coseno no sirve el intervalo del seno. El coseno es par, así que ahí repite: $-\frac{\pi}{3}$ y $\frac{\pi}{3}$ tienen el mismo coseno. Y tampoco alcanza todos sus valores, porque ahí nunca es negativo. En cambio, de 0 a $\pi$ el coseno baja todo el camino, de 1 a $-1$. Ese es el intervalo del **coseno restringido**.
+
+Su inversa es el **coseno inverso**: $\cos^{-1} x$ es el número entre 0 y $\pi$ cuyo coseno es $x$. En símbolos,
+
+$$
+\cos^{-1} x = y \iff \cos y = x \quad \text{y} \quad 0 \leq y \leq \pi
+$$
+
+Su dominio es $[-1, 1]$ y su rango, $[0, \pi]$.
+
+La circunferencia unitaria muestra por qué los intervalos son distintos. El seno es la altura del punto terminal, y en la mitad derecha cada altura sale una sola vez. El coseno es la primera coordenada, y cada una sale una sola vez en la mitad de arriba.
+
+![Las mitades de la circunferencia que usan el seno inverso y el coseno inverso.](assets/l15_mitades.svg){#fig-l15-mitades width="100%" fig-alt="Dos circunferencias unitarias con sus ejes. En la de la izquierda, la mitad derecha está en trazo grueso azul, con el nombre sen a la menos 1; sus extremos dicen menos pi medios, abajo, y pi medios, arriba. Un punto de esa mitad, a la altura menos raíz de 2 sobre 2, dice menos pi cuartos. En la de la derecha, la mitad de arriba está en trazo grueso azul, con el nombre cos a la menos 1; sus extremos dicen 0, a la derecha, y pi, a la izquierda. Un punto de esa mitad, con primera coordenada menos raíz de 2 sobre 2, dice 3 pi cuartos."}
+
+**Con una entrada negativa** el coseno inverso no hace lo mismo que el seno inverso. El número $\pi - t$ tiene el coseno opuesto al de $t$ ([L11](l11_concept_circulo_unitario.qmd#c4-simetria)). Por eso la respuesta es $\pi$ menos el número de la tabla, y nunca es un número negativo. Con las dos entradas de antes:
+
+$$
+\cos^{-1}\left(\frac{\sqrt{2}}{2}\right) = \frac{\pi}{4}
+$$
+
+$$
+\begin{aligned}
+\cos^{-1}\left(-\frac{\sqrt{2}}{2}\right) &= \pi - \frac{\pi}{4} \\[6pt]
+&= \frac{3\pi}{4}
+\end{aligned}
+$$
+
+Con la primera entrada, el seno inverso y el coseno inverso dan el mismo número. Con la segunda no: uno da $-\frac{\pi}{4}$ y el otro, $\frac{3\pi}{4}$. Para el coseno inverso, $-\frac{\pi}{4}$ no puede ser, porque su coseno es positivo. Tampoco $\frac{5\pi}{4}$: tiene el coseno que se busca, pero está fuera de $[0, \pi]$.
+
+La gráfica se halla como la del seno inverso, con los puntos volteados. Cinco puntos del coseno restringido,
+
+| $x$ | $0$ | $\dfrac{\pi}{4}$ | $\dfrac{\pi}{2}$ | $\dfrac{3\pi}{4}$ | $\pi$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| $\cos x$ | $1$ | $\dfrac{\sqrt{2}}{2}$ | $0$ | $-\dfrac{\sqrt{2}}{2}$ | $-1$ |
+
+y los mismos, con las filas intercambiadas:
+
+| $x$ | $1$ | $\dfrac{\sqrt{2}}{2}$ | $0$ | $-\dfrac{\sqrt{2}}{2}$ | $-1$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| $\cos^{-1} x$ | $0$ | $\dfrac{\pi}{4}$ | $\dfrac{\pi}{2}$ | $\dfrac{3\pi}{4}$ | $\pi$ |
+
+![El coseno restringido (azul) y el coseno inverso (rojo), reflejados en $y = x$.](assets/l15_coseno_inverso.svg){#fig-l15-coseno-inverso width="100%" fig-alt="Los dos ejes van de menos 3 medios a 7 medios, con la misma escala. En azul, el coseno restringido baja del punto (0, 1) al punto (pi, menos 1). En rojo, el coseno inverso baja del punto (menos 1, pi) al punto (1, 0). Son el reflejo una de la otra en la recta gris de rayas y = x. Cada curva tiene cinco puntos negros."}
+
+El coseno inverso baja todo el camino: de $\pi$, con $x = -1$, a 0, con $x = 1$. Su gráfica nunca pasa por debajo del eje $x$.
+
+### La tangente inversa {#c2-tangente}
+
+Entre dos asíntotas seguidas la tangente [sube y toma todas las alturas](l14_concept_mas_graficas_trig.qmd#c1-tangente). El pedazo entre $-\frac{\pi}{2}$ y $\frac{\pi}{2}$, sin los extremos, sirve: es la **tangente restringida**. Su inversa es la **tangente inversa**: $\tan^{-1} x$ es el número entre $-\frac{\pi}{2}$ y $\frac{\pi}{2}$ cuya tangente es $x$. En símbolos,
+
+$$
+\tan^{-1} x = y \iff \tan y = x \quad \text{y} \quad -\frac{\pi}{2} < y < \frac{\pi}{2}
+$$
+
+Cualquier número es la tangente de alguno, así que su dominio son todos los números reales. Su rango es $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$, sin los extremos, donde la tangente no está definida.
+
+La tangente es impar, y con una entrada negativa sale el opuesto, como en el seno inverso:
+
+$$
+\tan^{-1}\left(\frac{\sqrt{3}}{3}\right) = \frac{\pi}{6}
+$$
+
+$$
+\tan^{-1}\left(-1\right) = -\frac{\pi}{4}
+$$
+
+La tangente de $\frac{3\pi}{4}$ también es $-1$, pero $\frac{3\pi}{4}$ está fuera del intervalo.
+
+![La tangente restringida (azul) y la tangente inversa (rojo), con sus asíntotas.](assets/l15_tangente_inversa.svg){#fig-l15-tangente-inversa width="100%" fig-alt="Los dos ejes van de menos 5 a 5, con la misma escala. En azul, la tangente restringida sube entre las rectas verticales de rayas x = menos pi medios y x = pi medios. En rojo, la tangente inversa sube despacio, de izquierda a derecha, entre las rectas horizontales de rayas y = menos pi medios y y = pi medios. Son el reflejo una de la otra en la recta gris de rayas y = x. La curva roja tiene tres puntos negros: (menos 1, menos pi cuartos), el origen y (1, pi cuartos)."}
+
+Al reflejar la gráfica en $y = x$, las dos asíntotas verticales pasan a ser horizontales:
+
+$$
+\tan^{-1} x \to \frac{\pi}{2} \quad \text{cuando} \quad x \to \infty
+$$
+
+$$
+\tan^{-1} x \to -\frac{\pi}{2} \quad \text{cuando} \quad x \to -\infty
+$$
+
+Con números se ve cómo se acerca. (En esta página, un valor redondeado lleva un número fijo de cifras significativas: aquí, 4.)
+
+| $x$ | 8 | 80 | 800 |
+|---|---|---|---|
+| $\tan^{-1} x$ | 1.446 | 1.558 | 1.570 |
+
+Redondeado, $\frac{\pi}{2}$ es 1.571. La tangente inversa se acerca a $\frac{\pi}{2}$ tanto como se quiera, y nunca llega.
+
+### Con la calculadora {#c2-calculadora}
+
+La mayoría de las entradas no está en la tabla. La calculadora tiene una tecla para cada inversa; suele ser la segunda función de la tecla del seno, del coseno o de la tangente.
+
+**Primero, el modo.** La calculadora tiene que estar en [modo de radianes](l12_concept_funciones_trig_reales.qmd#c3-calculadora). La prueba es $\operatorname{sen}^{-1}\left(0.5\right)$: en modo de radianes la pantalla dice 0.5236, y en modo de grados, 30.
+
+**Después, el número.** Dos preguntas dicen si puede ser correcto:
+
+1. ¿Está en el intervalo de esa inversa?
+2. La función, aplicada a él, ¿devuelve la entrada?
+
+| Entrada | Inversa | Pantalla | ¿En el intervalo? |
+|---|---|---|---|
+| $0.8$ | $\operatorname{sen}^{-1}$ | 0.9273 | sí, entre $-\frac{\pi}{2}$ y $\frac{\pi}{2}$ |
+| $-0.25$ | $\cos^{-1}$ | 1.823 | sí, entre 0 y $\pi$ |
+
+El segundo número es mayor que $\frac{\pi}{2}$, como tiene que ser, porque su entrada es negativa. La segunda pregunta, con el primero:
+
+$$
+\operatorname{sen}\left(0.9273\right) \approx 0.8000
+$$
+
+Estas dos preguntas no reemplazan la prueba del modo. En modo de grados, con la entrada 0.01, la tecla del seno inverso da 0.5730. Ese número está en el intervalo, y la tecla del seno, en el mismo modo, devuelve 0.01. Pasa las dos preguntas y está mal.
+
+Dos avisos más:
+
+- **$\operatorname{sen}^{-1} x$ no es $\frac{1}{\operatorname{sen} x}$,** que es $\csc x$. Con la misma entrada, 0.8, $\frac{1}{\operatorname{sen} x}$ da 1.394, no 0.9273.
+- **Con la entrada 1.2,** las teclas de $\operatorname{sen}^{-1}$ y de $\cos^{-1}$ dan un mensaje de error. No es una falla de la calculadora: 1.2 es mayor que 1, y ninguna de las dos está definida ahí.
+
+## 3. Una función y después otra
+
+[]{#c3-ida}**Primero la inversa.** ¿Cuánto es $\operatorname{sen}\left(\operatorname{sen}^{-1} x\right)$? Lo de adentro es el número cuyo seno es $x$. Su seno, entonces, es $x$. La función y su inversa **se cancelan**, para todo $x$ del dominio de la inversa:
+
+$$
+\operatorname{sen}\left(\operatorname{sen}^{-1} x\right) = x \quad \text{si } -1 \leq x \leq 1
+$$
+
+$$
+\cos\left(\cos^{-1} x\right) = x \quad \text{si } -1 \leq x \leq 1
+$$
+
+$$
+\tan\left(\tan^{-1} x\right) = x \quad \text{para todo número real } x
+$$
+
+- $\operatorname{sen}\left(\operatorname{sen}^{-1}\left(0.3\right)\right) = 0.3$, sin calculadora, porque 0.3 está entre $-1$ y 1.
+- $\tan\left(\tan^{-1}\left(12\right)\right) = 12$. A la tangente inversa le sirve cualquier número.
+- En $\operatorname{sen}\left(\operatorname{sen}^{-1}\left(1.3\right)\right)$ no se cancelan. Lo de adentro no está definido, porque 1.3 es mayor que 1, y entonces la expresión completa tampoco.
+
+### Primero la función {#c3-vuelta}
+
+En el otro orden, $\operatorname{sen}^{-1}\left(\operatorname{sen} x\right)$, no hay problema con el dominio: el seno de cualquier número está entre $-1$ y 1. La expresión está definida para todo $x$. Pero el resultado lo da el seno inverso, y siempre es un número de $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$.
+
+- Si $x$ está en ese intervalo, el resultado es $x$.
+- Si no lo está, el resultado no puede ser $x$: es el número del intervalo que tiene el mismo seno que $x$.
+
+Con el coseno y la tangente pasa lo mismo, cada uno con su intervalo:
+
+$$
+\operatorname{sen}^{-1}\left(\operatorname{sen} x\right) = x \quad \text{si } -\frac{\pi}{2} \leq x \leq \frac{\pi}{2}
+$$
+
+$$
+\cos^{-1}\left(\cos x\right) = x \quad \text{si } 0 \leq x \leq \pi
+$$
+
+$$
+\tan^{-1}\left(\tan x\right) = x \quad \text{si } -\frac{\pi}{2} < x < \frac{\pi}{2}
+$$
+
+La de la tangente está definida solo donde lo está la tangente.
+
+::: {.callout-important}
+**Antes de cancelar, mira cuál va adentro.** Si va adentro la inversa, pregunta si el número está en su dominio. Si va adentro la función, pregunta si está en el intervalo de la inversa.
+:::
+
+Cuando $x$ no está en el intervalo, hay dos maneras de hallar el resultado:
+
+- **Con la tabla:** el valor de adentro, y después la inversa.
+- **Sin la tabla,** con las [simetrías de la circunferencia](l11_concept_circulo_unitario.qmd#c4-simetria): $\pi - x$ tiene el mismo seno que $x$, y $-x$ tiene el mismo coseno. Una vuelta no cambia ni el seno ni el coseno, y media vuelta no cambia la tangente.
+
+**Ejemplo 1.** El número $\frac{3\pi}{4}$ no está en el intervalo del seno inverso. Con la tabla:
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(\operatorname{sen} \frac{3\pi}{4}\right) &= \operatorname{sen}^{-1}\left(\frac{\sqrt{2}}{2}\right) \\[6pt]
+&= \frac{\pi}{4}
+\end{aligned}
+$$
+
+Sin la tabla sale lo mismo: $\pi - \frac{3\pi}{4} = \frac{\pi}{4}$, que tiene el mismo seno y sí está en el intervalo.
+
+**Ejemplo 2.** El número $\frac{5\pi}{4}$ es mayor que $\pi$, y no está en el intervalo del coseno inverso:
+
+$$
+\begin{aligned}
+\cos^{-1}\left(\cos \frac{5\pi}{4}\right) &= \cos^{-1}\left(-\frac{\sqrt{2}}{2}\right) \\[6pt]
+&= \frac{3\pi}{4}
+\end{aligned}
+$$
+
+Sin la tabla: $-\frac{5\pi}{4}$ tiene el mismo coseno, y una vuelta después está $2\pi - \frac{5\pi}{4} = \frac{3\pi}{4}$, dentro del intervalo.
+
+**Ejemplo 3.** El 2 no está en la tabla, pero no hace falta. Está entre $\frac{\pi}{2}$ y $\pi$, así que de los tres intervalos solo está en el del coseno.
+
+- Con el coseno se cancelan: $\cos^{-1}\left(\cos 2\right) = 2$.
+- Con el seno, no. El número $\pi - 2$ tiene el mismo seno que 2 y está en el intervalo:
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(\operatorname{sen} 2\right) &= \pi - 2 \\
+&\approx 1.142
+\end{aligned}
+$$
+
+- Con la tangente, tampoco. Media vuelta antes, en $2 - \pi$, la tangente es la misma, y ese número está en el intervalo:
+
+$$
+\begin{aligned}
+\tan^{-1}\left(\tan 2\right) &= 2 - \pi \\
+&\approx -1.142
+\end{aligned}
+$$
+
+![Los números 2 y $\pi - 2$ tienen el mismo seno.](assets/l15_vuelta.svg){#fig-l15-vuelta width="100%" fig-alt="Gráfica de y = sen x en azul, con x de menos pi medios a 3 pi medios. El pedazo entre menos pi medios y pi medios está en trazo grueso. Una línea horizontal de puntos une dos puntos negros de la curva a la misma altura: el de x = pi menos 2, en el pedazo grueso, y el de x = 2, fuera de él, a la derecha de pi medios."}
+
+La figura muestra el caso del seno. Desde el punto de $x = 2$, la línea de puntos va, a la misma altura, hasta el pedazo grueso, y lo encuentra en $\pi - 2$.
+
+### Dos funciones distintas {#c3-mezclar}
+
+Si las dos funciones no son una la inversa de la otra, no hay nada que cancelar. Se evalúa **de adentro hacia afuera**, y en cada paso se pregunta si el valor está definido.
+
+Cuando la inversa va adentro, da un número de su intervalo, y la otra función se evalúa ahí con la tabla y [el cuadrante](l12_concept_funciones_trig_reales.qmd#c2-signos). El intervalo y el signo de la entrada deciden el cuadrante:
+
+- con una entrada positiva, las tres inversas dan un número del cuadrante I;
+- con una negativa, el seno inverso y la tangente inversa dan uno del cuadrante IV, y el coseno inverso, uno del cuadrante II.
+
+El cuadrante decide el signo del resultado. Quedan aparte la entrada 0 y las que dan un extremo del intervalo: ahí el punto terminal está en un eje, y no hay cuadrante.
+
+**Ejemplo 1.** La entrada es negativa, y el coseno inverso da un número del cuadrante II, donde la tangente es negativa:
+
+$$
+\begin{aligned}
+\tan\left(\cos^{-1}\left(-\frac{\sqrt{2}}{2}\right)\right) &= \tan \frac{3\pi}{4} \\[6pt]
+&= -1
+\end{aligned}
+$$
+
+**Ejemplo 2.** Aquí la inversa va afuera. El seno de $\frac{5\pi}{4}$ está en el dominio del coseno inverso:
+
+$$
+\begin{aligned}
+\cos^{-1}\left(\operatorname{sen} \frac{5\pi}{4}\right) &= \cos^{-1}\left(-\frac{\sqrt{2}}{2}\right) \\[6pt]
+&= \frac{3\pi}{4}
+\end{aligned}
+$$
+
+**Ejemplo 3.** En $\tan\left(\operatorname{sen}^{-1}\left(1\right)\right)$, lo de adentro sí está definido: $\operatorname{sen}^{-1}\left(1\right) = \frac{\pi}{2}$, un extremo del intervalo. Pero en $\frac{\pi}{2}$ la tangente no está definida, y la expresión completa tampoco.
+
+## 4. El número que pide la situación
+
+[]{#c4-camara}**La punta de la torre: la respuesta.** La cámara del [comienzo](#por-que-importa) mira a una altura de $50\tan \frac{\pi}{60}x$ metros, y la punta está a 200 m. Primero se deja sola la tangente:
+
+$$
+\begin{aligned}
+50\tan \frac{\pi}{60}x &= 200 \\[6pt]
+\tan \frac{\pi}{60}x &= 4
+\end{aligned}
+$$
+
+¿Se puede aplicar ahora la tangente inversa? La mirada pasa por la punta antes del segundo 30, y para $0 \leq x < 30$ se tiene $0 \leq \frac{\pi}{60}x < \frac{\pi}{2}$. Lo de adentro está en el intervalo de la tangente inversa, así que sí:
+
+$$
+\begin{aligned}
+\frac{\pi}{60}x &= \tan^{-1}\left(4\right) \\[6pt]
+x &= \frac{60}{\pi}\tan^{-1}\left(4\right) \\[6pt]
+&\approx 25.32
+\end{aligned}
+$$
+
+La mirada pasa por la punta en el segundo 25.32, entre el 25 y el 26, como decía la gráfica. En el camino, $\tan^{-1}\left(4\right) \approx 1.326$. Se redondea una sola vez, al final, con el número completo en la calculadora.
+
+**Con cualquier altura.** Los mismos pasos sirven para una altura $y \geq 0$ cualquiera, y dan el segundo en que la cámara mira a ella:
+
+$$
+x = \frac{60}{\pi}\tan^{-1}\left(\frac{y}{50}\right)
+$$
+
+Esta es la inversa de la función de la L14: aquella iba de segundos a metros, y esta va de metros a segundos. Las letras no se intercambian, porque tienen unidades: $x$ sigue en segundos, y $y$, en metros. En una pared tan alta como haga falta:
+
+| altura, en metros | 100 | 400 | 1000 |
+|---|---|---|---|
+| segundo | 21.14 | 27.62 | 29.05 |
+
+![El segundo en que la cámara mira a cada altura.](assets/l15_camara.svg){#fig-l15-camara width="100%" fig-alt="Gráfica en rojo de x = 60 sobre pi por la tangente inversa de y sobre 50, con los metros en el eje horizontal, de 0 a 1000, y los segundos en el vertical, de 0 a 35. La curva sale del origen, sube rápido al principio y cada vez más despacio después, por debajo de la recta horizontal de rayas x = 30. Tiene cuatro puntos negros, en las alturas 100, 200, 400 y 1000 metros."}
+
+Mientras más alto está el punto, más se acerca el segundo a 30, sin llegar. La asíntota horizontal de esta curva es la vertical de la L14, reflejada.
+
+**La inversa de una función sin unidades.** Si $f$ es uno a uno y sus letras no tienen unidades, se escribe $f(y) = x$, con $y$ en el dominio de $f$: es [lo que dice $f^{-1}(x) = y$](../u01_exponenciales_logaritmos/l03_concept_funciones_logaritmicas.qmd#c1-inversa). Después se despeja $y$. Lo que sale es $f^{-1}(x)$, y sirve para los $x$ del rango de $f$. El [Ejercicio 12 de la página de ejercicios](l15_exercises_funciones_trig_inversas.qmd#ejercicio-12-intermedio) lo hace, en (a), (b) y (d), con tres curvas cambiadas.
+
+### Cuando la situación pide otro número {#c4-otro}
+
+Una boya sube y baja con las olas. A los $x$ segundos está a $y$ centímetros de su nivel medio:
+
+$$
+y = 40\operatorname{sen} \frac{\pi}{3}x
+$$
+
+Una altura negativa queda por debajo del nivel medio. El período es $2\pi \div \frac{\pi}{3} = 6$ segundos. **¿En qué segundo baja la boya por primera vez por la altura de 25 cm?**
+
+Primero se deja solo el seno:
+
+$$
+\begin{aligned}
+40\operatorname{sen} \frac{\pi}{3}x &= 25 \\[6pt]
+\operatorname{sen} \frac{\pi}{3}x &= 0.625
+\end{aligned}
+$$
+
+El seno inverso da un número, $t = \operatorname{sen}^{-1}\left(0.625\right) \approx 0.6751$. Si $\frac{\pi}{3}x$ es ese número, $x = \frac{3}{\pi}t \approx 0.6447$. Pero en ese segundo la boya va **subiendo**: $t$ está entre $-\frac{\pi}{2}$ y $\frac{\pi}{2}$, donde el seno sube. La pregunta pide otro número, con el mismo seno, que no está en el intervalo de la inversa.
+
+Las simetrías de la circunferencia ([L11](l11_concept_circulo_unitario.qmd#c4-simetria)) lo dan a partir de $t$. Una sirve para el seno y la otra, para el coseno:
+
+$$
+\operatorname{sen}\left(\pi - t\right) = \operatorname{sen} t
+$$
+
+$$
+\cos\left(-t\right) = \cos t
+$$
+
+Cuando la boya baja, entonces, $\frac{\pi}{3}x$ es $\pi - t$:
+
+$$
+\begin{aligned}
+x &= \frac{3}{\pi}\left(\pi - \operatorname{sen}^{-1}\left(0.625\right)\right) \\[6pt]
+&= 3 - \frac{3}{\pi}\operatorname{sen}^{-1}\left(0.625\right) \\[6pt]
+&\approx 2.355
+\end{aligned}
+$$
+
+La boya baja por primera vez por los 25 cm en el segundo 2.355.
+
+![La altura de la boya en un período. Pasa por 25 cm dos veces: una subiendo y otra bajando.](assets/l15_boya.svg){#fig-l15-boya width="100%" fig-alt="Gráfica de y = 40 sen de pi tercios de x, en azul, con el tiempo de 0 a 6 segundos y la altura de menos 45 a 45 centímetros. Una recta horizontal de rayas, a la altura 25, corta la curva en dos puntos negros. Al lado del primero, donde la curva sube, hay una flecha hacia arriba; al lado del segundo, donde la curva baja, hay una flecha hacia abajo. De cada punto baja una línea vertical gris, de rayas, hasta el eje de los segundos, con su segundo debajo: 0.6447 y 2.355."}
+
+La fórmula tiene las dos respuestas, y no dice cuál se pide. Lo dice la situación: la palabra *baja*. Un período después, 6 segundos más tarde, las dos se repiten.
+
+::: {.callout-important}
+**La inversa da un solo número.** Antes de contestar, pregunta si es el que pide la situación. Si no lo es, hállalo a partir de él: con $\pi - t$ para el seno, con $-t$ para el coseno, o un período después.
+:::
+
+**Por debajo del nivel medio.** ¿En qué segundo sube la boya por primera vez por la altura de $-25$ cm? Ahora el seno es $-0.625$, y la inversa lleva a
+
+$$
+\frac{3}{\pi}\operatorname{sen}^{-1}\left(-0.625\right) \approx -0.6447
+$$
+
+Ahí el seno sube, como se pide, pero ese segundo es anterior al comienzo. Un período después la boya vuelve a hacer lo mismo:
+
+$$
+6 + \frac{3}{\pi}\operatorname{sen}^{-1}\left(-0.625\right) \approx 5.355
+$$
+
+La respuesta es el segundo 5.355. Antes, en el segundo 3.645, la boya ya había pasado por esa altura, pero bajando.
+
+## Para leer después {#leer-despues}
+
+### ¿Y con otro intervalo?
+
+El intervalo del seno inverso es un acuerdo. En $\left[\frac{\pi}{2}, \frac{3\pi}{2}\right]$ el seno baja todo el camino, de 1 a $-1$: no repite y no le falta ninguna altura. También sirve, y da otra inversa. Llámala $g$.
+
+¿Cuánto vale $g(x)$? Si $y = \operatorname{sen}^{-1} x$, el número $\pi - y$ tiene el mismo seno. Además está en el intervalo nuevo: cuando $y$ va de $-\frac{\pi}{2}$ a $\frac{\pi}{2}$, $\pi - y$ va de $\frac{3\pi}{2}$ a $\frac{\pi}{2}$. Entonces
+
+$$
+g(x) = \pi - \operatorname{sen}^{-1} x
+$$
+
+Con $\frac{\sqrt{2}}{2}$, el seno inverso da $\frac{\pi}{4}$, y $g$ da otro número con el mismo seno:
+
+$$
+\begin{aligned}
+g\left(\frac{\sqrt{2}}{2}\right) &= \pi - \frac{\pi}{4} \\[6pt]
+&= \frac{3\pi}{4}
+\end{aligned}
+$$
+
+Las dos inversas tienen el mismo dominio, $[-1, 1]$, y distinto rango. El seno inverso sube, y $g$ baja.
+
+¿Por qué se usa la primera? Su intervalo tiene el 0 y los números pequeños que lo rodean, positivos y negativos. Con ella, a la entrada 0 le toca el 0; con $g$, le toca $\pi$. Y es la de la tecla de la calculadora. Lo que importa es el acuerdo: con un mismo intervalo, todos escriben el mismo número.
+
+## Errores comunes {#errores-comunes}
+
+- **Leer $\operatorname{sen}^{-1} x$ como $\frac{1}{\operatorname{sen} x}$.** Con la entrada 0.8, el seno inverso es 0.9273. El otro número, 1.394, es $\csc x$, el recíproco del seno.
+
+- **Dar un número con el seno correcto, pero fuera del intervalo.** $\operatorname{sen}^{-1}\left(-\frac{\sqrt{2}}{2}\right)$ es $-\frac{\pi}{4}$, no $\frac{5\pi}{4}$. Los dos tienen el mismo seno, y solo el primero está entre $-\frac{\pi}{2}$ y $\frac{\pi}{2}$.
+
+- **Cancelar sin mirar el intervalo.** $\cos^{-1}\left(\cos \frac{5\pi}{4}\right)$ no es $\frac{5\pi}{4}$, que es mayor que $\pi$. Es $\frac{3\pi}{4}$, el número de $[0, \pi]$ con el mismo coseno.
+
+- **Escribir $-\cos^{-1} x$ en lugar de $\cos^{-1}\left(-x\right)$,** como si el coseno fuera impar. $\cos^{-1}\left(-\frac{\sqrt{2}}{2}\right)$ es $\frac{3\pi}{4}$, no $-\frac{\pi}{4}$. El coseno inverso nunca da un número negativo.
+
+## Pregunta frecuente {#pregunta-frecuente}
+
+**¿Por qué el 2 es un exponente y el $-1$ no?** En $\operatorname{sen}^2 x = \left(\operatorname{sen} x\right)^2$ el 2 es una potencia del valor, como en la [L12](l12_concept_funciones_trig_reales.qmd). El $-1$ es la excepción: es la marca de la función inversa, como en $f^{-1}$. No hace falta como exponente, porque el recíproco del seno ya tiene su propio nombre, $\csc x$.
+
+La tecla de la calculadora suele decir $\sin^{-1}$. En algunos lenguajes de programación la función se llama `asin`, y las otras dos, `acos` y `atan`.
+
+Algunos libros llaman *arcoseno*, *arcocoseno* y *arcotangente* a estas tres funciones. Son las mismas.   
+
+## Ejercicios
+
+- En la [página de ejercicios](l15_exercises_funciones_trig_inversas.qmd):
+    - [El intervalo y la gráfica](l15_exercises_funciones_trig_inversas.qmd#sec-intervalo) (Ejercicios 1 a 3): si un intervalo sirve, puntos reflejados, y dominio y rango.
+    - [Valores](l15_exercises_funciones_trig_inversas.qmd#sec-valores) (Ejercicios 4 a 7): del valor al número, operar con inversas, si puede ser lo que dice la pantalla, y el coseno inverso de un opuesto.
+    - [Una función y después otra](l15_exercises_funciones_trig_inversas.qmd#sec-componer) (Ejercicios 8 a 11): si se cancelan, sin la tabla, de adentro hacia afuera, y una regla para todo un intervalo.
+    - [Despejar y situaciones](l15_exercises_funciones_trig_inversas.qmd#sec-situaciones) (Ejercicios 12 a 14): la inversa de una curva cambiada, la distancia que enfoca la cámara, y las horas de luz.
+    - [Juicio](l15_exercises_funciones_trig_inversas.qmd#sec-juicio) (Ejercicio 15): ocho afirmaciones.
+    - [Casos especiales y errores comunes](l15_exercises_funciones_trig_inversas.qmd#sec-casos).
+- **Ejercicios del texto:** sección 5.5, impares 1-43.
+
+## Resumen
+
+La columna *Con $x$ negativo* dice qué se hace con el número que da la tabla para la entrada sin su signo. La columna *Se cancelan* dice para qué $x$ la inversa de la función de $x$ da $x$.
+
+| Función | Dominio | Rango | Con $x$ negativo | Se cancelan |
+|---|---|---|---|---|
+| $\operatorname{sen}^{-1} x$ | $[-1, 1]$ | ${\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]}$ | su opuesto | ${-\frac{\pi}{2} \leq x \leq \frac{\pi}{2}}$ |
+| $\cos^{-1} x$ | $[-1, 1]$ | $[0, \pi]$ | $\pi$ menos ese número | ${0 \leq x \leq \pi}$ |
+| $\tan^{-1} x$ | todos los números reales | ${\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)}$ | su opuesto | ${-\frac{\pi}{2} < x < \frac{\pi}{2}}$ |
+
+- **En el otro orden,** con la inversa adentro, se cancelan para todo $x$ del dominio de la inversa.
+
+- **Si la situación pide otro número:** $\pi - y$ tiene el mismo seno que $y$, y $-y$ tiene el mismo coseno que $y$.
+
+## Ideas clave
+
+- El seno, el coseno y la tangente repiten sus valores, y por eso no tienen inversa en todo su dominio. Cada una se restringe a un intervalo en que no repite ningún valor y alcanza todos los de su rango: $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$ el seno, $[0, \pi]$ el coseno y $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ la tangente. Ese intervalo es el rango de la inversa.
+- $\operatorname{sen}^{-1} x$ es el número de su intervalo cuyo seno es $x$, y lo mismo $\cos^{-1} x$ con el coseno y $\tan^{-1} x$ con la tangente. Con un $x$ negativo de su dominio, el seno inverso y la tangente inversa dan un número negativo; el coseno inverso, uno mayor que $\frac{\pi}{2}$. Si $x > 1$ o $x < -1$, ni $\operatorname{sen}^{-1} x$ ni $\cos^{-1} x$ están definidas.
+- $\operatorname{sen}\left(\operatorname{sen}^{-1} x\right) = x$ siempre que $-1 \leq x \leq 1$. En cambio, $\operatorname{sen}^{-1}\left(\operatorname{sen} x\right) = x$ solo si $x$ está en $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$; si no, el resultado es el número de ese intervalo que tiene el mismo seno que $x$. Lo mismo pasa con el coseno, y con la tangente donde esté definida, cada una con sus intervalos.
+- Una expresión con una inversa y otra función se evalúa de adentro hacia afuera. Si la inversa va adentro, su intervalo y el signo de su entrada deciden el cuadrante, y con él, el signo del resultado; con la entrada 0 y en los extremos del intervalo no hay cuadrante.
+- Para despejar lo que está dentro de un seno, un coseno o una tangente se usa su inversa, que da un solo número, $y$, si el valor está en su dominio. Antes de contestar, pregunta si es el que pide la situación: $\pi - y$ tiene el mismo seno que $y$, $-y$ tiene el mismo coseno, y un período después todo se repite.
+
+## Lecturas adicionales
+
+- **Texto del curso:** Stewart, Redlin y Watson, *Precálculo*, sexta edición, sección 5.5 (funciones trigonométricas inversas).

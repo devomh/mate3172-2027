@@ -1,0 +1,1581 @@
+---
+title: "Funciones trigonométricas inversas: ejercicios"
+unit: "C"
+lesson: 15
+type: exercises
+tags: [seno inverso, coseno inverso, tangente inversa, dominio restringido, composición, función inversa]
+difficulty: introductory
+---
+
+# Funciones trigonométricas inversas: ejercicios
+
+> **Página de conceptos:** [Funciones trigonométricas inversas](l15_concept_funciones_trig_inversas.qmd). Léela primero.
+
+En esta página, $\operatorname{sen}^{-1} x$ se lee "el número entre $-\frac{\pi}{2}$ y $\frac{\pi}{2}$ cuyo seno es $x$"; $\cos^{-1} x$ y
+$\tan^{-1} x$ se leen igual, cada una con su intervalo. *El intervalo de la inversa* es el de los números que puede dar, su rango. *La
+tabla* es la de los [valores exactos de la L12](l12_concept_funciones_trig_reales.qmd#c1-tabla). El punto terminal de $t$ es
+$(\cos t, \operatorname{sen} t)$. Las respuestas se dan exactas, salvo donde aparece $\approx$ o donde el ejercicio pide redondear.
+Un valor redondeado lleva varias cifras significativas: aquí, 4. Redondea una sola vez, al final, con el número en la calculadora, y úsala
+en modo de radianes. Intenta cada ejercicio antes de abrir la solución.
+
+## El intervalo y la gráfica {#sec-intervalo}
+
+La [sección 1 de la página de conceptos](l15_concept_funciones_trig_inversas.qmd#c1-pedazo) restringe el seno a un pedazo de su gráfica para
+que tenga inversa, y la [sección 2 de la página de conceptos](l15_concept_funciones_trig_inversas.qmd#c2-coseno) hace lo mismo con el coseno
+y la tangente.
+
+#### Ejercicio 1 (Básico)
+
+Cada función se restringe a un intervalo:
+
+1. $y = \cos x$, en $\left[-\pi, 0\right]$
+
+2. $y = \operatorname{sen} x$, en $\left[\pi, 2\pi\right]$
+
+3. $y = \tan x$, en $\left(\frac{\pi}{2}, \frac{3\pi}{2}\right)$
+
+4. $y = \cos x$, en $\left[0, \frac{\pi}{2}\right]$
+
+5. $y = \operatorname{sen} x$, en $\left[0, \frac{3\pi}{2}\right]$
+
+**(a)** Con cada función restringida a su intervalo, ¿hay una inversa que reciba todos los valores que toma la función completa? Si no la
+hay, di qué falla: ¿repite algún valor, deja alguno sin alcanzar, o las dos cosas?
+
+**(b)** Para cada intervalo que sirve, ¿qué número da su inversa? Si la función es el coseno, dale la entrada $\frac{1}{2}$; si es el seno o
+la tangente, la entrada $1$.
+
+::: {.solucion}
+**Respuesta:** (a) sí, no, sí, no, no; (b) la del coseno da $-\frac{\pi}{3}$ y la de la tangente da $\frac{5\pi}{4}$.
+
+**(a)** Un intervalo sirve si cumple dos condiciones: la función no repite ningún valor en él, y en él alcanza todos los suyos.
+
+| | Función e intervalo | ¿Repite? | ¿Los alcanza todos? | ¿Sirve? |
+|:-:|:--|:-:|:-:|:-:|
+| 1 | $\cos$, $\left[-\pi, 0\right]$ | no | sí | sí |
+| 2 | $\operatorname{sen}$, $\left[\pi, 2\pi\right]$ | sí | no | no |
+| 3 | $\tan$, $\left(\frac{\pi}{2}, \frac{3\pi}{2}\right)$ | no | sí | sí |
+| 4 | $\cos$, $\left[0, \frac{\pi}{2}\right]$ | no | no | no |
+| 5 | $\operatorname{sen}$, $\left[0, \frac{3\pi}{2}\right]$ | sí | sí | no |
+
+**Primero.** El coseno solo sube, desde $-1$ hasta $1$.
+
+**Segundo.** El seno baja hasta $-1$ y vuelve a subir, así que repite. Por ejemplo, en $\frac{7\pi}{6}$ y en $\frac{11\pi}{6}$ vale
+$-\frac{1}{2}$. Además nunca es positivo: deja sin alcanzar los valores positivos.
+
+**Tercero.** Es una rama entera de la tangente, entre dos asíntotas seguidas: sube y alcanza todos los números reales.
+
+**Cuarto.** El coseno solo baja, desde $1$ hasta $0$, y no repite. Pero eso no basta: nunca es negativo, y una inversa hecha con este pedazo
+no recibe entradas negativas. Falla la otra condición.
+
+**Quinto.** El seno alcanza todos sus valores, de $-1$ a $1$, pero repite. Por ejemplo, en $\frac{\pi}{4}$ y en $\frac{3\pi}{4}$ vale
+$\frac{\sqrt{2}}{2}$.
+
+![Cada curva, con el pedazo de su intervalo en trazo grueso.](assets/l15_exercises_ej1.svg){#fig-l15-ej1 .figura-alta width="100%" fig-alt="Cinco paneles; en cada uno, una curva azul fina con un pedazo grueso. Primero, el coseno de menos pi a 0: el pedazo sube de -1 a 1. Segundo, el seno de pi a 2 pi: el pedazo baja de 0 a -1 y vuelve a 0, siempre debajo del eje. Tercero, la tangente entre las asíntotas x = pi medios y x = 3 pi medios: una rama entera que sube. Cuarto, el coseno de 0 a pi medios: el pedazo baja de 1 a 0, sin pasar debajo del eje. Quinto, el seno de 0 a 3 pi medios: el pedazo sube de 0 a 1 y baja hasta -1."}
+
+**(b)** Sirven el primero y el tercero. En el primero se busca el número de $\left[-\pi, 0\right]$ cuyo coseno es $\frac{1}{2}$:
+
+$$
+\begin{aligned}
+\cos\left(-\frac{\pi}{3}\right) &= \cos \frac{\pi}{3} \\[6pt]
+&= \frac{1}{2}
+\end{aligned}
+$$
+
+En el tercero, el número de $\left(\frac{\pi}{2}, \frac{3\pi}{2}\right)$ cuya tangente es $1$. Está media vuelta después de $\frac{\pi}{4}$:
+
+$$
+\begin{aligned}
+\tan \frac{5\pi}{4} &= \tan \frac{\pi}{4} \\[6pt]
+&= 1
+\end{aligned}
+$$
+
+Con otros intervalos salen otras inversas: $\cos^{-1}\left(\frac{1}{2}\right)$ es $\frac{\pi}{3}$ y $\tan^{-1}\left(1\right)$ es
+$\frac{\pi}{4}$.
+:::
+
+#### Ejercicio 2 (Intermedio)
+
+Cada punto está en la gráfica de su función:
+
+1. $\operatorname{sen}$: $\left(\frac{\pi}{3}, \frac{\sqrt{3}}{2}\right)$
+
+2. $\operatorname{sen}$: $\left(\frac{5\pi}{6}, \frac{1}{2}\right)$
+
+3. $\cos$: $\left(\frac{3\pi}{4}, -\frac{\sqrt{2}}{2}\right)$
+
+4. $\cos$: $\left(-\frac{\pi}{3}, \frac{1}{2}\right)$
+
+5. $\tan$: $\left(-\frac{\pi}{6}, -\frac{\sqrt{3}}{3}\right)$
+
+6. $\tan$: $\left(\frac{7\pi}{6}, \frac{\sqrt{3}}{3}\right)$
+
+Se intercambian sus coordenadas. ¿Está el punto nuevo en la gráfica de la inversa, $\operatorname{sen}^{-1}$, $\cos^{-1}$ o $\tan^{-1}$? Si
+no está, ¿qué punto de esa gráfica tiene la misma primera coordenada?
+
+::: {.solucion}
+**Respuesta:** (1) sí, (2) no, (3) sí, (4) no, (5) sí, (6) no. En su lugar están $\left(\frac{1}{2}, \frac{\pi}{6}\right)$ en (2),
+$\left(\frac{1}{2}, \frac{\pi}{3}\right)$ en (4) y $\left(\frac{\sqrt{3}}{3}, \frac{\pi}{6}\right)$ en (6).
+
+La gráfica de la inversa es el reflejo del pedazo restringido, no el de la curva entera. Por eso el punto nuevo está en ella cuando la primera
+coordenada del punto dado está en el intervalo de la inversa. En la tabla, la última columna es el punto de la inversa con la entrada nueva.
+
+| | Primera coordenada | Intervalo | ¿Está? | Punto de la inversa |
+|:-:|:-:|:-:|:-:|:-:|
+| 1 | $\frac{\pi}{3}$ | $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$ | sí | $\left(\frac{\sqrt{3}}{2}, \frac{\pi}{3}\right)$ |
+| 2 | $\frac{5\pi}{6}$ | $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$ | no | $\left(\frac{1}{2}, \frac{\pi}{6}\right)$ |
+| 3 | $\frac{3\pi}{4}$ | $\left[0, \pi\right]$ | sí | $\left(-\frac{\sqrt{2}}{2}, \frac{3\pi}{4}\right)$ |
+| 4 | $-\frac{\pi}{3}$ | $\left[0, \pi\right]$ | no | $\left(\frac{1}{2}, \frac{\pi}{3}\right)$ |
+| 5 | $-\frac{\pi}{6}$ | $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ | sí | $\left(-\frac{\sqrt{3}}{3}, -\frac{\pi}{6}\right)$ |
+| 6 | $\frac{7\pi}{6}$ | $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ | no | $\left(\frac{\sqrt{3}}{3}, \frac{\pi}{6}\right)$ |
+
+En (2), (4) y (6), el punto dado queda fuera del pedazo restringido. La inversa recibe la misma entrada y da el número de su intervalo:
+
+- En (2), $\operatorname{sen} \frac{\pi}{6} = \frac{1}{2}$, y $\frac{\pi}{6}$ es $\pi - \frac{5\pi}{6}$.
+
+- En (4), $\cos \frac{\pi}{3} = \frac{1}{2}$, y $\frac{\pi}{3}$ es el opuesto de $-\frac{\pi}{3}$.
+
+- En (6), $\tan \frac{\pi}{6} = \frac{\sqrt{3}}{3}$, y $\frac{\pi}{6}$ está media vuelta antes de $\frac{7\pi}{6}$.
+
+El error típico es contestar "sí" a los seis: solo se refleja el pedazo restringido.
+:::
+
+#### Ejercicio 3 (Intermedio)
+
+Halla el dominio y el rango de cada función.
+
+**(a)** $y = \operatorname{sen}^{-1}\left(2x - 5\right)$
+
+**(b)** $y = 2\cos^{-1} x + 1$
+
+**(c)** $y = \tan^{-1}\left(x - 3\right) + \frac{\pi}{2}$
+
+**(d)** $y = \cos^{-1}\left(\frac{x}{4}\right)$
+
+**(e)** ¿Cuál de las cuatro gráficas tiene asíntotas horizontales? ¿Cuáles son?
+
+::: {.solucion title="Pista"}
+En (a), lo que está adentro es la entrada de $\operatorname{sen}^{-1}$: $-1 \leq 2x - 5 \leq 1$.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) dominio $\left[2, 3\right]$, rango $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$; (b) dominio $\left[-1, 1\right]$, rango
+$\left[1, 2\pi + 1\right]$; (c) dominio, todos los números reales; rango $\left(0, \pi\right)$; (d) dominio $\left[-4, 4\right]$, rango
+$\left[0, \pi\right]$; (e) la de (c): $y = 0$ y $y = \pi$.
+
+**(a)** Lo que está adentro tiene que estar en el dominio de $\operatorname{sen}^{-1}$:
+
+$$
+\begin{aligned}
+-1 \leq 2x - 5 &\leq 1 \\
+4 \leq 2x &\leq 6 && \text{se suma 5} \\
+2 \leq x &\leq 3 && \text{se divide entre 2}
+\end{aligned}
+$$
+
+Cuando $x$ va de $2$ a $3$, lo de adentro va de $-1$ a $1$ y toma todas las entradas. El rango es entonces todo el intervalo de
+$\operatorname{sen}^{-1}$. El intervalo $\left[-1, 1\right]$ es para $2x - 5$, no para $x$.
+
+**(b)** La entrada es $x$, y el dominio no cambia. Cada valor de $\cos^{-1}$ se multiplica por 2 y después se le suma 1:
+
+$$
+\begin{aligned}
+0 \leq \cos^{-1} x &\leq \pi \\
+0 \leq 2\cos^{-1} x &\leq 2\pi \\
+1 \leq 2\cos^{-1} x + 1 &\leq 2\pi + 1
+\end{aligned}
+$$
+
+**(c)** $\tan^{-1}$ recibe cualquier número. El desplazamiento de 3 unidades a la derecha no cambia el dominio ni el rango; el de
+$\frac{\pi}{2}$ hacia arriba mueve el rango, de $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ a $\left(0, \pi\right)$.
+
+**(d)** De $-1 \leq \frac{x}{4} \leq 1$ sale $-4 \leq x \leq 4$. Lo de adentro toma todas las entradas, y el rango es el intervalo de
+$\cos^{-1}$.
+
+**(e)** La de (c). Las asíntotas de $y = \tan^{-1} x$ son $y = -\frac{\pi}{2}$ y $y = \frac{\pi}{2}$, y suben $\frac{\pi}{2}$ con la gráfica:
+
+$$
+\begin{aligned}
+-\frac{\pi}{2} + \frac{\pi}{2} &= 0
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{\pi}{2} + \frac{\pi}{2} &= \pi
+\end{aligned}
+$$
+
+En las otras tres, el dominio es un intervalo con dos extremos: $x$ no puede crecer ni bajar sin límite, y no hay asíntotas horizontales.
+:::
+
+## Valores {#sec-valores}
+
+La [sección 1 de la página de conceptos](l15_concept_funciones_trig_inversas.qmd#c1-seno) y la
+[sección 2 de la página de conceptos](l15_concept_funciones_trig_inversas.qmd#c2-coseno) hallan valores exactos con la tabla, y la
+[sección 2 de la página de conceptos](l15_concept_funciones_trig_inversas.qmd#c2-calculadora) también los halla con la calculadora.
+
+#### Ejercicio 4 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Halla el valor exacto de $\cos^{-1}\left(-\frac{\sqrt{3}}{2}\right)$, sin calculadora, y compruébalo con el coseno.
+
+::: {.guiado}
+Halla primero los dos números exactos. Después escríbelos aquí en decimales, con 4 cifras significativas. El número de la tabla para la entrada sin su signo es
+[$\frac{\pi}{6} \approx 0.5236$]{.casilla} y el valor de la inversa es [$\frac{5\pi}{6} \approx 2.618$]{.casilla}
+
+::: {.paso}
+El intervalo de $\cos^{-1}$ es
+
+- $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$
+
+  Ese es el de $\operatorname{sen}^{-1}$. En él el coseno nunca es negativo, y aquí la entrada lo es.
+
+- [$\left[0, \pi\right]$]{.correcta}
+
+- $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$
+
+  Ese es el de $\tan^{-1}$. En él el coseno siempre es positivo, y aquí la entrada es negativa.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\cos^{-1}\left(-\frac{\sqrt{3}}{2}\right) = \frac{5\pi}{6}$
+
+**El intervalo.** $\cos^{-1}$ da un número de $\left[0, \pi\right]$. La entrada, $-\frac{\sqrt{3}}{2}$, está entre $-1$ y $1$: el valor está
+definido.
+
+**La tabla.** Para la entrada sin su signo:
+
+$$
+\begin{aligned}
+\cos^{-1}\left(\frac{\sqrt{3}}{2}\right) &= \frac{\pi}{6} \\[6pt]
+&\approx 0.5236
+\end{aligned}
+$$
+
+**El lugar.** La entrada es negativa, así que el punto terminal está a la izquierda del eje $y$. En $\left[0, \pi\right]$, ese número es
+$\pi$ menos el de la tabla:
+
+$$
+\begin{aligned}
+\cos^{-1}\left(-\frac{\sqrt{3}}{2}\right) &= \pi - \frac{\pi}{6} \\[6pt]
+&= \frac{5\pi}{6} \\[6pt]
+&\approx 2.618
+\end{aligned}
+$$
+
+**La comprobación.** $\frac{5\pi}{6}$ está entre $0$ y $\pi$, y su coseno es la entrada: $\cos \frac{5\pi}{6} = -\frac{\sqrt{3}}{2}$.
+
+![La mitad de $\cos^{-1}$ (azul), con los puntos terminales de $\frac{\pi}{6}$ y de $\frac{5\pi}{6}$.](assets/l15_exercises_ej4.svg){#fig-l15-ej4 width="100%" fig-alt="La circunferencia unitaria con la mitad de arriba en azul grueso, de (1, 0) a (-1, 0). Dos puntos negros a la misma altura, unidos por una línea de rayas: el de pi sextos, a la derecha, y el de 5 pi sextos, a la izquierda."}
+:::
+
+::: {.error-comun}
+Dar el opuesto del número de la tabla, como en el seno inverso:
+
+$$
+\begin{aligned}
+\cos^{-1}\left(-\frac{\sqrt{3}}{2}\right) &= -\frac{\pi}{6} && \text{Incorrecto: el coseno de ese número es positivo}
+\end{aligned}
+$$
+
+O dar otro número de la circunferencia con el coseno pedido:
+
+$$
+\begin{aligned}
+\cos^{-1}\left(-\frac{\sqrt{3}}{2}\right) &= \frac{7\pi}{6} && \text{Incorrecto: tiene ese coseno, pero no está en el intervalo}
+\end{aligned}
+$$
+
+$\frac{7\pi}{6}$ es mayor que $\pi$. El número de $\left[0, \pi\right]$ con ese coseno es otro:
+
+$$
+\begin{aligned}
+\cos^{-1}\left(-\frac{\sqrt{3}}{2}\right) &= \frac{5\pi}{6}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Halla el valor exacto de $\operatorname{sen}^{-1}\left(-\frac{\sqrt{3}}{2}\right)$, sin calculadora, y compruébalo con el seno.
+
+::: {.guiado}
+Halla primero los dos números exactos. Después escríbelos aquí en decimales, con 4 cifras significativas. El número de la tabla para la entrada sin su signo es
+[$\frac{\pi}{3} \approx 1.047$]{.casilla} y el valor de la inversa es [$-\frac{\pi}{3} \approx -1.047$]{.casilla}
+
+::: {.paso}
+El intervalo de $\operatorname{sen}^{-1}$ es
+
+- $\left[0, \pi\right]$
+
+  Ese es el de $\cos^{-1}$. En él el seno nunca es negativo, y aquí la entrada lo es.
+
+- $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$
+
+  Ese es el de $\tan^{-1}$. En el del seno inverso los extremos cuentan: el seno vale $-1$ y $1$ en ellos.
+
+- [$\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\operatorname{sen}^{-1}\left(-\frac{\sqrt{3}}{2}\right) = -\frac{\pi}{3}$
+
+**El intervalo.** $\operatorname{sen}^{-1}$ da un número de $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$, y la entrada está entre $-1$ y $1$.
+
+**La tabla.** Para la entrada sin su signo:
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(\frac{\sqrt{3}}{2}\right) &= \frac{\pi}{3} \\[6pt]
+&\approx 1.047
+\end{aligned}
+$$
+
+**El lugar.** La entrada es negativa, así que el punto terminal está debajo del eje $x$. En este intervalo, ese número es el opuesto del de
+la tabla:
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(-\frac{\sqrt{3}}{2}\right) &= -\frac{\pi}{3} \\[6pt]
+&\approx -1.047
+\end{aligned}
+$$
+
+**La comprobación.** $-\frac{\pi}{3}$ está en el intervalo, y su seno es la entrada:
+$\operatorname{sen}\left(-\frac{\pi}{3}\right) = -\frac{\sqrt{3}}{2}$.
+
+![La mitad de $\operatorname{sen}^{-1}$ (azul), con los puntos terminales de $\frac{\pi}{3}$ y de $-\frac{\pi}{3}$.](assets/l15_exercises_ej4_v2.svg){#fig-l15-ej4-v2 width="100%" fig-alt="La circunferencia unitaria con la mitad de la derecha en azul grueso, de (0, -1) a (0, 1). Dos puntos negros, uno encima del otro, unidos por una línea de rayas: el de pi tercios, arriba, y el de menos pi tercios, abajo."}
+:::
+::::
+
+:::: {.variante}
+Halla el valor exacto de $\tan^{-1}\left(-\frac{\sqrt{3}}{3}\right)$, sin calculadora, y compruébalo con la tangente.
+
+::: {.guiado}
+Halla primero los dos números exactos. Después escríbelos aquí en decimales, con 4 cifras significativas. El número de la tabla para la entrada sin su signo es
+[$\frac{\pi}{6} \approx 0.5236$]{.casilla} y el valor de la inversa es [$-\frac{\pi}{6} \approx -0.5236$]{.casilla}
+
+::: {.paso}
+El intervalo de $\tan^{-1}$ es
+
+- [$\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$]{.correcta}
+
+- $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$
+
+  Ese es el de $\operatorname{sen}^{-1}$. En el de la tangente inversa los extremos no cuentan: en ellos la tangente no está definida.
+
+- $\left[0, \pi\right]$
+
+  Ese es el de $\cos^{-1}$. En medio de él, en $\frac{\pi}{2}$, la tangente no está definida.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\tan^{-1}\left(-\frac{\sqrt{3}}{3}\right) = -\frac{\pi}{6}$
+
+**El intervalo.** $\tan^{-1}$ da un número de $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$, y recibe cualquier entrada.
+
+**La tabla.** Para la entrada sin su signo:
+
+$$
+\begin{aligned}
+\tan^{-1}\left(\frac{\sqrt{3}}{3}\right) &= \frac{\pi}{6} \\[6pt]
+&\approx 0.5236
+\end{aligned}
+$$
+
+**El lugar.** La entrada es negativa. En este intervalo, ese número es el opuesto del de la tabla:
+
+$$
+\begin{aligned}
+\tan^{-1}\left(-\frac{\sqrt{3}}{3}\right) &= -\frac{\pi}{6} \\[6pt]
+&\approx -0.5236
+\end{aligned}
+$$
+
+**La comprobación.** $-\frac{\pi}{6}$ está en el intervalo, y su tangente es la entrada:
+$\tan\left(-\frac{\pi}{6}\right) = -\frac{\sqrt{3}}{3}$.
+
+![La mitad de $\tan^{-1}$ (azul), sin sus extremos, con los puntos terminales de $\frac{\pi}{6}$ y de $-\frac{\pi}{6}$.](assets/l15_exercises_ej4_v3.svg){#fig-l15-ej4-v3 width="100%" fig-alt="La circunferencia unitaria con la mitad de la derecha en azul grueso. Sus dos extremos, (0, -1) y (0, 1), son círculos abiertos. Dos puntos negros, uno encima del otro, unidos por una línea de rayas: el de pi sextos, arriba, y el de menos pi sextos, abajo."}
+:::
+::::
+:::::
+
+#### Ejercicio 5 (Intermedio)
+
+Halla el valor exacto, si está definido.
+
+**(a)** $2\cos^{-1}\left(0\right) + \operatorname{sen}^{-1}\left(-1\right)$
+
+**(b)** $\cos^{-1}\left(-1\right) - \tan^{-1}\left(1\right)$
+
+**(c)** $\operatorname{sen}^{-1}\left(\frac{\sqrt{3}}{2}\right) - \cos^{-1}\left(\frac{\sqrt{3}}{2}\right)$
+
+**(d)** $\cos^{-1}\left(\frac{\sqrt{5}}{2}\right)$
+
+**(e)** ¿Hay un número $x$ con cada igualdad? Si lo hay, hállalo: $\operatorname{sen}^{-1} x = \frac{\pi}{6}$;
+$\cos^{-1} x = -\frac{\pi}{4}$; $\tan^{-1} x = \frac{2\pi}{3}$.
+
+::: {.solucion}
+**Respuesta:** (a) $\frac{\pi}{2}$; (b) $\frac{3\pi}{4}$; (c) $\frac{\pi}{6}$; (d) no está definida; (e) $x = \frac{1}{2}$ en la primera; en
+las otras dos no hay ninguno.
+
+**(a)** $\cos^{-1}\left(0\right)$ es $\frac{\pi}{2}$ y $\operatorname{sen}^{-1}\left(-1\right)$ es $-\frac{\pi}{2}$:
+
+$$
+\begin{aligned}
+2\cos^{-1}\left(0\right) + \operatorname{sen}^{-1}\left(-1\right) &= 2 \cdot \frac{\pi}{2} - \frac{\pi}{2} \\[6pt]
+&= \frac{\pi}{2}
+\end{aligned}
+$$
+
+**(b)** $\cos^{-1}\left(-1\right)$ es $\pi$ y $\tan^{-1}\left(1\right)$ es $\frac{\pi}{4}$:
+
+$$
+\begin{aligned}
+\cos^{-1}\left(-1\right) - \tan^{-1}\left(1\right) &= \pi - \frac{\pi}{4} \\[6pt]
+&= \frac{3\pi}{4}
+\end{aligned}
+$$
+
+**(c)** La entrada es la misma, pero las inversas son distintas: el número cuyo seno es $\frac{\sqrt{3}}{2}$ es $\frac{\pi}{3}$, y el número
+cuyo coseno es $\frac{\sqrt{3}}{2}$ es $\frac{\pi}{6}$.
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(\frac{\sqrt{3}}{2}\right) - \cos^{-1}\left(\frac{\sqrt{3}}{2}\right) &= \frac{\pi}{3} - \frac{\pi}{6} \\[6pt]
+&= \frac{\pi}{6}
+\end{aligned}
+$$
+
+**(d)** $\sqrt{5}$ es mayor que 2, así que la entrada es mayor que 1:
+
+$$
+\begin{aligned}
+\frac{\sqrt{5}}{2} &\approx 1.118
+\end{aligned}
+$$
+
+Ningún número tiene ese coseno: $\cos^{-1}\left(\frac{\sqrt{5}}{2}\right)$ no está definida.
+
+**(e)** Primero se mira si el número de la derecha está en el intervalo de la inversa. $\frac{\pi}{6}$ está en
+$\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$, y entonces $x$ es su seno:
+
+$$
+\begin{aligned}
+x &= \operatorname{sen} \frac{\pi}{6} \\[6pt]
+&= \frac{1}{2}
+\end{aligned}
+$$
+
+$-\frac{\pi}{4}$ no está en $\left[0, \pi\right]$, y $\frac{2\pi}{3}$ no está en $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$: ninguna entrada
+da esos números.
+:::
+
+::: {.error-comun}
+En (e), sacar el coseno de $-\frac{\pi}{4}$ y la tangente de $\frac{2\pi}{3}$ sin mirar el intervalo, y contestar $x = \frac{\sqrt{2}}{2}$ y
+$x = -\sqrt{3}$:
+
+$$
+\begin{aligned}
+\cos^{-1}\left(\frac{\sqrt{2}}{2}\right) &= -\frac{\pi}{4} && \text{Incorrecto: el coseno inverso no da números negativos}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\tan^{-1}\left(-\sqrt{3}\right) &= \frac{2\pi}{3} && \text{Incorrecto: ese número no está en el intervalo}
+\end{aligned}
+$$
+
+La inversa de cada uno da otro número, el de su intervalo:
+
+$$
+\begin{aligned}
+\cos^{-1}\left(\frac{\sqrt{2}}{2}\right) &= \frac{\pi}{4}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\tan^{-1}\left(-\sqrt{3}\right) &= -\frac{\pi}{3}
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 6 (Intermedio)
+
+Tres pantallas, cada una con lo que se quería calcular:
+
+| Pantalla | Expresión | Número que muestra |
+|:-:|:-:|:-:|
+| 1 | $\cos^{-1}\left(-0.6\right)$ | $126.9$ |
+| 2 | $\operatorname{sen}^{-1}\left(0.35\right)$ | $2.916$ |
+| 3 | $\operatorname{sen}^{-1}\left(0.35\right)$ | $1.213$ |
+
+**(a)** Sin hallar el valor, ¿puede ser correcto cada número, por su intervalo?
+
+**(b)** Comprueba con el seno o el coseno los que pasen. ¿Es alguno el valor correcto? Si no, ¿qué tecla o qué modo da cada número?
+
+**(c)** Halla con la calculadora cada valor, redondeado, si está definido: $\operatorname{sen}^{-1}\left(0.35\right)$;
+$\cos^{-1}\left(-0.6\right)$; $\tan^{-1}\left(-4.5\right)$; $\operatorname{sen}^{-1}\left(-1.4\right)$.
+
+::: {.solucion}
+**Respuesta:** (a) no, no, sí; (b) ninguno es correcto: el primero sale en modo de grados, el segundo es $1$ entre el seno de la entrada, y el
+tercero sale con la tecla del coseno inverso; (c) $0.3576$; $2.214$; $-1.352$; el último no está definido.
+
+**(a)** $\cos^{-1}$ da números de $0$ a $\pi$, que es aproximadamente $3.142$: $126.9$ no puede ser. $\operatorname{sen}^{-1}$ da números de
+$-\frac{\pi}{2}$ a $\frac{\pi}{2}$, aproximadamente de $-1.571$ a $1.571$: $2.916$ no puede ser, y $1.213$ sí.
+
+**(b)** Pasa solo el tercero. Si fuera $\operatorname{sen}^{-1}\left(0.35\right)$, su seno sería $0.35$:
+
+$$
+\begin{aligned}
+\operatorname{sen}\left(1.213\right) &\approx 0.9367
+\end{aligned}
+$$
+
+No lo es. Estar en el intervalo hace falta, pero no basta: hay que comprobar con la función.
+
+**Pantalla 1.** Da el valor en modo de grados.
+
+**Pantalla 2.** Da $1$ entre el seno de $0.35$, no el seno inverso:
+
+$$
+\begin{aligned}
+\frac{1}{\operatorname{sen}\left(0.35\right)} &\approx 2.916
+\end{aligned}
+$$
+
+**Pantalla 3.** Sale con la tecla del coseno inverso:
+
+$$
+\begin{aligned}
+\cos^{-1}\left(0.35\right) &\approx 1.213
+\end{aligned}
+$$
+
+**(c)** Con la calculadora en modo de radianes:
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(0.35\right) &\approx 0.3576
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\cos^{-1}\left(-0.6\right) &\approx 2.214
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\tan^{-1}\left(-4.5\right) &\approx -1.352
+\end{aligned}
+$$
+
+Los tres números están en su intervalo. La última entrada, $-1.4$, es menor que $-1$: $\operatorname{sen}^{-1}\left(-1.4\right)$ no está
+definida.
+:::
+
+#### Ejercicio 7 (Avanzado)
+
+**(a)** Halla $\cos^{-1} x$ y $\cos^{-1}\left(-x\right)$ para $x = \frac{\sqrt{2}}{2}$ y para $x = 1$.
+
+**(b)** Demuestra que $\cos^{-1}\left(-x\right) = \pi - \cos^{-1} x$ para todo $x$ en $\left[-1, 1\right]$.
+
+**(c)** Se sabe que $\cos^{-1}\left(0.28\right) \approx 1.287$. Halla $\cos^{-1}\left(-0.28\right)$, redondeado, sin las teclas de las
+inversas.
+
+**(d)** ¿Es $\cos^{-1}$ una función par, impar o ninguna de las dos?
+
+::: {.solucion title="Pista"}
+En (b) hay que comprobar dos cosas de $\pi - \cos^{-1} x$: que está en el intervalo y que su coseno es $-x$.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $\frac{\pi}{4}$ y $\frac{3\pi}{4}$ para $x = \frac{\sqrt{2}}{2}$, $0$ y $\pi$ para $x = 1$; (b) la demostración está
+abajo; (c) $1.855$; (d) ninguna de las dos.
+
+**(a)** En los dos casos, los dos valores suman $\pi$:
+
+| $x$ | $\cos^{-1} x$ | $\cos^{-1}\left(-x\right)$ |
+|:-:|:-:|:-:|
+| $\frac{\sqrt{2}}{2}$ | $\frac{\pi}{4}$ | $\frac{3\pi}{4}$ |
+| $1$ | $0$ | $\pi$ |
+
+**(b)** La página de conceptos da la regla para las entradas negativas de la tabla. Aquí sale para toda entrada, de la definición. Sea
+$y = \cos^{-1} x$, con $-1 \leq x \leq 1$. Por la definición, $0 \leq y \leq \pi$ y $\cos y = x$.
+
+*El intervalo.* Si $y$ está entre $0$ y $\pi$, entonces $\pi - y$ también:
+
+$$
+0 \leq \pi - y \leq \pi
+$$
+
+*El coseno.* Por la simetría de la circunferencia respecto al eje $y$, el coseno de $\pi - y$ es el opuesto del coseno de $y$:
+
+$$
+\begin{aligned}
+\cos\left(\pi - y\right) &= -\cos y
+\end{aligned}
+$$
+
+Como $\cos y = x$, ese coseno es $-x$. Así, $\pi - y$ es un número de $\left[0, \pi\right]$ cuyo coseno es $-x$. Eso es lo que pide la definición de
+$\cos^{-1}\left(-x\right)$, y en $\left[0, \pi\right]$ el coseno no se repite: no hay otro. Entonces
+$\cos^{-1}\left(-x\right) = \pi - \cos^{-1} x$.
+
+Comprobar solo el coseno no basta. Por ejemplo, $\pi + y$ también tiene coseno $-x$, pero si $y > 0$ es mayor que $\pi$.
+
+**(c)** Por (b), con $x = 0.28$:
+
+$$
+\begin{aligned}
+\cos^{-1}\left(-0.28\right) &= \pi - \cos^{-1}\left(0.28\right) \\
+&\approx 1.855
+\end{aligned}
+$$
+
+**(d)** Por (a), en $1$ vale $0$ y en $-1$ vale $\pi$. No son iguales, así que no es par; no son opuestos, así que no es impar.
+:::
+
+## Una función y después otra {#sec-componer}
+
+La sección 3 de la página de conceptos separa tres casos: [primero la inversa](l15_concept_funciones_trig_inversas.qmd#c3-ida),
+[primero la función](l15_concept_funciones_trig_inversas.qmd#c3-vuelta) y
+[dos funciones distintas](l15_concept_funciones_trig_inversas.qmd#c3-mezclar).
+
+#### Ejercicio 8 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Halla el valor exacto de $\operatorname{sen}^{-1}\left(\operatorname{sen} t\right)$ para $t = \frac{7\pi}{6}$.
+
+::: {.guiado}
+Escribe los dos números en decimales; el segundo, con 4 cifras significativas. El valor de adentro, $\operatorname{sen} t$, es
+[$-0.5$]{.casilla} y el resultado es [$-\frac{\pi}{6} \approx -0.5236$]{.casilla}
+
+::: {.paso}
+¿Se cancelan?
+
+- Sí: $\frac{7\pi}{6}$ está en $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$
+
+  $\frac{7\pi}{6}$ es mayor que $\pi$, y por eso también mayor que $\frac{\pi}{2}$.
+
+- Sí: una función y su inversa siempre se cancelan
+
+  Con la función adentro se cancelan solo si $t$ está en el intervalo de la inversa.
+
+- [No: $\frac{7\pi}{6}$ no está en $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\operatorname{sen}^{-1}\left(\operatorname{sen} \frac{7\pi}{6}\right) = -\frac{\pi}{6}$
+
+**¿Se cancelan?** La inversa está afuera, así que se mira si $\frac{7\pi}{6}$ está en $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$. No está:
+es mayor que $\frac{\pi}{2}$. No se cancelan, y se calcula de adentro hacia afuera.
+
+**El valor de adentro.** $\frac{7\pi}{6}$ está en el cuadrante III, donde el seno es negativo, y su número de referencia es
+$\frac{\pi}{6}$:
+
+$$
+\begin{aligned}
+\operatorname{sen} \frac{7\pi}{6} &= -\frac{1}{2} \\[6pt]
+&= -0.5
+\end{aligned}
+$$
+
+**La inversa de ese valor.**
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(-\frac{1}{2}\right) &= -\frac{\pi}{6} \\[6pt]
+&\approx -0.5236
+\end{aligned}
+$$
+
+**La comprobación.** $-\frac{\pi}{6}$ está en $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$ y tiene el mismo seno que $\frac{7\pi}{6}$.
+:::
+
+::: {.error-comun}
+Cancelar sin mirar el intervalo:
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(\operatorname{sen} \frac{7\pi}{6}\right) &= \frac{7\pi}{6} && \text{Incorrecto: el seno inverso no da ese número}
+\end{aligned}
+$$
+
+$\frac{7\pi}{6}$ es mayor que $\frac{\pi}{2}$, y $\operatorname{sen}^{-1}$ solo da números de $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$:
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(\operatorname{sen} \frac{7\pi}{6}\right) &= -\frac{\pi}{6}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Halla el valor exacto de $\cos^{-1}\left(\cos t\right)$ para $t = \frac{11\pi}{6}$.
+
+::: {.guiado}
+Escribe los dos números en decimales, con 4 cifras significativas. El valor de adentro, $\cos t$, es
+[$\frac{\sqrt{3}}{2} \approx 0.8660$]{.casilla} y el resultado es [$\frac{\pi}{6} \approx 0.5236$]{.casilla}
+
+::: {.paso}
+¿Se cancelan?
+
+- [No: $\frac{11\pi}{6}$ no está en $\left[0, \pi\right]$]{.correcta}
+
+- Sí: $\frac{11\pi}{6}$ está en $\left[0, \pi\right]$
+
+  $\frac{11\pi}{6}$ es casi una vuelta entera: es mayor que $\pi$.
+
+- Sí: una función y su inversa siempre se cancelan
+
+  Con la función adentro se cancelan solo si $t$ está en el intervalo de la inversa.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\cos^{-1}\left(\cos \frac{11\pi}{6}\right) = \frac{\pi}{6}$
+
+**¿Se cancelan?** La inversa está afuera, así que se mira si $\frac{11\pi}{6}$ está en $\left[0, \pi\right]$. No está: es mayor que $\pi$. No
+se cancelan, y se calcula de adentro hacia afuera.
+
+**El valor de adentro.** $\frac{11\pi}{6}$ está en el cuadrante IV, donde el coseno es positivo, y su número de referencia es
+$\frac{\pi}{6}$:
+
+$$
+\begin{aligned}
+\cos \frac{11\pi}{6} &= \frac{\sqrt{3}}{2} \\[6pt]
+&\approx 0.8660
+\end{aligned}
+$$
+
+**La inversa de ese valor.**
+
+$$
+\begin{aligned}
+\cos^{-1}\left(\frac{\sqrt{3}}{2}\right) &= \frac{\pi}{6} \\[6pt]
+&\approx 0.5236
+\end{aligned}
+$$
+
+**La comprobación.** $\frac{\pi}{6}$ está en $\left[0, \pi\right]$ y tiene el mismo coseno que $\frac{11\pi}{6}$.
+:::
+::::
+
+:::: {.variante}
+Halla el valor exacto de $\tan^{-1}\left(\tan t\right)$ para $t = \frac{\pi}{6}$.
+
+::: {.guiado}
+Escribe los dos números en decimales, con 4 cifras significativas. El valor de adentro, $\tan t$, es
+[$\frac{\sqrt{3}}{3} \approx 0.5774$]{.casilla} y el resultado es [$\frac{\pi}{6} \approx 0.5236$]{.casilla}
+
+::: {.paso}
+¿Se cancelan?
+
+- No: $\frac{\pi}{6}$ no está en $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$
+
+  $\frac{\pi}{6}$ es positivo y menor que $\frac{\pi}{2}$.
+
+- [Sí: $\frac{\pi}{6}$ está en $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$]{.correcta}
+
+- No: la función va primero, y así nunca se cancelan
+
+  Con la función adentro se cancelan si $t$ está en el intervalo de la inversa.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\tan^{-1}\left(\tan \frac{\pi}{6}\right) = \frac{\pi}{6}$
+
+**¿Se cancelan?** La inversa está afuera, así que se mira si $\frac{\pi}{6}$ está en $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$. Está: se
+cancelan, y el resultado es $\frac{\pi}{6}$. El valor de adentro sirve aquí solo de comprobación.
+
+**El valor de adentro.**
+
+$$
+\begin{aligned}
+\tan \frac{\pi}{6} &= \frac{\sqrt{3}}{3} \\[6pt]
+&\approx 0.5774
+\end{aligned}
+$$
+
+**La inversa de ese valor.**
+
+$$
+\begin{aligned}
+\tan^{-1}\left(\frac{\sqrt{3}}{3}\right) &= \frac{\pi}{6} \\[6pt]
+&\approx 0.5236
+\end{aligned}
+$$
+
+**La comprobación.** El resultado está en $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ y tiene la misma tangente que $t$: es el mismo número.
+:::
+::::
+:::::
+
+#### Ejercicio 9 (Intermedio)
+
+Halla el valor exacto, si está definido, sin las teclas de las inversas. Da (d), (e) y (f) también redondeados.
+
+**(a)** $\operatorname{sen}\left(\operatorname{sen}^{-1}\left(-0.45\right)\right)$
+
+**(b)** $\cos\left(\cos^{-1}\left(1.7\right)\right)$
+
+**(c)** $\tan\left(\tan^{-1}\left(1.7\right)\right)$
+
+**(d)** $\cos^{-1}\left(\cos 4\right)$
+
+**(e)** $\operatorname{sen}^{-1}\left(\operatorname{sen} 4\right)$
+
+**(f)** $\tan^{-1}\left(\tan 4\right)$
+
+::: {.solucion title="Pista"}
+En (d), (e) y (f): ¿en qué cuadrante está el punto terminal de $4$?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $-0.45$; (b) no está definida; (c) $1.7$; (d) $2\pi - 4 \approx 2.283$; (e)
+$\pi - 4 \approx -0.8584$; (f) $4 - \pi \approx 0.8584$.
+
+**(a)** La inversa está adentro, y $-0.45$ está en su dominio, $\left[-1, 1\right]$: se cancelan. El resultado es $-0.45$.
+
+**(b)** $1.7$ es mayor que $1$ y no está en el dominio de $\cos^{-1}$. Lo de adentro no está definido, y la composición tampoco.
+
+**(c)** $\tan^{-1}$ recibe cualquier número: se cancelan, y el resultado es $1.7$.
+
+En (d), (e) y (f) la inversa está afuera. $4$ está entre $\pi$ y $\frac{3\pi}{2}$, en el cuadrante III, y es mayor que $\pi$: no está en
+ninguno de los tres intervalos. No se cancelan. Se busca el número del intervalo con el mismo coseno, seno o tangente que $4$.
+
+**(d)** $-4$ tiene el mismo coseno que $4$. Una vuelta después, $2\pi - 4$ también lo tiene, y está entre $0$ y $\pi$:
+
+$$
+\begin{aligned}
+\cos^{-1}\left(\cos 4\right) &= 2\pi - 4 \\
+&\approx 2.283
+\end{aligned}
+$$
+
+**(e)** $\pi - 4$ tiene el mismo seno que $4$, y está entre $-\frac{\pi}{2}$ y $0$:
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(\operatorname{sen} 4\right) &= \pi - 4 \\
+&\approx -0.8584
+\end{aligned}
+$$
+
+**(f)** La tangente se repite cada media vuelta. Media vuelta antes de $4$ está $4 - \pi$, entre $0$ y $\frac{\pi}{2}$:
+
+$$
+\begin{aligned}
+\tan^{-1}\left(\tan 4\right) &= 4 - \pi \\
+&\approx 0.8584
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (e), quitar media vuelta, como en la tangente:
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(\operatorname{sen} 4\right) &= 4 - \pi && \text{Incorrecto: su seno es el opuesto del de 4}
+\end{aligned}
+$$
+
+Media vuelta cambia el signo del seno. El número con el mismo seno es $\pi$ menos $4$:
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(\operatorname{sen} 4\right) &= \pi - 4
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 10 (Intermedio)
+
+Halla el valor exacto, si está definido.
+
+**(a)** $\operatorname{sen}\left(\cos^{-1}\left(-\frac{\sqrt{2}}{2}\right)\right)$
+
+**(b)** $\cos\left(\tan^{-1}\left(-\frac{\sqrt{3}}{3}\right)\right)$
+
+**(c)** $\operatorname{sen}^{-1}\left(\cos \frac{3\pi}{4}\right)$
+
+**(d)** $\cos^{-1}\left(\operatorname{sen}\left(-\frac{\pi}{3}\right)\right)$
+
+**(e)** $\operatorname{sen}^{-1}\left(\tan \frac{\pi}{3}\right)$
+
+**(f)** $\tan\left(\operatorname{sen}^{-1}\left(-1\right)\right)$
+
+::: {.solucion}
+**Respuesta:** (a) $\frac{\sqrt{2}}{2}$; (b) $\frac{\sqrt{3}}{2}$; (c) $-\frac{\pi}{4}$; (d) $\frac{5\pi}{6}$; (e) no está definida; (f) no está
+definida.
+
+Las dos funciones de cada parte son distintas, y no hay nada que cancelar: se calcula lo de adentro y después lo de afuera.
+
+**(a)** El número de $\left[0, \pi\right]$ cuyo coseno es $-\frac{\sqrt{2}}{2}$ es $\frac{3\pi}{4}$:
+
+$$
+\begin{aligned}
+\operatorname{sen}\left(\cos^{-1}\left(-\frac{\sqrt{2}}{2}\right)\right) &= \operatorname{sen} \frac{3\pi}{4} \\[6pt]
+&= \frac{\sqrt{2}}{2}
+\end{aligned}
+$$
+
+**(b)** El número de $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ cuya tangente es $-\frac{\sqrt{3}}{3}$ es $-\frac{\pi}{6}$:
+
+$$
+\begin{aligned}
+\cos\left(\tan^{-1}\left(-\frac{\sqrt{3}}{3}\right)\right) &= \cos\left(-\frac{\pi}{6}\right) \\[6pt]
+&= \frac{\sqrt{3}}{2}
+\end{aligned}
+$$
+
+**(c)** Lo de adentro es $-\frac{\sqrt{2}}{2}$:
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(\cos \frac{3\pi}{4}\right) &= \operatorname{sen}^{-1}\left(-\frac{\sqrt{2}}{2}\right) \\[6pt]
+&= -\frac{\pi}{4}
+\end{aligned}
+$$
+
+**(d)** Lo de adentro es $-\frac{\sqrt{3}}{2}$, y el número de $\left[0, \pi\right]$ con ese coseno es $\pi - \frac{\pi}{6}$:
+
+$$
+\begin{aligned}
+\cos^{-1}\left(\operatorname{sen}\left(-\frac{\pi}{3}\right)\right) &= \cos^{-1}\left(-\frac{\sqrt{3}}{2}\right) \\[6pt]
+&= \frac{5\pi}{6}
+\end{aligned}
+$$
+
+**(e)** $\tan \frac{\pi}{3}$ es $\sqrt{3}$, que es mayor que $1$: no está en el dominio de $\operatorname{sen}^{-1}$, y la composición no está
+definida.
+
+**(f)** Lo de adentro sí está definido: $\operatorname{sen}^{-1}\left(-1\right)$ es $-\frac{\pi}{2}$. Pero allí el coseno es $0$ y la tangente
+no está definida, así que la composición tampoco.
+:::
+
+::: {.error-comun}
+En (b), dar una respuesta negativa porque la entrada es negativa:
+
+$$
+\begin{aligned}
+\cos\left(\tan^{-1}\left(-\frac{\sqrt{3}}{3}\right)\right) &= -\frac{\sqrt{3}}{2} && \text{Incorrecto: el signo lo decide el cuadrante}
+\end{aligned}
+$$
+
+El número de adentro, $-\frac{\pi}{6}$, está en el cuadrante IV, donde el coseno es positivo:
+
+$$
+\begin{aligned}
+\cos\left(-\frac{\pi}{6}\right) &= \frac{\sqrt{3}}{2}
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 11 (Avanzado)
+
+**(a)** Demuestra que $\cos^{-1}\left(\cos x\right) = 2\pi - x$ para todo $x$ en $\left[\pi, 2\pi\right]$.
+
+**(b)** Usa esa regla para hallar $\cos^{-1}\left(\cos 5\right)$, exacto y redondeado.
+
+**(c)** Dibuja $y = \cos^{-1}\left(\cos x\right)$ para $0 \leq x \leq 2\pi$. ¿Cuál es su período?
+
+**(d)** ¿Para qué valores de $x$ en $\left[0, 4\pi\right]$ es $\cos^{-1}\left(\cos x\right) = 1$?
+
+::: {.solucion title="Pista"}
+En (a), comprueba lo que pide la definición de $\cos^{-1}$: el intervalo y el coseno.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) la demostración está abajo; (b) $2\pi - 5 \approx 1.283$; (c) la gráfica está abajo, y el período es $2\pi$; (d) $1$,
+$2\pi - 1$, $2\pi + 1$ y $4\pi - 1$.
+
+**(a)** *El intervalo.* Si $\pi \leq x \leq 2\pi$, entonces $-2\pi \leq -x \leq -\pi$, y al sumar $2\pi$:
+
+$$
+0 \leq 2\pi - x \leq \pi
+$$
+
+*El coseno.* Una vuelta no cambia el coseno, y el coseno es una función par:
+
+$$
+\begin{aligned}
+\cos\left(2\pi - x\right) &= \cos\left(-x\right) \\
+&= \cos x
+\end{aligned}
+$$
+
+$2\pi - x$ es entonces el número de $\left[0, \pi\right]$ que tiene el mismo coseno que $x$, y eso es $\cos^{-1}\left(\cos x\right)$.
+
+**(b)** $5$ está entre $\pi$ y $2\pi$, y la regla sirve:
+
+$$
+\begin{aligned}
+\cos^{-1}\left(\cos 5\right) &= 2\pi - 5 \\
+&\approx 1.283
+\end{aligned}
+$$
+
+**(c)** De $0$ a $\pi$, $x$ está en el intervalo de la inversa: se cancelan, y la gráfica es la recta $y = x$. De $\pi$ a $2\pi$ es la recta
+$y = 2\pi - x$, que baja desde $\pi$ hasta $0$.
+
+El período es $2\pi$, el del coseno: si $\cos x$ se repite, $\cos^{-1}\left(\cos x\right)$ también. Un número positivo menor no sirve. La función
+vale $0$ en $x = 0$, así que tendría que volver a valer $0$ un período después; pero vale $0$ solo donde el coseno es $1$, en las vueltas
+enteras.
+
+![La gráfica de $y = \cos^{-1}\left(\cos x\right)$, dos períodos, y la recta $y = 1$ de la parte (d).](assets/l15_exercises_ej11.svg){#fig-l15-ej11 width="100%" fig-alt="Una línea roja en zigzag, de x = 0 a x = 4 pi: sube recta de 0 hasta la altura pi en x = pi, baja recta hasta 0 en x = 2 pi, y repite lo mismo hasta 4 pi. La recta de rayas y = 1 la corta en cuatro puntos negros: x = 1, 2 pi - 1, 2 pi + 1 y 4 pi - 1."}
+
+**(d)** En $\left[0, \pi\right]$ es $y = x$, y la altura $1$ está en $x = 1$. En $\left[\pi, 2\pi\right]$ es $y = 2\pi - x$, y
+de $2\pi - x = 1$ sale $x = 2\pi - 1$.
+
+Un período después están los otros dos, $1 + 2\pi$ y $\left(2\pi - 1\right) + 2\pi$. Redondeados, los tres últimos son:
+
+$$
+\begin{aligned}
+2\pi - 1 &\approx 5.283
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+2\pi + 1 &\approx 7.283
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+4\pi - 1 &\approx 11.57
+\end{aligned}
+$$
+
+El error típico es dar solo $x = 1$: es el de $\left[0, \pi\right]$, pero no el único de $\left[0, 4\pi\right]$.
+:::
+
+## Despejar y situaciones {#sec-situaciones}
+
+La sección 4 de la página de conceptos [despeja lo que está adentro](l15_concept_funciones_trig_inversas.qmd#c4-camara) con una inversa y
+mira [qué número pide la situación](l15_concept_funciones_trig_inversas.qmd#c4-otro).
+
+#### Ejercicio 12 (Intermedio)
+
+Halla la inversa de cada función, con su dominio y su rango.
+
+**(a)** $f(x) = 2\operatorname{sen} \frac{\pi}{10}x + 5$, con dominio $\left[-5, 5\right]$.
+
+**(b)** $h(x) = 4\cos \frac{\pi}{6}x - 1$, con dominio $\left[0, 6\right]$.
+
+**(c)** Ahora $f$ tiene dominio $\left[5, 15\right]$, y se busca el número en que su altura es $6$. ¿Qué da la fórmula de (a)? ¿Es el número de
+este dominio con esa altura? Si no lo es, hállalo.
+
+**(d)** Halla también, con su dominio y su rango, la inversa de $g(x) = 3\tan \frac{\pi}{8}x + 1$, con dominio $\left(-4, 4\right)$.
+
+::: {.solucion title="Pista"}
+En (a), el dominio de la inversa es el rango de $f$.
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+- **(a)** $f^{-1}(x) = \frac{10}{\pi}\operatorname{sen}^{-1}\left(\frac{x - 5}{2}\right)$; dominio $\left[3, 7\right]$; rango $\left[-5, 5\right]$.
+
+- **(b)** $h^{-1}(x) = \frac{6}{\pi}\cos^{-1}\left(\frac{x + 1}{4}\right)$; dominio $\left[-5, 3\right]$; rango $\left[0, 6\right]$.
+
+- **(c)** Da $\frac{5}{3}$, que no está en $\left[5, 15\right]$. El número es $\frac{25}{3}$.
+
+- **(d)** $g^{-1}(x) = \frac{8}{\pi}\tan^{-1}\left(\frac{x - 1}{3}\right)$; dominio, todos los números reales; rango $\left(-4, 4\right)$.
+
+**(a)** Se escribe $f(y) = x$ y se despeja $y$:
+
+$$
+\begin{aligned}
+2\operatorname{sen} \frac{\pi}{10}y + 5 &= x \\[6pt]
+\operatorname{sen} \frac{\pi}{10}y &= \frac{x - 5}{2} && \text{el seno, solo} \\[6pt]
+\frac{\pi}{10}y &= \operatorname{sen}^{-1}\left(\frac{x - 5}{2}\right) && \text{la inversa} \\[6pt]
+y &= \frac{10}{\pi}\operatorname{sen}^{-1}\left(\frac{x - 5}{2}\right)
+\end{aligned}
+$$
+
+El paso de la inversa necesita que $\frac{\pi}{10}y$ esté en el intervalo de $\operatorname{sen}^{-1}$. Lo está: como $y$ va de $-5$ a $5$,
+$\frac{\pi}{10}y$ va de $-\frac{\pi}{2}$ a $\frac{\pi}{2}$.
+
+En ese dominio el seno va de $-1$ a $1$, y $f$ va de $3$ a $7$. Ese rango es el dominio de la inversa, y el dominio de $f$ es su rango. El
+intervalo $\left[-1, 1\right]$ no es el dominio de $f^{-1}$: es para $\frac{x - 5}{2}$, no para $x$.
+
+**(b)** Los mismos pasos, con el coseno:
+
+$$
+\begin{aligned}
+\cos \frac{\pi}{6}y &= \frac{x + 1}{4} \\[6pt]
+\frac{\pi}{6}y &= \cos^{-1}\left(\frac{x + 1}{4}\right) \\[6pt]
+y &= \frac{6}{\pi}\cos^{-1}\left(\frac{x + 1}{4}\right)
+\end{aligned}
+$$
+
+Como $y$ va de $0$ a $6$, $\frac{\pi}{6}y$ va de $0$ a $\pi$: es el intervalo de $\cos^{-1}$. En ese dominio $h$ va de $3$ a $-5$, y el dominio
+de la inversa es $\left[-5, 3\right]$.
+
+![Cada función (azul), su inversa (rojo) y la recta $y = x$: a la izquierda, (a); a la derecha, (b).](assets/l15_exercises_ej12.svg){#fig-l15-ej12 width="100%" fig-alt="Dos paneles con la misma escala en los dos ejes y la recta y = x de rayas. Izquierda: en azul, f sube de (-5, 3) a (5, 7); en rojo, su inversa sube de (3, -5) a (7, 5). Derecha: en azul, h baja de (0, 3) a (6, -5); en rojo, su inversa baja de (-5, 6) a (3, 0). En cada panel, la curva roja es el reflejo de la azul en la recta."}
+
+**(c)** La fórmula de (a), con la altura $6$:
+
+$$
+\begin{aligned}
+\frac{10}{\pi}\operatorname{sen}^{-1}\left(\frac{6 - 5}{2}\right) &= \frac{10}{\pi} \cdot \frac{\pi}{6} \\[6pt]
+&= \frac{5}{3}
+\end{aligned}
+$$
+
+$f$ tiene la altura $6$ en $\frac{5}{3}$, pero ese número es menor que $5$: no está en el dominio nuevo.
+
+Cuando $x$ va de $5$ a $15$, $\frac{\pi}{10}x$ va de $\frac{\pi}{2}$ a $\frac{3\pi}{2}$, y allí el seno solo baja: hay un solo número con esa altura.
+
+El número con el mismo seno que $\frac{\pi}{6}$ es $\pi - \frac{\pi}{6}$:
+
+$$
+\begin{aligned}
+\frac{\pi}{10}x &= \pi - \frac{\pi}{6} \\[6pt]
+\frac{\pi}{10}x &= \frac{5\pi}{6} \\[6pt]
+x &= \frac{25}{3}
+\end{aligned}
+$$
+
+$\frac{25}{3}$ está entre $5$ y $15$.
+
+**(d)** Se escribe $g(y) = x$ y se deja sola la tangente:
+
+$$
+\begin{aligned}
+3\tan \frac{\pi}{8}y + 1 &= x \\[6pt]
+\tan \frac{\pi}{8}y &= \frac{x - 1}{3} \\[6pt]
+\frac{\pi}{8}y &= \tan^{-1}\left(\frac{x - 1}{3}\right) \\[6pt]
+y &= \frac{8}{\pi}\tan^{-1}\left(\frac{x - 1}{3}\right)
+\end{aligned}
+$$
+
+Como $y$ está entre $-4$ y $4$, sin los extremos, $\frac{\pi}{8}y$ está entre $-\frac{\pi}{2}$ y $\frac{\pi}{2}$, también sin ellos: es el
+intervalo de $\tan^{-1}$.
+
+En ese dominio la tangente alcanza todas las alturas, y $g$ también. El dominio de la inversa son entonces todos los números reales. Su rango
+es el dominio de $g$, $\left(-4, 4\right)$.
+:::
+
+#### Ejercicio 13 (Intermedio)
+
+La cámara del [Ejercicio 13 de la L14](l14_exercises_mas_graficas_trig.qmd#ejercicio-13-intermedio) está en el suelo, a 50 m de una pared
+vertical, tan alta como haga falta. Empieza a nivel y sube la mirada girando siempre igual de rápido; a los 30 s mira directamente hacia
+arriba. A los $x$ segundos, la distancia de la cámara al punto que mira es de $y$ metros, con
+
+$$
+y = 50\sec \frac{\pi}{60}x, \qquad 0 \leq x < 30
+$$
+
+**(a)** ¿En qué segundo es de 130 metros esa distancia?
+
+**(b)** Despeja $x$ en la fórmula. ¿Para qué distancias sirve el resultado?
+
+**(c)** Un compañero busca el segundo en que la distancia es de 40 metros, y la calculadora le da un mensaje de error. ¿Es culpa de la
+calculadora?
+
+**(d)** ¿Qué pasa con $x$ cuando $y \to \infty$?
+
+::: {.solucion title="Pista"}
+En (a), deja primero el coseno solo en un lado.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $x \approx 22.46$ segundos; (b) $x = \frac{60}{\pi}\cos^{-1}\left(\frac{50}{y}\right)$, para distancias de 50 metros o
+más; (c) no: ninguna mirada de la cámara llega a la pared a 40 metros; (d) $x$ se acerca a $30$.
+
+**(a)** La secante es el recíproco del coseno, y el coseno es entonces $50$ entre la distancia:
+
+$$
+\begin{aligned}
+50\sec \frac{\pi}{60}x &= 130 \\[6pt]
+\cos \frac{\pi}{60}x &= \frac{5}{13} && \text{50 entre 130}
+\end{aligned}
+$$
+
+Como $0 \leq x < 30$, el número $\frac{\pi}{60}x$ está entre $0$ y $\frac{\pi}{2}$, dentro del intervalo de $\cos^{-1}$. Es entonces el coseno
+inverso de $\frac{5}{13}$:
+
+$$
+\begin{aligned}
+\cos^{-1}\left(\frac{5}{13}\right) &\approx 1.176
+\end{aligned}
+$$
+
+Falta multiplicar por $\frac{60}{\pi}$, con el número en la calculadora:
+
+$$
+\begin{aligned}
+x &= \frac{60}{\pi}\cos^{-1}\left(\frac{5}{13}\right) \\[6pt]
+&\approx 22.46
+\end{aligned}
+$$
+
+**(b)** Los mismos pasos, con $y$ en lugar de $130$:
+
+$$
+\begin{aligned}
+\cos \frac{\pi}{60}x &= \frac{50}{y} \\[6pt]
+\frac{\pi}{60}x &= \cos^{-1}\left(\frac{50}{y}\right) \\[6pt]
+x &= \frac{60}{\pi}\cos^{-1}\left(\frac{50}{y}\right)
+\end{aligned}
+$$
+
+La distancia es positiva, y $\frac{50}{y}$ no puede pasar de $1$: sirve para $y$ en $\left[50, \infty\right)$. Para esas distancias da los
+segundos de $\left[0, 30\right)$, que son los de la cámara.
+
+**(c)** No. El coseno tendría que ser $50$ entre $40$:
+
+$$
+\begin{aligned}
+\frac{50}{40} &= \frac{5}{4}
+\end{aligned}
+$$
+
+Es mayor que $1$, y su coseno inverso no está definido. La situación dice lo mismo: el punto de la pared más cercano a la cámara es el pie, a
+50 m. Nunca mira un punto de la pared a 40 m.
+
+**(d)** Cuando $y \to \infty$, $\frac{50}{y}$ se acerca a $0$ y su coseno inverso, a $\frac{\pi}{2}$. Entonces $x$ se acerca a $30$:
+
+$$
+\begin{aligned}
+\frac{60}{\pi} \cdot \frac{\pi}{2} &= 30
+\end{aligned}
+$$
+
+No llega a $30$: en ese segundo la cámara mira directamente hacia arriba, y no hay un punto de la pared que mirar.
+:::
+
+::: {.error-comun}
+En (a), poner la distancia sobre $50$, como si la fórmula tuviera un coseno:
+
+$$
+\begin{aligned}
+50\sec \frac{\pi}{60}x &= 130 \\[6pt]
+\cos \frac{\pi}{60}x &= \frac{130}{50} && \text{Incorrecto: ese cociente es la secante}
+\end{aligned}
+$$
+
+La calculadora da un mensaje de error, porque $\frac{130}{50}$ es mayor que $1$. El coseno es el recíproco de la secante:
+
+$$
+\begin{aligned}
+\sec \frac{\pi}{60}x &= \frac{130}{50} \\[6pt]
+\cos \frac{\pi}{60}x &= \frac{50}{130}
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 14 (Avanzado)
+
+Un modelo inventado de las horas de luz de un pueblo es
+
+$$
+y = 1.1\operatorname{sen}\left(\frac{2\pi}{365}(x - 80)\right) + 12.1
+$$
+
+donde $x$ es el día del año, de $1$ a $365$, y $y$ son las horas de luz de ese día.
+
+**(a)** Halla todos los días del año con $12.8$ horas de luz, redondeados al día entero más cercano.
+
+**(b)** Un compañero contesta (a) con el día que le sale de la calculadora, y dice que desde entonces hay más luz que esa por el resto del año.
+¿Qué está bien y qué no? ¿Durante cuántos días, más o menos, hay más?
+
+**(c)** Haz lo mismo que en (a) con $11.5$ horas.
+
+**(d)** ¿Y con $13.5$ horas? ¿Qué dice la calculadora, y qué significa aquí?
+
+::: {.solucion title="Pista"}
+En (a), ¿qué otro número tiene el mismo seno?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) los días $120$ y $222$; (b) el día está bien, pero falta el otro, y después de él hay menos luz; hay más durante unos $102$
+días; (c) los días $46$ y $296$; (d) la calculadora da un mensaje de error: ningún día tiene tanta luz.
+
+**(a)** Se pone $12.8$ en lugar de $y$. Para dejar el seno solo, se resta $12.1$ y se divide entre $1.1$. El seno de
+$\frac{2\pi}{365}(x - 80)$ tiene que ser
+
+$$
+\begin{aligned}
+\frac{12.8 - 12.1}{1.1} &= \frac{7}{11}
+\end{aligned}
+$$
+
+La inversa da un número con ese seno:
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(\frac{7}{11}\right) &\approx 0.6898
+\end{aligned}
+$$
+
+El otro es $\pi$ menos ese. Cada uno es $\frac{2\pi}{365}(x - 80)$ para un día $x$: se multiplica por $\frac{365}{2\pi}$ y se suma $80$. Con
+una vuelta más o una menos se sale del año.
+
+$$
+\begin{aligned}
+80 + \frac{365}{2\pi}\operatorname{sen}^{-1}\left(\frac{7}{11}\right) &\approx 120.1
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+80 + \frac{365}{2\pi}\left(\pi - \operatorname{sen}^{-1}\left(\frac{7}{11}\right)\right) &\approx 222.4
+\end{aligned}
+$$
+
+Son los días $120$ y $222$.
+
+**(b)** El día $120$ está bien, y es uno de los dos. Entre los dos días la curva está por encima de $12.8$; después del segundo está por
+debajo hasta el final del año. Hay más luz que esa durante unos $102$ días, la diferencia de los
+dos, sin redondearlos antes. Al restar, el $80$ desaparece:
+
+$$
+\begin{aligned}
+\frac{365}{2\pi}\left(\pi - 2\operatorname{sen}^{-1}\left(\frac{7}{11}\right)\right) &\approx 102.4
+\end{aligned}
+$$
+
+**(c)** Los mismos pasos:
+
+$$
+\begin{aligned}
+\frac{11.5 - 12.1}{1.1} &= -\frac{6}{11}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(-\frac{6}{11}\right) &\approx -0.5769
+\end{aligned}
+$$
+
+El número es negativo, y su día queda antes del $80$. El otro sale otra vez con $\pi$ menos ese número. Al día entero:
+
+$$
+\begin{aligned}
+80 + \frac{365}{2\pi}\operatorname{sen}^{-1}\left(-\frac{6}{11}\right) &\approx 46
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+80 + \frac{365}{2\pi}\left(\pi - \operatorname{sen}^{-1}\left(-\frac{6}{11}\right)\right) &\approx 296
+\end{aligned}
+$$
+
+**(d)** El seno tendría que ser mayor que $1$:
+
+$$
+\begin{aligned}
+\frac{13.5 - 12.1}{1.1} &= \frac{14}{11}
+\end{aligned}
+$$
+
+La calculadora da un mensaje de error, porque el seno inverso de ese número no está definido. Aquí significa que ningún día tiene tanta luz.
+Lo más que da el modelo es:
+
+$$
+\begin{aligned}
+12.1 + 1.1 &= 13.2
+\end{aligned}
+$$
+
+![Las horas de luz del modelo durante el año. El eje de las horas empieza en $10$.](assets/l15_exercises_ej14.svg){#fig-l15-ej14 width="100%" fig-alt="Una curva azul de las horas de luz contra el día, de 1 a 365: sube desde cerca de 11 hasta 13.2 hacia la mitad del año y vuelve a bajar. Tres rectas de rayas: la de 11.5 corta la curva en los días 46 y 296, la de 12.8 la corta en los días 120 y 222, y la de 13.5 pasa por encima sin tocarla. Los cuatro cortes son puntos negros."}
+:::
+
+::: {.error-comun}
+En (a), hallar el segundo día como $365$ menos el primero, $365 - 120 = 245$. Ese día no tiene las $12.8$ horas:
+
+$$
+\begin{aligned}
+1.1\operatorname{sen}\left(\frac{2\pi}{365}(245 - 80)\right) + 12.1 &= 12.8 && \text{Incorrecto: da menos de 12.5}
+\end{aligned}
+$$
+
+La curva es simétrica respecto al día con más luz, no respecto a la mitad del año. El día con más luz es aquel en que lo de adentro del seno es
+$\frac{\pi}{2}$, y los dos días de (a) quedan a la misma distancia de él, uno a cada lado.
+:::
+
+## Juicio {#sec-juicio}
+
+#### Ejercicio 15 (Intermedio)
+
+Di si cada afirmación es verdadera o falsa, y por qué.
+
+**(1)** Si $\operatorname{sen} a = \operatorname{sen} b$, entonces $a = b$.
+
+**(2)** Hay un $x$ con $\tan^{-1} x = 2$.
+
+**(3)** $y = \cos\left(\cos^{-1} x\right)$ y $y = \cos^{-1}\left(\cos x\right)$ tienen la misma gráfica.
+
+**(4)** Si $-1 \leq x < 0$, entonces $\cos^{-1} x > \frac{\pi}{2}$.
+
+**(5)** $\operatorname{sen}^{-1} x + \operatorname{sen}^{-1}\left(-x\right) = 0$ para todo $x$ en $\left[-1, 1\right]$.
+
+**(6)** $\tan^{-1} x = \frac{\operatorname{sen}^{-1} x}{\cos^{-1} x}$ para todo $x$ en $\left[-1, 1\right)$.
+
+**(7)** Si $-1 \leq a < b \leq 1$, entonces $\operatorname{sen}^{-1} a < \operatorname{sen}^{-1} b$.
+
+**(8)** $\operatorname{sen}^{-1}\left(\cos x\right)$ está definida para todo número real $x$.
+
+::: {.solucion}
+**Respuesta:** (1) F, (2) F, (3) F, (4) V, (5) V, (6) F, (7) V, (8) V.
+
+**(1) Falsa.** $\frac{\pi}{4}$ y $\frac{3\pi}{4}$ son distintos y tienen el mismo seno, $\frac{\sqrt{2}}{2}$. Es verdadera si $a$ y $b$ están
+los dos en $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$, donde el seno no se repite.
+
+**(2) Falsa.** $2$ es mayor que $\frac{\pi}{2}$, y $\tan^{-1}$ solo da números de $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$.
+
+**(3) Falsa.** La primera está definida solo en $\left[-1, 1\right]$. En $x = -2$, por ejemplo, no está definida, y la segunda sí:
+
+$$
+\begin{aligned}
+\cos^{-1}\left(\cos\left(-2\right)\right) &= 2
+\end{aligned}
+$$
+
+**(4) Verdadera.** $\cos^{-1} x$ es un número de $\left[0, \pi\right]$ con coseno negativo. En ese intervalo, el coseno es negativo solo después
+de $\frac{\pi}{2}$.
+
+**(5) Verdadera.** $\operatorname{sen}^{-1}$ es impar: $\operatorname{sen}^{-1}\left(-x\right)$ es el opuesto de $\operatorname{sen}^{-1} x$, y
+los dos suman $0$.
+
+**(6) Falsa.** La igualdad $\tan x = \frac{\operatorname{sen} x}{\cos x}$ es de las funciones, y no pasa a las inversas. En $x = \frac{1}{2}$,
+el seno inverso es $\frac{\pi}{6}$ y el coseno inverso es $\frac{\pi}{3}$. Su cociente es
+
+$$
+\begin{aligned}
+\frac{\operatorname{sen}^{-1}\left(\frac{1}{2}\right)}{\cos^{-1}\left(\frac{1}{2}\right)} &= \frac{\pi/6}{\pi/3} \\[6pt]
+&= \frac{1}{2}
+\end{aligned}
+$$
+
+y la tangente inversa es otro número:
+
+$$
+\begin{aligned}
+\tan^{-1}\left(\frac{1}{2}\right) &\approx 0.4636
+\end{aligned}
+$$
+
+**(7) Verdadera.** La gráfica de $\operatorname{sen}^{-1}$ sube en todo su dominio, como el seno restringido del que sale.
+
+**(8) Verdadera.** $\cos x$ siempre está entre $-1$ y $1$, y ese es el dominio de $\operatorname{sen}^{-1}$.
+:::
+
+## Casos especiales y errores comunes {#sec-casos}
+
+::: {.error-comun}
+**Tomar un valor redondeado por el exacto.** La entrada de $\tan^{-1}$ es muy grande, y alguien escribe:
+
+$$
+\begin{aligned}
+\tan^{-1}\left(1\,000\,000\right) &= \frac{\pi}{2} && \text{Incorrecto: la tangente inversa no llega a ese número}
+\end{aligned}
+$$
+
+Redondeados a 4 cifras, los dos se escriben igual:
+
+$$
+\begin{aligned}
+\tan^{-1}\left(1\,000\,000\right) &\approx 1.571
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{\pi}{2} &\approx 1.571
+\end{aligned}
+$$
+
+Pero el primero es menor. La tangente no está definida en $\frac{\pi}{2}$, así que ninguna entrada, por grande que sea, da
+$\frac{\pi}{2}$.
+:::
+
+::: {.error-comun}
+**Quitar media vuelta sin mirar si lo de adentro está definido.** La tangente se repite cada media vuelta, y alguien resta $\pi$ a
+$\frac{3\pi}{2}$:
+
+$$
+\begin{aligned}
+\tan^{-1}\left(\tan \frac{3\pi}{2}\right) &= \frac{\pi}{2} && \text{Incorrecto: lo de adentro no está definido}
+\end{aligned}
+$$
+
+La tangente no está definida en $\frac{3\pi}{2}$, y entonces la composición tampoco. Además, $\frac{\pi}{2}$ no está en
+$\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$: $\tan^{-1}$ nunca da ese número.
+:::
+
+::: {.error-comun}
+**Creer que la inversa da todos los números de una vuelta.** Se busca todo $x$ de $\left[0, 2\pi\right)$ con $\cos x = 0.4$, y alguien da uno
+solo:
+
+$$
+\begin{aligned}
+\cos x &= 0.4 \\
+x &= \cos^{-1}\left(0.4\right) && \text{Incorrecto: falta otro número}
+\end{aligned}
+$$
+
+La inversa da el de $\left[0, \pi\right]$:
+
+$$
+\begin{aligned}
+\cos^{-1}\left(0.4\right) &\approx 1.159
+\end{aligned}
+$$
+
+Su opuesto tiene el mismo coseno, y una vuelta después cae en $\left[0, 2\pi\right)$:
+
+$$
+\begin{aligned}
+2\pi - \cos^{-1}\left(0.4\right) &\approx 5.124
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Sacar un factor de adentro de la inversa.** Alguien toma $\operatorname{sen}^{-1}\left(2x\right)$ por $2\operatorname{sen}^{-1} x$. En
+$x = \frac{1}{2}$:
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(2 \cdot \frac{1}{2}\right) &= 2\operatorname{sen}^{-1}\left(\frac{1}{2}\right) && \text{Incorrecto: el 2 está en la entrada}
+\end{aligned}
+$$
+
+Lo de la izquierda es el seno inverso de $1$:
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(2 \cdot \frac{1}{2}\right) &= \operatorname{sen}^{-1}\left(1\right) \\[6pt]
+&= \frac{\pi}{2}
+\end{aligned}
+$$
+
+Lo de la derecha es el doble de $\frac{\pi}{6}$:
+
+$$
+\begin{aligned}
+2\operatorname{sen}^{-1}\left(\frac{1}{2}\right) &= 2 \cdot \frac{\pi}{6} \\[6pt]
+&= \frac{\pi}{3}
+\end{aligned}
+$$
+:::
