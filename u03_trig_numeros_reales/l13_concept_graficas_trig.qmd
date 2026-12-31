@@ -1,0 +1,538 @@
+---
+title: "Gráficas de seno y coseno: amplitud, período y desfase"
+unit: "C"
+lesson: 13
+type: concept
+tags: [seno, coseno, función periódica, período, amplitud, línea central, desfase, gráficas, suma de curvas]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Objetivos de aprendizaje
+
+Al terminar esta lección podrás:
+
+- **Explicar**, desde el punto terminal, (a) qué hace periódica a una función, y por qué el período del seno y del coseno es $2\pi$; (b) la forma de sus gráficas: los cinco puntos de un período, el rango, la simetría y dónde sube cada una. *(Comprender)*
+- **Trazar** un período completo, con cinco puntos, de una curva $y = a\operatorname{sen} k(x - b) + c$ o $y = a\cos k(x - b) + c$ (a) con una amplitud y un desplazamiento vertical; (b) con cualquier período; (c) con un desfase, sacando antes $k$ como factor si hace falta. *(Aplicar)*
+- **Pasar** (a) de una ecuación a su amplitud, período, desfase, línea central y rango; (b) de una gráfica, o de sus datos, a una ecuación. *(Analizar)*
+- **Explicar**, con un graficador, (a) la gráfica de una suma de dos curvas: sus alturas, su período, su valor mayor y su valor menor; (b) una curva de amplitud variable: qué curvas la encierran y dónde las toca. *(Analizar)*
+- **Juzgar** (a) afirmaciones sobre estas curvas, y si dos ecuaciones dan la misma; (b) qué le hace un retraso a la suma de dos ondas iguales en una situación. *(Evaluar)*
+
+> **Dónde encaja:** En la [L12](l12_concept_funciones_trig_reales.qmd), el seno y el coseno de un número $t$ son las coordenadas de su punto terminal.
+> Esta lección dibuja sus gráficas y aprende a cambiarles la altura, el ancho y el lugar. La L14 hace lo mismo con las otras cuatro funciones.
+
+> **Práctica:** [Ejercicios resueltos](l13_exercises_graficas_trig.qmd)
+
+> **En clase y después.** La clase recorre Por qué importa y las secciones de la 1 a la 4. Lo
+> marcado **Para leer después** amplía la lección. Los errores comunes, la pregunta frecuente y los
+> ejercicios son para repasar.
+
+## Por qué importa {#por-que-importa}
+
+**¿Cómo se borra un ruido con otro sonido?** Algunos audífonos borran un ruido emitiendo otro sonido. Un tono puro es una presión que sube y baja, y su gráfica contra el tiempo es una curva seno, de las que estudia esta lección. Este es el ruido:
+
+![La presión de un tono puro, contra el tiempo en milisegundos.](assets/l13_ruido.svg){#fig-l13-ruido width="100%" fig-alt="Una curva azul en forma de onda. El eje horizontal mide el tiempo en milisegundos, de 0 a 24, y el vertical, la presión. La curva empieza en el origen, sube, baja por debajo del eje y vuelve a subir, siempre con la misma forma y hasta la misma altura."}
+
+A cada instante, al oído le llega la suma de las dos presiones: la del ruido y la de los audífonos. ¿Qué curva hay que sumarle a esta para que la suma sea siempre 0? ¿Y qué se oye si esa curva llega un poco tarde?
+
+Para contestar hay que saber leer una curva: qué tan alta es, cuánto dura cada onda y dónde empieza. Las secciones 1 a 3 enseñan a leer esas tres cosas, y la [sección 4](#c4-suma) contesta las dos preguntas.
+
+## 1. Una vuelta, una onda
+
+[]{#c1-periodica}Una vuelta después, el punto terminal es el mismo: el de $t + 2\pi$ es el de $t$ (en la [L11](l11_concept_circulo_unitario.qmd#c2-vueltas) está el porqué). Si el punto es el mismo, su altura también, y su primera coordenada:
+
+$$
+\begin{aligned}
+\operatorname{sen}(t + 2\pi) &= \operatorname{sen} t \\
+\cos(t + 2\pi) &= \cos t
+\end{aligned}
+$$
+
+Una función que se repite así se llama **función periódica**. Quiere decir que hay un número positivo $p$ que se le puede sumar a cualquier $t$ de su dominio sin que cambie el valor:
+
+$$
+f(t + p) = f(t) \quad \text{para todo } t \text{ de su dominio}
+$$
+
+El menor de esos números $p$, si existe, es el **período** de $f$. Sumar o restar el período, las veces que se quiera, no cambia la altura, mientras no se salga del dominio.
+
+**Ejemplo.** Una función $f$ está definida en todos los números reales, tiene período 4 y $f(1) = 7$. Con eso basta para saber su valor en 13, que está tres períodos después de 1, y en $-3$, que está un período antes:
+
+$$
+f(13) = f(1 + 3 \cdot 4) = f(1) = 7
+$$
+
+$$
+f(-3) = f(1 - 4) = f(1) = 7
+$$
+
+¿Por qué el período del seno es $2\pi$ y no otro número? $4\pi$ también repite todas las alturas, pero no es el menor. Y ningún número positivo menor que $2\pi$ sirve. El seno vale 1 solo en el punto más alto de la circunferencia, y desde allí el punto no vuelve a ese lugar hasta completar una vuelta. Con el coseno pasa lo mismo desde el punto de salida, $(1, 0)$, el que está más a la derecha: es el único donde el coseno vale 1.
+
+Las palabras "para todo $t$" importan. Es verdad que $\operatorname{sen} \frac{\pi}{6} = \operatorname{sen} \frac{5\pi}{6}$, pero eso es una altura que se repite, no un período.
+
+### La circunferencia, desenrollada {#c1-cinco}
+
+$\operatorname{sen} t$ es la altura del punto terminal de $t$ ([L12](l12_concept_funciones_trig_reales.qmd#c1-nombres)). Pon el camino $t$, que en la circunferencia va en curva, sobre un eje horizontal recto, y marca en cada $t$ la altura de su punto. Lo que se forma es la gráfica del seno.
+
+![Las alturas de cinco puntos de la circunferencia, llevadas a la gráfica del seno.](assets/l13_desenrollar.svg){#fig-l13-desenrollar width="100%" fig-alt="A la izquierda, la circunferencia unitaria en gris con cinco puntos negros: los de pi sextos, pi tercios, 2 pi tercios, 7 pi sextos y 5 pi tercios. De cada uno sale un segmento vertical anaranjado hasta el eje horizontal: es su altura. A la derecha, la gráfica anaranjada del seno desde 0 hasta 2 pi, con los mismos cinco segmentos, cada uno en su número t: tres por encima del eje y dos por debajo. Dos líneas horizontales de rayas unen los puntos de pi sextos y de pi tercios con los de la gráfica."}
+
+A la izquierda, cada segmento anaranjado es la altura de un punto; a la derecha está el mismo segmento, puesto en su número $t$. Las líneas de rayas unen los dos primeros: la altura no cambia al pasar de un lado al otro.
+
+En cada cuarto de vuelta la altura hace una sola cosa: sube hasta 1, baja hasta 0, sigue bajando hasta $-1$ y sube hasta 0. El coseno es la primera coordenada y empieza en 1: baja hasta 0, sigue bajando hasta $-1$, sube hasta 0 y sube hasta 1.
+
+| $t$ | $0$ | $\dfrac{\pi}{2}$ | $\pi$ | $\dfrac{3\pi}{2}$ | $2\pi$ |
+|---|---|---|---|---|---|
+| $\operatorname{sen} t$ | $0$ | $1$ | $0$ | $-1$ | $0$ |
+| $\cos t$ | $1$ | $0$ | $-1$ | $0$ | $1$ |
+
+Estos son **los cinco puntos** de un período. Entre ellos la gráfica es una curva, no una fila de segmentos rectos. Se ve en el primer cuarto, a un tercio y a dos tercios del camino: $\operatorname{sen} \frac{\pi}{6} = \frac{1}{2} = 0.5$ y $\operatorname{sen} \frac{\pi}{3} = \frac{\sqrt{3}}{2} \approx 0.8660$ (los valores redondeados llevan aquí 4 cifras significativas). En el primer tercio la altura ya subió la mitad; en el último sube mucho menos. La curva sube rápido al principio y despacio cerca de lo más alto.
+
+![Las gráficas del seno, arriba, y del coseno, abajo. El período de $0$ a $2\pi$ va en trazo grueso.](assets/l13_seno_coseno.svg){#fig-l13-seno-coseno .figura-alta width="100%" fig-alt="Dos gráficas, una sobre la otra, desde menos 2 pi hasta 4 pi, entre las alturas menos 1 y 1. Arriba, en anaranjado, y = sen x: pasa por el origen, sube hasta 1 en pi medios, baja por 0 en pi hasta menos 1 en 3 pi medios y vuelve a 0 en 2 pi. Abajo, en verde, y = cos x: empieza en 1, baja por 0 en pi medios hasta menos 1 en pi, y sube por 0 en 3 pi medios hasta 1 en 2 pi. En las dos, el tramo de 0 a 2 pi es grueso y tiene cinco puntos negros; lo de fuera es fino y repite la misma forma."}
+
+El trazo grueso es un período completo. Los finos son copias suyas: la vuelta siguiente y la anterior pasan por los mismos puntos de la circunferencia.
+
+### Rango, simetría y parentesco {#c1-simetria}
+
+Las dos gráficas son una misma curva en dos lugares. Un cuarto de vuelta gira el punto: lo que avanzaba hacia la derecha, $x$, pasa a ser lo que sube, y lo que subía, $y$, pasa a ser lo que avanza hacia la izquierda. Un cuarto de vuelta lleva el punto $(x, y)$ al punto $(-y, x)$: a $(1, 0)$ lo lleva a $(0, 1)$, y a $(0, 1)$, a $(-1, 0)$. La altura después del cuarto de vuelta es entonces la primera coordenada de antes:
+
+$$
+\operatorname{sen}\left(t + \frac{\pi}{2}\right) = \cos t
+$$
+
+La altura que el coseno tiene en $t$, el seno la tiene $\frac{\pi}{2}$ más adelante. Por eso la gráfica del coseno es la del seno movida $\frac{\pi}{2}$ a la izquierda. En la tabla se comprueba: en $\frac{\pi}{2}, \pi, \frac{3\pi}{2}, 2\pi$ el seno vale $1, 0, -1, 0$, y eso es lo que vale el coseno en $0, \frac{\pi}{2}, \pi, \frac{3\pi}{2}$.
+
+Desde aquí el número se llama $x$, como en cualquier función, y la altura se llama $y$: las curvas son $y = \operatorname{sen} x$ y $y = \cos x$. Esta $x$ es la $t$ de antes; ya no es una coordenada de $P$.
+
+De las gráficas se lee:
+
+- **Dominio:** todos los números reales, en las dos.
+- **Rango:** $[-1, 1]$, en las dos. La [L12](l12_concept_funciones_trig_reales.qmd#c1-nombres) ya decía que ninguna coordenada pasa de 1 ni baja de $-1$. En las gráficas, ninguna altura pasa de 1 ni baja de $-1$, y todas las de en medio se alcanzan.
+- **Simetría:** el seno es [impar](l12_concept_funciones_trig_reales.qmd#c4-par-impar), $\operatorname{sen}(-x) = -\operatorname{sen} x$: si el punto $(x, y)$ está en su gráfica, también está $(-x, -y)$. Por eso su gráfica es simétrica respecto al origen. El coseno es par, $\cos(-x) = \cos x$: si $(x, y)$ está en su gráfica, también está $(-x, y)$. Por eso la suya es simétrica respecto al eje $y$.
+
+Una pregunta para mirar las dos gráficas a la vez: donde el seno sube, ¿qué signo tiene el coseno? El [Ejercicio 3 de la página de ejercicios](l13_exercises_graficas_trig.qmd#ejercicio-3-avanzado) pide la respuesta y su razón.
+
+## 2. Amplitud y período
+
+[]{#c2-vertical}Las gráficas del seno y del coseno se pueden hacer más altas, más anchas o moverlas de lugar. Las que resultan se llaman **curvas seno** y **curvas coseno**. Primero, la altura:
+
+$$
+y = a\operatorname{sen} x + c
+$$
+
+En toda la lección, $a \neq 0$. Cada altura del seno pasa por dos pasos, en este orden. Primero se multiplica por $a$: es un alargamiento vertical si $|a| > 1$ y un acortamiento si $|a| < 1$, y si $a < 0$ hay además una reflexión en el eje $x$. Después se le suma $c$: es un desplazamiento vertical. Son las transformaciones de la [L01](../u01_exponenciales_logaritmos/l01_concept_funciones_exponenciales.qmd#c3-transformaciones), con otra función.
+
+La curva sube y baja alrededor de la recta $y = c$, su **línea central**. Lo más que se aleja de ella es $|a|$, su **amplitud**. La amplitud es una distancia, así que es positiva aunque $a$ sea negativo. El rango va de una amplitud por debajo de la línea central a una amplitud por encima:
+
+$$
+\left[c - |a|, c + |a|\right]
+$$
+
+Con $y = a\cos x + c$ todo es igual.
+
+**Ejemplo.** $y = -4\operatorname{sen} x + 1$, una fila para cada paso:
+
+| $x$ | $0$ | $\dfrac{\pi}{2}$ | $\pi$ | $\dfrac{3\pi}{2}$ | $2\pi$ |
+|---|---|---|---|---|---|
+| $\operatorname{sen} x$ | $0$ | $1$ | $0$ | $-1$ | $0$ |
+| $-4\operatorname{sen} x$ | $0$ | $-4$ | $0$ | $4$ | $0$ |
+| $-4\operatorname{sen} x + 1$ | $1$ | $-3$ | $1$ | $5$ | $1$ |
+
+La amplitud es $\lvert -4 \rvert = 4$, la línea central es $y = 1$ y el rango es $[1 - 4, 1 + 4] = [-3, 5]$.
+
+![La curva $y = -4\operatorname{sen} x + 1$ (rojo) junto a la de $y = \operatorname{sen} x$ (azul).](assets/l13_vertical.svg){#fig-l13-vertical width="100%" fig-alt="Con x de 0 a 2 pi. En azul, y = sen x, entre menos 1 y 1. En rojo, y = menos 4 sen x + 1: empieza en la altura 1, baja hasta menos 3 en pi medios, pasa por 1 en pi, sube hasta 5 en 3 pi medios y termina en 1; esos cinco puntos están en negro. Una recta horizontal de rayas grises es la línea central, y = 1. Una flecha vertical de dos puntas va de la línea central al máximo y dice amplitud 4."}
+
+La reflexión se ve en el primer cuarto: donde el seno sube a su máximo, la curva roja baja a su mínimo. La flecha mide la amplitud desde la línea central, no desde el eje $x$.
+
+El orden de los pasos importa. Si sumas 1 primero y multiplicas por $-4$ después, las cinco alturas son $-4, -8, -4, 0, -4$: otra curva.
+
+### El ancho: $k$ {#c2-periodo}
+
+El seno completa un período cuando lo que tiene dentro va de 0 a $2\pi$. En $y = \operatorname{sen} kx$, con $k > 0$, lo de dentro es $kx$: vale 0 en $x = 0$ y llega a $2\pi$ en $x = \frac{2\pi}{k}$. Por eso
+
+$$
+\text{período} = \frac{2\pi}{k}
+$$
+
+En símbolos, avanzar $\frac{2\pi}{k}$ en $x$ le suma una vuelta a lo de dentro:
+
+$$
+\operatorname{sen} k\left(x + \frac{2\pi}{k}\right) = \operatorname{sen}(kx + 2\pi) = \operatorname{sen} kx
+$$
+
+Cada altura se alcanza en un $x$ dividido entre $k$. Si $k > 1$, la gráfica tiene un acortamiento horizontal; si $k < 1$, un alargamiento. Las alturas son las mismas, así que la amplitud no cambia. En $[0, 2\pi]$ caben $k$ períodos, enteros o no. Con $y = \cos kx$ pasa lo mismo, y multiplicar por $a$ o sumar $c$ no cambia el período.
+
+**Ejemplos.** En $y = \operatorname{sen} 4x$, $k = 4$:
+
+$$
+\frac{2\pi}{k} = \frac{2\pi}{4} = \frac{\pi}{2}
+$$
+
+En $y = \operatorname{sen} \frac{2}{3}x$, $k = \frac{2}{3}$, y dividir entre $\frac{2}{3}$ es multiplicar por $\frac{3}{2}$:
+
+$$
+\frac{2\pi}{k} = 2\pi \cdot \frac{3}{2} = 3\pi
+$$
+
+![Un período de $y = \operatorname{sen} 4x$ (rojo), de $y = \operatorname{sen} x$ (azul) y de $y = \operatorname{sen} \frac{2}{3}x$ (verde).](assets/l13_periodo.svg){#fig-l13-periodo width="100%" fig-alt="Tres curvas que salen del origen y suben hasta 1, bajan hasta menos 1 y vuelven a 0, un período cada una. La roja, y = sen 4x, termina en pi medios. La azul, y = sen x, termina en 2 pi. La verde, y = sen de dos tercios de x, termina en 3 pi."}
+
+Las tres hacen lo mismo y llegan a las mismas alturas. Con el $k$ mayor, la onda es la más corta.
+
+### Un período con cinco puntos {#c2-cinco}
+
+Para trazar un período completo de $y = a\operatorname{sen} kx$ o de $y = a\cos kx$, con $k > 0$:
+
+1. Halla la amplitud, $|a|$, y el período, $\frac{2\pi}{k}$.
+2. El período va en el intervalo $\left[0, \frac{2\pi}{k}\right]$.
+3. Halla la cuarta parte del período y súmala cuatro veces desde 0: salen las cinco $x$.
+4. Pon las cinco alturas. Las deciden la función y el signo de $a$:
+
+    | Curva | Las cinco alturas, de izquierda a derecha |
+    |---|---|
+    | seno, $a > 0$ | línea central, máximo, línea central, mínimo, línea central |
+    | seno, $a < 0$ | línea central, mínimo, línea central, máximo, línea central |
+    | coseno, $a > 0$ | máximo, línea central, mínimo, línea central, máximo |
+    | coseno, $a < 0$ | mínimo, línea central, máximo, línea central, mínimo |
+
+5. Une los puntos con una curva redonda en los máximos y en los mínimos, sin picos.
+
+Si al final hay un $+ c$, halla primero las cinco alturas sin él y súmale $c$ a cada una: quedan más arriba si $c > 0$, y más abajo si $c < 0$. La línea central es entonces $y = c$.
+
+**Primer ejemplo.** $y = 2\cos 4x$. La amplitud es 2. El período es $\frac{2\pi}{4} = \frac{\pi}{2}$ y su cuarta parte es $\frac{1}{4} \cdot \frac{\pi}{2} = \frac{\pi}{8}$. Es un coseno con $a > 0$, así que empieza en su máximo:
+
+$$
+(0, 2), \quad \left(\frac{\pi}{8}, 0\right), \quad \left(\frac{\pi}{4}, -2\right), \quad \left(\frac{3\pi}{8}, 0\right), \quad \left(\frac{\pi}{2}, 2\right)
+$$
+
+**Segundo ejemplo.** $y = -3\operatorname{sen} \frac{2}{3}x$. La amplitud es $\lvert -3 \rvert = 3$. El período es $3\pi$, como se halló arriba, y su cuarta parte es $\frac{3\pi}{4}$. Es un seno con $a < 0$, así que empieza en la línea central, aquí el eje $x$, y baja primero:
+
+$$
+(0, 0), \quad \left(\frac{3\pi}{4}, -3\right), \quad \left(\frac{3\pi}{2}, 0\right), \quad \left(\frac{9\pi}{4}, 3\right), \quad (3\pi, 0)
+$$
+
+![Un período de $y = 2\cos 4x$, a la izquierda, y uno de $y = -3\operatorname{sen} \frac{2}{3}x$, a la derecha.](assets/l13_cinco.svg){#fig-l13-cinco width="100%" fig-alt="Dos paneles, cada uno con una curva roja, sus cinco puntos negros y rayas verticales grises en cada cuarto del período. A la izquierda, y = 2 cos 4x: empieza en la altura 2, pasa por 0 en pi octavos, baja a menos 2 en pi cuartos, pasa por 0 en 3 pi octavos y termina en 2 en pi medios. A la derecha, y = menos 3 sen de dos tercios de x: empieza en 0, baja a menos 3 en 3 pi cuartos, pasa por 0 en 3 pi medios, sube a 3 en 9 pi cuartos y termina en 0 en 3 pi."}
+
+Las rayas verticales parten cada período en cuatro partes iguales. En cada parte la curva solo sube o solo baja.
+
+## 3. Desfase
+
+[]{#c3-desfase}Hasta aquí, el período empezaba en $x = 0$. Escribir $x - b$ en lugar de $x$ mueve la gráfica $b$ unidades a la derecha, o hacia la izquierda si $b < 0$ (otra vez la [L01](../u01_exponenciales_logaritmos/l01_concept_funciones_exponenciales.qmd#c3-transformaciones)). En
+
+$$
+\begin{aligned}
+y &= a\operatorname{sen} k(x - b) + c \\
+y &= a\cos k(x - b) + c
+\end{aligned}
+$$
+
+con $k > 0$, ese número $b$ es el **desfase**. Lo de dentro, $k(x - b)$, vale 0 en $x = b$: ahí empieza un período completo, y termina un período después. Va en el intervalo
+
+$$
+\left[b, b + \frac{2\pi}{k}\right]
+$$
+
+La amplitud y el período son los mismos que sin $b$, porque la curva solo se movió. El $+ c$ del final la sube o la baja entera, como antes.
+
+**Ejemplo.** $y = 2\operatorname{sen} 3\left(x - \frac{\pi}{6}\right)$. La amplitud es 2, y el desfase es $\frac{\pi}{6}$, a la derecha. El período es $\frac{2\pi}{3}$ y su cuarta parte es $\frac{1}{4} \cdot \frac{2\pi}{3} = \frac{\pi}{6}$ (que aquí mida lo mismo que el desfase es casualidad: en $y = 2\operatorname{sen} 3(x - 1)$ la cuarta parte sigue siendo $\frac{\pi}{6}$, y el desfase es 1). El período empieza en $\frac{\pi}{6}$ y termina en
+
+$$
+\frac{\pi}{6} + \frac{2\pi}{3} = \frac{5\pi}{6}
+$$
+
+Es un seno con $a > 0$: empieza en la línea central y sube. Desde $\frac{\pi}{6}$, sumando $\frac{\pi}{6}$ cuatro veces:
+
+$$
+\left(\frac{\pi}{6}, 0\right), \quad \left(\frac{\pi}{3}, 2\right), \quad \left(\frac{\pi}{2}, 0\right), \quad \left(\frac{2\pi}{3}, -2\right), \quad \left(\frac{5\pi}{6}, 0\right)
+$$
+
+![La curva $y = 2\operatorname{sen} 3\left(x - \frac{\pi}{6}\right)$ (rojo), con su amplitud, su período y su desfase.](assets/l13_desfase.svg){#fig-l13-desfase width="100%" fig-alt="En azul fino, un período de y = 2 sen 3x, que empieza en el origen. En rojo grueso, la misma curva movida a la derecha, y = 2 sen 3 por (x menos pi sextos), desde pi sextos hasta 5 pi sextos, con cinco puntos negros. Tres flechas negras de dos puntas: la del desfase, horizontal, va de x = 0 a x = pi sextos y dice desfase pi sextos; la de la amplitud, vertical, va de la línea central, que aquí es el eje x, al máximo y dice amplitud 2; la del período, horizontal, va por debajo de la curva, de pi sextos a 5 pi sextos, y dice período 2 pi tercios."}
+
+Las tres flechas son los tres números que se leen en la ecuación: el desfase, desde $x = 0$ hasta donde empieza; el período, desde donde empieza hasta donde termina; y la amplitud, desde la línea central hasta un máximo.
+
+### Primero, el factor {#c3-factorizar}
+
+Si dentro hay una suma, $kx + d$, el desfase todavía no se ve. Hay que sacar $k$ como factor:
+
+$$
+kx + d = k\left(x + \frac{d}{k}\right)
+$$
+
+El desfase es entonces $b = -\frac{d}{k}$. También se puede preguntar dónde vale 0 lo de dentro: sale la misma $x$, que es donde empieza el período.
+
+::: {.callout-important}
+**El desfase no es $-d$.** Con $d \neq 0$ y $k \neq 1$, en $x = -d$ lo de dentro no vale 0, porque a $x$ se la multiplica por $k$ antes de sumarle $d$.
+:::
+
+**Ejemplo.** Al sacar el 4, $\frac{\pi}{2}$ queda dividido entre 4:
+
+$$
+y = -\frac{5}{2}\cos\left(4x + \frac{\pi}{2}\right) = -\frac{5}{2}\cos 4\left(x + \frac{\pi}{8}\right)
+$$
+
+El desfase es $-\frac{\pi}{8}$: hacia la izquierda. La amplitud es $\frac{5}{2}$, el período es $\frac{2\pi}{4} = \frac{\pi}{2}$ y su cuarta parte es $\frac{\pi}{8}$. El período empieza en $-\frac{\pi}{8}$ y termina en
+
+$$
+-\frac{\pi}{8} + \frac{\pi}{2} = \frac{3\pi}{8}
+$$
+
+Es un coseno con $a < 0$, así que empieza en su mínimo:
+
+$$
+\left(-\frac{\pi}{8}, -\frac{5}{2}\right), \quad (0, 0), \quad \left(\frac{\pi}{8}, \frac{5}{2}\right), \quad \left(\frac{\pi}{4}, 0\right), \quad \left(\frac{3\pi}{8}, -\frac{5}{2}\right)
+$$
+
+![Un período de $y = -\frac{5}{2}\cos\left(4x + \frac{\pi}{2}\right)$, con su desfase hacia la izquierda.](assets/l13_factorizar.svg){#fig-l13-factorizar width="100%" fig-alt="Una curva roja desde menos pi octavos hasta 3 pi octavos, con cinco puntos negros. Empieza en su mínimo, la altura menos cinco medios, pasa por el origen, sube a cinco medios en pi octavos, pasa por 0 en pi cuartos y termina en menos cinco medios. Una flecha horizontal de dos puntas va de x = 0 a x = menos pi octavos y dice desfase menos pi octavos. Otra, por debajo de la curva, va de menos pi octavos a 3 pi octavos y dice período pi medios."}
+
+El otro camino da lo mismo. El período empieza donde lo de dentro vale 0:
+
+$$
+\begin{aligned}
+4x + \frac{\pi}{2} &= 0 \\[6pt]
+x &= -\frac{\pi}{8}
+\end{aligned}
+$$
+
+y termina donde vale $2\pi$:
+
+$$
+\begin{aligned}
+4x + \frac{\pi}{2} &= 2\pi \\[6pt]
+4x &= \frac{3\pi}{2} \\[6pt]
+x &= \frac{3\pi}{8}
+\end{aligned}
+$$
+
+### De la gráfica a la ecuación {#c3-leer}
+
+Ahora al revés: la curva seno o coseno está dibujada y falta su ecuación. Si $M$ es su máximo y $m$ su mínimo, la línea central está a mitad de camino entre los dos, y la amplitud es la mitad de lo que los separa:
+
+$$
+c = \frac{M + m}{2} \qquad\qquad |a| = \frac{M - m}{2}
+$$
+
+De un máximo al mínimo siguiente hay medio período. Con el período se halla $k$:
+
+$$
+k = \frac{2\pi}{\text{período}}
+$$
+
+Falta escoger la función y el signo de $a$, y con ellos $b$, el lugar donde empieza un período:
+
+- un coseno con $a > 0$ empieza en un máximo;
+- un coseno con $a < 0$ empieza en un mínimo;
+- un seno con $a > 0$ empieza donde la curva cruza su línea central subiendo, un cuarto de período antes de un máximo.
+
+**Ejemplo.** Esta curva tiene un máximo en $(1, 6)$, y el mínimo que le sigue está en $(4, -2)$.
+
+![Una curva de la que se busca la ecuación.](assets/l13_leer.svg){#fig-l13-leer width="100%" fig-alt="Una curva roja en forma de onda, con x de menos 2 a 9, y una recta horizontal de rayas a mitad de altura entre sus máximos y sus mínimos. Dos puntos negros con sus coordenadas: un máximo en (1, 6) y el mínimo siguiente en (4, menos 2)."}
+
+La línea central y la amplitud:
+
+$$
+c = \frac{6 + (-2)}{2} = 2
+$$
+
+$$
+|a| = \frac{6 - (-2)}{2} = 4
+$$
+
+De $x = 1$ a $x = 4$ hay medio período, 3 unidades. El período es 6, y
+
+$$
+k = \frac{2\pi}{6} = \frac{\pi}{3}
+$$
+
+Con un coseno y $a = 4$, el período empieza en el máximo, $b = 1$:
+
+$$
+y = 4\cos \frac{\pi}{3}(x - 1) + 2
+$$
+
+Con un seno y $a = 4$, empieza un cuarto de período antes, y $\frac{6}{4} = \frac{3}{2}$, así que $b = 1 - \frac{3}{2} = -\frac{1}{2}$:
+
+$$
+y = 4\operatorname{sen} \frac{\pi}{3}\left(x + \frac{1}{2}\right) + 2
+$$
+
+Con un coseno y $a = -4$, empieza en el mínimo, $b = 4$:
+
+$$
+y = -4\cos \frac{\pi}{3}(x - 4) + 2
+$$
+
+Las tres son correctas: dan la misma altura en cada $x$. Conviene comprobar la que escojas con el otro punto. En $x = 4$, la primera da
+
+$$
+4\cos \frac{\pi}{3}(4 - 1) + 2 = 4\cos \pi + 2 = -2
+$$
+
+que es la altura del mínimo.
+
+## 4. Sumas de curvas
+
+[]{#c4-suma}La altura de $y = f(x) + g(x)$ en cada $x$ es la suma de las dos alturas. Con eso se contesta la [pregunta del principio](#por-que-importa). La ecuación del ruido es
+
+$$
+y = 3\operatorname{sen} \frac{\pi}{4}x
+$$
+
+con $x$ en milisegundos (ms) y $y$ en unidades de presión. Para borrarlo hace falta, en cada instante, la altura opuesta: $y = -3\operatorname{sen} \frac{\pi}{4}x$.
+
+Esa curva es la misma onda con un desfase. Media vuelta después, o media vuelta antes, el punto terminal es el opuesto ([L11](l11_concept_circulo_unitario.qmd#c4-simetria)), y su altura también:
+
+$$
+\begin{aligned}
+\operatorname{sen}(t + \pi) &= -\operatorname{sen} t \\
+\operatorname{sen}(t - \pi) &= -\operatorname{sen} t
+\end{aligned}
+$$
+
+Con la segunda, y sacando $\frac{\pi}{4}$ como factor:
+
+$$
+y = -3\operatorname{sen} \frac{\pi}{4}x = 3\operatorname{sen}\left(\frac{\pi}{4}x - \pi\right) = 3\operatorname{sen} \frac{\pi}{4}(x - 4)
+$$
+
+El período del ruido es $2\pi \cdot \frac{4}{\pi} = 8$ ms, y el desfase es de 4 ms.
+
+::: {.callout-note}
+**La respuesta.** El ruido se borra con una curva igual a la suya, medio período después. En cada instante las dos alturas son opuestas, y la suma es 0.
+:::
+
+![El ruido (azul), los audífonos (rojo) y la suma (negro): a tiempo, arriba, y con 1 ms de retraso, abajo.](assets/l13_audifonos.svg){#fig-l13-audifonos .figura-alta width="100%" fig-alt="Dos paneles, uno sobre el otro, con el tiempo de 0 a 24 milisegundos y la presión. Arriba, a tiempo: la curva azul del ruido y la roja de los audífonos son opuestas en cada instante, y la suma, en negro grueso, es una recta sobre el eje, en la altura 0. Abajo, 1 milisegundo tarde: la roja está corrida un poco a la derecha, y la suma, en negro grueso, es una onda que sube hasta 2.296 y baja otro tanto; el ruido llega a 3."}
+
+¿Y si la curva de los audífonos llega tarde? Con 1 ms de retraso, la gráfica de la suma llega a una altura de 2.296, redondeada, cuando el ruido solo llega a 3: vuelve la mayor parte del ruido. Aquí ese número se lee de la gráfica; la L24 explica de dónde sale. Con 4 ms de retraso, medio período más, el desfase es de un período entero. Las dos curvas coinciden y sus alturas se duplican:
+
+$$
+y = 3\operatorname{sen} \frac{\pi}{4}x + 3\operatorname{sen} \frac{\pi}{4}(x - 8) = 3\operatorname{sen} \frac{\pi}{4}x + 3\operatorname{sen} \frac{\pi}{4}x = 6\operatorname{sen} \frac{\pi}{4}x
+$$
+
+La amplitud de la suma es 6: el doble del ruido.
+
+### Períodos distintos {#c4-distintos}
+
+Si las dos curvas tienen períodos distintos, la suma no es, en general, una curva seno. Pero se repite si hay un número positivo que sea a la vez un número entero de períodos de la primera y un número entero de períodos de la segunda.
+
+**Ejemplo.** $y = 2\operatorname{sen} \frac{1}{2}x + \cos 2x$. El período de la primera es $2\pi \cdot 2 = 4\pi$, y el de la segunda, $\frac{2\pi}{2} = \pi$. Un período de la primera son cuatro de la segunda: cada $4\pi$ las dos vuelven a empezar juntas. Las alturas se hallan en una tabla:
+
+| $x$ | $0$ | $\pi$ | $2\pi$ | $3\pi$ | $4\pi$ |
+|---|---|---|---|---|---|
+| $2\operatorname{sen} \frac{1}{2}x$ | $0$ | $2$ | $0$ | $-2$ | $0$ |
+| $\cos 2x$ | $1$ | $1$ | $1$ | $1$ | $1$ |
+| la suma | $1$ | $3$ | $1$ | $-1$ | $1$ |
+
+Cinco puntos no bastan para ver la forma de esta curva. Se ve con un graficador, en [modo de radianes](l12_concept_funciones_trig_reales.qmd#c3-calculadora) y en un intervalo donde quepa al menos una repetición entera.
+
+![Las dos curvas y su suma, en una repetición entera.](assets/l13_suma.svg){#fig-l13-suma width="100%" fig-alt="Con x de 0 a 4 pi. En azul fino, y = 2 sen de un medio de x, una sola onda. En verde fino, y = cos 2x, cuatro ondas más bajas. En rojo grueso, la suma: sube y baja siguiendo a la verde, por encima del eje en la primera mitad y la mayor parte del tiempo por debajo en la segunda. Cinco puntos negros sobre la roja: (0, 1), (pi, 3), (2 pi, 1), (3 pi, menos 1) y (4 pi, 1). Una recta horizontal de puntos, en menos 2.472, pasa por los dos puntos más bajos de la roja."}
+
+La curva roja sigue la subida y la bajada lentas de la azul, y sobre ellas lleva las ondas cortas de la verde. El período de la suma es $4\pi$. No hay uno menor: a la altura 3 solo se llega cuando las dos curvas están en su máximo a la vez, y en $[0, 4\pi]$ eso pasa una sola vez, en $x = \pi$.
+
+La altura mayor de la suma es, pues, 3. La menor no es $-3$: en $[0, 4\pi]$ la primera curva vale $-2$ solo en $3\pi$, y allí la segunda vale 1, no $-1$. Tampoco es el $-1$ de la tabla: en la gráfica, la curva roja baja hasta $-2.472$, redondeado. La tabla no muestra la altura menor; la gráfica, sí.
+
+### Una amplitud que cambia {#c4-amplitud}
+
+Si lo que multiplica al seno o al coseno no es un número sino una función $A(x)$ que no es negativa, la curva es de **amplitud variable**. Por ejemplo, $y = \frac{x}{2}\operatorname{sen} \frac{\pi}{2}x$, con $x \geq 0$. El seno está entre $-1$ y 1, y multiplicar por $\frac{x}{2} \geq 0$ conserva el orden:
+
+$$
+\begin{gathered}
+-1 \leq \operatorname{sen} \frac{\pi}{2}x \leq 1 \\[6pt]
+-\frac{x}{2} \leq \frac{x}{2}\operatorname{sen} \frac{\pi}{2}x \leq \frac{x}{2}
+\end{gathered}
+$$
+
+La curva queda encerrada entre las rectas $y = \frac{x}{2}$ y $y = -\frac{x}{2}$. Donde $\frac{x}{2} > 0$:
+
+- toca una de las dos exactamente donde el seno vale 1 o $-1$: en $\left(1, \frac{1}{2}\right)$, $\left(3, -\frac{3}{2}\right)$, $\left(5, \frac{5}{2}\right)$, $\left(7, -\frac{7}{2}\right)$, y así sigue;
+
+- corta el eje $x$ donde el seno vale 0: en $2, 4, 6, 8$, y así sigue.
+
+Donde $\frac{x}{2} = 0$, en el origen, las tres gráficas se encuentran.
+
+![La curva $y = \frac{x}{2}\operatorname{sen} \frac{\pi}{2}x$ (rojo), entre las rectas $y = \frac{x}{2}$ y $y = -\frac{x}{2}$ (azul).](assets/l13_amplitud_variable.svg){#fig-l13-amplitud-variable width="100%" fig-alt="Con x de 0 a 8. Dos rectas azules de rayas salen del origen: y = x medios, que sube, y y = menos x medios, que baja. Entre ellas, una curva roja en forma de onda, cada vez más alta. Cuatro puntos negros donde toca una de las rectas: en x = 1 y x = 5, la de arriba; en x = 3 y x = 7, la de abajo. La curva corta el eje x en 0, 2, 4, 6 y 8."}
+
+En los puntos negros la curva toca una recta, pero no está en su punto más alto ni en el más bajo: cada cresta y cada valle quedan un poco a la derecha del punto negro, porque las rectas se siguen separando.
+
+Esta curva no es periódica, aunque el seno sí lo sea: sus crestas son cada vez más altas.
+
+## Para leer después {#leer-despues}
+
+### ¿Cuántas ecuaciones tiene una curva?
+
+La curva de la [sección 3](#c3-leer) salió con tres ecuaciones, y tiene muchas más. En todas, $k = \frac{\pi}{3}$ y $c = 2$. Cambian la función, $a$ y $b$. En la tabla, $n$ es cualquier número entero:
+
+| Función | $a$ | Un $b$ | Todos los $b$ |
+|---|---|---|---|
+| coseno | $4$ | $1$ | ${1 + 6n}$ |
+| coseno | $-4$ | $4$ | ${4 + 6n}$ |
+| seno | $4$ | ${-\dfrac{1}{2}}$ | ${-\dfrac{1}{2} + 6n}$ |
+| seno | $-4$ | $\dfrac{5}{2}$ | ${\dfrac{5}{2} + 6n}$ |
+
+Tres razones explican la tabla:
+
+- **Un período entero después, la curva es la misma.** Por eso a cada $b$ se le puede sumar o restar 6 las veces que se quiera.
+- **Medio período después, la curva es la opuesta** respecto a su línea central, y cambiar el signo de $a$ lo deshace. Por eso, de una fila con $a = 4$ a la que tiene $a = -4$ hay 3 unidades.
+- **Un cuarto de período lleva del coseno al seno.** Por eso el $b$ del seno está $\frac{3}{2}$ antes que el del coseno con el mismo $a$.
+
+Hay, pues, infinitas ecuaciones con $k > 0$, repartidas en cuatro familias. Lo que no cambia es la amplitud, el período y la línea central: son de la curva. El desfase es de la ecuación. Preguntar por "el" desfase de una curva dibujada no tiene una sola respuesta. Ni siquiera al fijar la función y el signo de $a$: las respuestas que quedan están a períodos enteros unas de otras.
+
+## Errores comunes {#errores-comunes}
+
+- **Multiplicar por $k$ para hallar el período.** El período de $y = \operatorname{sen} 4x$ es $\frac{2\pi}{4} = \frac{\pi}{2}$, no $4 \cdot 2\pi = 8\pi$. Con un $k$ mayor la onda es más corta, no más larga.
+
+- **Leer el desfase sin sacar el factor.** En $y = -\frac{5}{2}\cos\left(4x + \frac{\pi}{2}\right)$ el desfase es $-\frac{\pi}{8}$, no $-\frac{\pi}{2}$. En $x = -\frac{\pi}{2}$ lo de dentro vale $-\frac{3\pi}{2}$, no 0, y ahí no empieza el período.
+
+- **Tomar el máximo por la amplitud.** En $y = -4\operatorname{sen} x + 1$ la amplitud es 4, no 5. El máximo es 5 porque la línea central está en 1. Tampoco es $-4$: una amplitud nunca es negativa, aunque $a$ lo sea.
+
+- **Tomar por un período lo que hay de un máximo al mínimo siguiente.** Eso es medio período. En la curva con máximo en $(1, 6)$ y mínimo en $(4, -2)$, $k$ es $\frac{\pi}{3}$, no $\frac{2\pi}{3}$.
+
+## Pregunta frecuente {#pregunta-frecuente}
+
+**¿Con seno o con coseno?** Con cualquiera de los dos: toda curva que tiene una ecuación con uno tiene también una con el otro. Escoge el que haga fácil hallar $b$:
+
+- si conoces un máximo, un coseno con $a > 0$ y $b$ en ese máximo;
+- si conoces un mínimo, un coseno con $a < 0$ y $b$ en ese mínimo;
+- si conoces un cruce con la línea central, un seno con $b$ en ese cruce: con $a > 0$ si la curva va subiendo y con $a < 0$ si va bajando.
+
+Si uno de esos lugares es $x = 0$, el desfase es 0 y no hay paréntesis que escribir.
+
+## Ejercicios
+
+- En la [página de ejercicios](l13_exercises_graficas_trig.qmd):
+    - [Período y gráficas básicas](l13_exercises_graficas_trig.qmd#sec-periodo) (Ejercicios 1 a 3): valores con solo el período, cuál es el período, y lo que dice el punto terminal.
+    - [Amplitud y período](l13_exercises_graficas_trig.qmd#sec-amplitud-periodo) (Ejercicios 4 a 8): alturas y línea central, las constantes desde dos datos, los cinco puntos, la ecuación desde una descripción, y un signo dentro y un valor absoluto.
+    - [Desfase](l13_exercises_graficas_trig.qmd#sec-desfase) (Ejercicios 9 a 12): dónde empieza y dónde termina un período, el desfase escondido, dos curvas sin ecuación, y si dos ecuaciones dan la misma curva.
+    - [Sumas y amplitud variable](l13_exercises_graficas_trig.qmd#sec-sumas) (Ejercicios 13 y 14): dos alturas que se suman, y una curva encerrada entre otras dos.
+    - [Situaciones](l13_exercises_graficas_trig.qmd#sec-situaciones) (Ejercicios 15 y 16): una respiración, y dos bocinas.
+    - [Juicio](l13_exercises_graficas_trig.qmd#sec-juicio) (Ejercicio 17): ocho afirmaciones.
+    - [Casos especiales y errores comunes](l13_exercises_graficas_trig.qmd#sec-casos).
+- **Ejercicios del texto:** sección 5.3, impares 1-49.
+
+## Resumen
+
+En la tabla, $a \neq 0$ y $k > 0$. Lo que se dice de una curva seno vale para la curva coseno con los mismos números.
+
+| Idea | Notación | Qué dice |
+|---|---|---|
+| función periódica | ${f(t + p) = f(t)}$ | un mismo ${p > 0}$ repite el valor en todo $t$ del dominio |
+| seno | ${y = \operatorname{sen} x}$ | en ${0, \frac{\pi}{2}, \pi, \frac{3\pi}{2}, 2\pi}$ vale ${0, 1, 0, -1, 0}$ |
+| coseno | ${y = \cos x}$ | en ${0, \frac{\pi}{2}, \pi, \frac{3\pi}{2}, 2\pi}$ vale ${1, 0, -1, 0, 1}$ |
+| amplitud | ${\lvert a \rvert}$ | lo más que la curva se aleja de su línea central |
+| línea central | ${y = c}$ | la recta a mitad de camino entre el máximo y el mínimo |
+| rango | ${\left[c - \lvert a \rvert, c + \lvert a \rvert\right]}$ | las alturas que alcanza la curva |
+| período | ${\dfrac{2\pi}{k}}$ | el menor $p$ que sirve; el del seno y el del coseno es $2\pi$ |
+| desfase | $b$ en ${y = a\operatorname{sen} k(x - b) + c}$ | se lee con $k$ como factor; a la derecha si ${b > 0}$, a la izquierda si ${b < 0}$ |
+| un período completo | ${\left[b, b + \dfrac{2\pi}{k}\right]}$ | en cuatro partes iguales; sus extremos dan los cinco puntos |
+| de la gráfica a la ecuación | ${c = \dfrac{M + m}{2}}$, ${\lvert a \rvert = \dfrac{M - m}{2}}$ | de un máximo al mínimo siguiente hay medio período; hay muchas ecuaciones |
+| suma | ${y = f(x) + g(x)}$ | en cada $x$, la suma de las dos alturas |
+| amplitud variable | ${y = A(x)\operatorname{sen} kx}$ | si ${A(x) \geq 0}$, la encierran ${y = A(x)}$ y ${y = -A(x)}$ |
+
+## Ideas clave
+
+- Una función es periódica si repite todas sus alturas cada cierto número positivo $p$: $f(t + p) = f(t)$ para todo $t$ de su dominio. El menor de esos números, si existe, es su período. El del seno y el del coseno es $2\pi$, porque a una vuelta el punto terminal es el mismo. Sus gráficas van de $-1$ a 1, y se trazan con cinco puntos: en $0, \frac{\pi}{2}, \pi, \frac{3\pi}{2}, 2\pi$ el seno vale $0, 1, 0, -1, 0$ y el coseno $1, 0, -1, 0, 1$.
+- En $y = a\operatorname{sen} kx + c$ y en $y = a\cos kx + c$, con $a \neq 0$ y $k > 0$, la amplitud es $|a|$, la línea central es $y = c$, el rango es $\left[c - |a|, c + |a|\right]$ y el período es $\frac{2\pi}{k}$.
+- El desfase se lee con $k$ como factor: en $y = a\operatorname{sen} k(x - b)$ y en $y = a\cos k(x - b)$, con $k > 0$, es $b$, a la derecha si es positivo y a la izquierda si es negativo. Un período completo va de $b$ a $b + \frac{2\pi}{k}$; se divide en cuatro partes iguales y salen los cinco puntos.
+- De la gráfica a la ecuación: la línea central está a mitad de camino entre el máximo y el mínimo, la amplitud es la mitad de lo que los separa, y de un máximo al mínimo siguiente hay medio período. Una misma curva tiene muchas ecuaciones: con seno o con coseno, y con $a$ positivo o negativo.
+- La gráfica de una suma tiene, en cada $x$, la suma de las dos alturas. Dos ondas iguales $y = a\operatorname{sen} kx$ se cancelan si una llega medio período después que la otra, y se duplican si llega un período entero después. Si lo que multiplica al seno o al coseno es una función que no es negativa, esa función y su opuesta encierran la curva.
+
+## Lecturas adicionales
+
+- **Texto del curso:** Stewart, Redlin y Watson, *Precálculo*, sexta edición, sección 5.3 (gráficas trigonométricas).
