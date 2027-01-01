@@ -1,0 +1,579 @@
+---
+title: "Funciones trigonométricas inversas y triángulos rectángulos"
+unit: "D"
+lesson: 20
+type: concept
+tags: [seno inverso, coseno inverso, tangente inversa, triángulo rectángulo, ángulo agudo, ángulo obtuso, expresión algebraica]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Objetivos de aprendizaje
+
+Al terminar esta lección podrás:
+
+- **Hallar,** en un triángulo rectángulo con dos lados conocidos, (a) un ángulo agudo, en grados, con la inversa de la relación que tiene esos dos lados; (b) todo lo demás, es decir, resolver el triángulo. *(Aplicar)*
+- **Usar** un triángulo rectángulo en una situación para (a) hallar el ángulo; (b) escribir el ángulo como función de una longitud, y decir para qué longitudes sirve la fórmula. *(Aplicar)*
+- **Hallar** todos los ángulos entre $0^\circ$ y $180^\circ$ (a) con un seno dado; (b) con un coseno dado. *(Aplicar)*
+- **Hallar,** sin calculadora, el valor exacto de una función de una inversa (a) con una entrada positiva, con un triángulo rectángulo; (b) con una entrada negativa, con el signo del cuadrante. *(Aplicar)*
+- **Convertir** una función de una inversa de $x$ (a) en una expresión algebraica en $x$; (b) y decidir para qué $x$ sirve. *(Analizar)*
+- **Juzgar** (a) afirmaciones sobre ángulos e inversas; (b) si el ángulo de una situación cumple un criterio, y decir qué longitudes o qué ángulos lo cumplen. *(Evaluar)*
+
+> **Dónde encaja:** La [L19](l19_concept_funciones_trig_angulos.qmd) fue de un ángulo cualquiera a los valores de sus funciones.
+> Esta lección hace el camino contrario: de un valor, que a menudo es un cociente de dos lados, al ángulo.
+
+> **Práctica:** [Ejercicios resueltos](l20_exercises_inversas_triangulo_rectangulo.qmd)
+
+> **En clase y después.** La clase recorre Por qué importa y las secciones de la 1 a la 3. Lo
+> marcado **Para leer después** amplía la lección. Los errores comunes, la pregunta frecuente y los
+> ejercicios son para repasar.
+
+## Por qué importa {#por-que-importa}
+
+En una fábrica, el brazo recto de un robot gira alrededor de su hombro. Gira hacia arriba, desde $0^\circ$, la horizontal a la derecha, hasta $180^\circ$, la horizontal a la izquierda. Del hombro a la punta hay 85&nbsp;cm. Para recoger una pieza, la punta tiene que quedar 40&nbsp;cm más arriba que el hombro.
+
+![El brazo del robot, con la punta a la altura que se pide.](assets/l20_brazo.svg){#fig-l20-brazo width="100%" fig-alt="Un brazo recto, azul, sale del hombro, un punto negro sobre una línea horizontal gris, y sube hacia la derecha hasta la punta, otro punto negro. El brazo mide 85 centímetros. De la punta baja una línea roja punteada hasta la horizontal, de 40 centímetros. El giro desde la horizontal de la derecha hasta el brazo es un arco rojo con flecha que dice theta igual a signo de interrogación. Una media circunferencia gris, punteada, muestra por dónde pasa la punta."}
+
+La L18 fue [de un ángulo a un lado](l18_concept_trig_triangulo_rectangulo.qmd#c3-hipotenusa). Aquí se conocen los lados y se pide el ángulo. Dos preguntas:
+
+1. ¿Qué ángulo se le escribe al robot?
+2. ¿Es el único que sirve?
+
+La [sección 1](#c1-angulo) muestra cómo volver de dos lados a un ángulo. La [sección 2](#c2-seno) responde las dos preguntas.
+
+## 1. De dos lados a un ángulo
+
+[]{#c1-angulo}**Del cociente al ángulo.** En la L15, [el seno inverso](../u03_trig_numeros_reales/l15_concept_funciones_trig_inversas.qmd#c1-seno) regresa de un valor del seno a un número que lo tiene. Ahora ese valor es un cociente de dos lados.
+
+Sea $\theta$ un ángulo agudo de un triángulo rectángulo. Su seno, el cateto opuesto entre la hipotenusa, está entre 0 y 1. El ángulo que $\operatorname{sen}^{-1}$ da para un valor así también es agudo. Y ningún otro ángulo agudo tiene ese seno, porque el seno de un ángulo agudo crece con el ángulo. Entonces el ángulo que da la inversa es $\theta$.
+
+Lo mismo pasa con el coseno, que en los ángulos agudos solo baja, y con la tangente, que solo crece:
+
+$$
+\begin{aligned}
+\theta &= \operatorname{sen}^{-1}\left(\frac{\text{opuesto}}{\text{hipotenusa}}\right) \\[6pt]
+\theta &= \cos^{-1}\left(\frac{\text{adyacente}}{\text{hipotenusa}}\right) \\[6pt]
+\theta &= \tan^{-1}\left(\frac{\text{opuesto}}{\text{adyacente}}\right)
+\end{aligned}
+$$
+
+El opuesto y el adyacente son [los catetos vistos desde $\theta$](l18_concept_trig_triangulo_rectangulo.qmd#c1-lados).
+
+**¿Y los grados?** En la L15 el resultado era un número. Ese número es la medida de $\theta$ [en radianes](l17_concept_medida_angular.qmd#c1-convertir). En modo de grados, la misma tecla da los grados de ese mismo ángulo.
+
+::: {.callout-important title="Antes de empezar, prueba el modo"}
+Pide $\operatorname{sen}^{-1}\left(\frac{1}{2}\right)$. Si la pantalla muestra 30, la calculadora está en modo de grados. Si muestra 0.5236, está en modo de radianes: es $\frac{\pi}{6}$, redondeado.
+:::
+
+**(1) Un triángulo con sus tres lados.** El cateto opuesto a $\theta$ mide 33&nbsp;cm, el adyacente mide 56&nbsp;cm y la hipotenusa mide 65&nbsp;cm.
+
+![El ángulo $\theta$ y los tres lados.](assets/l20_angulo.svg){#fig-l20-angulo width="100%" fig-alt="Un triángulo rectángulo con el ángulo theta abajo a la izquierda y el ángulo recto abajo a la derecha. El cateto opuesto a theta, rojo y vertical, mide 33 centímetros. El cateto adyacente, azul y horizontal, mide 56 centímetros. La hipotenusa, negra, mide 65 centímetros."}
+
+Sus tres relaciones son
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= \frac{33}{65} \\[6pt]
+\cos \theta &= \frac{56}{65} \\[6pt]
+\tan \theta &= \frac{33}{56}
+\end{aligned}
+$$
+
+Y cada inversa da el ángulo:
+
+$$
+\begin{aligned}
+\theta &= \operatorname{sen}^{-1}\left(\frac{33}{65}\right) \approx 30.51^\circ \\[6pt]
+\theta &= \cos^{-1}\left(\frac{56}{65}\right) \approx 30.51^\circ \\[6pt]
+\theta &= \tan^{-1}\left(\frac{33}{56}\right) \approx 30.51^\circ
+\end{aligned}
+$$
+
+Las tres dan el mismo ángulo. En radianes mide 0.5325, redondeado.
+
+La inversa es el valor exacto. El decimal se redondea a unas pocas cifras significativas: aquí, 4.
+
+Con dos lados basta una inversa: la de la relación que junta esos dos lados.
+
+**(2) Un triángulo con sus dos catetos.** El cateto opuesto a $\theta$ mide $4\sqrt{3}$&nbsp;cm y el adyacente mide 4&nbsp;cm. La relación que junta los dos catetos es la tangente:
+
+$$
+\tan \theta = \frac{4\sqrt{3}}{4} = \sqrt{3}
+$$
+
+$$
+\theta = \tan^{-1}\left(\sqrt{3}\right) = 60^\circ
+$$
+
+Aquí no hay que redondear: esa tangente está en [la tabla de la L18](l18_concept_trig_triangulo_rectangulo.qmd#c2-especiales), y el ángulo es exacto.
+
+### Resolver el triángulo con dos lados {#c1-resolver}
+
+La L18 resolvió triángulos rectángulos con un ángulo y un lado, y [dejó uno abierto](l18_concept_trig_triangulo_rectangulo.qmd#pregunta-frecuente), con dos lados. El orden es este:
+
+1. Haz un dibujo, con el ángulo recto en $C$.
+2. Halla el tercer lado con el teorema de Pitágoras. Si conoces la hipotenusa, los cuadrados se restan. Si no, se suman.
+3. Halla un ángulo agudo con la inversa de la relación de los dos lados **dados**. Son exactos, y el tercero puede estar redondeado.
+4. Halla el otro ángulo agudo: es $90^\circ$ menos el primero, sin redondearlo antes.
+5. Comprueba: si los catetos no son iguales, el más largo está frente al ángulo agudo más grande.
+
+**(1) Con la hipotenusa.** Es el triángulo que quedó abierto: $a = 5$&nbsp;cm y $c = 12$&nbsp;cm. Se conoce la hipotenusa, y el otro cateto, en centímetros, es
+
+$$
+b = \sqrt{12^2 - 5^2} = \sqrt{119} \approx 10.91
+$$
+
+Los lados dados son el opuesto al ángulo $A$ y la hipotenusa. Los junta el seno:
+
+$$
+\begin{aligned}
+\operatorname{sen} A &= \frac{5}{12} \\[6pt]
+A &= \operatorname{sen}^{-1}\left(\frac{5}{12}\right) \approx 24.62^\circ
+\end{aligned}
+$$
+
+$$
+B = 90^\circ - \operatorname{sen}^{-1}\left(\frac{5}{12}\right) \approx 65.38^\circ
+$$
+
+La comprobación: $b$ es más largo que $a$, y $B$ es más grande que $A$.
+
+**(2) Con los dos catetos.** $a = 13$&nbsp;cm y $b = 6$&nbsp;cm. Falta la hipotenusa, así que los cuadrados se suman. En centímetros,
+
+$$
+c = \sqrt{13^2 + 6^2} = \sqrt{205} \approx 14.32
+$$
+
+Vistos desde $A$, los lados dados son el opuesto y el adyacente. Los junta la tangente:
+
+$$
+\begin{aligned}
+\tan A &= \frac{13}{6} \\[6pt]
+A &= \tan^{-1}\left(\frac{13}{6}\right) \approx 65.22^\circ
+\end{aligned}
+$$
+
+$$
+B = 90^\circ - \tan^{-1}\left(\frac{13}{6}\right) \approx 24.78^\circ
+$$
+
+La comprobación: ahora $a$ es el cateto más largo, y $A$ es el ángulo agudo más grande.
+
+### El ángulo de una rampa {#c1-rampa}
+
+Una rampa recta sale de un suelo llano y sube 0.5&nbsp;m. Su superficie mide 5.5&nbsp;m de largo. Una regla permite que una rampa forme con el suelo un ángulo de $5^\circ$ como mucho. ¿La cumple?
+
+En una situación, lo primero es el triángulo rectángulo: ¿qué lados se conocen, vistos desde el ángulo que se pide?
+
+![La rampa, a escala.](assets/l20_rampa.svg){#fig-l20-rampa width="100%" fig-alt="Un triángulo rectángulo muy bajo y muy largo. La hipotenusa, negra, es la superficie de la rampa y mide 5.5 metros. El cateto rojo, vertical, a la derecha, mide 0.5 metros. El cateto azul, horizontal, es el suelo. El ángulo theta está a la izquierda, entre el suelo y la superficie."}
+
+La superficie es la hipotenusa. Lo que sube la rampa es el cateto opuesto al ángulo $\theta$ que forma con el suelo. Los junta el seno:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= \frac{0.5}{5.5} = \frac{1}{11} \\[6pt]
+\theta &= \operatorname{sen}^{-1}\left(\frac{1}{11}\right) \approx 5.216^\circ
+\end{aligned}
+$$
+
+No la cumple: se pasa de $5^\circ$, aunque por poco.
+
+### Un ángulo que depende de una longitud {#c1-formula}
+
+¿Qué largo debe tener la rampa para cumplir la regla? La altura sigue en 0.5&nbsp;m, y ahora la superficie mide $x$ metros. El seno del ángulo es medio metro entre $x$:
+
+$$
+\frac{0.5}{x} = \frac{1}{2x}
+$$
+
+Así que
+
+$$
+\theta = \operatorname{sen}^{-1}\left(\frac{1}{2x}\right)
+$$
+
+A cada largo le toca un solo ángulo: $\theta$ es una función de $x$.
+
+**¿Para qué $x$ sirve?** Para las longitudes que la situación permite, con la entrada de la inversa en su dominio. La *entrada* es lo que va dentro de la inversa. Aquí es positiva, porque $x$ es un largo, y no puede pasar de 1:
+
+$$
+\begin{aligned}
+\frac{1}{2x} &\leq 1 \\[6pt]
+x &\geq \frac{1}{2}
+\end{aligned}
+$$
+
+Con menos de medio metro de superficie no se llega a medio metro de altura, y no hay ángulo. Con $x = \frac{1}{2}$ la fórmula da $90^\circ$. Pero una superficie vertical es una pared, no una rampa, y la situación deja fuera ese valor. Entonces la fórmula sirve para $x > \frac{1}{2}$.
+
+Tres largos:
+
+| Largo $x$, en metros | Entrada $\dfrac{1}{2x}$ | Ángulo $\theta$ |
+|---|---|---|
+| 1 | $\dfrac{1}{2}$ | $30^\circ$, exacto |
+| 2 | $\dfrac{1}{4}$ | $14.48^\circ$ |
+| 8 | $\dfrac{1}{16}$ | $3.583^\circ$ |
+
+Mientras más larga es la rampa, más pequeño es su seno, y por eso más pequeño es su ángulo.
+
+**De vuelta a la regla.** El ángulo es de $5^\circ$ como mucho si su seno es $\operatorname{sen} 5^\circ$ como mucho, porque el seno de un ángulo agudo crece con el ángulo:
+
+$$
+\frac{1}{2x} \leq \operatorname{sen} 5^\circ
+$$
+
+Los dos lados son positivos, y $x$ se despeja:
+
+$$
+x \geq \frac{1}{2\operatorname{sen} 5^\circ} \approx 5.737
+$$
+
+La rampa más corta que cumple la regla mide unos 5.737&nbsp;m. A la de 5.5&nbsp;m le falta poco.
+
+## 2. Los ángulos entre $0^\circ$ y $180^\circ$
+
+[]{#c2-seno}**Un seno, dos ángulos.** Vuelve al [brazo del robot](#por-que-importa). Con el hombro en el origen, $\theta$ está en posición normal, y la punta es un punto de su lado terminal a 85&nbsp;cm del origen. Por eso la altura de la punta, en centímetros, es $85\operatorname{sen} \theta$, también si $\theta$ es obtuso ([así definió la L19 el seno de un ángulo](l19_concept_funciones_trig_angulos.qmd#c1-definicion)).
+
+**(1) La punta a 40&nbsp;cm de altura.** Se pide $85\operatorname{sen} \theta = 40$, es decir,
+
+$$
+\operatorname{sen} \theta = \frac{40}{85} = \frac{8}{17}
+$$
+
+La tecla da un ángulo agudo:
+
+$$
+\theta_1 = \operatorname{sen}^{-1}\left(\frac{8}{17}\right) \approx 28.07^\circ
+$$
+
+Pero el ángulo del cuadrante II con esa referencia [tiene el mismo seno](l19_concept_funciones_trig_angulos.qmd#c2-evaluar). Es $180^\circ$ menos el primero:
+
+$$
+\theta_2 = 180^\circ - \operatorname{sen}^{-1}\left(\frac{8}{17}\right) \approx 151.9^\circ
+$$
+
+![Las dos posiciones del brazo.](assets/l20_dos.svg){#fig-l20-dos width="100%" fig-alt="El brazo azul del robot en dos posiciones, una a la derecha y otra a la izquierda, como reflejadas en un espejo vertical. En las dos, la punta está a 40 centímetros sobre la horizontal, con una línea roja punteada que baja de la punta. El giro theta 1, pequeño, llega al brazo de la derecha. El giro theta 2, más grande, empieza en el mismo lugar y llega al brazo de la izquierda. Las dos puntas están en la misma media circunferencia gris."}
+
+Eso responde las dos preguntas: al robot se le puede escribir cualquiera de los dos ángulos. Con $\theta_1$ la punta queda a la derecha del hombro, y con $\theta_2$, a la izquierda.
+
+**¿Y no hay más?** En esta lección, "entre $0^\circ$ y $180^\circ$" deja fuera los dos extremos. Un ángulo así está en el cuadrante I, está en el II o es de $90^\circ$. En cada uno de esos cuadrantes hay un solo ángulo con esa referencia, y el seno de $90^\circ$ es 1. Así que no hay más.
+
+::: {.callout-important title="La calculadora da solo el agudo"}
+Entre $0^\circ$ y $180^\circ$ hay dos ángulos con el seno $q$, si $0 < q < 1$:
+
+$$
+\theta = \operatorname{sen}^{-1} q \qquad \text{y} \qquad \theta = 180^\circ - \operatorname{sen}^{-1} q
+$$
+:::
+
+Con otros valores de $q$ no hay dos:
+
+| Seno $q$ | Ángulos entre $0^\circ$ y $180^\circ$ | En el brazo |
+|---|---|---|
+| $q = 1$ | solo $90^\circ$ | está vertical |
+| $q > 1$ | ninguno | la punta no llega tan alto |
+| $q = 0$ | ninguno: $0^\circ$ y $180^\circ$ tienen el seno 0, pero son los extremos | está acostado, a un lado o al otro |
+| $q < 0$ | ninguno | la punta estaría debajo del hombro |
+
+**(2) Un seno de la tabla.** Si $\operatorname{sen} \theta = \frac{\sqrt{2}}{2}$, los dos ángulos son exactos:
+
+$$
+\operatorname{sen}^{-1}\left(\frac{\sqrt{2}}{2}\right) = 45^\circ
+$$
+
+$$
+180^\circ - 45^\circ = 135^\circ
+$$
+
+**(3) Más arriba.** Para que la punta quede a 85&nbsp;cm sobre el hombro, el seno tiene que ser 1, y solo sirve $90^\circ$. Para que quede a 95&nbsp;cm haría falta
+
+$$
+\operatorname{sen} \theta = \frac{95}{85} = \frac{19}{17}
+$$
+
+Eso es más que 1, y ningún ángulo tiene ese seno: el brazo no llega.
+
+### Un coseno, un solo ángulo {#c2-coseno}
+
+La primera coordenada de la punta es $85\cos \theta$, con su signo: es negativa si la punta está a la izquierda.
+
+**(1) La punta a la izquierda.** Ahora no se da la altura. Se pide que la punta quede 40&nbsp;cm a la izquierda de la vertical que pasa por el hombro.
+
+![El brazo, con la punta a la izquierda de la vertical del hombro.](assets/l20_coseno.svg){#fig-l20-coseno width="100%" fig-alt="El brazo azul del robot sube desde el hombro hacia la izquierda, bastante empinado. Una línea gris vertical pasa por el hombro. De la punta del brazo a esa vertical va una línea horizontal punteada de 40 centímetros. El giro theta, un arco rojo con flecha, empieza en la horizontal de la derecha, cruza la vertical y llega al brazo."}
+
+La primera coordenada es $-40$, y entonces
+
+$$
+\cos \theta = \frac{-40}{85} = -\frac{8}{17}
+$$
+
+$$
+\theta = \cos^{-1}\left(-\frac{8}{17}\right) \approx 118.1^\circ
+$$
+
+¿Hay otro? No. De $0^\circ$ a $180^\circ$, con los extremos, el coseno baja todo el tiempo, de 1 a $-1$, y no repite ningún valor. Ese es justo [el intervalo de $\cos^{-1}$](../u03_trig_numeros_reales/l15_concept_funciones_trig_inversas.qmd#c2-coseno). Por eso, entre $0^\circ$ y $180^\circ$ hay un solo ángulo con el coseno $q$:
+
+$$
+\theta = \cos^{-1} q, \qquad \text{si } {-1} < q < 1
+$$
+
+Es agudo si $q > 0$, recto si $q = 0$ y obtuso si $q < 0$. La calculadora lo da directamente, también cuando es obtuso.
+
+**(2) Un coseno de la tabla.** Si $\cos \theta = -\frac{\sqrt{3}}{2}$, el ángulo es exacto:
+
+$$
+\theta = \cos^{-1}\left(-\frac{\sqrt{3}}{2}\right) = 150^\circ
+$$
+
+**En un triángulo cualquiera,** los tres ángulos están entre $0^\circ$ y $180^\circ$. El seno de uno de ellos, si es menor que 1, deja una duda: ¿el ángulo es agudo u obtuso? Su coseno no deja ninguna. Las próximas dos lecciones lo necesitan.
+
+## 3. Una función de una inversa
+
+[]{#c3-triangulo}**Sin hallar el ángulo.** El brazo tiene la punta a la derecha y a 40&nbsp;cm de altura. ¿A cuántos centímetros está de la vertical del hombro? El ángulo es $\operatorname{sen}^{-1}\left(\frac{8}{17}\right)$, así que con la tecla se escribiría
+
+$$
+85\cos\left(\operatorname{sen}^{-1}\left(\frac{8}{17}\right)\right)
+$$
+
+La L15 halló [valores como este](../u03_trig_numeros_reales/l15_concept_funciones_trig_inversas.qmd#c3-mezclar) cuando el ángulo estaba en la tabla. Este no lo está, y no hace falta hallarlo. La L18 va [de una relación a otra con un triángulo](l18_concept_trig_triangulo_rectangulo.qmd#c1-una):
+
+1. **Un nombre.** Llama $\theta$ al valor de la inversa. Entonces su función de $\theta$ es la entrada.
+2. **El cuadrante.** Si la entrada es positiva, y además menor que 1 cuando la inversa es $\operatorname{sen}^{-1}$ o $\cos^{-1}$, $\theta$ es agudo.
+3. **El triángulo.** Traza un triángulo rectángulo con ese cociente, y halla el tercer lado con el teorema de Pitágoras.
+4. **La función que se pide.** Léela del triángulo.
+
+![Los triángulos de (1) y de (2).](assets/l20_triangulo.svg){#fig-l20-triangulo width="100%" fig-alt="Dos triángulos rectángulos, uno al lado del otro, con el ángulo theta abajo a la izquierda. En el primero, el cateto opuesto, rojo, mide 8; la hipotenusa, negra, mide 17, y el cateto adyacente, azul, mide 15. En el segundo, el opuesto mide 2, la hipotenusa mide 7 y el adyacente mide 3 raíz de 5."}
+
+**(1) El brazo.** $\theta = \operatorname{sen}^{-1}\left(\frac{8}{17}\right)$, es decir, $\operatorname{sen} \theta = \frac{8}{17}$, con $\theta$ agudo. Sirve un triángulo con cateto opuesto 8 e hipotenusa 17. Su cateto adyacente es
+
+$$
+\sqrt{17^2 - 8^2} = \sqrt{225} = 15
+$$
+
+El coseno es el adyacente entre la hipotenusa:
+
+$$
+\cos\left(\operatorname{sen}^{-1}\left(\frac{8}{17}\right)\right) = \frac{15}{17}
+$$
+
+La distancia, en centímetros, es exacta:
+
+$$
+85 \cdot \frac{15}{17} = 75
+$$
+
+**(2) Sin calculadora:** $\tan\left(\operatorname{sen}^{-1}\left(\frac{2}{7}\right)\right)$. Ahora $\operatorname{sen} \theta = \frac{2}{7}$, con $\theta$ agudo. El opuesto es 2, la hipotenusa es 7 y el adyacente es
+
+$$
+\sqrt{7^2 - 2^2} = \sqrt{45} = 3\sqrt{5}
+$$
+
+La tangente es el opuesto entre el adyacente:
+
+$$
+\tan\left(\operatorname{sen}^{-1}\left(\frac{2}{7}\right)\right) = \frac{2}{3\sqrt{5}} = \frac{2\sqrt{5}}{15}
+$$
+
+### Si la entrada es negativa {#c3-signo}
+
+Ningún triángulo tiene un lado negativo. Como [en la L19](l19_concept_funciones_trig_angulos.qmd#c3-de-una), el triángulo es el del ángulo de referencia, y el cuadrante pone el signo. Pero aquí el cuadrante no es un dato aparte: lo decide la inversa, con su intervalo.
+
+| Inversa | Su intervalo, en grados | Cuadrante, si la entrada es negativa |
+|---|---|---|
+| $\operatorname{sen}^{-1}$ | de $-90^\circ$ a $90^\circ$, con los extremos | IV |
+| $\tan^{-1}$ | entre $-90^\circ$ y $90^\circ$, sin los extremos | IV |
+| $\cos^{-1}$ | de $0^\circ$ a $180^\circ$, con los extremos | II |
+
+::: {.callout-note title="Cuando no hay triángulo"}
+Con la entrada $-1$, $\operatorname{sen}^{-1}$ da $-90^\circ$ y $\cos^{-1}$ da $180^\circ$. El lado terminal está en un eje: no hay cuadrante ni triángulo, y el valor se lee [en el eje](l19_concept_funciones_trig_angulos.qmd#c1-ejes). Pasa lo mismo con la entrada 1 en esas dos inversas, y con la entrada 0 en las tres.
+:::
+
+Si la entrada es negativa y el lado terminal no está en un eje, los pasos son los mismos, con el signo en cuenta: en el segundo, el cuadrante es el de la tabla; en el tercero, el triángulo lleva el cociente sin su signo; en el cuarto, la función lleva el signo que tiene en ese cuadrante.
+
+**(1) El brazo, a la izquierda.** Cuando la punta estaba [40&nbsp;cm a la izquierda](#c2-coseno), el ángulo era $\theta = \cos^{-1}\left(-\frac{8}{17}\right)$. ¿Cuáles son su seno y su tangente?
+
+La entrada es negativa y la inversa es $\cos^{-1}$: $\theta$ está en el cuadrante II. Sin el signo, el cateto adyacente es 8 y la hipotenusa es 17. El opuesto es
+
+$$
+\sqrt{17^2 - 8^2} = \sqrt{225} = 15
+$$
+
+![El triángulo del ángulo de referencia, en el cuadrante II.](assets/l20_signo.svg){#fig-l20-signo width="100%" fig-alt="Un ángulo theta en posición normal, con su lado terminal en el cuadrante II. Un arco fino con flecha va desde el eje x positivo hasta el lado terminal. En el lado terminal está el punto menos 8, 15. Con el eje x forma un triángulo rectángulo: el cateto sobre el eje, azul, mide 8; el cateto vertical, rojo, mide 15, y la hipotenusa, negra, mide 17. El ángulo del triángulo en el origen, entre el lado terminal y el eje x negativo, es un sector gris."}
+
+En el cuadrante II el seno es positivo y la tangente es negativa:
+
+$$
+\operatorname{sen}\left(\cos^{-1}\left(-\frac{8}{17}\right)\right) = \frac{15}{17}
+$$
+
+$$
+\tan\left(\cos^{-1}\left(-\frac{8}{17}\right)\right) = -\frac{15}{8}
+$$
+
+La altura de la punta, en centímetros, también es exacta:
+
+$$
+85 \cdot \frac{15}{17} = 75
+$$
+
+**(2) Entrada negativa, valor positivo:** $\cos\left(\tan^{-1}\left(-\frac{7}{6}\right)\right)$. Con $\tan^{-1}$ y una entrada negativa, $\theta$ está en el cuadrante IV. Sin el signo, el opuesto es 7, el adyacente es 6 y la hipotenusa es
+
+$$
+\sqrt{7^2 + 6^2} = \sqrt{85}
+$$
+
+En el cuadrante IV el coseno es positivo:
+
+$$
+\cos\left(\tan^{-1}\left(-\frac{7}{6}\right)\right) = \frac{6}{\sqrt{85}} = \frac{6\sqrt{85}}{85}
+$$
+
+El signo de la entrada no es siempre el signo de la respuesta. El de la respuesta lo decide el cuadrante.
+
+### La entrada es $x$ {#c3-equis}
+
+¿Y si la entrada es un número $x$ cualquiera? Los mismos pasos dan una fórmula.
+
+Sea $\theta = \cos^{-1} x$. Entonces $\cos \theta = x$, que es $\frac{x}{1}$. Si $0 < x < 1$, sirve un triángulo con cateto adyacente $x$ e hipotenusa 1. Por el teorema de Pitágoras, el cateto opuesto es $\sqrt{1 - x^2}$.
+
+![El triángulo de $\theta = \cos^{-1} x$, con $0 < x < 1$.](assets/l20_equis.svg){#fig-l20-equis width="100%" fig-alt="Un triángulo rectángulo con el ángulo theta abajo a la izquierda. El cateto adyacente, azul, mide x. La hipotenusa, negra, mide 1. El cateto opuesto, rojo, mide la raíz cuadrada de 1 menos x al cuadrado."}
+
+Del triángulo se lee que el seno de $\theta$ es $\sqrt{1 - x^2}$, y que su tangente es esa raíz entre $x$.
+
+**¿Y para los otros $x$?** El triángulo solo vale con $0 < x < 1$. Pero $\operatorname{sen}^2 \theta = 1 - x^2$ [para cualquier ángulo con ese coseno](l19_concept_funciones_trig_angulos.qmd#c3-una-en-otra). Así que el seno es $\sqrt{1 - x^2}$ o es $-\sqrt{1 - x^2}$. El intervalo de la inversa decide: $\theta$ va de $0^\circ$ a $180^\circ$, con los extremos, y ahí el seno nunca es negativo. La raíz va con el signo $+$ para todo $x$ de $-1$ a 1.
+
+La tangente es el seno entre el coseno. Sale la misma fórmula, menos para $x = 0$: ahí $\theta = 90^\circ$, y la tangente no está definida.
+
+Con $\operatorname{sen}^{-1} x$ se razona igual: de $-90^\circ$ a $90^\circ$, con los extremos, el coseno nunca es negativo. Cada fórmula va con sus $x$:
+
+$$
+\operatorname{sen}\left(\cos^{-1} x\right) = \sqrt{1 - x^2}, \qquad \text{para } {-1} \leq x \leq 1
+$$
+
+$$
+\cos\left(\operatorname{sen}^{-1} x\right) = \sqrt{1 - x^2}, \qquad \text{para } {-1} \leq x \leq 1
+$$
+
+$$
+\tan\left(\cos^{-1} x\right) = \frac{\sqrt{1 - x^2}}{x}, \qquad \text{para } {-1} \leq x \leq 1, \text{ con } x \neq 0
+$$
+
+Lo que queda a la derecha, sin funciones trigonométricas, es una **expresión algebraica** en $x$.
+
+Si dentro de la inversa hay una expresión, es ella la que tiene que estar en el dominio. En $\cos\left(\operatorname{sen}^{-1}\left(\frac{x}{10}\right)\right)$, la entrada $\frac{x}{10}$ va de $-1$ a 1, así que $x$ va de $-10$ a 10.
+
+**Una prueba con un $x$ negativo.** Con $x = -\frac{8}{17}$, la primera fórmula da
+
+$$
+\sqrt{1 - \left(-\frac{8}{17}\right)^2} = \sqrt{\frac{225}{289}} = \frac{15}{17}
+$$
+
+Y la tercera divide ese resultado entre $x$:
+
+$$
+\frac{15}{17} \div \left(-\frac{8}{17}\right) = -\frac{15}{8}
+$$
+
+Son los valores que dio [el triángulo del cuadrante II](#c3-signo). En la tangente, el signo lo trae la propia $x$.
+
+## Para leer después {#leer-despues}
+
+### ¿Y si se conoce la tangente?
+
+El robot informa dónde está su punta: 75&nbsp;cm a la izquierda del hombro y 40&nbsp;cm más arriba. Con el hombro en el origen, es el punto $(-75, 40)$. ¿Qué ángulo tiene el brazo?
+
+La tangente es la segunda coordenada entre la primera:
+
+$$
+\tan \theta = \frac{40}{-75} = -\frac{8}{15}
+$$
+
+La tecla da un ángulo negativo, del cuadrante IV:
+
+$$
+\tan^{-1}\left(-\frac{8}{15}\right) \approx -28.07^\circ
+$$
+
+Ese no es el ángulo del brazo, que está en el cuadrante II. Pero media vuelta [no cambia la tangente](../u03_trig_numeros_reales/l15_concept_funciones_trig_inversas.qmd#c3-vuelta), y media vuelta después está el que se busca:
+
+$$
+180^\circ + \tan^{-1}\left(-\frac{8}{15}\right) \approx 151.9^\circ
+$$
+
+Es el segundo ángulo de la [sección 2](#c2-seno).
+
+En general, si la punta está en $(x, y)$, encima de la horizontal y fuera de la vertical del hombro:
+
+- si $\frac{y}{x}$ es positivo, el ángulo es $\tan^{-1}\left(\frac{y}{x}\right)$;
+
+- si $\frac{y}{x}$ es negativo, el ángulo es $180^\circ + \tan^{-1}\left(\frac{y}{x}\right)$.
+
+Así que a cada tangente distinta de 0 le toca un solo ángulo entre $0^\circ$ y $180^\circ$. El de $90^\circ$ es el único que no tiene tangente.
+
+## Errores comunes {#errores-comunes}
+
+1. **Ponerle grados a un número en radianes.** Para el brazo del robot, la pantalla muestra 0.4900 en modo de radianes. Es un error escribir que el ángulo mide $0.4900^\circ$. Lo correcto es $28.07^\circ$, redondeado. Lo que lo delata: el seno de $0.4900^\circ$ es 0.008552, redondeado, y no $\frac{8}{17}$.
+
+2. **Usar el seno inverso con los dos catetos.** En el triángulo con catetos de 33&nbsp;cm, el opuesto, y 56&nbsp;cm, el adyacente, es un error buscar el ángulo con el seno inverso de $\frac{33}{56}$, que da $36.11^\circ$, redondeado. Lo correcto es la tangente inversa, que da $30.51^\circ$, redondeado. Lo que lo delata: ninguno de los dos lados es la hipotenusa, y el seno la necesita.
+
+3. **Quedarse con el ángulo de la tecla.** El brazo tiene la punta a 40&nbsp;cm de altura y 75&nbsp;cm a la izquierda de la vertical del hombro. Es un error decir que su ángulo mide $28.07^\circ$. Lo correcto es $180^\circ$ menos ese ángulo: $151.9^\circ$, redondeado. Lo que lo delata: con un ángulo agudo, la punta estaría a la derecha.
+
+4. **Olvidar el signo del cuadrante.** Para $\tan\left(\cos^{-1}\left(-\frac{8}{17}\right)\right)$, es un error responder $\frac{15}{8}$, lo que se lee del triángulo. Lo correcto es $-\frac{15}{8}$. Lo que lo delata: con esa entrada negativa el ángulo es obtuso, y un ángulo obtuso tiene tangente negativa.
+
+## Pregunta frecuente {#pregunta-frecuente}
+
+**Entonces, ¿la inversa da un número o un ángulo?** Da un número, y ese número mide un ángulo.
+
+[En radianes](l17_concept_medida_angular.qmd#c1-radian) la medida no lleva unidad. Por eso
+
+$$
+\operatorname{sen}^{-1}\left(\frac{1}{2}\right) = \frac{\pi}{6}
+$$
+
+es a la vez el número de la L15 y el ángulo de $30^\circ$.
+
+**¿Cuándo grados y cuándo radianes?** En un triángulo se acostumbran los grados. Los radianes hacen falta en una fórmula como $s = r\theta$, y también cuando lo que se busca no es un ángulo, como los segundos de [la cámara de la L15](../u03_trig_numeros_reales/l15_concept_funciones_trig_inversas.qmd#c4-camara).
+
+**En una función de una inversa, la unidad no se nota,** si las dos teclas se usan en el mismo modo. Para el brazo del robot, $\operatorname{sen}^{-1}\left(\frac{8}{17}\right)$ sale 0.4900 en radianes y 28.07 en grados, redondeados. El coseno de ese ángulo es el mismo en los dos modos:
+
+$$
+\cos\left(\operatorname{sen}^{-1}\left(\frac{8}{17}\right)\right) = \frac{15}{17} \approx 0.8824
+$$
+
+## Ejercicios
+
+- En la [página de ejercicios](l20_exercises_inversas_triangulo_rectangulo.qmd):
+    - [Ángulos de un triángulo](l20_exercises_inversas_triangulo_rectangulo.qmd#sec-triangulo) (Ejercicios 1 a 4): elegir la inversa, resolver con dos lados, triángulos escondidos, y dos inversas que suman un ángulo recto.
+    - [El ángulo de una situación](l20_exercises_inversas_triangulo_rectangulo.qmd#sec-situaciones) (Ejercicios 5 a 8): mirar hacia abajo y hacia arriba, una cinta transportadora, dos cables y un tanque.
+    - [Entre $0^\circ$ y $180^\circ$](l20_exercises_inversas_triangulo_rectangulo.qmd#sec-angulos) (Ejercicios 9 a 12): uno, dos o ninguno, despejar primero la función, el chorro de una manguera, y lo que un seno no dice.
+    - [Expresiones con una inversa](l20_exercises_inversas_triangulo_rectangulo.qmd#sec-expresiones) (Ejercicios 13 a 16): con un triángulo, con signo, fórmulas en $x$, y una igualdad que a veces falla.
+    - [Juicio](l20_exercises_inversas_triangulo_rectangulo.qmd#sec-juicio) (Ejercicios 17 y 18): desde dónde mirar un mural, y ocho afirmaciones.
+    - [Casos especiales y errores comunes](l20_exercises_inversas_triangulo_rectangulo.qmd#sec-casos).
+- **Ejercicios del texto:** sección 6.4, impares 1-41.
+
+## Resumen
+
+| Idea | Fórmula | Cuidado |
+|---|---|---|
+| un ángulo agudo | $\begin{aligned} \theta &= \operatorname{sen}^{-1}\left(\dfrac{\text{opuesto}}{\text{hipotenusa}}\right) \\[10pt] \theta &= \cos^{-1}\left(\dfrac{\text{adyacente}}{\text{hipotenusa}}\right) \\[10pt] \theta &= \tan^{-1}\left(\dfrac{\text{opuesto}}{\text{adyacente}}\right) \end{aligned}$ | la que junta los dos lados conocidos, en modo de grados |
+| resolver con dos lados | Pitágoras, una inversa, y lo que falta para $90^\circ$ | en la inversa, los lados dados |
+| un ángulo como función de una longitud | la inversa de la relación que junta los dos lados | solo las longitudes que la situación permite |
+| un seno $q$, con $0 < q < 1$ | $\begin{aligned} &{\operatorname{sen}^{-1} q} \\ &180^\circ - \operatorname{sen}^{-1} q \end{aligned}$ | la calculadora da solo el agudo |
+| un coseno $q$, con $-1 < q < 1$ | $\cos^{-1} q$ | obtuso si $q < 0$ |
+| valor exacto | un triángulo con la entrada sin su signo | el cuadrante de la inversa decide el signo |
+| expresiones en $x$ | $\begin{aligned} \operatorname{sen}\left(\cos^{-1} x\right) &= \sqrt{1 - x^2} \\[6pt] \cos\left(\operatorname{sen}^{-1} x\right) &= \sqrt{1 - x^2} \\[6pt] \tan\left(\cos^{-1} x\right) &= \dfrac{\sqrt{1 - x^2}}{x} \end{aligned}$ | cada una con sus $x$: de $-1$ a 1, y en la tangente, $x \neq 0$ |
+
+## Ideas clave
+
+- Con dos lados de un triángulo rectángulo se halla un ángulo agudo: es la inversa de la relación que junta esos dos lados, $\operatorname{sen}^{-1}\left(\frac{\text{opuesto}}{\text{hipotenusa}}\right)$, $\cos^{-1}\left(\frac{\text{adyacente}}{\text{hipotenusa}}\right)$ o $\tan^{-1}\left(\frac{\text{opuesto}}{\text{adyacente}}\right)$. La calculadora lo da en grados si está en modo de grados. El otro ángulo agudo es lo que falta para $90^\circ$.
+
+- Si en un triángulo rectángulo un lado es fijo y otro cambia, la inversa de la relación que los junta da el ángulo como función de la longitud que cambia. La fórmula sirve para las longitudes que la situación permite, y la entrada de la inversa tiene que estar en su dominio.
+
+- Entre $0^\circ$ y $180^\circ$, sin contar los extremos, hay dos ángulos con un mismo seno $q$ si $0 < q < 1$: $\operatorname{sen}^{-1} q$ y $180^\circ - \operatorname{sen}^{-1} q$. Con un mismo coseno $q$, si $-1 < q < 1$, hay uno solo, $\cos^{-1} q$, que es obtuso si $q$ es negativo.
+
+- Para el valor exacto de una función de una inversa, llama $\theta$ al valor de la inversa. Si su lado terminal no está en un eje, traza un triángulo rectángulo con la entrada sin su signo, halla el tercer lado y lee la otra función. Si además la entrada es negativa, $\theta$ está en el cuadrante IV con $\operatorname{sen}^{-1}$ y con $\tan^{-1}$, y en el II con $\cos^{-1}$: ese cuadrante decide el signo.
+
+- Con una entrada $x$, el triángulo da una expresión algebraica: $\operatorname{sen}\left(\cos^{-1} x\right) = \sqrt{1 - x^2}$ y $\cos\left(\operatorname{sen}^{-1} x\right) = \sqrt{1 - x^2}$, con $-1 \leq x \leq 1$. Cada fórmula va con los $x$ para los que sirve: los que puede recibir la inversa, menos aquellos en que la otra función no está definida.
+
+## Lecturas adicionales
+
+- **Texto del curso:** Stewart, Redlin y Watson, *Precálculo*, sexta edición, sección 6.4 (funciones trigonométricas inversas y triángulos rectángulos).

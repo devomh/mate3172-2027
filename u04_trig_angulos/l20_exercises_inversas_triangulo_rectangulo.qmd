@@ -1,0 +1,2194 @@
+---
+title: "Funciones trigonométricas inversas y triángulos rectángulos: ejercicios"
+unit: "D"
+lesson: 20
+type: exercises
+tags: [seno inverso, coseno inverso, tangente inversa, resolver un triángulo rectángulo, ángulo de elevación, expresiones con inversas]
+difficulty: introductory
+---
+
+# Funciones trigonométricas inversas y triángulos rectángulos: ejercicios
+
+> **Página de conceptos:** [Funciones trigonométricas inversas y triángulos rectángulos](l20_concept_inversas_triangulo_rectangulo.qmd). Léela primero.
+
+Un ángulo en grados lleva siempre su signo; sin él está en radianes. Cuando se dice que el ángulo de un triángulo o de una situación está "entre
+$0^\circ$ y $180^\circ$", los dos extremos quedan fuera. El intervalo de cada inversa, en cambio, dice siempre qué pasa con los suyos:
+
+- $\operatorname{sen}^{-1}$, de $-90^\circ$ a $90^\circ$, con los extremos;
+- $\cos^{-1}$, de $0^\circ$ a $180^\circ$, con los extremos;
+- $\tan^{-1}$, entre $-90^\circ$ y $90^\circ$, sin los extremos.
+
+Si el ángulo está en la tabla de $30^\circ$, $45^\circ$ y $60^\circ$, se da exacto. Si no está, se da la inversa y su decimal, con varias cifras
+significativas: aquí, 4. Las cuentas siguen con la inversa, no con el decimal. Pon la calculadora en modo de grados, e intenta cada ejercicio
+antes de abrir la solución.
+
+## Ángulos de un triángulo {#sec-triangulo}
+
+Practica aquí la [sección 1 de la página de conceptos](l20_concept_inversas_triangulo_rectangulo.qmd#c1-angulo): con dos lados de un
+triángulo rectángulo se halla un ángulo agudo, y después lo demás.
+
+#### Ejercicio 1 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+La figura da dos lados de un triángulo rectángulo, en centímetros. Halla sus dos ángulos agudos, $\theta$ y el otro, en grados, redondeados.
+
+![Un triángulo rectángulo y dos de sus lados.](assets/l20_exercises_ej1.svg){#fig-l20-ej1 width="100%" fig-alt="Un triángulo rectángulo, en negro. Su lado más largo está abajo, horizontal, y mide 20 centímetros. El ángulo theta está en el extremo derecho de ese lado, y el ángulo recto, arriba. El lado que va del extremo izquierdo al ángulo recto mide 11 centímetros. El tercer lado no tiene medida."}
+
+::: {.guiado}
+El ángulo $\theta$ mide [$\operatorname{sen}^{-1}\left(\frac{11}{20}\right) \approx 33.37^\circ$]{.casilla} y el otro ángulo agudo,
+[$90^\circ - \operatorname{sen}^{-1}\left(\frac{11}{20}\right) \approx 56.63^\circ$]{.casilla}
+
+::: {.paso}
+La inversa que da $\theta$ es
+
+- $\cos^{-1}\left(\frac{11}{20}\right)$
+
+  El lado de 11&nbsp;cm está enfrente de $\theta$: no es el adyacente. Esta inversa da el otro ángulo agudo.
+
+- [$\operatorname{sen}^{-1}\left(\frac{11}{20}\right)$]{.correcta}
+
+- $\tan^{-1}\left(\frac{11}{20}\right)$
+
+  La tangente junta los dos catetos, y el lado de 20&nbsp;cm es la hipotenusa.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\theta = \operatorname{sen}^{-1}\left(\frac{11}{20}\right) \approx 33.37^\circ$; el otro ángulo agudo mide unos $56.63^\circ$.
+
+El lado de 11&nbsp;cm está enfrente de $\theta$: es su cateto opuesto. El de 20&nbsp;cm está enfrente del ángulo recto: es la hipotenusa. La
+relación que junta esos dos lados es el seno, y su inversa da el ángulo:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= \frac{11}{20} \\[6pt]
+\theta &= \operatorname{sen}^{-1}\left(\frac{11}{20}\right) \approx 33.37^\circ
+\end{aligned}
+$$
+
+Los dos ángulos agudos suman $90^\circ$. La resta se hace con la inversa, sin redondear antes:
+
+$$
+\begin{aligned}
+90^\circ - \operatorname{sen}^{-1}\left(\frac{11}{20}\right) &\approx 56.63^\circ
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Tomar los dos números de la figura como catetos:
+
+$$
+\begin{aligned}
+\tan \theta &= \frac{11}{20} && \text{Incorrecto: el lado de 20 cm es la hipotenusa, no un cateto}
+\end{aligned}
+$$
+
+Con la tangente inversa saldrían unos $28.81^\circ$. Antes de escoger la inversa, mira dónde está cada lado: el de 20&nbsp;cm está enfrente del
+ángulo recto. Con un cateto opuesto y la hipotenusa va el seno: $\operatorname{sen} \theta = \frac{11}{20}$.
+:::
+::::
+
+:::: {.variante}
+La figura da dos lados de un triángulo rectángulo, en centímetros. Halla sus dos ángulos agudos, $\theta$ y el otro, en grados, redondeados.
+
+![Un triángulo rectángulo y dos de sus lados.](assets/l20_exercises_ej1_v2.svg){#fig-l20-ej1-v2 width="100%" fig-alt="Un triángulo rectángulo, en negro. El ángulo recto está abajo, a la izquierda, y el ángulo theta, arriba. El lado vertical, del ángulo recto a theta, mide 13 centímetros. El lado inclinado, que baja de theta hacia la derecha, mide 19 centímetros. El lado de abajo no tiene medida."}
+
+::: {.guiado}
+El ángulo $\theta$ mide [$\cos^{-1}\left(\frac{13}{19}\right) \approx 46.83^\circ$]{.casilla} y el otro ángulo agudo,
+[$90^\circ - \cos^{-1}\left(\frac{13}{19}\right) \approx 43.17^\circ$]{.casilla}
+
+::: {.paso}
+La inversa que da $\theta$ es
+
+- $\operatorname{sen}^{-1}\left(\frac{13}{19}\right)$
+
+  El lado de 13&nbsp;cm toca a $\theta$: no es el opuesto. Esta inversa da el otro ángulo agudo.
+
+- $\tan^{-1}\left(\frac{13}{19}\right)$
+
+  La tangente junta los dos catetos, y el lado de 19&nbsp;cm es la hipotenusa.
+
+- [$\cos^{-1}\left(\frac{13}{19}\right)$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\theta = \cos^{-1}\left(\frac{13}{19}\right) \approx 46.83^\circ$; el otro ángulo agudo mide unos $43.17^\circ$.
+
+El lado de 13&nbsp;cm va de $\theta$ al ángulo recto: es su cateto adyacente. El de 19&nbsp;cm está enfrente del ángulo recto: es la hipotenusa.
+La relación que junta esos dos lados es el coseno:
+
+$$
+\begin{aligned}
+\cos \theta &= \frac{13}{19} \\[6pt]
+\theta &= \cos^{-1}\left(\frac{13}{19}\right) \approx 46.83^\circ
+\end{aligned}
+$$
+
+Lo que falta para $90^\circ$ es el otro ángulo:
+
+$$
+\begin{aligned}
+90^\circ - \cos^{-1}\left(\frac{13}{19}\right) &\approx 43.17^\circ
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+La figura da dos lados de un triángulo rectángulo, en centímetros. Halla sus dos ángulos agudos, $\theta$ y el otro, en grados, redondeados.
+
+![Un triángulo rectángulo y dos de sus lados.](assets/l20_exercises_ej1_v3.svg){#fig-l20-ej1-v3 width="100%" fig-alt="Un triángulo rectángulo, en negro. El ángulo recto está arriba, a la derecha, y el ángulo theta, debajo de él. El lado de arriba, horizontal, mide 21 centímetros. El lado vertical, del ángulo recto a theta, mide 16 centímetros. El lado inclinado no tiene medida."}
+
+::: {.guiado}
+El ángulo $\theta$ mide [$\tan^{-1}\left(\frac{21}{16}\right) \approx 52.70^\circ$]{.casilla} y el otro ángulo agudo,
+[$90^\circ - \tan^{-1}\left(\frac{21}{16}\right) \approx 37.30^\circ$]{.casilla}
+
+::: {.paso}
+La inversa que da $\theta$ es
+
+- [$\tan^{-1}\left(\frac{21}{16}\right)$]{.correcta}
+
+- $\operatorname{sen}^{-1}\left(\frac{21}{16}\right)$
+
+  El lado de 16&nbsp;cm no es la hipotenusa, es un cateto. Además $\frac{21}{16}$ pasa de 1, y ningún seno pasa de 1.
+
+- $\tan^{-1}\left(\frac{16}{21}\right)$
+
+  El cociente está al revés: esta inversa da el otro ángulo agudo.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\theta = \tan^{-1}\left(\frac{21}{16}\right) \approx 52.70^\circ$; el otro ángulo agudo mide unos $37.30^\circ$.
+
+Los dos lados tocan el ángulo recto: son los catetos. El de 21&nbsp;cm está enfrente de $\theta$, y el de 16&nbsp;cm lo toca. La relación que los
+junta es la tangente:
+
+$$
+\begin{aligned}
+\tan \theta &= \frac{21}{16} \\[6pt]
+\theta &= \tan^{-1}\left(\frac{21}{16}\right) \approx 52.70^\circ
+\end{aligned}
+$$
+
+Lo que falta para $90^\circ$ es el otro ángulo:
+
+$$
+\begin{aligned}
+90^\circ - \tan^{-1}\left(\frac{21}{16}\right) &\approx 37.30^\circ
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 2 (Intermedio)
+
+Resuelve el triángulo $ABC$, con el ángulo recto en $C$, si existe. Las longitudes están en centímetros. La parte (a) va sin calculadora.
+
+**(a)** $a = 8\sqrt{3}$ y $c = 16$
+
+**(b)** $a = 12$ y $b = 19$
+
+**(c)** $b = 20$ y $c = 21$
+
+**(d)** $a = 15$ y $c = 12$
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** $A = 60^\circ$, $B = 30^\circ$ y $b = 8$&nbsp;cm
+
+**(b)** $A \approx 32.28^\circ$, $B \approx 57.72^\circ$ y $c = \sqrt{505} \approx 22.47$&nbsp;cm
+
+**(c)** $A \approx 17.75^\circ$, $B \approx 72.25^\circ$ y $a = \sqrt{41} \approx 6.403$&nbsp;cm
+
+**(d)** No existe.
+
+**(a)** Se conocen el cateto opuesto a $A$ y la hipotenusa, así que va el seno:
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(\frac{8\sqrt{3}}{16}\right) &= \operatorname{sen}^{-1}\left(\frac{\sqrt{3}}{2}\right) \\[6pt]
+&= 60^\circ
+\end{aligned}
+$$
+
+Entonces $A = 60^\circ$ y $B = 90^\circ - 60^\circ = 30^\circ$. El tercer lado sale con Pitágoras:
+
+$$
+\begin{aligned}
+b &= \sqrt{16^2 - \left(8\sqrt{3}\right)^2} \\
+&= \sqrt{64} \\
+&= 8
+\end{aligned}
+$$
+
+**(b)** Se conocen los dos catetos, y va la tangente:
+
+$$
+\begin{aligned}
+\tan A &= \frac{12}{19} \\[6pt]
+A &= \tan^{-1}\left(\frac{12}{19}\right) \approx 32.28^\circ
+\end{aligned}
+$$
+
+El ángulo $B$ es lo que falta para $90^\circ$:
+
+$$
+\begin{aligned}
+90^\circ - \tan^{-1}\left(\frac{12}{19}\right) &\approx 57.72^\circ
+\end{aligned}
+$$
+
+La hipotenusa, con los lados dados:
+
+$$
+\begin{aligned}
+c &= \sqrt{12^2 + 19^2} \\
+&= \sqrt{505} \\
+&\approx 22.47
+\end{aligned}
+$$
+
+**(c)** Se conocen el cateto adyacente a $A$ y la hipotenusa, y va el coseno:
+
+$$
+\begin{aligned}
+\cos A &= \frac{20}{21} \\[6pt]
+A &= \cos^{-1}\left(\frac{20}{21}\right) \approx 17.75^\circ
+\end{aligned}
+$$
+
+El ángulo $B$ y el cateto $a$:
+
+$$
+\begin{aligned}
+90^\circ - \cos^{-1}\left(\frac{20}{21}\right) &\approx 72.25^\circ
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+a &= \sqrt{21^2 - 20^2} \\
+&= \sqrt{41} \\
+&\approx 6.403
+\end{aligned}
+$$
+
+**(d)** El seno de $A$ tendría que ser
+
+$$
+\begin{aligned}
+\frac{15}{12} &= \frac{5}{4}
+\end{aligned}
+$$
+
+Ningún seno pasa de 1. La hipotenusa, de 12&nbsp;cm, sería más corta que un cateto, y ese triángulo no existe. Con
+$\operatorname{sen}^{-1}\left(\frac{5}{4}\right)$ la calculadora da un mensaje de error.
+:::
+
+::: {.error-comun}
+En (c), hallar primero $a$, redondearlo a $6.403$ y usarlo en el seno para hallar $A$. El redondeo del lado entra en la cuenta del ángulo. Con los
+dos lados dados no se pierde nada: $\cos A = \frac{20}{21}$.
+:::
+
+#### Ejercicio 3 (Intermedio)
+
+En ninguna de estas dos figuras se ve, a primera vista, el triángulo rectángulo que hace falta. Búscalo.
+
+**(a)** Un triángulo tiene dos lados iguales, de 9&nbsp;cm cada uno, y el tercer lado mide 14&nbsp;cm. Halla sus tres ángulos.
+
+**(b)** Los lados de un rectángulo miden 30&nbsp;cm y 17&nbsp;cm. Halla los ángulos que hacen sus dos diagonales donde se cruzan.
+
+::: {.solucion title="Pista"}
+Para (a), traza la altura sobre el tercer lado. Para (b), las diagonales se cruzan en el centro: únelo con el punto medio de un lado.
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** Los dos ángulos iguales miden unos $38.94^\circ$ cada uno, y el tercero, unos $102.1^\circ$.
+
+**(b)** Unos $59.08^\circ$ y $120.9^\circ$.
+
+**(a)** La altura sobre el tercer lado lo divide en dos mitades de 7&nbsp;cm y forma dos triángulos rectángulos iguales. En cada uno la hipotenusa
+mide 9&nbsp;cm y el cateto adyacente al ángulo de la base, $\theta$, mide 7&nbsp;cm:
+
+$$
+\begin{aligned}
+\cos \theta &= \frac{7}{9} \\[6pt]
+\theta &= \cos^{-1}\left(\frac{7}{9}\right) \approx 38.94^\circ
+\end{aligned}
+$$
+
+Los tres ángulos suman $180^\circ$, y dos de ellos son iguales a $\theta$:
+
+$$
+\begin{aligned}
+180^\circ - 2\cos^{-1}\left(\frac{7}{9}\right) &\approx 102.1^\circ
+\end{aligned}
+$$
+
+**(b)** Las diagonales se cruzan en el centro. El segmento del centro al punto medio de un lado de 17&nbsp;cm es perpendicular a ese lado y mide la
+mitad de 30&nbsp;cm. Con la mitad del lado forma un triángulo rectángulo de catetos 15&nbsp;cm y 8.5&nbsp;cm. Su ángulo en el centro es la mitad del
+ángulo entre las diagonales que mira hacia ese lado. Si este es $\theta$, la tangente de su mitad es
+
+$$
+\begin{aligned}
+\frac{8.5}{15} &= \frac{17}{30}
+\end{aligned}
+$$
+
+y el ángulo entero es el doble:
+
+$$
+\begin{aligned}
+\theta &= 2\tan^{-1}\left(\frac{17}{30}\right) \\[6pt]
+&\approx 59.08^\circ
+\end{aligned}
+$$
+
+El otro ángulo lo completa hasta $180^\circ$, porque los dos juntos abren de un extremo al otro de una diagonal, que es recta:
+
+$$
+\begin{aligned}
+180^\circ - 2\tan^{-1}\left(\frac{17}{30}\right) &\approx 120.9^\circ
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Poner el tercer lado completo en el coseno de (a):
+
+$$
+\begin{aligned}
+\cos \theta &= \frac{14}{9} && \text{Incorrecto: el cateto es la mitad del lado, 7 cm}
+\end{aligned}
+$$
+
+El resultado avisa: $\frac{14}{9}$ pasa de 1, y ningún coseno pasa de 1. El triángulo entero no tiene ángulo recto; el que lo tiene es su mitad, y
+ahí $\cos \theta = \frac{7}{9}$.
+:::
+
+#### Ejercicio 4 (Avanzado)
+
+**(a)** Con un triángulo, demuestra que $\operatorname{sen}^{-1} x + \cos^{-1} x = 90^\circ$ si $0 < x < 1$.
+
+**(b)** Demuestra que $\tan^{-1} x + \tan^{-1}\left(\frac{1}{x}\right) = 90^\circ$ si $x > 0$.
+
+**(c)** Prueba la primera igualdad con $x = -\frac{1}{2}$ y la segunda con $x = -1$. ¿Cuál se cumple todavía?
+
+**(d)** ¿Qué pasa con cada suma para las demás $x$ negativas, con $-1 < x < 0$ en la primera y $x < 0$ en la segunda? Demuéstralo.
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** y **(b)** Las dos inversas son los dos ángulos agudos de un mismo triángulo rectángulo.
+
+**(c)** La primera se cumple: la suma es $90^\circ$. La segunda no: la suma es $-90^\circ$.
+
+**(d)** La primera suma es siempre $90^\circ$. La segunda es siempre $-90^\circ$.
+
+**(a)** Como $0 < x < 1$, hay un triángulo rectángulo con hipotenusa 1 y un cateto $x$. El ángulo opuesto a ese cateto es agudo y su seno es
+$\frac{x}{1} = x$: es $\operatorname{sen}^{-1} x$. El otro ángulo agudo tiene ese mismo cateto al lado. Su coseno es $x$: es $\cos^{-1} x$. Los dos
+ángulos agudos de un triángulo rectángulo suman $90^\circ$, y esa es la igualdad.
+
+**(b)** Como $x > 0$, hay un triángulo rectángulo con catetos $x$ y 1. El ángulo opuesto a $x$ es agudo y su tangente es $x$: es
+$\tan^{-1} x$. Para el otro ángulo agudo los catetos cambian de papel. Su tangente es $\frac{1}{x}$: es $\tan^{-1}\left(\frac{1}{x}\right)$. Los dos
+suman $90^\circ$.
+
+**(c)** En la primera, los dos ángulos son $-30^\circ$ y $120^\circ$:
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(-\frac{1}{2}\right) + \cos^{-1}\left(-\frac{1}{2}\right) &= -30^\circ + 120^\circ \\[6pt]
+&= 90^\circ
+\end{aligned}
+$$
+
+En la segunda, $\frac{1}{x}$ también es $-1$, y los dos son $-45^\circ$:
+
+$$
+\begin{aligned}
+\tan^{-1}\left(-1\right) + \tan^{-1}\left(-1\right) &= -45^\circ - 45^\circ \\
+&= -90^\circ
+\end{aligned}
+$$
+
+**(d)** Sea $p = -x$, que es positivo. En la L15 se vio qué da cada inversa con la entrada opuesta. En grados:
+
+- el [seno inverso](../u03_trig_numeros_reales/l15_concept_funciones_trig_inversas.qmd#c1-seno) da el ángulo opuesto:
+  $\operatorname{sen}^{-1}\left(-p\right) = -\operatorname{sen}^{-1} p$;
+- el [coseno inverso](../u03_trig_numeros_reales/l15_concept_funciones_trig_inversas.qmd#c2-coseno) da lo que falta para $180^\circ$:
+  $\cos^{-1}\left(-p\right) = 180^\circ - \cos^{-1} p$;
+- la [tangente inversa](../u03_trig_numeros_reales/l15_concept_funciones_trig_inversas.qmd#c2-tangente) da el ángulo opuesto:
+  $\tan^{-1}\left(-p\right) = -\tan^{-1} p$.
+
+Si $-1 < x < 0$, entonces $0 < p < 1$, y a $p$ se le aplica la parte (a). La primera suma es
+
+$$
+\begin{aligned}
+-\operatorname{sen}^{-1} p + 180^\circ - \cos^{-1} p &= 180^\circ - \left(\operatorname{sen}^{-1} p + \cos^{-1} p\right)
+\end{aligned}
+$$
+
+y el paréntesis es $90^\circ$: quedan $180^\circ - 90^\circ = 90^\circ$.
+
+Si $x < 0$, entonces $p > 0$ y $\frac{1}{x} = -\frac{1}{p}$. La segunda suma es
+
+$$
+\begin{aligned}
+-\tan^{-1} p - \tan^{-1}\left(\frac{1}{p}\right) &= -\left(\tan^{-1} p + \tan^{-1}\left(\frac{1}{p}\right)\right)
+\end{aligned}
+$$
+
+y, por la parte (b), el paréntesis es $90^\circ$: queda $-90^\circ$.
+
+Las demostraciones de la primera igualdad no incluyen $0$, $1$ ni $-1$. Con esos tres se prueba directamente, y también se cumple:
+$0^\circ + 90^\circ$, $90^\circ + 0^\circ$ y $-90^\circ + 180^\circ$ son $90^\circ$.
+:::
+
+::: {.error-comun}
+Decir que el triángulo de (a) demuestra la igualdad también para una $x$ negativa. Un lado mide $x$, y ningún lado de un triángulo es negativo: para
+esas $x$ no hay triángulo. Hace falta otra razón, la de (d), que pasa de $x$ a su opuesto.
+:::
+
+## El ángulo de una situación {#sec-situaciones}
+
+Practica aquí el final de la sección 1 de la página de conceptos: [el ángulo de una rampa](l20_concept_inversas_triangulo_rectangulo.qmd#c1-rampa) y
+[un ángulo que depende de una longitud](l20_concept_inversas_triangulo_rectangulo.qmd#c1-formula). El primer paso es un dibujo con el triángulo
+rectángulo y sus medidas. El Ejercicio 8 usa también la [sección 2](l20_concept_inversas_triangulo_rectangulo.qmd#c2-seno): déjalo para después de
+leerla.
+
+#### Ejercicio 5 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Desde el borde de un acantilado vertical se mira un bote. Los ojos están a 45&nbsp;m sobre el mar. Por el agua, del pie del acantilado al bote hay
+155&nbsp;m. Halla el ángulo de depresión del bote, redondeado.
+
+::: {.guiado}
+El ángulo de depresión mide [$\tan^{-1}\left(\frac{45}{155}\right) \approx 16.19^\circ$]{.casilla}
+
+::: {.paso}
+Ese ángulo es igual al que hace la línea de visión con el agua, en el bote. La inversa que lo da es
+
+- $\tan^{-1}\left(\frac{155}{45}\right)$
+
+  El cociente está al revés: esta inversa da el ángulo de la línea de visión con la vertical.
+
+- $\operatorname{sen}^{-1}\left(\frac{45}{155}\right)$
+
+  Los 155&nbsp;m van por el agua: son un cateto, no la hipotenusa.
+
+- [$\tan^{-1}\left(\frac{45}{155}\right)$]{.correcta}
+:::
+
+::: {.paso}
+El cociente que entra en la inversa es, redondeado, [$\frac{45}{155} \approx 0.2903$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\theta = \tan^{-1}\left(\frac{45}{155}\right) \approx 16.19^\circ$
+
+![La línea de visión, del acantilado al bote.](assets/l20_exercises_ej5.svg){#fig-l20-ej5 width="100%" fig-alt="Un triángulo rectángulo. El cateto vertical, rojo, está a la izquierda y mide 45 metros; en su extremo de arriba, un punto negro marca los ojos. El cateto horizontal, azul, va por abajo y mide 155 metros. La hipotenusa, negra, baja de los ojos al bote. De los ojos sale una horizontal gris y discontinua. El ángulo entre ella y la hipotenusa es theta, y el ángulo de la hipotenusa con el cateto horizontal, en el bote, también es theta."}
+
+El ángulo de depresión está entre la horizontal de los ojos y la línea de visión. Esa horizontal y el agua son paralelas, así que el ángulo del bote
+mide lo mismo. En el triángulo, los 45&nbsp;m son el cateto opuesto a ese ángulo y los 155&nbsp;m, el adyacente:
+
+$$
+\begin{aligned}
+\tan \theta &= \frac{45}{155} \\[6pt]
+&\approx 0.2903
+\end{aligned}
+$$
+
+La inversa se calcula con el cociente, no con su decimal:
+
+$$
+\begin{aligned}
+\theta &= \tan^{-1}\left(\frac{45}{155}\right) \\[6pt]
+&\approx 16.19^\circ
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Poner el cociente al revés:
+
+$$
+\begin{aligned}
+\tan \theta &= \frac{155}{45} && \text{Incorrecto: el cateto opuesto a } \theta \text{ mide 45 m}
+\end{aligned}
+$$
+
+De ahí saldrían unos $73.81^\circ$, el ángulo de la línea de visión con la vertical. El ángulo de depresión se mide desde la horizontal:
+$\tan \theta = \frac{45}{155}$, y son unos $16.19^\circ$.
+:::
+::::
+
+:::: {.variante}
+Un dron vuela 65&nbsp;m más alto que los ojos de quien lo mira. En línea recta, de los ojos al dron hay 150&nbsp;m. Halla el ángulo de elevación del
+dron, redondeado.
+
+::: {.guiado}
+El ángulo de elevación mide [$\operatorname{sen}^{-1}\left(\frac{65}{150}\right) \approx 25.68^\circ$]{.casilla}
+
+::: {.paso}
+Ese ángulo está en los ojos, entre la horizontal y la línea de visión. La inversa que lo da es
+
+- [$\operatorname{sen}^{-1}\left(\frac{65}{150}\right)$]{.correcta}
+
+- $\cos^{-1}\left(\frac{65}{150}\right)$
+
+  Los 65&nbsp;m están enfrente del ángulo. Esta inversa da el ángulo de la línea de visión con la vertical.
+
+- $\tan^{-1}\left(\frac{65}{150}\right)$
+
+  Los 150&nbsp;m van en línea recta hasta el dron: son la hipotenusa, no un cateto.
+:::
+
+::: {.paso}
+El cociente que entra en la inversa es, redondeado, [$\frac{65}{150} \approx 0.4333$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\theta = \operatorname{sen}^{-1}\left(\frac{65}{150}\right) \approx 25.68^\circ$
+
+![La línea de visión, de los ojos al dron.](assets/l20_exercises_ej5_v2.svg){#fig-l20-ej5-v2 width="100%" fig-alt="Un triángulo rectángulo. Los ojos son un punto negro, abajo a la izquierda, con el ángulo theta. El cateto horizontal, azul, sale de ellos y sigue como una línea gris y discontinua. El cateto vertical, rojo, está a la derecha y mide 65 metros. La hipotenusa, negra, sube de los ojos al dron y mide 150 metros."}
+
+Los 65&nbsp;m son el cateto opuesto al ángulo de elevación y los 150&nbsp;m, la hipotenusa:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= \frac{65}{150} \\[6pt]
+&\approx 0.4333
+\end{aligned}
+$$
+
+La inversa se calcula con el cociente:
+
+$$
+\begin{aligned}
+\theta &= \operatorname{sen}^{-1}\left(\frac{65}{150}\right) \\[6pt]
+&\approx 25.68^\circ
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Hay un nido en un árbol, más alto que los ojos de quien lo mira. Por la horizontal, de los ojos a la vertical del nido hay 74&nbsp;m. En línea recta,
+de los ojos al nido hay 90&nbsp;m. Halla el ángulo de elevación del nido, redondeado.
+
+::: {.guiado}
+El ángulo de elevación mide [$\cos^{-1}\left(\frac{74}{90}\right) \approx 34.69^\circ$]{.casilla}
+
+::: {.paso}
+Ese ángulo está en los ojos, entre la horizontal y la línea de visión. La inversa que lo da es
+
+- $\operatorname{sen}^{-1}\left(\frac{74}{90}\right)$
+
+  Los 74&nbsp;m van por la horizontal, al lado del ángulo: son el cateto adyacente.
+
+- [$\cos^{-1}\left(\frac{74}{90}\right)$]{.correcta}
+
+- $\tan^{-1}\left(\frac{74}{90}\right)$
+
+  Los 90&nbsp;m van en línea recta hasta el nido: son la hipotenusa, no un cateto.
+:::
+
+::: {.paso}
+El cociente que entra en la inversa es, redondeado, [$\frac{74}{90} \approx 0.8222$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\theta = \cos^{-1}\left(\frac{74}{90}\right) \approx 34.69^\circ$
+
+![La línea de visión, de los ojos al nido.](assets/l20_exercises_ej5_v3.svg){#fig-l20-ej5-v3 width="100%" fig-alt="Un triángulo rectángulo. Los ojos son un punto negro, abajo a la izquierda, con el ángulo theta. El cateto horizontal, azul, sale de ellos, mide 74 metros y sigue como una línea gris y discontinua. El cateto vertical, rojo, está a la derecha, sin medida. La hipotenusa, negra, sube de los ojos al nido y mide 90 metros."}
+
+Los 74&nbsp;m son el cateto adyacente al ángulo de elevación y los 90&nbsp;m, la hipotenusa:
+
+$$
+\begin{aligned}
+\cos \theta &= \frac{74}{90} \\[6pt]
+&\approx 0.8222
+\end{aligned}
+$$
+
+La inversa se calcula con el cociente:
+
+$$
+\begin{aligned}
+\theta &= \cos^{-1}\left(\frac{74}{90}\right) \\[6pt]
+&\approx 34.69^\circ
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 6 (Intermedio)
+
+Una cinta transportadora recta mide 15&nbsp;m y tiene su extremo de abajo en el suelo llano. El extremo de arriba sube y baja: la cinta puede quedar
+acostada en el suelo, quedar vertical o parar en cualquier lugar entre los dos. La altura de ese extremo es de $h$ metros.
+
+**(a)** Escribe el ángulo $\theta$ de la cinta con el suelo como función de $h$. ¿Para qué $h$ sirve la fórmula?
+
+**(b)** Halla $\theta$ cuando la altura es de 4&nbsp;m, de 8&nbsp;m y de 7.5&nbsp;m. La última va sin calculadora.
+
+**(c)** La segunda altura es el doble de la primera. ¿Es el ángulo el doble del primero?
+
+**(d)** A $20^\circ$ las cajas empiezan a resbalar. ¿A qué altura pasa eso? ¿Qué alturas son seguras?
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** $\theta = \operatorname{sen}^{-1}\left(\frac{h}{15}\right)$, con $0 \leq h \leq 15$
+
+**(b)** Unos $15.47^\circ$, unos $32.23^\circ$ y $30^\circ$.
+
+**(c)** No: el doble del primero es de unos $30.93^\circ$.
+
+**(d)** A unos $5.130$&nbsp;m; son seguras las alturas menores que esa.
+
+**(a)** La cinta es la hipotenusa, de 15&nbsp;m, y la altura $h$ es el cateto opuesto a $\theta$. La relación que los junta es el seno, así que
+
+$$
+\theta = \operatorname{sen}^{-1}\left(\frac{h}{15}\right)
+$$
+
+La situación permite los dos extremos. Con la cinta acostada, $h = 0$, la entrada es 0 y el ángulo, $0^\circ$. Con la cinta vertical, $h = 15$, la
+entrada es 1 y el ángulo, $90^\circ$. Las dos entradas están en el dominio del seno inverso. La fórmula sirve para $0 \leq h \leq 15$. En cambio, la
+[rampa de la página de conceptos](l20_concept_inversas_triangulo_rectangulo.qmd#c1-formula) dejó fuera su extremo: vertical, ya no era una rampa.
+
+**(b)** Se pone cada altura en la fórmula:
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(\frac{4}{15}\right) &\approx 15.47^\circ
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(\frac{8}{15}\right) &\approx 32.23^\circ
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(\frac{7.5}{15}\right) &= \operatorname{sen}^{-1}\left(\frac{1}{2}\right) \\[6pt]
+&= 30^\circ
+\end{aligned}
+$$
+
+**(c)** El doble del primer ángulo es
+
+$$
+\begin{aligned}
+2\operatorname{sen}^{-1}\left(\frac{4}{15}\right) &\approx 30.93^\circ
+\end{aligned}
+$$
+
+y el segundo es de unos $32.23^\circ$. Al doble de la altura no le toca el doble del ángulo.
+
+**(d)** Ahora se conoce el ángulo y se busca el cateto opuesto:
+
+$$
+\begin{aligned}
+h &= 15\operatorname{sen} 20^\circ \\
+&\approx 5.130
+\end{aligned}
+$$
+
+Cuando $h$ crece, el ángulo crece. Las alturas seguras son las que quedan por debajo de esa: $0 \leq h < 15\operatorname{sen} 20^\circ$.
+:::
+
+::: {.error-comun}
+Escribir la fórmula de (a) con la tangente:
+
+$$
+\begin{aligned}
+\tan \theta &= \frac{h}{15} && \text{Incorrecto: la cinta, de 15 m, es la hipotenusa}
+\end{aligned}
+$$
+
+Los 15&nbsp;m no van por el suelo, sino por la cinta. El cateto opuesto y la hipotenusa van juntos en el seno:
+$\operatorname{sen} \theta = \frac{h}{15}$.
+:::
+
+#### Ejercicio 7 (Intermedio)
+
+Dos cables rectos van de la punta de un mástil vertical al suelo llano, uno a cada lado; sus anclajes y el pie del mástil están en línea recta. El
+primero mide 14&nbsp;m y hace con el suelo un ángulo de $52^\circ$. El segundo mide 19&nbsp;m. Además, alguien ofrece un tercer cable, de 10&nbsp;m.
+
+**(a)** Halla el ángulo del segundo cable con el suelo.
+
+**(b)** ¿Qué distancia hay entre los dos anclajes?
+
+**(c)** ¿Podría el tercer cable ocupar el lugar del segundo? Usa su seno.
+
+::: {.solucion title="Pista"}
+Para (a): los dos triángulos comparten el mástil, como en [los dos triángulos de la L18](l18_concept_trig_triangulo_rectangulo.qmd#c4-dos).
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** $\theta = \operatorname{sen}^{-1}\left(\frac{14\operatorname{sen} 52^\circ}{19}\right) \approx 35.50^\circ$
+
+**(b)** Unos $24.09$&nbsp;m.
+
+**(c)** No: su seno tendría que ser de unos $1.103$.
+
+![El mástil y los dos cables.](assets/l20_exercises_ej7.svg){#fig-l20-ej7 width="100%" fig-alt="Dos cables negros bajan al suelo desde la misma punta. El de la izquierda mide 14 metros y hace con el suelo un ángulo de 52 grados. El de la derecha mide 19 metros y hace con el suelo el ángulo theta. El mástil, rojo y discontinuo, baja vertical de la punta al suelo, y forma un triángulo rectángulo con cada cable."}
+
+**(a)** El mástil es el cateto opuesto al ángulo del suelo en los dos triángulos. El primero da su altura:
+
+$$
+\begin{aligned}
+14\operatorname{sen} 52^\circ &\approx 11.03
+\end{aligned}
+$$
+
+En el segundo triángulo la hipotenusa mide 19&nbsp;m. El seno de $\theta$ se escribe con la altura sin redondear:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= \frac{14\operatorname{sen} 52^\circ}{19} \\[6pt]
+&\approx 0.5806
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\theta &= \operatorname{sen}^{-1}\left(\frac{14\operatorname{sen} 52^\circ}{19}\right) \\[6pt]
+&\approx 35.50^\circ
+\end{aligned}
+$$
+
+**(b)** La distancia es la suma de los dos catetos del suelo. El primero es adyacente a $52^\circ$. El segundo sale con Pitágoras, de la hipotenusa de
+19&nbsp;m y de la altura:
+
+$$
+\begin{aligned}
+14\cos 52^\circ + \sqrt{19^2 - \left(14\operatorname{sen} 52^\circ\right)^2} &\approx 24.09
+\end{aligned}
+$$
+
+**(c)** Con un cable de 10&nbsp;m, el seno del ángulo con el suelo tendría que ser
+
+$$
+\begin{aligned}
+\frac{14\operatorname{sen} 52^\circ}{10} &\approx 1.103
+\end{aligned}
+$$
+
+Ningún seno pasa de 1. El cable es más corto que el mástil, así que de la punta no llega al suelo.
+:::
+
+::: {.error-comun}
+Redondear la altura a metros enteros antes de buscar el ángulo:
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(\frac{14\operatorname{sen} 52^\circ}{19}\right) &= \operatorname{sen}^{-1}\left(\frac{11}{19}\right) && \text{Incorrecto: la altura no es de 11 m exactos}
+\end{aligned}
+$$
+
+Así salen unos $35.38^\circ$, y son unos $35.50^\circ$. La altura entra en la inversa como $14\operatorname{sen} 52^\circ$, sin redondear.
+:::
+
+#### Ejercicio 8 (Avanzado)
+
+El tanque del [Ejercicio 16 de la L19](l19_exercises_funciones_trig_angulos.qmd#ejercicio-16-avanzado) está acostado, y sus extremos son círculos de
+60&nbsp;cm de radio. Ahora el agua tiene una profundidad de $h$&nbsp;cm, y $\theta$ es el ángulo central del arco que el agua moja.
+
+![Un extremo del tanque, con el agua.](assets/l20_exercises_ej8.svg){#fig-l20-ej8 width="100%" fig-alt="Un círculo negro. La parte de abajo está llena de agua, de color azul pálido, hasta una línea horizontal que queda más abajo que el centro. Del centro salen dos radios, a los dos extremos de esa línea; uno lleva la medida, 60 centímetros. El ángulo entre los dos radios, abierto hacia el agua, es theta. Una flecha vertical mide la profundidad del agua, h, desde el fondo."}
+
+**(a)** Con $h < 60$, escribe $\theta$ como función de $h$.
+
+**(b)** Halla $\theta$ con la fórmula cuando la profundidad es de 45&nbsp;cm y cuando es de 75&nbsp;cm. La segunda pasa de 60: explica por qué la
+fórmula todavía sirve.
+
+**(c)** Ana usa el seno: divide la mitad de la línea del agua entre el radio. Le sale el mismo número con las dos profundidades. ¿Qué le da su tecla
+$\operatorname{sen}^{-1}$ para la mitad de $\theta$, y con cuál de las dos acierta?
+
+**(d)** ¿Qué da la fórmula con el tanque vacío, a la mitad y lleno? ¿Para qué $h$ sirve?
+
+::: {.solucion title="Pista"}
+Para (a): el radio que va a un extremo de la línea del agua es una hipotenusa.
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** $\theta = 2\cos^{-1}\left(\frac{60 - h}{60}\right)$
+
+**(b)** Unos $151.0^\circ$ y unos $209.0^\circ$.
+
+**(c)** Le da unos $75.52^\circ$. Acierta con 45&nbsp;cm; con 75&nbsp;cm la mitad es de unos $104.5^\circ$.
+
+**(d)** $0^\circ$, $180^\circ$ y $360^\circ$; sirve para $0 \leq h \leq 120$.
+
+**(a)** La vertical que baja del centro corta la línea del agua por la mitad, y también corta por la mitad a $\theta$. Del centro al fondo hay
+60&nbsp;cm, y el agua ocupa $h$: el centro está a $60 - h$ centímetros de la línea del agua. En el triángulo rectángulo, ese es el cateto adyacente a
+la mitad de $\theta$, y el radio es la hipotenusa. Entonces $\cos \frac{\theta}{2} = \frac{60 - h}{60}$, y
+
+$$
+\theta = 2\cos^{-1}\left(\frac{60 - h}{60}\right)
+$$
+
+**(b)** Con 45&nbsp;cm, la entrada es
+
+$$
+\begin{aligned}
+\frac{60 - 45}{60} &= \frac{1}{4}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+2\cos^{-1}\left(\frac{1}{4}\right) &\approx 151.0^\circ
+\end{aligned}
+$$
+
+Con 75&nbsp;cm, la entrada es
+
+$$
+\begin{aligned}
+\frac{60 - 75}{60} &= -\frac{1}{4}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+2\cos^{-1}\left(-\frac{1}{4}\right) &\approx 209.0^\circ
+\end{aligned}
+$$
+
+¿Por qué sirve? Si el agua pasa del centro, la mitad de $\theta$ es obtusa y su coseno es negativo. También lo es $60 - h$, que sin el signo es lo que
+el agua sube por encima del centro. Con una entrada negativa el coseno inverso da un ángulo obtuso, así que la fórmula da la mitad correcta sin
+cambiar nada.
+
+**(c)** En los dos casos la línea del agua está a 15&nbsp;cm del centro: con 45&nbsp;cm queda por debajo de él, y con 75&nbsp;cm, por encima. La mitad de la línea, entre el radio, es
+
+$$
+\begin{aligned}
+\frac{\sqrt{60^2 - 15^2}}{60} &= \frac{\sqrt{15}}{4}
+\end{aligned}
+$$
+
+y la tecla de Ana da
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(\frac{\sqrt{15}}{4}\right) &\approx 75.52^\circ
+\end{aligned}
+$$
+
+Con 45&nbsp;cm la mitad de $\theta$ es aguda, y acierta. Con 75&nbsp;cm es obtusa, y el seno inverso no da ángulos obtusos. La mitad es el otro ángulo
+con ese seno:
+
+$$
+\begin{aligned}
+180^\circ - \operatorname{sen}^{-1}\left(\frac{\sqrt{15}}{4}\right) &\approx 104.5^\circ
+\end{aligned}
+$$
+
+**(d)** Vacío es $h = 0$; a la mitad, $h = 60$; lleno, $h = 120$. Las entradas son 1, 0 y $-1$:
+
+$$
+\begin{aligned}
+2\cos^{-1}\left(1\right) &= 0^\circ
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+2\cos^{-1}\left(0\right) &= 180^\circ
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+2\cos^{-1}\left(-1\right) &= 360^\circ
+\end{aligned}
+$$
+
+El tanque puede estar vacío y puede estar lleno, y de un caso al otro la entrada baja de 1 a $-1$, siempre en el dominio del coseno inverso. La
+fórmula sirve para $0 \leq h \leq 120$.
+:::
+
+::: {.error-comun}
+Olvidar el 2 en la fórmula de (a):
+
+$$
+\begin{aligned}
+\theta &= \cos^{-1}\left(\frac{60 - h}{60}\right) && \text{Incorrecto: esa es la mitad de } \theta
+\end{aligned}
+$$
+
+El triángulo rectángulo llega solo hasta la vertical, y su ángulo en el centro es la mitad de $\theta$. El ángulo central es el doble de esa inversa.
+:::
+
+## Entre $0^\circ$ y $180^\circ$ {#sec-angulos}
+
+Practica aquí la [sección 2 de la página de conceptos](l20_concept_inversas_triangulo_rectangulo.qmd#c2-seno): todos los ángulos entre $0^\circ$ y
+$180^\circ$ con un seno dado o con un coseno dado.
+
+#### Ejercicio 9 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+**(a)** Halla todos los ángulos entre $0^\circ$ y $180^\circ$ con seno $0.83$, redondeados.
+
+**(b)** Halla todos los ángulos entre $0^\circ$ y $180^\circ$ con coseno $-0.37$, redondeados.
+
+**(c)** ¿Cuántos ángulos entre $0^\circ$ y $180^\circ$ tienen seno 1?
+
+::: {.guiado}
+En (a), el menor mide [$\operatorname{sen}^{-1}\left(0.83\right) \approx 56.10^\circ$]{.casilla} y el mayor,
+[$180^\circ - \operatorname{sen}^{-1}\left(0.83\right) \approx 123.9^\circ$]{.casilla}.
+
+En (b), el ángulo mide
+[$\cos^{-1}\left(-0.37\right) \approx 111.7^\circ$]{.casilla}
+
+En (c), con seno 1 hay
+
+- ninguno
+
+  La calculadora da $90^\circ$ con $\operatorname{sen}^{-1}\left(1\right)$, y ese ángulo está entre $0^\circ$ y $180^\circ$.
+
+- [uno]{.correcta}
+
+- dos
+
+  El segundo sería $180^\circ - 90^\circ$, que es otra vez $90^\circ$.
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** Unos $56.10^\circ$ y unos $123.9^\circ$.
+
+**(b)** Unos $111.7^\circ$.
+
+**(c)** Uno, $90^\circ$.
+
+**(a)** El número $0.83$ está entre 0 y 1, así que hay dos ángulos con ese seno. La inversa da el agudo:
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(0.83\right) &\approx 56.10^\circ
+\end{aligned}
+$$
+
+El otro es lo que le falta para $180^\circ$:
+
+$$
+\begin{aligned}
+180^\circ - \operatorname{sen}^{-1}\left(0.83\right) &\approx 123.9^\circ
+\end{aligned}
+$$
+
+**(b)** Con un coseno entre $-1$ y 1 hay un solo ángulo, y lo da la inversa. Es obtuso porque el coseno es negativo:
+
+$$
+\begin{aligned}
+\cos^{-1}\left(-0.37\right) &\approx 111.7^\circ
+\end{aligned}
+$$
+
+**(c)** La inversa da $90^\circ$, y lo que le falta para $180^\circ$ es otra vez $90^\circ$: hay uno solo.
+:::
+
+::: {.error-comun}
+Restar también en (b), como se hace con el seno:
+
+$$
+\begin{aligned}
+\cos\left(180^\circ - \cos^{-1}\left(-0.37\right)\right) &= -0.37 && \text{Incorrecto: ese ángulo tiene el coseno opuesto, } 0.37
+\end{aligned}
+$$
+
+Lo que falta para $180^\circ$ tiene el mismo seno, pero el coseno opuesto. Con un coseno dado, el ángulo que da la inversa es el único.
+:::
+::::
+
+:::: {.variante}
+**(a)** Halla todos los ángulos entre $0^\circ$ y $180^\circ$ con seno $0.26$, redondeados.
+
+**(b)** Halla todos los ángulos entre $0^\circ$ y $180^\circ$ con coseno $-0.71$, redondeados.
+
+**(c)** ¿Cuántos ángulos entre $0^\circ$ y $180^\circ$ tienen seno $1.3$?
+
+::: {.guiado}
+En (a), el menor mide [$\operatorname{sen}^{-1}\left(0.26\right) \approx 15.07^\circ$]{.casilla} y el mayor,
+[$180^\circ - \operatorname{sen}^{-1}\left(0.26\right) \approx 164.9^\circ$]{.casilla}.
+
+En (b), el ángulo mide
+[$\cos^{-1}\left(-0.71\right) \approx 135.2^\circ$]{.casilla}
+
+En (c), con seno $1.3$ hay
+
+- [ninguno]{.correcta}
+
+- uno
+
+  Eso pasa con seno 1, que solo lo tiene $90^\circ$. Aquí el número pasa de 1.
+
+- dos
+
+  Eso pasa con un seno entre 0 y 1. Aquí la calculadora da un error con $\operatorname{sen}^{-1}\left(1.3\right)$.
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** Unos $15.07^\circ$ y unos $164.9^\circ$.
+
+**(b)** Unos $135.2^\circ$.
+
+**(c)** Ninguno.
+
+**(a)** El número $0.26$ está entre 0 y 1: hay dos ángulos, el de la inversa y lo que le falta para $180^\circ$.
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(0.26\right) &\approx 15.07^\circ
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+180^\circ - \operatorname{sen}^{-1}\left(0.26\right) &\approx 164.9^\circ
+\end{aligned}
+$$
+
+**(b)** Con ese coseno hay un solo ángulo, y es obtuso porque el coseno es negativo:
+
+$$
+\begin{aligned}
+\cos^{-1}\left(-0.71\right) &\approx 135.2^\circ
+\end{aligned}
+$$
+
+**(c)** Ningún seno pasa de 1, y $1.3$ no está en el dominio del seno inverso: no hay ningún ángulo.
+:::
+::::
+
+:::: {.variante}
+**(a)** Halla todos los ángulos entre $0^\circ$ y $180^\circ$ con seno $0.92$, redondeados.
+
+**(b)** Halla todos los ángulos entre $0^\circ$ y $180^\circ$ con coseno $0.58$, redondeados.
+
+**(c)** ¿Cuántos ángulos entre $0^\circ$ y $180^\circ$ tienen seno $0.05$?
+
+::: {.guiado}
+En (a), el menor mide [$\operatorname{sen}^{-1}\left(0.92\right) \approx 66.93^\circ$]{.casilla} y el mayor,
+[$180^\circ - \operatorname{sen}^{-1}\left(0.92\right) \approx 113.1^\circ$]{.casilla}.
+
+En (b), el ángulo mide
+[$\cos^{-1}\left(0.58\right) \approx 54.55^\circ$]{.casilla}
+
+En (c), con seno $0.05$ hay
+
+- ninguno
+
+  El número $0.05$ está entre 0 y 1, y la inversa da un ángulo agudo con ese seno.
+
+- uno
+
+  Falta el obtuso: lo que le falta al agudo para $180^\circ$ tiene el mismo seno.
+
+- [dos]{.correcta}
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** Unos $66.93^\circ$ y unos $113.1^\circ$.
+
+**(b)** Unos $54.55^\circ$.
+
+**(c)** Dos.
+
+**(a)** El número $0.92$ está entre 0 y 1: hay dos ángulos, el de la inversa y lo que le falta para $180^\circ$.
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(0.92\right) &\approx 66.93^\circ
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+180^\circ - \operatorname{sen}^{-1}\left(0.92\right) &\approx 113.1^\circ
+\end{aligned}
+$$
+
+**(b)** Con ese coseno hay un solo ángulo, y es agudo porque el coseno es positivo:
+
+$$
+\begin{aligned}
+\cos^{-1}\left(0.58\right) &\approx 54.55^\circ
+\end{aligned}
+$$
+
+**(c)** Aunque $0.05$ es pequeño, está entre 0 y 1: hay un ángulo agudo con ese seno, cerca de $0^\circ$, y uno obtuso, cerca de $180^\circ$.
+:::
+::::
+:::::
+
+#### Ejercicio 10 (Intermedio)
+
+Halla todos los ángulos $\theta$ entre $0^\circ$ y $180^\circ$ que cumplen cada condición. Las partes (a) y (b) van sin calculadora.
+
+**(a)** $\csc \theta = 2$
+
+**(b)** $2\cos \theta + \sqrt{2} = 0$
+
+**(c)** $5\operatorname{sen} \theta = 3$ y $\cos \theta < 0$
+
+**(d)** $\sec \theta = -4$
+
+**(e)** $3\operatorname{sen} \theta = 4$
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** $30^\circ$ y $150^\circ$
+
+**(b)** $135^\circ$
+
+**(c)** Unos $143.1^\circ$.
+
+**(d)** Unos $104.5^\circ$.
+
+**(e)** Ninguno.
+
+En cada una se deja solo el seno o el coseno de $\theta$.
+
+**(a)** El seno es el recíproco de la cosecante: $\operatorname{sen} \theta = \frac{1}{2}$. El ángulo agudo es $30^\circ$, y el otro con ese seno es
+
+$$
+\begin{aligned}
+180^\circ - \operatorname{sen}^{-1}\left(\frac{1}{2}\right) &= 180^\circ - 30^\circ \\[6pt]
+&= 150^\circ
+\end{aligned}
+$$
+
+**(b)** Se despeja el coseno:
+
+$$
+\begin{aligned}
+2\cos \theta + \sqrt{2} &= 0 \\
+\cos \theta &= -\frac{\sqrt{2}}{2}
+\end{aligned}
+$$
+
+Con ese coseno hay un solo ángulo. Es obtuso, con ángulo de referencia $45^\circ$:
+
+$$
+\begin{aligned}
+\cos^{-1}\left(-\frac{\sqrt{2}}{2}\right) &= 180^\circ - 45^\circ \\[6pt]
+&= 135^\circ
+\end{aligned}
+$$
+
+**(c)** De $5\operatorname{sen} \theta = 3$ sale $\operatorname{sen} \theta = \frac{3}{5}$. Hay dos ángulos con ese seno:
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(\frac{3}{5}\right) &\approx 36.87^\circ
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+180^\circ - \operatorname{sen}^{-1}\left(\frac{3}{5}\right) &\approx 143.1^\circ
+\end{aligned}
+$$
+
+El coseno del agudo es positivo y el del obtuso, negativo. Solo el segundo cumple las dos condiciones.
+
+**(d)** El coseno es el recíproco de la secante, $\cos \theta = -\frac{1}{4}$, y la inversa da el único ángulo:
+
+$$
+\begin{aligned}
+\cos^{-1}\left(-\frac{1}{4}\right) &\approx 104.5^\circ
+\end{aligned}
+$$
+
+**(e)** El seno tendría que ser $\frac{4}{3}$, que pasa de 1. No hay ningún ángulo.
+:::
+
+::: {.error-comun}
+En (d), poner la secante en el coseno inverso:
+
+$$
+\begin{aligned}
+\cos \theta &= -4 && \text{Incorrecto: } {-4} \text{ es la secante, no el coseno}
+\end{aligned}
+$$
+
+La calculadora da un error con $\cos^{-1}\left(-4\right)$, porque ningún coseno es menor que $-1$. El coseno es el recíproco:
+$\cos \theta = -\frac{1}{4}$.
+:::
+
+#### Ejercicio 11 (Intermedio)
+
+Una manguera en el suelo lanza agua con un ángulo $\theta$ con el suelo llano, entre $0^\circ$ y $90^\circ$, sin los extremos. En un modelo sin aire,
+el agua cae a $12\operatorname{sen} 2\theta$ metros de la manguera.
+
+**(a)** Halla todos los ángulos con los que el agua cae a 9&nbsp;m.
+
+**(b)** Suma los ángulos que hallaste. ¿Daría lo mismo la suma con otra distancia, mayor que 0 y más corta que la mayor a la que llega el agua? ¿Por
+qué?
+
+**(c)** ¿Cuál es la mayor distancia a la que llega el agua, y con qué ángulo? ¿Llega a 13&nbsp;m?
+
+**(d)** Hay una planta a la distancia de (a), y el agua tiene que caer ahí o más lejos. ¿Qué ángulos sirven?
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** Unos $24.30^\circ$ y unos $65.70^\circ$.
+
+**(b)** Suman $90^\circ$, y con esas otras distancias también.
+
+**(c)** 12&nbsp;m, con $45^\circ$. No llega a 13&nbsp;m.
+
+**(d)** Los que van del primer ángulo de (a) al segundo, con los dos incluidos: de unos $24.30^\circ$ a unos $65.70^\circ$.
+
+**(a)** Se deja solo el seno en $12\operatorname{sen} 2\theta = 9$:
+
+$$
+\begin{aligned}
+\operatorname{sen} 2\theta &= \frac{9}{12} \\[6pt]
+&= \frac{3}{4}
+\end{aligned}
+$$
+
+Como $\theta$ está entre $0^\circ$ y $90^\circ$, el ángulo $2\theta$ está entre $0^\circ$ y $180^\circ$, y hay dos con ese seno:
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(\frac{3}{4}\right) &\approx 48.59^\circ
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+180^\circ - \operatorname{sen}^{-1}\left(\frac{3}{4}\right) &\approx 131.4^\circ
+\end{aligned}
+$$
+
+Esos son los valores de $2\theta$. El ángulo de la manguera es la mitad de cada uno:
+
+$$
+\begin{aligned}
+\frac{1}{2}\operatorname{sen}^{-1}\left(\frac{3}{4}\right) &\approx 24.30^\circ
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{1}{2}\left(180^\circ - \operatorname{sen}^{-1}\left(\frac{3}{4}\right)\right) &\approx 65.70^\circ
+\end{aligned}
+$$
+
+**(b)** Suman $90^\circ$. Con otra distancia de esas, el seno de $2\theta$ está entre 0 y 1, así que $2\theta$ tiene otra vez dos valores, y suman
+$180^\circ$. Sus mitades suman $90^\circ$.
+
+**(c)** El seno no pasa de 1. Aquí vale 1 solo si $2\theta = 90^\circ$, es decir, con $\theta = 45^\circ$. Entonces la distancia es
+
+$$
+\begin{aligned}
+12\operatorname{sen} 90^\circ &= 12
+\end{aligned}
+$$
+
+Para caer a 13&nbsp;m, el seno tendría que ser $\frac{13}{12}$, que pasa de 1: no llega.
+
+**(d)** El seno de $2\theta$ tiene que ser $\frac{3}{4}$ o más. Eso pasa cuando $2\theta$ va de su primer valor en (a) al segundo, y entonces $\theta$
+va del primer ángulo de la manguera al segundo.
+:::
+
+::: {.error-comun}
+Dividir entre 2 el seno en lugar del ángulo:
+
+$$
+\begin{aligned}
+\frac{1}{2}\operatorname{sen}^{-1}\left(\frac{3}{4}\right) &= \operatorname{sen}^{-1}\left(\frac{3}{8}\right) && \text{Incorrecto: la mitad es del ángulo, no de su seno}
+\end{aligned}
+$$
+
+Primero se hallan los dos valores de $2\theta$, y después se toma la mitad de cada uno.
+:::
+
+#### Ejercicio 12 (Avanzado)
+
+Los ángulos $A$ y $B$ de un triángulo, que no tiene que ser rectángulo, tienen senos $\operatorname{sen} A = 0.62$ y $\operatorname{sen} B = 0.35$.
+
+**(a)** ¿Qué valores puede tener cada uno?
+
+**(b)** Los tres ángulos suman $180^\circ$. ¿Cuántos tríos distintos de ángulos son posibles? Halla el tercer ángulo, $C$, de cada uno.
+
+**(c)** De otro triángulo se conocen los cosenos: $\cos A = 0.48$ y $\cos B = -0.28$. Halla sus tres ángulos. ¿Cuántas posibilidades hay?
+
+**(d)** ¿Por qué un triángulo no puede tener más de un ángulo obtuso?
+
+::: {.solucion title="Pista"}
+Para (b): cada ángulo tiene dos valores posibles. Prueba las cuatro parejas.
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** $A$: unos $38.32^\circ$ o unos $141.7^\circ$. $B$: unos $20.49^\circ$ o unos $159.5^\circ$.
+
+**(b)** Dos tríos, los dos con $B$ agudo: $C$ mide unos $121.2^\circ$ en uno y unos $17.83^\circ$ en el otro.
+
+**(c)** Unos $61.31^\circ$, $106.3^\circ$ y $12.43^\circ$; es la única posibilidad.
+
+**(d)** Dos ángulos obtusos ya suman más de $180^\circ$.
+
+**(a)** Cada seno está entre 0 y 1, y lo tienen un ángulo agudo y uno obtuso. Para $A$:
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(0.62\right) &\approx 38.32^\circ
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+180^\circ - \operatorname{sen}^{-1}\left(0.62\right) &\approx 141.7^\circ
+\end{aligned}
+$$
+
+Para $B$:
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(0.35\right) &\approx 20.49^\circ
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+180^\circ - \operatorname{sen}^{-1}\left(0.35\right) &\approx 159.5^\circ
+\end{aligned}
+$$
+
+**(b)** Una pareja sirve si suma menos de $180^\circ$, porque tiene que quedar algo para $C$.
+
+Con $A$ agudo y $B$ agudo, $C$ mide
+
+$$
+\begin{aligned}
+180^\circ - \operatorname{sen}^{-1}\left(0.62\right) - \operatorname{sen}^{-1}\left(0.35\right) &\approx 121.2^\circ
+\end{aligned}
+$$
+
+Con $A$ obtuso y $B$ agudo, $C$ es $180^\circ$ menos los dos, y queda
+
+$$
+\begin{aligned}
+180^\circ - \left(180^\circ - \operatorname{sen}^{-1}\left(0.62\right)\right) - \operatorname{sen}^{-1}\left(0.35\right) &\approx 17.83^\circ
+\end{aligned}
+$$
+
+Con $B$ obtuso no hay triángulo. Con el $A$ menor, los dos ya suman
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(0.62\right) + 180^\circ - \operatorname{sen}^{-1}\left(0.35\right) &\approx 197.8^\circ
+\end{aligned}
+$$
+
+y con el $A$ mayor suman todavía más. Quedan dos tríos. La figura los muestra con el mismo lado $AB$.
+
+![Los dos triángulos de (b), con el lado $AB$ igual en los dos.](assets/l20_exercises_ej12.svg){#fig-l20-ej12 width="100%" fig-alt="Dos triángulos, uno al lado del otro, con el lado AB abajo y de la misma longitud en los dos. El ángulo B es el mismo. En el de la izquierda el ángulo A es agudo y el vértice C queda por encima del lado AB. En el de la derecha el ángulo A es obtuso, y C queda más alto y hacia la izquierda de A."}
+
+**(c)** Cada coseno está entre $-1$ y 1, y le toca un solo ángulo. Son $A$, $B$ y lo que queda para $C$:
+
+$$
+\begin{aligned}
+\cos^{-1}\left(0.48\right) &\approx 61.31^\circ
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\cos^{-1}\left(-0.28\right) &\approx 106.3^\circ
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+180^\circ - \cos^{-1}\left(0.48\right) - \cos^{-1}\left(-0.28\right) &\approx 12.43^\circ
+\end{aligned}
+$$
+
+Como $A$ y $B$ tienen un solo valor cada uno, $C$ también: no hay otra posibilidad.
+
+**(d)** Cada ángulo obtuso mide más de $90^\circ$. Dos de ellos suman más de $180^\circ$, y no queda nada para el tercero.
+:::
+
+::: {.error-comun}
+En (b), dar solo el triángulo de los dos ángulos agudos que da la calculadora. Con un seno, la calculadora muestra un ángulo de los dos posibles. Hay
+que probar también el obtuso, y aquí uno de los dos obtusos, el de $A$, sirve.
+:::
+
+## Expresiones con una inversa {#sec-expresiones}
+
+Practica aquí la [sección 3 de la página de conceptos](l20_concept_inversas_triangulo_rectangulo.qmd#c3-triangulo): el valor exacto de una función de
+una inversa, con un triángulo y con el signo del cuadrante, y la misma idea con una $x$ en la entrada.
+
+#### Ejercicio 13 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Sin usar las teclas de las inversas, halla el valor exacto de $\cos\left(\operatorname{sen}^{-1}\left(\frac{5}{9}\right)\right)$. Después, redondéalo.
+
+::: {.guiado}
+El valor exacto es
+
+- [$\frac{2\sqrt{14}}{9}$]{.correcta}
+
+- $\frac{5\sqrt{14}}{28}$
+
+  Es el cateto opuesto entre el adyacente: la tangente del ángulo, no su coseno.
+
+- $\frac{9\sqrt{14}}{28}$
+
+  Es la hipotenusa entre el cateto adyacente: la secante. El cociente está al revés.
+
+El valor, redondeado, es [$\frac{2\sqrt{14}}{9} \approx 0.8315$]{.casilla}
+
+::: {.paso}
+En el triángulo del ángulo $\operatorname{sen}^{-1}\left(\frac{5}{9}\right)$, el lado que falta mide, redondeado,
+[$2\sqrt{14} \approx 7.483$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\frac{2\sqrt{14}}{9} \approx 0.8315$
+
+Un nombre para lo de adentro: $\theta = \operatorname{sen}^{-1}\left(\frac{5}{9}\right)$. Entonces $\operatorname{sen} \theta = \frac{5}{9}$. La
+entrada es positiva y menor que 1, así que $\theta$ es agudo y cabe en un triángulo rectángulo. Su cateto opuesto mide 5 y la hipotenusa, 9.
+
+![El triángulo de $\theta$.](assets/l20_exercises_ej13.svg){#fig-l20-ej13 width="100%" fig-alt="Un triángulo rectángulo con el ángulo theta abajo a la izquierda. El cateto opuesto, rojo, mide 5. El adyacente, azul, mide 2 por la raíz de 14. La hipotenusa, negra, mide 9."}
+
+El lado que falta es el cateto adyacente, y sale con Pitágoras:
+
+$$
+\begin{aligned}
+\sqrt{9^2 - 5^2} &= \sqrt{56} \\
+&= 2\sqrt{14} \\
+&\approx 7.483
+\end{aligned}
+$$
+
+El coseno es el adyacente entre la hipotenusa:
+
+$$
+\begin{aligned}
+\cos\left(\operatorname{sen}^{-1}\left(\frac{5}{9}\right)\right) &= \frac{2\sqrt{14}}{9} \\[12pt]
+&\approx 0.8315
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Sumar los cuadrados para hallar el lado que falta:
+
+$$
+\begin{aligned}
+\sqrt{9^2 - 5^2} &= \sqrt{106} && \text{Incorrecto: aquí se sumaron los cuadrados}
+\end{aligned}
+$$
+
+La suma da la hipotenusa a partir de los catetos. En un seno el 9 ya es la hipotenusa: para el cateto se resta, y sale $\sqrt{56} = 2\sqrt{14}$.
+:::
+::::
+
+:::: {.variante}
+Sin usar las teclas de las inversas, halla el valor exacto de $\tan\left(\cos^{-1}\left(\frac{3}{8}\right)\right)$. Después, redondéalo.
+
+::: {.guiado}
+El valor exacto es
+
+- $\frac{\sqrt{55}}{8}$
+
+  Es el cateto opuesto entre la hipotenusa: el seno del ángulo, no su tangente.
+
+- $\frac{3\sqrt{55}}{55}$
+
+  Es el cateto adyacente entre el opuesto: la cotangente. El cociente está al revés.
+
+- [$\frac{\sqrt{55}}{3}$]{.correcta}
+
+El valor, redondeado, es [$\frac{\sqrt{55}}{3} \approx 2.472$]{.casilla}
+
+::: {.paso}
+En el triángulo del ángulo $\cos^{-1}\left(\frac{3}{8}\right)$, el lado que falta mide, redondeado, [$\sqrt{55} \approx 7.416$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\frac{\sqrt{55}}{3} \approx 2.472$
+
+Si $\theta = \cos^{-1}\left(\frac{3}{8}\right)$, entonces $\cos \theta = \frac{3}{8}$. La entrada es positiva y menor que 1: $\theta$ es agudo. En su
+triángulo el cateto adyacente mide 3 y la hipotenusa, 8.
+
+![El triángulo de $\theta$.](assets/l20_exercises_ej13_v2.svg){#fig-l20-ej13-v2 width="100%" fig-alt="Un triángulo rectángulo con el ángulo theta abajo a la izquierda. El cateto opuesto, rojo, mide la raíz de 55. El adyacente, azul, mide 3. La hipotenusa, negra, mide 8."}
+
+El lado que falta es el cateto opuesto:
+
+$$
+\begin{aligned}
+\sqrt{8^2 - 3^2} &= \sqrt{55} \\
+&\approx 7.416
+\end{aligned}
+$$
+
+La tangente es el opuesto entre el adyacente:
+
+$$
+\begin{aligned}
+\tan\left(\cos^{-1}\left(\frac{3}{8}\right)\right) &= \frac{\sqrt{55}}{3} \\[12pt]
+&\approx 2.472
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Sin usar las teclas de las inversas, halla el valor exacto de $\operatorname{sen}\left(\tan^{-1}\left(\frac{9}{5}\right)\right)$. Después, redondéalo.
+
+::: {.guiado}
+El valor exacto es
+
+- $\frac{5\sqrt{106}}{106}$
+
+  Es el cateto adyacente entre la hipotenusa: el coseno del ángulo, no su seno.
+
+- [$\frac{9\sqrt{106}}{106}$]{.correcta}
+
+- $\frac{\sqrt{106}}{9}$
+
+  Es la hipotenusa entre el cateto opuesto: la cosecante. El cociente está al revés.
+
+El valor, redondeado, es [$\frac{9\sqrt{106}}{106} \approx 0.8742$]{.casilla}
+
+::: {.paso}
+En el triángulo del ángulo $\tan^{-1}\left(\frac{9}{5}\right)$, el lado que falta mide, redondeado, [$\sqrt{106} \approx 10.30$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\frac{9\sqrt{106}}{106} \approx 0.8742$
+
+Si $\theta = \tan^{-1}\left(\frac{9}{5}\right)$, entonces $\tan \theta = \frac{9}{5}$. La entrada es positiva: $\theta$ es agudo. En su triángulo el
+cateto opuesto mide 9 y el adyacente, 5.
+
+![El triángulo de $\theta$.](assets/l20_exercises_ej13_v3.svg){#fig-l20-ej13-v3 width="100%" fig-alt="Un triángulo rectángulo con el ángulo theta abajo a la izquierda. El cateto opuesto, rojo, mide 9. El adyacente, azul, mide 5. La hipotenusa, negra, mide la raíz de 106."}
+
+El lado que falta es la hipotenusa:
+
+$$
+\begin{aligned}
+\sqrt{9^2 + 5^2} &= \sqrt{106} \\
+&\approx 10.30
+\end{aligned}
+$$
+
+El seno es el opuesto entre la hipotenusa, y se escribe sin raíz en el denominador:
+
+$$
+\begin{aligned}
+\operatorname{sen}\left(\tan^{-1}\left(\frac{9}{5}\right)\right) &= \frac{9}{\sqrt{106}} \\[12pt]
+&= \frac{9\sqrt{106}}{106} \\[12pt]
+&\approx 0.8742
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 14 (Intermedio)
+
+Halla el valor exacto de cada expresión, si está definida. Antes, di en qué cuadrante está el valor de la inversa, si está en alguno.
+
+**(a)** $\tan\left(\operatorname{sen}^{-1}\left(-\frac{2}{5}\right)\right)$
+
+**(b)** $\csc\left(\cos^{-1}\left(-\frac{1}{6}\right)\right)$
+
+**(c)** $\cos\left(\operatorname{sen}^{-1}\left(\frac{4}{3}\right)\right)$
+
+**(d)** $\sec\left(\tan^{-1}\left(-3\right)\right)$
+
+**(e)** $\tan\left(\cos^{-1}\left(-1\right)\right)$
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** Cuadrante IV; $-\frac{2\sqrt{21}}{21}$
+
+**(b)** Cuadrante II; $\frac{6\sqrt{35}}{35}$
+
+**(c)** En ninguno; no está definida.
+
+**(d)** Cuadrante IV; $\sqrt{10}$
+
+**(e)** En ninguno, porque el ángulo es $180^\circ$; el valor es $0$.
+
+En (a), (b) y (d), $\theta$ es el valor de la inversa. El triángulo se traza con la entrada sin su signo y da el ángulo de referencia de $\theta$; el
+cuadrante decide el signo del resultado.
+
+**(a)** La entrada es negativa, y el seno inverso da entonces un ángulo del cuadrante IV. En el triángulo el cateto opuesto mide 2 y la hipotenusa, 5.
+El lado que falta es
+
+$$
+\begin{aligned}
+\sqrt{5^2 - 2^2} &= \sqrt{21}
+\end{aligned}
+$$
+
+La tangente es negativa en el IV:
+
+$$
+\begin{aligned}
+\tan\left(\operatorname{sen}^{-1}\left(-\frac{2}{5}\right)\right) &= -\frac{2}{\sqrt{21}} \\[12pt]
+&= -\frac{2\sqrt{21}}{21}
+\end{aligned}
+$$
+
+**(b)** La entrada es negativa y mayor que $-1$, y el coseno inverso da entonces un ángulo del cuadrante II. El cateto adyacente mide 1 y la
+hipotenusa, 6:
+
+$$
+\begin{aligned}
+\sqrt{6^2 - 1^2} &= \sqrt{35}
+\end{aligned}
+$$
+
+La cosecante es positiva en el II:
+
+$$
+\begin{aligned}
+\csc\left(\cos^{-1}\left(-\frac{1}{6}\right)\right) &= \frac{6}{\sqrt{35}} \\[12pt]
+&= \frac{6\sqrt{35}}{35}
+\end{aligned}
+$$
+
+**(c)** La entrada, $\frac{4}{3}$, pasa de 1. Lo de adentro no está definido, y la expresión entera tampoco.
+
+**(d)** Con una entrada negativa, la tangente inversa da un ángulo del cuadrante IV. El cateto opuesto mide 3 y el adyacente, 1:
+
+$$
+\begin{aligned}
+\sqrt{3^2 + 1^2} &= \sqrt{10}
+\end{aligned}
+$$
+
+La secante es positiva en el IV, y es la hipotenusa entre el adyacente:
+
+$$
+\begin{aligned}
+\sec\left(\tan^{-1}\left(-3\right)\right) &= \frac{\sqrt{10}}{1} \\[6pt]
+&= \sqrt{10}
+\end{aligned}
+$$
+
+**(e)** El valor de la inversa es $180^\circ$. Su lado terminal está en el eje $x$, no en un cuadrante, y no hay triángulo. La tangente se lee en el
+punto $(-1, 0)$ del eje:
+
+$$
+\begin{aligned}
+\tan 180^\circ &= \frac{0}{-1} \\[6pt]
+&= 0
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (d), dar una respuesta negativa porque la entrada es negativa:
+
+$$
+\begin{aligned}
+\sec\left(\tan^{-1}\left(-3\right)\right) &= -\sqrt{10} && \text{Incorrecto: en el cuadrante IV la secante es positiva}
+\end{aligned}
+$$
+
+El signo de la entrada sirve para hallar el cuadrante. El signo de la respuesta es el de la función que se pide, en ese cuadrante: aquí sale
+$\sqrt{10}$.
+:::
+
+#### Ejercicio 15 (Intermedio)
+
+Escribe cada una de las cuatro primeras como una expresión algebraica en $x$, y di para qué $x$ sirve.
+
+**(a)** $\cos\left(\operatorname{sen}^{-1}\left(\frac{x}{3}\right)\right)$
+
+**(b)** $\csc\left(\tan^{-1} x\right)$
+
+**(c)** $\cot\left(\operatorname{sen}^{-1} x\right)$
+
+**(d)** $\operatorname{sen}\left(\cos^{-1}\left(2x\right)\right)$
+
+**(e)** Comprueba (a) con $x = -2$: una vez con un triángulo y otra con la fórmula.
+
+::: {.solucion title="Pista"}
+Para (a): un triángulo con un cateto $x$ e hipotenusa 3.
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** $\frac{\sqrt{9 - x^2}}{3}$, para $-3 \leq x \leq 3$
+
+**(b)** $\frac{\sqrt{1 + x^2}}{x}$, para todo $x \neq 0$
+
+**(c)** $\frac{\sqrt{1 - x^2}}{x}$, para $-1 \leq x \leq 1$, con $x \neq 0$
+
+**(d)** $\sqrt{1 - 4x^2}$, para $-\frac{1}{2} \leq x \leq \frac{1}{2}$
+
+**(e)** Las dos veces sale $\frac{\sqrt{5}}{3}$.
+
+En cada parte, $\theta$ es el valor de la inversa. El triángulo se traza con una $x$ positiva que lo permita. Con una $x$ negativa, el cateto de
+la $x$ mide $\lvert x \rvert$, y en (d), $\lvert 2x \rvert$. Su cuadrado no cambia, porque $\lvert x \rvert^2 = x^2$, y la raíz tampoco: solo queda
+mirar si la fórmula tiene el signo correcto. Si $\theta$ cae en un eje no hay triángulo, y el valor, si está definido, se lee en el eje: la fórmula
+también lo da.
+
+**(a)** Si $\operatorname{sen} \theta = \frac{x}{3}$, el cateto opuesto es $x$, la hipotenusa es 3 y el adyacente, $\sqrt{9 - x^2}$:
+
+$$
+\cos\left(\operatorname{sen}^{-1}\left(\frac{x}{3}\right)\right) = \frac{\sqrt{9 - x^2}}{3}
+$$
+
+El seno inverso da ángulos de $-90^\circ$ a $90^\circ$, y ahí el coseno nunca es negativo, como la fórmula. La entrada $\frac{x}{3}$ tiene que estar
+entre $-1$ y 1, con los extremos: $-3 \leq x \leq 3$.
+
+**(b)** Si $\tan \theta = x$, los catetos son $x$ y 1, y la hipotenusa, $\sqrt{1 + x^2}$. La cosecante es la hipotenusa entre el opuesto:
+
+$$
+\csc\left(\tan^{-1} x\right) = \frac{\sqrt{1 + x^2}}{x}
+$$
+
+La tangente inversa acepta cualquier $x$. Con $x = 0$ el ángulo es $0^\circ$, que no tiene cosecante. Con $x < 0$ el ángulo está en el cuadrante IV y
+la cosecante es negativa, igual que la fórmula, por la $x$ del denominador.
+
+**(c)** Si $\operatorname{sen} \theta = x$, el cateto opuesto es $x$, la hipotenusa es 1 y el adyacente, $\sqrt{1 - x^2}$. La cotangente es el
+adyacente entre el opuesto:
+
+$$
+\cot\left(\operatorname{sen}^{-1} x\right) = \frac{\sqrt{1 - x^2}}{x}
+$$
+
+La entrada va de $-1$ a 1. Con $x = 0$ pasa lo mismo que en (b): el ángulo es $0^\circ$, que no tiene cotangente. Con $x < 0$ el signo vuelve a salir
+de la $x$ del denominador.
+
+**(d)** Si $\cos \theta = 2x$, el cateto adyacente es $2x$ y la hipotenusa, 1. El opuesto sale con Pitágoras:
+
+$$
+\begin{aligned}
+\sqrt{1 - \left(2x\right)^2} &= \sqrt{1 - 4x^2}
+\end{aligned}
+$$
+
+El seno es ese cateto entre 1:
+
+$$
+\operatorname{sen}\left(\cos^{-1}\left(2x\right)\right) = \sqrt{1 - 4x^2}
+$$
+
+El coseno inverso da ángulos de $0^\circ$ a $180^\circ$, y ahí el seno nunca es negativo. La entrada $2x$ tiene que estar entre $-1$ y 1, con los
+extremos: $-\frac{1}{2} \leq x \leq \frac{1}{2}$.
+
+**(e)** Con $x = -2$ la entrada es $-\frac{2}{3}$, y el ángulo está en el cuadrante IV. El triángulo tiene un cateto opuesto de 2 e hipotenusa de 3, y
+el adyacente es
+
+$$
+\begin{aligned}
+\sqrt{3^2 - 2^2} &= \sqrt{5}
+\end{aligned}
+$$
+
+El coseno es positivo en el IV:
+
+$$
+\begin{aligned}
+\cos\left(\operatorname{sen}^{-1}\left(-\frac{2}{3}\right)\right) &= \frac{\sqrt{5}}{3}
+\end{aligned}
+$$
+
+Con la fórmula:
+
+$$
+\begin{aligned}
+\frac{\sqrt{9 - \left(-2\right)^2}}{3} &= \frac{\sqrt{5}}{3}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (d), elevar al cuadrado solo la $x$:
+
+$$
+\begin{aligned}
+\sqrt{1 - \left(2x\right)^2} &= \sqrt{1 - 2x^2} && \text{Incorrecto: el cuadrado es de todo el cateto, } 2x
+\end{aligned}
+$$
+
+El cateto entero mide $2x$, y su cuadrado es $4x^2$: queda $\sqrt{1 - 4x^2}$.
+:::
+
+#### Ejercicio 16 (Avanzado)
+
+**(a)** Demuestra que $\cos\left(\tan^{-1} x\right) = \frac{1}{\sqrt{1 + x^2}}$ para todo número real $x$.
+
+**(b)** Alguien concluye que $\tan^{-1} x = \cos^{-1}\left(\frac{1}{\sqrt{1 + x^2}}\right)$ para todo $x$. Prueba con $x = -1$. ¿Para qué $x$ es
+cierto, y por qué no lo es para las demás?
+
+**(c)** Escribe $\tan^{-1} x$ con un seno inverso, de una manera que sirva para todo $x$, y explica por qué sirve.
+
+::: {.solucion title="Pista"}
+Para (b): ¿qué signo puede tener cada lado de la igualdad?
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** Sale de $\sec^2 \theta = 1 + \tan^2 \theta$ y del signo de la secante en el intervalo de la tangente inversa.
+
+**(b)** Con $x = -1$ no se cumple: el lado izquierdo es $-45^\circ$ y el derecho, $45^\circ$. Es cierto para $x \geq 0$.
+
+**(c)** $\tan^{-1} x = \operatorname{sen}^{-1}\left(\frac{x}{\sqrt{1 + x^2}}\right)$
+
+**(a)** Sea $\theta = \tan^{-1} x$, así que $\tan \theta = x$. La
+[identidad de la tangente y la secante](l19_concept_funciones_trig_angulos.qmd#c3-una-en-otra) dice que $\sec^2 \theta = 1 + \tan^2 \theta$, es decir,
+$\sec^2 \theta = 1 + x^2$. El ángulo $\theta$ está entre $-90^\circ$ y $90^\circ$, sin los extremos, y ahí la secante es positiva: de las dos raíces
+es la positiva, $\sec \theta = \sqrt{1 + x^2}$. El coseno es su recíproco:
+
+$$
+\cos\left(\tan^{-1} x\right) = \frac{1}{\sqrt{1 + x^2}}
+$$
+
+Ningún paso pide que $x$ sea positiva, así que vale para todo número real.
+
+**(b)** Con $x = -1$, la entrada del coseno inverso es
+
+$$
+\begin{aligned}
+\frac{1}{\sqrt{1 + \left(-1\right)^2}} &= \frac{1}{\sqrt{2}} \\[12pt]
+&= \frac{\sqrt{2}}{2}
+\end{aligned}
+$$
+
+El lado derecho es $\cos^{-1}\left(\frac{\sqrt{2}}{2}\right) = 45^\circ$, y el izquierdo, $\tan^{-1}\left(-1\right) = -45^\circ$. Los dos ángulos
+tienen el mismo coseno, pero no son el mismo ángulo.
+
+Si $x \geq 0$, el ángulo $\tan^{-1} x$ es $0^\circ$ o es agudo. Está en el intervalo del coseno inverso, y por (a) su coseno es la entrada: el coseno
+inverso lo devuelve, y la igualdad es cierta. Si $x < 0$, el ángulo $\tan^{-1} x$ es negativo, y el coseno inverso no da ningún ángulo negativo. La
+igualdad falla con todas esas $x$.
+
+**(c)** Con el mismo $\theta$, el seno es la tangente por el coseno, $\operatorname{sen} \theta = \tan \theta \cos \theta$. Con (a), eso es $x$ por
+$\frac{1}{\sqrt{1 + x^2}}$. Como $\theta$ está entre $-90^\circ$ y $90^\circ$, está en el intervalo del seno inverso, sea cual sea el signo de $x$. El
+seno inverso de ese seno es, entonces, $\theta$:
+
+$$
+\tan^{-1} x = \operatorname{sen}^{-1}\left(\frac{x}{\sqrt{1 + x^2}}\right)
+$$
+:::
+
+::: {.error-comun}
+En (b), pasar de "los cosenos son iguales" a "los ángulos son iguales" sin mirar los intervalos. Los ángulos $45^\circ$ y $-45^\circ$ tienen el mismo
+coseno. El coseno inverso devuelve el ángulo solo si este va de $0^\circ$ a $180^\circ$, con los extremos.
+:::
+
+## Juicio {#sec-juicio}
+
+#### Ejercicio 17 (Avanzado)
+
+Un mural está en una pared vertical, más alto que los ojos de quien lo mira. Su borde de abajo está 1&nbsp;m por encima de los ojos, y el de arriba,
+4&nbsp;m. La persona está a $x$ metros de la pared. El mural ocupa el ángulo $\theta$ que hacen las líneas de visión a sus dos bordes.
+
+![La pared con el mural, vista de lado.](assets/l20_exercises_ej17.svg){#fig-l20-ej17 width="100%" fig-alt="Una pared vertical, a la derecha, con el mural en trazo grueso. Los ojos son un punto, a la izquierda. De ellos sale una horizontal discontinua, que llega a la pared con un ángulo recto; esa distancia es x. Dos líneas de visión van de los ojos al borde de abajo y al borde de arriba del mural, y el ángulo entre ellas es theta. El borde de abajo está a 1 metro sobre la horizontal, y el de arriba, a 4 metros."}
+
+**(a)** Escribe $\theta$ como función de $x$. ¿Para qué $x$ sirve?
+
+**(b)** Halla $\theta$ a 1&nbsp;m, a 2&nbsp;m, a 4&nbsp;m y a 5&nbsp;m de la pared.
+
+**(c)** Ana dice: "De más cerca se ve más grande". Beto dice: "De 1 a 4&nbsp;m da igual". Juzga a los dos con (b).
+
+**(d)** El piso tiene marcas cada medio metro, desde 1.5&nbsp;m hasta 6&nbsp;m de la pared. Se pide que $\theta$ mida al menos $34^\circ$. ¿Qué marcas
+sirven? ¿Cuál de las marcas es la mejor?
+
+**(e)** Halla $\theta$ a 100&nbsp;m. ¿Qué pasa cada vez más lejos?
+
+::: {.solucion title="Pista"}
+Para (a): busca dos triángulos rectángulos con el mismo cateto horizontal.
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** $\theta = \tan^{-1}\left(\frac{4}{x}\right) - \tan^{-1}\left(\frac{1}{x}\right)$, para $x > 0$
+
+**(b)** Unos $30.96^\circ$, $36.87^\circ$, $30.96^\circ$ y $27.35^\circ$.
+
+**(c)** Ninguno de los dos tiene razón.
+
+**(d)** Sirven las de 1.5, 2, 2.5 y 3&nbsp;m. La mejor de las marcas es la de 2&nbsp;m.
+
+**(e)** Unos $1.718^\circ$; cada vez más lejos, $\theta$ se acerca a $0^\circ$.
+
+**(a)** Hay dos triángulos rectángulos con el ángulo recto en la pared, a la altura de los ojos, y los dos tienen el cateto horizontal $x$. El ángulo
+de elevación del borde de arriba es $\tan^{-1}\left(\frac{4}{x}\right)$, y el del borde de abajo, $\tan^{-1}\left(\frac{1}{x}\right)$. El mural ocupa
+la diferencia:
+
+$$
+\theta = \tan^{-1}\left(\frac{4}{x}\right) - \tan^{-1}\left(\frac{1}{x}\right)
+$$
+
+La situación permite cualquier distancia a la pared, y la tangente inversa acepta cualquier entrada: sirve para $x > 0$. En la pared misma, con
+$x = 0$, los cocientes no están definidos.
+
+**(b)** A 1&nbsp;m y a 2&nbsp;m:
+
+$$
+\begin{aligned}
+\tan^{-1}\left(\frac{4}{1}\right) - \tan^{-1}\left(\frac{1}{1}\right) &\approx 30.96^\circ
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\tan^{-1}\left(\frac{4}{2}\right) - \tan^{-1}\left(\frac{1}{2}\right) &\approx 36.87^\circ
+\end{aligned}
+$$
+
+A 4&nbsp;m y a 5&nbsp;m:
+
+$$
+\begin{aligned}
+\tan^{-1}\left(\frac{4}{4}\right) - \tan^{-1}\left(\frac{1}{4}\right) &\approx 30.96^\circ
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\tan^{-1}\left(\frac{4}{5}\right) - \tan^{-1}\left(\frac{1}{5}\right) &\approx 27.35^\circ
+\end{aligned}
+$$
+
+**(c)** Ana no tiene razón. De 5 a 4&nbsp;m y de 4 a 2&nbsp;m el ángulo crece, pero de 2 a 1&nbsp;m baja, de unos $36.87^\circ$ a unos $30.96^\circ$.
+Acercarse ayuda solo hasta cierto punto.
+
+Beto tampoco. A 1&nbsp;m y a 4&nbsp;m el ángulo es el mismo, pero entre esas dos distancias cambia: a 2&nbsp;m es mayor.
+
+**(d)** Se calcula $\theta$ en cada marca con la fórmula:
+
+| $x$, en metros | $\theta$, redondeado | ¿Al menos $34^\circ$? |
+|:--:|:--:|:--:|
+| 1.5 | $35.75^\circ$ | sí |
+| 2 | $36.87^\circ$ | sí |
+| 2.5 | $36.19^\circ$ | sí |
+| 3 | $34.70^\circ$ | sí |
+| 3.5 | $32.87^\circ$ | no |
+| 4 | $30.96^\circ$ | no |
+| 4.5 | $29.10^\circ$ | no |
+| 5 | $27.35^\circ$ | no |
+| 5.5 | $25.72^\circ$ | no |
+| 6 | $24.23^\circ$ | no |
+
+Sirven las cuatro primeras, y el ángulo mayor de la tabla es el de la marca de 2&nbsp;m.
+
+**(e)** A 100&nbsp;m:
+
+$$
+\begin{aligned}
+\tan^{-1}\left(\frac{4}{100}\right) - \tan^{-1}\left(\frac{1}{100}\right) &\approx 1.718^\circ
+\end{aligned}
+$$
+
+Cuando $x$ crece sin parar, $\frac{4}{x}$ y $\frac{1}{x}$ se acercan a 0. Los dos ángulos de elevación se acercan a $0^\circ$, y $\theta$ también: de
+muy lejos el mural se ve muy pequeño.
+:::
+
+::: {.error-comun}
+Usar en (a) la altura del mural, 3&nbsp;m, en una sola inversa. Por ejemplo, a 2&nbsp;m:
+
+$$
+\begin{aligned}
+\tan^{-1}\left(\frac{4}{2}\right) - \tan^{-1}\left(\frac{1}{2}\right) &= \tan^{-1}\left(\frac{3}{2}\right) && \text{Incorrecto: ese triángulo no tiene ángulo recto}
+\end{aligned}
+$$
+
+El triángulo de los ojos y los dos bordes del mural no tiene un ángulo recto en la pared, y $\frac{3}{x}$ no es la tangente de $\theta$. Los triángulos
+rectángulos son los que llegan a la horizontal de los ojos, y $\theta$ es la resta de sus dos ángulos.
+:::
+
+#### Ejercicio 18 (Intermedio)
+
+¿Verdadero o falso? Da la razón.
+
+**(1)** Si un ángulo de un triángulo tiene seno $\frac{1}{2}$, mide $30^\circ$.
+
+**(2)** Si un ángulo de un triángulo tiene coseno $-0.2$, es obtuso, y su coseno basta para hallarlo.
+
+**(3)** En todo triángulo $ABC$ con el ángulo recto en $C$,
+$\operatorname{sen}^{-1}\left(\frac{a}{c}\right) = \cos^{-1}\left(\frac{b}{c}\right)$.
+
+**(4)** En un triángulo rectángulo, si el cateto opuesto a un ángulo agudo se hace el doble de largo y el otro cateto no cambia, el ángulo se duplica.
+
+**(5)** $\cos\left(\operatorname{sen}^{-1} x\right)$ nunca es negativo.
+
+**(6)** $\operatorname{sen}\left(\cos^{-1} x\right)$ y $\cos\left(\operatorname{sen}^{-1} x\right)$ son iguales para todo $x$ en $[-1, 1]$, así que
+$\cos^{-1} x = \operatorname{sen}^{-1} x$.
+
+**(7)** En un triángulo rectángulo con un cateto de 5&nbsp;cm e hipotenusa de 13&nbsp;cm, $\operatorname{sen}^{-1}\left(\frac{13}{5}\right)$ es uno de
+los ángulos.
+
+**(8)** Si $x > 0$, $\tan^{-1} x$ es un ángulo agudo de un triángulo rectángulo con catetos $x$ y 1.
+
+::: {.solucion}
+**Respuesta:** (1) falso; (2) verdadero; (3) verdadero; (4) falso; (5) verdadero; (6) falso; (7) falso; (8) verdadero.
+
+**(1) Falso.** También puede medir $150^\circ$, que tiene el mismo seno. Lo cierto es que mide $30^\circ$ o $150^\circ$.
+
+**(2) Verdadero.** Entre $0^\circ$ y $180^\circ$, un coseno negativo es de un ángulo obtuso, y a cada coseno le toca un solo ángulo. Lo da
+$\cos^{-1}\left(-0.2\right)$.
+
+**(3) Verdadero.** Visto desde $A$, $a$ es el cateto opuesto y $b$, el adyacente. Los dos lados de la igualdad son el ángulo $A$.
+
+**(4) Falso.** Con un cateto opuesto de 4&nbsp;cm y el otro de 9&nbsp;cm, el ángulo es de unos $23.96^\circ$. Con el opuesto de 8&nbsp;cm:
+
+$$
+\begin{aligned}
+\tan^{-1}\left(\frac{8}{9}\right) &\approx 41.63^\circ
+\end{aligned}
+$$
+
+El doble del primero es otro número:
+
+$$
+\begin{aligned}
+2\tan^{-1}\left(\frac{4}{9}\right) &\approx 47.92^\circ
+\end{aligned}
+$$
+
+Lo que se duplica es la tangente del ángulo, no el ángulo.
+
+**(5) Verdadero.** El seno inverso da un ángulo de $-90^\circ$ a $90^\circ$, con los extremos. El coseno de ese ángulo es positivo, o es 0 en los dos
+extremos.
+
+**(6) Falso.** La primera parte es cierta: las dos expresiones son $\sqrt{1 - x^2}$. La conclusión no lo es. Con $x = 0$,
+$\operatorname{sen}^{-1}\left(0\right) = 0^\circ$ y $\cos^{-1}\left(0\right) = 90^\circ$. De valores iguales no se pasa a ángulos iguales, como en el
+[Ejercicio 16](#ejercicio-16-avanzado).
+
+**(7) Falso.** La entrada $\frac{13}{5}$ pasa de 1, y la expresión no está definida. El cociente está al revés: el ángulo opuesto al cateto de
+5&nbsp;cm es $\operatorname{sen}^{-1}\left(\frac{5}{13}\right)$.
+
+**(8) Verdadero.** Es el opuesto al cateto $x$: su tangente es $\frac{x}{1} = x$, y es agudo.
+:::
+
+## Casos especiales y errores comunes {#sec-casos}
+
+Cuatro errores que no están en la [lista de la página de conceptos](l20_concept_inversas_triangulo_rectangulo.qmd#errores-comunes).
+
+::: {.error-comun}
+**Un ángulo redondeado a grados enteros, y después un lado a partir de él.** Los catetos miden 1&nbsp;cm y 40&nbsp;cm. El ángulo opuesto al primero se
+redondea a $1^\circ$, y con él se vuelve a buscar ese cateto:
+
+$$
+\begin{aligned}
+40\tan 1^\circ &= 1 && \text{Incorrecto: el ángulo no es de } 1^\circ \text{ exacto}
+\end{aligned}
+$$
+
+En lugar de 1&nbsp;cm salen unos $0.6982$&nbsp;cm. El ángulo, con 4 cifras, es otro:
+
+$$
+\begin{aligned}
+\tan^{-1}\left(\frac{1}{40}\right) &\approx 1.432^\circ
+\end{aligned}
+$$
+
+En un ángulo tan cerca de $0^\circ$, menos de medio grado cambia mucho el cateto. Las cuentas siguen con los lados dados o con la inversa, no con el
+ángulo redondeado.
+:::
+
+::: {.error-comun}
+**La raíz, término por término.** En $\cos\left(\operatorname{sen}^{-1} x\right) = \sqrt{1 - x^2}$, con $x = 0.28$:
+
+$$
+\begin{aligned}
+\sqrt{1 - 0.28^2} &= 1 - 0.28 && \text{Incorrecto: la raíz de una resta no es la resta de las raíces}
+\end{aligned}
+$$
+
+Así sale $0.72$. Primero se hace la resta dentro de la raíz, y después se saca la raíz del resultado:
+
+$$
+\begin{aligned}
+\sqrt{1 - 0.28^2} &= \sqrt{0.9216} \\
+&= 0.96
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**El cuadrante, escogido solo por el signo.** La tangente es negativa en el cuadrante II y también en el IV. Con la entrada $-\frac{5}{2}$, quien
+escoge el II escribe
+
+$$
+\begin{aligned}
+\cos\left(\tan^{-1}\left(-\frac{5}{2}\right)\right) &= -\frac{2\sqrt{29}}{29} && \text{Incorrecto: el ángulo está en el cuadrante IV}
+\end{aligned}
+$$
+
+La tangente inversa da ángulos entre $-90^\circ$ y $90^\circ$, y ninguno está en el II. El cuadrante lo decide el intervalo de la inversa junto con el
+signo de la entrada. En el IV el coseno es positivo:
+
+$$
+\begin{aligned}
+\cos\left(\tan^{-1}\left(-\frac{5}{2}\right)\right) &= \frac{2\sqrt{29}}{29}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Cancelar con un número entre la función y su inversa.** El 2 multiplica al ángulo, no al seno:
+
+$$
+\begin{aligned}
+\operatorname{sen}\left(2\operatorname{sen}^{-1}\left(\frac{3}{5}\right)\right) &= 2 \cdot \frac{3}{5} && \text{Incorrecto: el 2 no deja cancelar}
+\end{aligned}
+$$
+
+El resultado del error es $\frac{6}{5}$, y ningún seno pasa de 1. El valor sale con la calculadora:
+
+$$
+\begin{aligned}
+\operatorname{sen}\left(2\operatorname{sen}^{-1}\left(\frac{3}{5}\right)\right) &\approx 0.9600
+\end{aligned}
+$$
+
+El seno [cancela](../u03_trig_numeros_reales/l15_concept_funciones_trig_inversas.qmd#c3-ida) al seno inverso si no hay nada entre los dos y la
+entrada está entre $-1$ y 1, con los extremos, como en
+$\operatorname{sen}\left(\operatorname{sen}^{-1}\left(\frac{3}{5}\right)\right) = \frac{3}{5}$.
+:::

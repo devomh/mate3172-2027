@@ -74,7 +74,7 @@ website:
         href: u03_trig_numeros_reales/l16_concept_movimiento_armonico.qmd
       - text: <span class="nav-lnum">L16 · </span>Ejercicios
         href: u03_trig_numeros_reales/l16_exercises_movimiento_armonico.qmd
-    - section: Unidad IV — Funciones trigonométricas de ángulos (L17–L19)
+    - section: Unidad IV — Funciones trigonométricas de ángulos (L17–L20)
       contents:
       - text: L17 · Medida angular
         href: u04_trig_angulos/l17_concept_medida_angular.qmd
@@ -88,3 +88,7 @@ website:
         href: u04_trig_angulos/l19_concept_funciones_trig_angulos.qmd
       - text: <span class="nav-lnum">L19 · </span>Ejercicios
         href: u04_trig_angulos/l19_exercises_funciones_trig_angulos.qmd
+      - text: L20 · Inversas y triángulos rectángulos
+        href: u04_trig_angulos/l20_concept_inversas_triangulo_rectangulo.qmd
+      - text: <span class="nav-lnum">L20 · </span>Ejercicios
+        href: u04_trig_angulos/l20_exercises_inversas_triangulo_rectangulo.qmd
