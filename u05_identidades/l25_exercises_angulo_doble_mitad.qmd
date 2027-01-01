@@ -1,0 +1,1730 @@
+---
+title: "Fórmulas de ángulo doble y de semiángulo: ejercicios"
+unit: "E"
+lesson: 25
+type: exercises
+tags: [fórmulas de ángulo doble, fórmulas para bajar potencias, fórmulas de semiángulo, valor exacto, demostrar una identidad]
+difficulty: introductory
+---
+
+# Fórmulas de ángulo doble y de semiángulo: ejercicios
+
+> **Página de conceptos:** [Fórmulas de ángulo doble y de semiángulo](l25_concept_angulo_doble_mitad.qmd). Léela primero.
+
+En esta página, *la tabla* son los valores exactos de $30^\circ$, $45^\circ$ y $60^\circ$, los de los ejes, y los de los ángulos que tienen a
+uno de aquellos tres como ángulo de referencia. *El doble* es $2\theta$ y *la mitad*, $\frac{\theta}{2}$. Las tres formas de $\cos 2\theta$ se
+citan por su orden: *la primera* tiene los dos cuadrados; *la segunda*, solo el coseno; *la tercera*, solo el seno.
+
+Las fórmulas valen igual con los ángulos en grados o en radianes. Los grados llevan su signo; los radianes, ninguno. Un resultado con la
+calculadora se da con varias cifras significativas: aquí, 4. Intenta cada ejercicio antes de abrir la solución.
+
+## El doble de un ángulo {#sec-doble}
+
+Practica aquí la [sección 1 de la página de conceptos](l25_concept_angulo_doble_mitad.qmd#c1-seno): de dónde salen las fórmulas del doble, y por
+qué el seno del doble no es el doble del seno.
+
+#### Ejercicio 1 (Básico)
+
+Sea $\theta = 135^\circ$. Su doble es $270^\circ$.
+
+**(a)** Halla $\operatorname{sen} 2\theta$ con la fórmula, y después directamente. ¿Coinciden?
+
+**(b)** ¿Cuánto vale $2\operatorname{sen} \theta$? ¿Puede ese número ser el seno de algún ángulo?
+
+**(c)** Con $\theta = 180^\circ$, ¿cuánto valen $\operatorname{sen} 2\theta$ y $2\operatorname{sen} \theta$? ¿Es $\operatorname{sen} 2\theta = 2\operatorname{sen} \theta$,
+entonces, una identidad?
+
+**(d)** En $2\operatorname{sen} \theta \cos \theta$, ¿qué factor hace la diferencia con $2\operatorname{sen} \theta$?
+
+::: {.solucion}
+**Respuesta:** (a) $-1$ de las dos maneras; (b) $\sqrt{2}$, que no es el seno de ningún ángulo; (c) los dos valen $0$, pero no es una
+identidad; (d) $\cos \theta$
+
+**(a)** La fórmula del seno del doble es $\operatorname{sen} 2\theta = 2\operatorname{sen} \theta \cos \theta$. El ángulo $135^\circ$ está en el cuadrante II, y su
+coseno es negativo:
+
+$$
+\begin{aligned}
+2\operatorname{sen} 135^\circ \cos 135^\circ &= 2 \cdot \frac{\sqrt{2}}{2} \cdot \left(-\frac{\sqrt{2}}{2}\right) && \text{valores de la tabla} \\[6pt]
+&= -1
+\end{aligned}
+$$
+
+Directamente, $\operatorname{sen} 270^\circ = -1$. Coinciden.
+
+**(b)** Ahora el 2 multiplica al seno:
+
+$$
+\begin{aligned}
+2\operatorname{sen} 135^\circ &= 2 \cdot \frac{\sqrt{2}}{2} \\[6pt]
+&= \sqrt{2} \\
+&\approx 1.414
+\end{aligned}
+$$
+
+Es mayor que $1$: no es el seno de ningún ángulo.
+
+**(c)** El doble de $180^\circ$ es $360^\circ$, y $\operatorname{sen} 360^\circ = 0$. También $2\operatorname{sen} 180^\circ = 0$. Ahí los dos lados son iguales, pero una
+identidad se cumple para todo ángulo en que sus dos lados están definidos, y en $135^\circ$ esta no se cumple. El ángulo de (a) es un
+contraejemplo. Que se cumpla en un ángulo no basta.
+
+**(d)** El factor $\cos \theta$. Donde $\operatorname{sen} \theta$ no es $0$, $\cos \theta$ no es $1$, y las dos expresiones son distintas.
+:::
+
+#### Ejercicio 2 (Intermedio)
+
+La página de conceptos halla el seno del doble con un área. Aquí sale el coseno del doble, con la
+[ley de cosenos](../u04_trig_angulos/l22_concept_ley_cosenos.qmd#c1-ley). Un triángulo isósceles tiene dos lados iguales de $5$ m, y entre ellos el
+ángulo $2\theta$.
+
+![El triángulo y la altura desde el ángulo de los dos lados iguales.](assets/l25_exercises_ej2.svg){#fig-l25-ej2 width="100%" fig-alt="Un triángulo isósceles con la base abajo, horizontal. Los dos lados iguales suben hasta la esquina de arriba y cada uno lleva la medida 5 metros. Una línea discontinua, la altura, baja de esa esquina a la base y forma con ella un ángulo recto. Arriba, a cada lado de la altura, hay un ángulo con la letra theta."}
+
+**(a)** La altura desde ese ángulo corta el triángulo en dos triángulos rectángulos. Escribe la base con $\theta$, y su cuadrado.
+
+**(b)** Escribe el cuadrado de la base con la ley de cosenos.
+
+**(c)** Los dos resultados son iguales. ¿Qué fórmula sale para $\cos 2\theta$?
+
+**(d)** ¿Para qué $\theta$ sirve este triángulo? ¿De dónde sale la fórmula para los demás?
+
+::: {.solucion title="Pista"}
+En (a), ¿cuánto mide la mitad de la base en uno de los triángulos rectángulos?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $10\operatorname{sen} \theta$ metros, con cuadrado $100\operatorname{sen}^2 \theta$; (b)
+$50 - 50\cos 2\theta$; (c) $\cos 2\theta = 1 - 2\operatorname{sen}^2 \theta$; (d) entre $0^\circ$ y $90^\circ$; para los demás, del coseno de una suma
+
+**(a)** En un triángulo rectángulo, la mitad de la base es el cateto opuesto a $\theta$, y la hipotenusa mide $5$. Esa mitad es
+$5\operatorname{sen} \theta$, y la base entera, $10\operatorname{sen} \theta$. Su cuadrado:
+
+$$
+\begin{aligned}
+\left(10\operatorname{sen} \theta\right)^2 &= 100\operatorname{sen}^2 \theta
+\end{aligned}
+$$
+
+**(b)** El ángulo entre los dos lados iguales es $2\theta$, no $\theta$. El cuadrado de la base es
+
+$$
+\begin{aligned}
+25 + 25 - 2 \cdot 25\cos 2\theta &= 50 - 50\cos 2\theta && \text{ley de cosenos}
+\end{aligned}
+$$
+
+**(c)** Se igualan los dos cuadrados y se despeja:
+
+$$
+\begin{aligned}
+100\operatorname{sen}^2 \theta &= 50 - 50\cos 2\theta \\[6pt]
+50\cos 2\theta &= 50 - 100\operatorname{sen}^2 \theta \\[6pt]
+\cos 2\theta &= \frac{50 - 100\operatorname{sen}^2 \theta}{50} \\[6pt]
+\cos 2\theta &= 1 - 2\operatorname{sen}^2 \theta && \text{tercera forma}
+\end{aligned}
+$$
+
+**(d)** El ángulo $2\theta$ es de un triángulo: está entre $0^\circ$ y $180^\circ$, y $\theta$, entre $0^\circ$ y $90^\circ$. Para los demás ángulos, la fórmula
+sale del [coseno de una suma](l24_concept_adicion_sustraccion.qmd#c1-coseno) con dos ángulos iguales, $\theta$ y $\theta$, como en la
+[sección 1 de la página de conceptos](l25_concept_angulo_doble_mitad.qmd#c1-coseno).
+:::
+
+::: {.error-comun}
+Poner $\theta$ en la ley de cosenos:
+
+$$
+\begin{aligned}
+100\operatorname{sen}^2 \theta &= 50 - 50\cos \theta && \text{Incorrecto: el ángulo es otro}
+\end{aligned}
+$$
+
+La ley de cosenos usa el ángulo que está entre los dos lados. Entre los dos lados iguales está $2\theta$; la altura lo parte en dos ángulos $\theta$.
+Lo correcto es $50 - 50\cos 2\theta$.
+:::
+
+## Usar las fórmulas del doble {#sec-usar}
+
+Practica aquí la [sección 2 de la página de conceptos](l25_concept_angulo_doble_mitad.qmd#c2-valor): hallar las funciones del doble con un solo valor,
+leer una fórmula de derecha a izquierda, y el doble de una inversa.
+
+#### Ejercicio 3 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Se sabe que $\cos \theta = \frac{5}{13}$ y que $\theta$ está en el cuadrante IV. Halla los valores exactos de $\operatorname{sen} 2\theta$ y $\cos 2\theta$, y el
+cuadrante de $2\theta$. Da $\operatorname{sen} 2\theta$ también con la calculadora, con 4 cifras significativas.
+
+::: {.guiado}
+Con la calculadora, el seno del doble es [$\operatorname{sen} 2\theta \approx -0.7101$]{.casilla}
+
+::: {.paso}
+Falta $\operatorname{sen} \theta$. Su valor es
+
+- $\frac{12}{13}$
+
+  Es el número del triángulo, sin el signo. En el cuadrante IV el seno es negativo.
+
+- [$-\frac{12}{13}$]{.correcta}
+
+- $-\frac{8}{13}$
+
+  Sale de $1 - \frac{5}{13}$, como si la raíz se repartiera en una resta. Halla el lado que falta con Pitágoras.
+:::
+
+::: {.paso}
+Con la forma que usa solo $\cos \theta$, el valor de $\cos 2\theta$ es
+
+- [$-\frac{119}{169}$]{.correcta}
+
+- $\frac{119}{169}$
+
+  Los dos términos están restados en el otro orden: es $1 - 2\cos^2 \theta$. La segunda forma es $2\cos^2 \theta - 1$.
+
+- $\frac{10}{13}$
+
+  Es el doble de $\cos \theta$. El coseno del doble no es el doble del coseno.
+:::
+
+::: {.paso}
+Por los signos de su seno y de su coseno, $2\theta$ está en el cuadrante
+
+- IV
+
+  Ahí el coseno es positivo, y el de $2\theta$ es negativo. El cuadrante IV es el de $\theta$, no el de su doble.
+
+- I
+
+  Ahí el seno y el coseno son positivos, y los dos de $2\theta$ son negativos.
+
+- [III]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\operatorname{sen} 2\theta = -\frac{120}{169}$, $\cos 2\theta = -\frac{119}{169}$, y $2\theta$ está en el cuadrante III
+
+**Lo que falta.** En un triángulo rectángulo con el ángulo de referencia de $\theta$, el cateto adyacente es $5$ y la hipotenusa, $13$. El opuesto es
+
+$$
+\begin{aligned}
+\sqrt{13^2 - 5^2} &= \sqrt{144} \\
+&= 12
+\end{aligned}
+$$
+
+En el cuadrante IV el seno es negativo: $\operatorname{sen} \theta = -\frac{12}{13}$.
+
+**El seno del doble.** La fórmula es $\operatorname{sen} 2\theta = 2\operatorname{sen} \theta \cos \theta$. Con los números:
+
+$$
+\begin{aligned}
+2 \cdot \left(-\frac{12}{13}\right) \cdot \frac{5}{13} &= -\frac{120}{169} && \text{valor exacto} \\[6pt]
+&\approx -0.7101 && \text{con la calculadora}
+\end{aligned}
+$$
+
+**El coseno del doble.** El dato es $\cos \theta$: sirve la segunda forma, $\cos 2\theta = 2\cos^2 \theta - 1$. Así no se usa el valor que
+hallaste.
+
+$$
+\begin{aligned}
+2\left(\frac{5}{13}\right)^2 - 1 &= \frac{50}{169} - 1 \\[6pt]
+&= -\frac{119}{169}
+\end{aligned}
+$$
+
+**El cuadrante.** El seno y el coseno de $2\theta$ son negativos: $2\theta$ está en el cuadrante III.
+:::
+
+::: {.error-comun}
+Duplicar el valor en vez del ángulo:
+
+$$
+\begin{aligned}
+\cos 2\theta &= 2 \cdot \frac{5}{13} && \text{Incorrecto: es el doble del coseno}
+\end{aligned}
+$$
+
+Da $\frac{10}{13}$, que es $2\cos \theta$. Lo correcto es usar una de las tres formas de $\cos 2\theta$; aquí, la segunda.
+:::
+::::
+
+:::: {.variante}
+Se sabe que $\operatorname{sen} \theta = \frac{8}{17}$ y que $\theta$ está en el cuadrante II. Halla los valores exactos de $\operatorname{sen} 2\theta$ y $\cos 2\theta$, y el
+cuadrante de $2\theta$. Da $\operatorname{sen} 2\theta$ también con la calculadora, con 4 cifras significativas.
+
+::: {.guiado}
+Con la calculadora, el seno del doble es [$\operatorname{sen} 2\theta \approx -0.8304$]{.casilla}
+
+::: {.paso}
+Falta $\cos \theta$. Su valor es
+
+- $\frac{15}{17}$
+
+  Es el número del triángulo, sin el signo. En el cuadrante II el coseno es negativo.
+
+- $-\frac{9}{17}$
+
+  Sale de $1 - \frac{8}{17}$, como si la raíz se repartiera en una resta. Halla el lado que falta con Pitágoras.
+
+- [$-\frac{15}{17}$]{.correcta}
+:::
+
+::: {.paso}
+Con la forma que usa solo $\operatorname{sen} \theta$, el valor de $\cos 2\theta$ es
+
+- $-\frac{161}{289}$
+
+  Los dos términos están restados en el otro orden: es $2\operatorname{sen}^2 \theta - 1$. La tercera forma es $1 - 2\operatorname{sen}^2 \theta$.
+
+- [$\frac{161}{289}$]{.correcta}
+
+- $-\frac{30}{17}$
+
+  Es el doble de $\cos \theta$. Además es menor que $-1$, y un coseno no puede serlo.
+:::
+
+::: {.paso}
+Por los signos de su seno y de su coseno, $2\theta$ está en el cuadrante
+
+- [IV]{.correcta}
+
+- III
+
+  Ahí el coseno es negativo, y el de $2\theta$ es positivo.
+
+- II
+
+  Ahí el seno es positivo y el coseno, negativo: los dos signos están al revés. El cuadrante II es el de $\theta$, no el de su doble.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\operatorname{sen} 2\theta = -\frac{240}{289}$, $\cos 2\theta = \frac{161}{289}$, y $2\theta$ está en el cuadrante IV
+
+**Lo que falta.** El cateto opuesto es $8$ y la hipotenusa, $17$. El adyacente es
+
+$$
+\begin{aligned}
+\sqrt{17^2 - 8^2} &= \sqrt{225} \\
+&= 15
+\end{aligned}
+$$
+
+En el cuadrante II el coseno es negativo: $\cos \theta = -\frac{15}{17}$.
+
+**El seno del doble,** $2\operatorname{sen} \theta \cos \theta$:
+
+$$
+\begin{aligned}
+2 \cdot \frac{8}{17} \cdot \left(-\frac{15}{17}\right) &= -\frac{240}{289} && \text{valor exacto} \\[6pt]
+&\approx -0.8304 && \text{con la calculadora}
+\end{aligned}
+$$
+
+**El coseno del doble.** El dato es $\operatorname{sen} \theta$: sirve la tercera forma, $1 - 2\operatorname{sen}^2 \theta$.
+
+$$
+\begin{aligned}
+1 - 2\left(\frac{8}{17}\right)^2 &= 1 - \frac{128}{289} \\[6pt]
+&= \frac{161}{289}
+\end{aligned}
+$$
+
+**El cuadrante.** El seno de $2\theta$ es negativo y su coseno, positivo: $2\theta$ está en el cuadrante IV.
+:::
+::::
+
+:::: {.variante}
+Se sabe que $\cos \theta = -\frac{24}{25}$ y que $\theta$ está en el cuadrante III. Halla los valores exactos de $\operatorname{sen} 2\theta$ y $\cos 2\theta$, y
+el cuadrante de $2\theta$. Da $\operatorname{sen} 2\theta$ también con la calculadora, con 4 cifras significativas.
+
+::: {.guiado}
+Con la calculadora, $\operatorname{sen} 2\theta$ vale [$0.5376$]{.casilla}
+
+::: {.paso}
+Falta $\operatorname{sen} \theta$. Su valor es
+
+- [$-\frac{7}{25}$]{.correcta}
+
+- $\frac{7}{25}$
+
+  Es el número del triángulo, sin el signo. En el cuadrante III el seno es negativo.
+
+- $-\frac{1}{25}$
+
+  Sale de $1 - \frac{24}{25}$, como si la raíz se repartiera en una resta. Halla el lado que falta con Pitágoras.
+:::
+
+::: {.paso}
+Con la forma que usa solo $\cos \theta$, el valor de $\cos 2\theta$ es
+
+- $-\frac{527}{625}$
+
+  Los dos términos están restados en el otro orden: es $1 - 2\cos^2 \theta$. La segunda forma es $2\cos^2 \theta - 1$.
+
+- $-\frac{48}{25}$
+
+  Es el doble de $\cos \theta$. Además es menor que $-1$, y un coseno no puede serlo.
+
+- [$\frac{527}{625}$]{.correcta}
+:::
+
+::: {.paso}
+Por los signos de su seno y de su coseno, $2\theta$ está en el cuadrante
+
+- II
+
+  Ahí el coseno es negativo, y el de $2\theta$ es positivo.
+
+- [I]{.correcta}
+
+- III
+
+  Ahí el seno y el coseno son negativos, y los dos de $2\theta$ son positivos. El cuadrante III es el de $\theta$, no el de su doble.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\operatorname{sen} 2\theta = \frac{336}{625}$, $\cos 2\theta = \frac{527}{625}$, y $2\theta$ está en el cuadrante I
+
+**Lo que falta.** El cateto adyacente mide $24$ y la hipotenusa, $25$. El opuesto es
+
+$$
+\begin{aligned}
+\sqrt{25^2 - 24^2} &= \sqrt{49} \\
+&= 7
+\end{aligned}
+$$
+
+En el cuadrante III el seno es negativo: $\operatorname{sen} \theta = -\frac{7}{25}$.
+
+**El seno del doble,** $2\operatorname{sen} \theta \cos \theta$:
+
+$$
+\begin{aligned}
+2 \cdot \left(-\frac{7}{25}\right) \cdot \left(-\frac{24}{25}\right) &= \frac{336}{625} && \text{valor exacto} \\[6pt]
+&= 0.5376 && \text{con la calculadora}
+\end{aligned}
+$$
+
+**El coseno del doble.** El dato es $\cos \theta$: sirve la segunda forma, $2\cos^2 \theta - 1$.
+
+$$
+\begin{aligned}
+2\left(-\frac{24}{25}\right)^2 - 1 &= \frac{1152}{625} - 1 \\[6pt]
+&= \frac{527}{625}
+\end{aligned}
+$$
+
+**El cuadrante.** El seno y el coseno de $2\theta$ son positivos: $2\theta$ está en el cuadrante I.
+:::
+::::
+:::::
+
+#### Ejercicio 4 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Escribe $2\operatorname{sen} 165^\circ \cos 165^\circ$ como una sola función de un solo ángulo, halla su valor exacto y compruébalo con la calculadora, en modo de
+grados.
+
+::: {.guiado}
+Con la calculadora, la expresión vale [$-0.5$]{.casilla}
+
+::: {.paso}
+Con una sola función, la expresión es
+
+- [$\operatorname{sen} 330^\circ$]{.correcta}
+
+- $\operatorname{sen} 165^\circ$
+
+  Falta duplicar el ángulo: la expresión es el lado derecho de la fórmula, y el izquierdo tiene el doble.
+
+- $\cos 330^\circ$
+
+  El producto de un seno y un coseno, con un 2 delante, viene del seno del doble. Las formas del coseno tienen cuadrados.
+:::
+
+::: {.paso}
+Su valor exacto es
+
+- $\frac{1}{2}$
+
+  Falta el signo: $330^\circ$ está en el cuadrante IV, donde el seno es negativo.
+
+- $\frac{\sqrt{3}}{2}$
+
+  Es el seno de $60^\circ$. El ángulo de referencia de $330^\circ$ es $30^\circ$.
+
+- [$-\frac{1}{2}$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\operatorname{sen} 330^\circ = -\frac{1}{2}$
+
+La expresión es el lado derecho de la fórmula del seno del doble, $\operatorname{sen} 2\theta = 2\operatorname{sen} \theta \cos \theta$, con $\theta = 165^\circ$. Se lee de
+derecha a izquierda:
+
+$$
+\begin{aligned}
+2\operatorname{sen} 165^\circ \cos 165^\circ &= \operatorname{sen}\left(2 \cdot 165^\circ\right) && \text{seno del doble} \\[6pt]
+&= \operatorname{sen} 330^\circ \\[6pt]
+&= -\frac{1}{2} && \text{valor de la tabla} \\[6pt]
+&= -0.5
+\end{aligned}
+$$
+
+La calculadora da lo mismo para la expresión del principio.
+:::
+
+::: {.error-comun}
+Quitar el 2 y el coseno sin duplicar el ángulo:
+
+$$
+\begin{aligned}
+2\operatorname{sen} 165^\circ \cos 165^\circ &= \operatorname{sen} 165^\circ && \text{Incorrecto: falta el doble}
+\end{aligned}
+$$
+
+El 2 y el coseno se van, pero el ángulo no se queda como estaba. Lo correcto es $\operatorname{sen} 330^\circ$.
+:::
+::::
+
+:::: {.variante}
+Escribe $2\cos^2 105^\circ - 1$ como una sola función de un solo ángulo, halla su valor exacto y compruébalo con la calculadora, en modo de grados y con
+4 cifras significativas.
+
+::: {.guiado}
+Con la calculadora, el valor es [$2\cos^2 105^\circ - 1 \approx -0.8660$]{.casilla}
+
+::: {.paso}
+Con una sola función, la expresión es
+
+- $\cos 105^\circ$
+
+  Falta duplicar el ángulo: la expresión es el lado derecho de la fórmula, y el izquierdo tiene el doble.
+
+- $\operatorname{sen} 210^\circ$
+
+  El cuadrado de un coseno, con el 2 y el $-1$, viene de una forma del coseno del doble. La fórmula del seno tiene un producto.
+
+- [$\cos 210^\circ$]{.correcta}
+:::
+
+::: {.paso}
+Su valor exacto es
+
+- $\frac{\sqrt{3}}{2}$
+
+  Falta el signo: $210^\circ$ está en el cuadrante III, donde el coseno es negativo.
+
+- [$-\frac{\sqrt{3}}{2}$]{.correcta}
+
+- $-\frac{1}{2}$
+
+  Es el coseno de $120^\circ$. El ángulo de referencia de $210^\circ$ es $30^\circ$.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\cos 210^\circ = -\frac{\sqrt{3}}{2}$
+
+La expresión es la segunda forma del coseno del doble, con $\theta = 105^\circ$:
+
+$$
+\begin{aligned}
+2\cos^2 105^\circ - 1 &= \cos\left(2 \cdot 105^\circ\right) && \text{segunda forma} \\[6pt]
+&= \cos 210^\circ \\[6pt]
+&= -\frac{\sqrt{3}}{2} && \text{valor de la tabla} \\[6pt]
+&\approx -0.8660
+\end{aligned}
+$$
+
+La calculadora da lo mismo para la expresión del principio.
+:::
+::::
+
+:::: {.variante}
+Escribe $\frac{2\tan 75^\circ}{1 - \tan^2 75^\circ}$ como una sola función de un solo ángulo, halla su valor exacto y compruébalo con la calculadora, en modo de
+grados y con 4 cifras significativas.
+
+::: {.guiado}
+Con la calculadora, el valor es, aproximadamente, [$-0.5774$]{.casilla}
+
+::: {.paso}
+Con una sola función, la expresión es
+
+- $\tan 75^\circ$
+
+  Falta duplicar el ángulo: la expresión es el lado derecho de la fórmula, y el izquierdo tiene el doble.
+
+- [$\tan 150^\circ$]{.correcta}
+
+- $\operatorname{sen} 150^\circ$
+
+  Una fracción con dos tangentes de este modo viene de la tangente del doble. La fórmula del seno tiene un producto.
+:::
+
+::: {.paso}
+Su valor exacto es
+
+- [$-\frac{\sqrt{3}}{3}$]{.correcta}
+
+- $\frac{\sqrt{3}}{3}$
+
+  Falta el signo: $150^\circ$ está en el cuadrante II, donde la tangente es negativa.
+
+- $-\sqrt{3}$
+
+  Es la tangente de $120^\circ$. El ángulo de referencia de $150^\circ$ es $30^\circ$.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\tan 150^\circ = -\frac{\sqrt{3}}{3}$
+
+La expresión es el lado derecho de la fórmula de la tangente del doble, con $\theta = 75^\circ$:
+
+$$
+\begin{aligned}
+\frac{2\tan 75^\circ}{1 - \tan^2 75^\circ} &= \tan\left(2 \cdot 75^\circ\right) && \text{tangente del doble} \\[6pt]
+&= \tan 150^\circ \\[6pt]
+&= -\frac{\sqrt{3}}{3} && \text{valor de la tabla} \\[6pt]
+&\approx -0.5774
+\end{aligned}
+$$
+
+La calculadora da lo mismo para la expresión del principio.
+:::
+::::
+:::::
+
+#### Ejercicio 5 (Intermedio)
+
+Escribe (a) y (b) con una sola función. Si el ángulo es de la tabla, da también el valor.
+
+**(a)** $\operatorname{sen} \frac{\pi}{12} \cos \frac{\pi}{12}$
+
+**(b)** $5 - 10\operatorname{sen}^2\left(3\theta\right)$
+
+**(c)** Halla el valor exacto de $\cos 36^\circ \cos 72^\circ$, sin calculadora.
+
+::: {.solucion title="Pista"}
+En (a), la fórmula tiene un 2 delante: ponlo, y también un $\frac{1}{2}$. En (c), multiplica arriba y abajo por $2\operatorname{sen} 36^\circ$; la fórmula
+servirá dos veces.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $\frac{1}{2}\operatorname{sen} \frac{\pi}{6}$, que vale $\frac{1}{4}$; (b) $5\cos 6\theta$; (c) $\frac{1}{4}$
+
+**(a)** El 2 de la fórmula no está. Se pone, y el $\frac{1}{2}$ lo compensa:
+
+$$
+\begin{aligned}
+\operatorname{sen} \frac{\pi}{12} \cos \frac{\pi}{12} &= \frac{1}{2} \cdot 2\operatorname{sen} \frac{\pi}{12} \cos \frac{\pi}{12} && \text{falta un 2} \\[6pt]
+&= \frac{1}{2}\operatorname{sen} \frac{\pi}{6} && \text{seno del doble} \\[6pt]
+&= \frac{1}{4} && \text{valor de la tabla}
+\end{aligned}
+$$
+
+**(b)** Se saca el factor 5, y dentro queda la tercera forma, con $3\theta$ en el lugar de $\theta$:
+
+$$
+\begin{aligned}
+5 - 10\operatorname{sen}^2\left(3\theta\right) &= 5\left(1 - 2\operatorname{sen}^2\left(3\theta\right)\right) && \text{factor común} \\
+&= 5\cos 6\theta && \text{tercera forma}
+\end{aligned}
+$$
+
+**(c)** Se multiplica arriba y abajo por $2\operatorname{sen} 36^\circ$, que no es $0$:
+
+$$
+\begin{aligned}
+\cos 36^\circ \cos 72^\circ &= \frac{2\operatorname{sen} 36^\circ \cos 36^\circ \cos 72^\circ}{2\operatorname{sen} 36^\circ} \\[6pt]
+&= \frac{\operatorname{sen} 72^\circ \cos 72^\circ}{2\operatorname{sen} 36^\circ} && \text{seno del doble} \\[6pt]
+&= \frac{2\operatorname{sen} 72^\circ \cos 72^\circ}{4\operatorname{sen} 36^\circ} && \text{por 2, arriba y abajo} \\[6pt]
+&= \frac{\operatorname{sen} 144^\circ}{4\operatorname{sen} 36^\circ} && \text{seno del doble} \\[6pt]
+&= \frac{1}{4} && \operatorname{sen} 144^\circ = \operatorname{sen} 36^\circ
+\end{aligned}
+$$
+
+Los ángulos $144^\circ$ y $36^\circ$ suman $180^\circ$ y tienen el mismo seno: los dos se cancelan.
+:::
+
+::: {.error-comun}
+En (a), usar un 2 que no estaba:
+
+$$
+\begin{aligned}
+\operatorname{sen} \frac{\pi}{12} \cos \frac{\pi}{12} &= \operatorname{sen} \frac{\pi}{6} && \text{Incorrecto: falta el 2 de la fórmula}
+\end{aligned}
+$$
+
+El lado derecho es $2\operatorname{sen} \frac{\pi}{12} \cos \frac{\pi}{12}$, el doble de lo que se pide. Lo correcto lleva $\frac{1}{2}$ delante.
+:::
+
+#### Ejercicio 6 (Intermedio)
+
+Halla el valor exacto:
+
+**(a)** $\cos\left(2\operatorname{sen}^{-1}\left(\frac{2}{3}\right)\right)$
+
+**(b)** $\operatorname{sen}\left(2\cos^{-1}\left(-\frac{1}{4}\right)\right)$
+
+Escribe como una expresión algebraica en $x$, y di para qué $x$ vale:
+
+**(c)** $\cos\left(2\cos^{-1} x\right)$
+
+**(d)** $\tan\left(2\tan^{-1} x\right)$
+
+::: {.solucion title="Pista"}
+Llama $\theta$ a la inversa. En (a) y en (c), ¿hay una forma del coseno que use solo lo que te dan?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $\frac{1}{9}$; (b) $-\frac{\sqrt{15}}{8}$; (c) $2x^2 - 1$, para $-1 \leq x \leq 1$; (d) $\frac{2x}{1 - x^2}$, para todo $x$ menos $1$ y $-1$
+
+**(a)** Sea $\theta = \operatorname{sen}^{-1}\left(\frac{2}{3}\right)$. Entonces $\operatorname{sen} \theta = \frac{2}{3}$, y la tercera forma,
+$1 - 2\operatorname{sen}^2 \theta$, usa solo ese valor:
+
+$$
+\begin{aligned}
+\cos\left(2\operatorname{sen}^{-1}\left(\frac{2}{3}\right)\right) &= 1 - 2\left(\frac{2}{3}\right)^2 && \text{tercera forma} \\[6pt]
+&= \frac{1}{9} \\[6pt]
+&\approx 0.1111
+\end{aligned}
+$$
+
+**(b)** Sea $\theta = \cos^{-1}\left(-\frac{1}{4}\right)$. La inversa del coseno de un número negativo entre $-1$ y $0$ está en el cuadrante II, y ahí el seno
+es positivo. En un triángulo rectángulo con el ángulo de referencia de $\theta$, el cateto adyacente es $1$ y la hipotenusa, $4$; el opuesto es $\sqrt{15}$. Así,
+$\operatorname{sen} \theta = \frac{\sqrt{15}}{4}$.
+
+$$
+\begin{aligned}
+\operatorname{sen}\left(2\cos^{-1}\left(-\frac{1}{4}\right)\right) &= 2 \cdot \frac{\sqrt{15}}{4} \cdot \left(-\frac{1}{4}\right) && \text{seno del doble} \\[6pt]
+&= -\frac{\sqrt{15}}{8} \\[6pt]
+&\approx -0.4841
+\end{aligned}
+$$
+
+**(c)** Sea $\theta = \cos^{-1} x$. Entonces $\cos \theta = x$, y sirve la segunda forma:
+
+$$
+\begin{aligned}
+\cos\left(2\cos^{-1} x\right) &= 2x^2 - 1 && \text{segunda forma}
+\end{aligned}
+$$
+
+Vale para $-1 \leq x \leq 1$, los números que tienen inversa del coseno.
+
+**(d)** Sea $\theta = \tan^{-1} x$. Entonces $\tan \theta = x$:
+
+$$
+\begin{aligned}
+\tan\left(2\tan^{-1} x\right) &= \frac{2x}{1 - x^2} && \text{tangente del doble}
+\end{aligned}
+$$
+
+Todo número tiene inversa de la tangente, pero con $x = 1$ o $x = -1$ la inversa es $45^\circ$ o $-45^\circ$, y su doble no tiene tangente. Vale para los
+demás.
+:::
+
+::: {.error-comun}
+En (a), "cancelar" el coseno con la inversa del seno:
+
+$$
+\begin{aligned}
+\cos\left(2\operatorname{sen}^{-1}\left(\frac{2}{3}\right)\right) &= 2 \cdot \frac{2}{3} && \text{Incorrecto: no se cancelan}
+\end{aligned}
+$$
+
+El coseno no deshace la inversa del seno, y el 2 multiplica al ángulo, no al valor. Además, el lado derecho es mayor que $1$: no es un coseno. Lo correcto
+es dar un nombre al ángulo y usar la fórmula del doble.
+:::
+
+## Bajar potencias {#sec-potencias}
+
+Practica aquí la [sección 3 de la página de conceptos](l25_concept_angulo_doble_mitad.qmd#c3-potencias): cambiar un cuadrado por el coseno del doble, una
+vez o dos. La parte (a) del Ejercicio 7 llega hasta la [sección 4](l25_concept_angulo_doble_mitad.qmd#c4-raiz).
+
+#### Ejercicio 7 (Básico)
+
+**(a)** Despeja $\cos^2 \theta$ en $\cos 2\theta = 2\cos^2 \theta - 1$. ¿Qué fórmula es? Escríbela otra vez con $\frac{\theta}{2}$ en el lugar de $\theta$: ¿qué fórmula
+sale de ella, y qué le falta?
+
+**(b)** Escribe $4\cos^2\left(3\theta\right)$ sin potencias.
+
+**(c)** Escribe $10\operatorname{sen}^2 \frac{\theta}{2}$ sin potencias.
+
+**(d)** Halla el valor exacto de $\tan^2 75^\circ$, sin raíces en el denominador.
+
+::: {.solucion}
+**Respuesta:** (a) la que baja la potencia del coseno; con la mitad, sale la del coseno del semiángulo, y falta la raíz con
+su signo; (b) $2 + 2\cos 6\theta$; (c) $5 - 5\cos \theta$; (d) $7 + 4\sqrt{3}$
+
+**(a)** Se despeja:
+
+$$
+\begin{aligned}
+\cos 2\theta &= 2\cos^2 \theta - 1 && \text{segunda forma} \\[6pt]
+1 + \cos 2\theta &= 2\cos^2 \theta \\[6pt]
+\cos^2 \theta &= \frac{1 + \cos 2\theta}{2}
+\end{aligned}
+$$
+
+Es la fórmula que baja la potencia del coseno. Con $\frac{\theta}{2}$ en el lugar de $\theta$, el doble es $\theta$:
+
+$$
+\begin{aligned}
+\cos^2 \frac{\theta}{2} &= \frac{1 + \cos \theta}{2}
+\end{aligned}
+$$
+
+De aquí sale la fórmula del coseno del semiángulo. Falta sacar la raíz, con el signo que el coseno tiene donde está $\frac{\theta}{2}$.
+
+**(b)** El ángulo $3\theta$ está en el lugar de $\theta$, y su doble es $6\theta$:
+
+$$
+\begin{aligned}
+4\cos^2\left(3\theta\right) &= 4 \cdot \frac{1 + \cos 6\theta}{2} && \text{se baja la potencia} \\[6pt]
+&= 2 + 2\cos 6\theta
+\end{aligned}
+$$
+
+**(c)** El doble de $\frac{\theta}{2}$ es $\theta$, y con el seno va el signo menos:
+
+$$
+\begin{aligned}
+10\operatorname{sen}^2 \frac{\theta}{2} &= 10 \cdot \frac{1 - \cos \theta}{2} && \text{se baja la potencia} \\[6pt]
+&= 5 - 5\cos \theta
+\end{aligned}
+$$
+
+**(d)** El cuadrado de la tangente es el del seno entre el del coseno. Al bajar las dos potencias, los dos denominadores 2 se cancelan:
+
+$$
+\begin{aligned}
+\tan^2 75^\circ &= \frac{1 - \cos 150^\circ}{1 + \cos 150^\circ} && \text{se bajan las potencias} \\[6pt]
+&= \frac{1 + \frac{\sqrt{3}}{2}}{1 - \frac{\sqrt{3}}{2}} && \text{valor de la tabla} \\[12pt]
+&= \frac{2 + \sqrt{3}}{2 - \sqrt{3}} && \text{por 2, arriba y abajo} \\[12pt]
+&= \frac{\left(2 + \sqrt{3}\right)^2}{4 - 3} && \text{por } 2 + \sqrt{3} \text{, arriba y abajo} \\[6pt]
+&= 7 + 4\sqrt{3} \\
+&\approx 13.93
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (b), bajar la potencia y dejar el ángulo como estaba:
+
+$$
+\begin{aligned}
+4\cos^2\left(3\theta\right) &= 2 + 2\cos 3\theta && \text{Incorrecto: el ángulo se duplica}
+\end{aligned}
+$$
+
+La fórmula cambia el cuadrado por el coseno del doble. El doble de $3\theta$ es $6\theta$: lo correcto es $2 + 2\cos 6\theta$.
+:::
+
+#### Ejercicio 8 (Intermedio)
+
+Escribe sin potencias y sin productos de funciones. Comprueba cada resultado con $\theta = 90^\circ$.
+
+**(a)** $\left(\operatorname{sen} \theta + 2\cos \theta\right)^2$
+
+**(b)** $\left(1 + \operatorname{sen}^2 \theta\right)\operatorname{sen}^2 \theta$
+
+::: {.solucion title="Pista"}
+En (a), ¿qué es $4\operatorname{sen} \theta \cos \theta$, escrito con $2\theta$? En (b), después de la primera vez queda un cuadrado: una vez más.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $\frac{5}{2} + \frac{3}{2}\cos 2\theta + 2\operatorname{sen} 2\theta$; (b) $\frac{7 - 8\cos 2\theta + \cos 4\theta}{8}$
+
+**(a)** Se abre el cuadrado. El término del medio es dos veces $2\operatorname{sen} \theta \cos \theta$, y por eso es $2\operatorname{sen} 2\theta$:
+
+$$
+\begin{aligned}
+\left(\operatorname{sen} \theta + 2\cos \theta\right)^2 &= \operatorname{sen}^2 \theta + 4\operatorname{sen} \theta \cos \theta + 4\cos^2 \theta && \text{se abre el cuadrado} \\[6pt]
+&= \frac{1 - \cos 2\theta}{2} + 2\operatorname{sen} 2\theta + 4 \cdot \frac{1 + \cos 2\theta}{2} && \text{se bajan las potencias} \\[6pt]
+&= \frac{5}{2} + \frac{3}{2}\cos 2\theta + 2\operatorname{sen} 2\theta && \text{se juntan términos}
+\end{aligned}
+$$
+
+En $90^\circ$ el seno es $1$ y el coseno, $0$: la expresión del principio vale $1$. En la del final, $\cos 180^\circ = -1$ y $\operatorname{sen} 180^\circ = 0$: queda
+$\frac{5}{2} - \frac{3}{2} + 0$, que también es $1$.
+
+**(b)** Se baja la potencia en los dos factores; en el primero, $1 + \frac{1 - \cos 2\theta}{2}$ es $\frac{3 - \cos 2\theta}{2}$. Al multiplicar aparece otro
+cuadrado, y se baja también:
+
+$$
+\begin{aligned}
+\left(1 + \operatorname{sen}^2 \theta\right)\operatorname{sen}^2 \theta &= \frac{3 - \cos 2\theta}{2} \cdot \frac{1 - \cos 2\theta}{2} && \text{se bajan las potencias} \\[6pt]
+&= \frac{3 - 4\cos 2\theta + \cos^2\left(2\theta\right)}{4} && \text{se multiplica} \\[6pt]
+&= \frac{1}{4}\left(3 - 4\cos 2\theta + \frac{1 + \cos 4\theta}{2}\right) && \text{se baja otra vez} \\[6pt]
+&= \frac{7 - 8\cos 2\theta + \cos 4\theta}{8} && \text{un solo denominador}
+\end{aligned}
+$$
+
+En $90^\circ$, la expresión del principio es $(1 + 1) \cdot 1$, que vale $2$. En la del final, $\cos 180^\circ = -1$ y $\cos 360^\circ = 1$: queda
+$\frac{7 + 8 + 1}{8}$, que también es $2$.
+:::
+
+::: {.error-comun}
+En (b), parar en $\frac{3 - 4\cos 2\theta + \cos^2\left(2\theta\right)}{4}$. La igualdad es cierta, pero $\cos^2\left(2\theta\right)$ todavía es una potencia. Se baja
+con la misma fórmula, y el doble de $2\theta$ es $4\theta$.
+:::
+
+## La mitad de un ángulo {#sec-mitad}
+
+Practica aquí la [sección 4 de la página de conceptos](l25_concept_angulo_doble_mitad.qmd#c4-raiz): el signo de la raíz lo decide el lugar de
+$\frac{\theta}{2}$, no el de $\theta$.
+
+#### Ejercicio 9 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+El ángulo $157.5^\circ$ es la mitad de $315^\circ$. Halla el valor exacto de $\cos 157.5^\circ$ con una fórmula de semiángulo, y compruébalo con la calculadora, en
+modo de grados.
+
+::: {.guiado}
+Con la calculadora, el valor es [$\cos 157.5^\circ \approx -0.9239$]{.casilla}
+
+::: {.paso}
+La fórmula, con su signo, es
+
+- $\sqrt{\frac{1 + \cos 315^\circ}{2}}$
+
+  Ese signo es el del coseno en $315^\circ$, el ángulo entero. Cuenta el signo del coseno en la mitad, $157.5^\circ$.
+
+- [$-\sqrt{\frac{1 + \cos 315^\circ}{2}}$]{.correcta}
+
+- $-\sqrt{\frac{1 - \cos 315^\circ}{2}}$
+
+  Con el menos dentro, es la fórmula del seno de la mitad. La del coseno lleva el más.
+:::
+
+::: {.paso}
+El valor exacto es
+
+- [$-\frac{\sqrt{2 + \sqrt{2}}}{2}$]{.correcta}
+
+- $\frac{\sqrt{2 + \sqrt{2}}}{2}$
+
+  Es positivo, y $157.5^\circ$ está en el cuadrante II, donde el coseno es negativo.
+
+- $-\frac{\sqrt{2 - \sqrt{2}}}{2}$
+
+  Sale de la fórmula del seno de la mitad, con el menos dentro de la raíz.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $-\frac{\sqrt{2 + \sqrt{2}}}{2}$
+
+La mitad, $157.5^\circ$, está en el cuadrante II, donde el coseno es negativo: la raíz lleva el signo menos.
+
+$$
+\begin{aligned}
+\cos 157.5^\circ &= -\sqrt{\frac{1 + \cos 315^\circ}{2}} && \text{coseno de la mitad} \\[6pt]
+&= -\sqrt{\frac{1 + \frac{\sqrt{2}}{2}}{2}} && \text{valor de la tabla} \\[6pt]
+&= -\sqrt{\frac{2 + \sqrt{2}}{4}} && \text{por 2, arriba y abajo} \\[6pt]
+&= -\frac{\sqrt{2 + \sqrt{2}}}{2} && \text{la raíz de 4 es 2} \\[6pt]
+&\approx -0.9239
+\end{aligned}
+$$
+
+La calculadora da lo mismo para $\cos 157.5^\circ$.
+:::
+
+::: {.error-comun}
+Poner el signo que el coseno tiene en el ángulo entero:
+
+$$
+\begin{aligned}
+\cos 157.5^\circ &= \sqrt{\frac{1 + \cos 315^\circ}{2}} && \text{Incorrecto: el signo es el de la mitad}
+\end{aligned}
+$$
+
+Es cierto que $\cos 315^\circ$ es positivo, pero ese número ya está dentro de la raíz. El signo de fuera es el del coseno donde está la mitad, en el
+cuadrante II: negativo.
+:::
+::::
+
+:::: {.variante}
+El ángulo $75^\circ$ es la mitad de $150^\circ$. Halla el valor exacto de $\cos 75^\circ$ con una fórmula de semiángulo, y compruébalo con la calculadora, en modo
+de grados.
+
+::: {.guiado}
+Con la calculadora, el valor es [$\cos 75^\circ \approx 0.2588$]{.casilla}
+
+::: {.paso}
+La fórmula, con su signo, es
+
+- [$\sqrt{\frac{1 + \cos 150^\circ}{2}}$]{.correcta}
+
+- $-\sqrt{\frac{1 + \cos 150^\circ}{2}}$
+
+  Ese signo es el del coseno en $150^\circ$, el ángulo entero. Cuenta el signo del coseno en la mitad, $75^\circ$.
+
+- $\sqrt{\frac{1 - \cos 150^\circ}{2}}$
+
+  Con el menos dentro, es la fórmula del seno de la mitad. La del coseno lleva el más.
+:::
+
+::: {.paso}
+El valor exacto es
+
+- $-\frac{\sqrt{2 - \sqrt{3}}}{2}$
+
+  Es negativo, y $75^\circ$ está en el cuadrante I, donde el coseno es positivo.
+
+- $\frac{\sqrt{2 + \sqrt{3}}}{2}$
+
+  Sale de la fórmula del seno de la mitad, con el menos dentro de la raíz.
+
+- [$\frac{\sqrt{2 - \sqrt{3}}}{2}$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\frac{\sqrt{2 - \sqrt{3}}}{2}$
+
+La mitad, $75^\circ$, está en el cuadrante I, donde el coseno es positivo: la raíz lleva el signo más.
+
+$$
+\begin{aligned}
+\cos 75^\circ &= \sqrt{\frac{1 + \cos 150^\circ}{2}} && \text{coseno de la mitad} \\[6pt]
+&= \sqrt{\frac{1 - \frac{\sqrt{3}}{2}}{2}} && \text{valor de la tabla} \\[6pt]
+&= \sqrt{\frac{2 - \sqrt{3}}{4}} && \text{por 2, arriba y abajo} \\[6pt]
+&= \frac{\sqrt{2 - \sqrt{3}}}{2} && \text{la raíz de 4 es 2} \\[6pt]
+&\approx 0.2588
+\end{aligned}
+$$
+
+La calculadora da lo mismo para $\cos 75^\circ$.
+:::
+::::
+
+:::: {.variante}
+El ángulo $255^\circ$ es la mitad de $510^\circ$, y $510^\circ$ es $150^\circ$ y una vuelta. Halla el valor exacto de $\operatorname{sen} 255^\circ$ con una fórmula de
+semiángulo, y compruébalo con la calculadora, en modo de grados.
+
+::: {.guiado}
+Con la calculadora, el valor es [$\operatorname{sen} 255^\circ \approx -0.9659$]{.casilla}
+
+::: {.paso}
+La fórmula, con su signo, es
+
+- $\sqrt{\frac{1 - \cos 510^\circ}{2}}$
+
+  Ese signo es el del seno en $510^\circ$, el ángulo entero. Cuenta el signo del seno en la mitad, $255^\circ$.
+
+- $-\sqrt{\frac{1 + \cos 510^\circ}{2}}$
+
+  Con el más dentro, es la fórmula del coseno de la mitad. La del seno lleva el menos.
+
+- [$-\sqrt{\frac{1 - \cos 510^\circ}{2}}$]{.correcta}
+:::
+
+::: {.paso}
+El valor exacto es
+
+- $\frac{\sqrt{2 + \sqrt{3}}}{2}$
+
+  Es positivo, y $255^\circ$ está en el cuadrante III, donde el seno es negativo.
+
+- [$-\frac{\sqrt{2 + \sqrt{3}}}{2}$]{.correcta}
+
+- $-\frac{\sqrt{2 - \sqrt{3}}}{2}$
+
+  Sale de la fórmula del coseno de la mitad, con el más dentro de la raíz.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $-\frac{\sqrt{2 + \sqrt{3}}}{2}$
+
+La mitad, $255^\circ$, está en el cuadrante III, donde el seno es negativo: la raíz lleva el signo menos. El coseno de $510^\circ$ es el de $150^\circ$.
+
+$$
+\begin{aligned}
+\operatorname{sen} 255^\circ &= -\sqrt{\frac{1 - \cos 510^\circ}{2}} && \text{seno de la mitad} \\[6pt]
+&= -\sqrt{\frac{1 + \frac{\sqrt{3}}{2}}{2}} && \text{valor de la tabla} \\[6pt]
+&= -\sqrt{\frac{2 + \sqrt{3}}{4}} && \text{por 2, arriba y abajo} \\[6pt]
+&= -\frac{\sqrt{2 + \sqrt{3}}}{2} && \text{la raíz de 4 es 2} \\[6pt]
+&\approx -0.9659
+\end{aligned}
+$$
+
+La calculadora da lo mismo para $\operatorname{sen} 255^\circ$.
+:::
+::::
+:::::
+
+#### Ejercicio 10 (Intermedio)
+
+Halla el valor exacto, sin raíces en el denominador:
+
+**(a)** $\tan 112.5^\circ$
+
+**(b)** $\tan \frac{7\pi}{12}$
+
+**(c)** Halla $\operatorname{sen} 105^\circ$ dos veces: como $60^\circ + 45^\circ$, y como la mitad de $210^\circ$. Los dos resultados no se parecen. Muestra que son el mismo
+número, sin calculadora.
+
+::: {.solucion title="Pista"}
+En (c), ¿cuáles son sus cuadrados? ¿Basta con eso?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $-1 - \sqrt{2}$; (b) $-2 - \sqrt{3}$; (c) $\frac{\sqrt{6} + \sqrt{2}}{4}$ y $\frac{\sqrt{2 + \sqrt{3}}}{2}$, que son iguales
+
+**(a)** El ángulo es la mitad de $225^\circ$. Con la segunda fórmula de la tangente de la mitad,
+$\tan \frac{\theta}{2} = \frac{1 - \cos \theta}{\operatorname{sen} \theta}$, el signo sale solo:
+
+$$
+\begin{aligned}
+\tan 112.5^\circ &= \frac{1 - \cos 225^\circ}{\operatorname{sen} 225^\circ} && \text{tangente de la mitad} \\[6pt]
+&= \frac{1 + \frac{\sqrt{2}}{2}}{-\frac{\sqrt{2}}{2}} && \text{valores de la tabla} \\[12pt]
+&= -\frac{2 + \sqrt{2}}{\sqrt{2}} && \text{por 2, arriba y abajo} \\[12pt]
+&= -1 - \sqrt{2} && 2 = \sqrt{2} \cdot \sqrt{2} \\
+&\approx -2.414
+\end{aligned}
+$$
+
+**(b)** El ángulo es la mitad de $\frac{7\pi}{6}$:
+
+$$
+\begin{aligned}
+\tan \frac{7\pi}{12} &= \frac{1 - \cos \frac{7\pi}{6}}{\operatorname{sen} \frac{7\pi}{6}} && \text{tangente de la mitad} \\[18pt]
+&= \frac{1 + \frac{\sqrt{3}}{2}}{-\frac{1}{2}} && \text{valores de la tabla} \\[18pt]
+&= -2 - \sqrt{3} && \text{por 2, arriba y abajo} \\
+&\approx -3.732
+\end{aligned}
+$$
+
+**(c)** Como suma:
+
+$$
+\begin{aligned}
+\operatorname{sen} 105^\circ &= \operatorname{sen}\left(60^\circ + 45^\circ\right) \\[6pt]
+&= \operatorname{sen} 60^\circ \cos 45^\circ + \cos 60^\circ \operatorname{sen} 45^\circ && \text{seno de una suma} \\[6pt]
+&= \frac{\sqrt{6} + \sqrt{2}}{4} && \text{valores de la tabla}
+\end{aligned}
+$$
+
+Como mitad, con el signo más, porque $105^\circ$ está en el cuadrante II, donde el seno es positivo:
+
+$$
+\begin{aligned}
+\operatorname{sen} 105^\circ &= \sqrt{\frac{1 - \cos 210^\circ}{2}} && \text{seno de la mitad} \\[6pt]
+&= \sqrt{\frac{2 + \sqrt{3}}{4}} && \text{valor de la tabla} \\[6pt]
+&= \frac{\sqrt{2 + \sqrt{3}}}{2}
+\end{aligned}
+$$
+
+El cuadrado del segundo es $\frac{2 + \sqrt{3}}{4}$. El del primero:
+
+$$
+\begin{aligned}
+\left(\frac{\sqrt{6} + \sqrt{2}}{4}\right)^2 &= \frac{6 + 2\sqrt{12} + 2}{16} && \text{se abre el cuadrado} \\[6pt]
+&= \frac{8 + 4\sqrt{3}}{16} && \sqrt{12} = 2\sqrt{3} \\[6pt]
+&= \frac{2 + \sqrt{3}}{4} && \text{entre 4, arriba y abajo}
+\end{aligned}
+$$
+
+Los cuadrados son iguales y los dos números son positivos: son el mismo número, aproximadamente $0.9659$.
+:::
+
+::: {.error-comun}
+En (c), decir solo que los cuadrados son iguales. Eso no basta: $2$ y $-2$ tienen el mismo cuadrado. Lo correcto es añadir que los dos números son
+positivos.
+:::
+
+#### Ejercicio 11 (Intermedio)
+
+Halla los valores exactos de $\operatorname{sen} \frac{\theta}{2}$, $\cos \frac{\theta}{2}$ y $\tan \frac{\theta}{2}$.
+
+**(a)** $\cos \theta = -\frac{1}{9}$, con $\theta$ entre $180^\circ$ y $270^\circ$
+
+**(b)** $\operatorname{sen} \theta = -\frac{12}{37}$, con $\theta$ entre $180^\circ$ y $270^\circ$
+
+**(c)** $\operatorname{sen} \theta = -\frac{12}{37}$, como en (b), con $\theta$ entre $-180^\circ$ y $-90^\circ$. ¿Qué cambió, qué no cambió, y por qué, si en (b) y en (c) $\theta$ tiene
+el mismo lado terminal?
+
+::: {.solucion}
+**Respuesta:** seno, coseno y tangente, en ese orden: (a) $\frac{\sqrt{5}}{3}$, $-\frac{2}{3}$
+y $-\frac{\sqrt{5}}{2}$; (b) $\frac{6\sqrt{37}}{37}$, $-\frac{\sqrt{37}}{37}$ y $-6$; (c) $-\frac{6\sqrt{37}}{37}$, $\frac{\sqrt{37}}{37}$ y $-6$
+
+**(a)** La mitad está entre $90^\circ$ y $135^\circ$, en el cuadrante II: su seno es positivo y su coseno, negativo. El seno de la mitad es
+$\sqrt{\frac{1 - \cos \theta}{2}}$. Restar $-\frac{1}{9}$ es sumar $\frac{1}{9}$:
+
+$$
+\begin{aligned}
+\sqrt{\frac{1 + \frac{1}{9}}{2}} &= \sqrt{\frac{5}{9}} \\[6pt]
+&= \frac{\sqrt{5}}{3}
+\end{aligned}
+$$
+
+El coseno de la mitad es $-\sqrt{\frac{1 + \cos \theta}{2}}$:
+
+$$
+\begin{aligned}
+-\sqrt{\frac{1 - \frac{1}{9}}{2}} &= -\sqrt{\frac{4}{9}} \\[6pt]
+&= -\frac{2}{3}
+\end{aligned}
+$$
+
+La tangente es el seno entre el coseno:
+
+$$
+\begin{aligned}
+\frac{\frac{\sqrt{5}}{3}}{-\frac{2}{3}} &= -\frac{\sqrt{5}}{2}
+\end{aligned}
+$$
+
+**(b)** Las fórmulas piden $\cos \theta$. En un triángulo rectángulo con el ángulo de referencia de $\theta$, el cateto opuesto es $12$ y la hipotenusa, $37$; el adyacente es $35$. En el cuadrante
+III el coseno es negativo: $\cos \theta = -\frac{35}{37}$.
+
+La mitad está otra vez entre $90^\circ$ y $135^\circ$, en el cuadrante II. Su seno, positivo:
+
+$$
+\begin{aligned}
+\sqrt{\frac{1 + \frac{35}{37}}{2}} &= \sqrt{\frac{36}{37}} \\[12pt]
+&= \frac{6\sqrt{37}}{37}
+\end{aligned}
+$$
+
+Su coseno, negativo:
+
+$$
+\begin{aligned}
+-\sqrt{\frac{1 - \frac{35}{37}}{2}} &= -\sqrt{\frac{1}{37}} \\[12pt]
+&= -\frac{\sqrt{37}}{37}
+\end{aligned}
+$$
+
+Su tangente:
+
+$$
+\begin{aligned}
+\frac{\frac{6\sqrt{37}}{37}}{-\frac{\sqrt{37}}{37}} &= -6
+\end{aligned}
+$$
+
+**(c)** El coseno de $\theta$ es el mismo de (b), y las dos raíces también. La mitad está ahora entre $-90^\circ$ y $-45^\circ$, en el cuadrante IV: su seno es
+negativo, $-\frac{6\sqrt{37}}{37}$, y su coseno, positivo, $\frac{\sqrt{37}}{37}$. La tangente es otra vez $-6$.
+
+El seno y el coseno cambiaron de signo; la tangente no cambió. Una vuelta menos en $\theta$ es media vuelta menos en la mitad. Media vuelta cambia el signo del
+seno y el del coseno, y deja igual la tangente. El lado terminal de $\theta$ no basta para saber dónde está $\frac{\theta}{2}$: hace falta el intervalo.
+:::
+
+::: {.error-comun}
+En (a), perder el signo de un coseno negativo:
+
+$$
+\begin{aligned}
+\operatorname{sen} \frac{\theta}{2} &= \sqrt{\frac{1 - \frac{1}{9}}{2}} && \text{Incorrecto: se perdió el signo del coseno}
+\end{aligned}
+$$
+
+La fórmula resta $\cos \theta$, y restar un número negativo suma. Lo correcto es $1 + \frac{1}{9}$ dentro de la raíz.
+:::
+
+#### Ejercicio 12 (Avanzado)
+
+Un rayo de luz horizontal va hacia la derecha y llega a un espejo que sube con un ángulo $\theta$ sobre la horizontal. El rayo reflejado forma el mismo
+ángulo $\theta$ con el espejo, al otro lado: va, entonces, con un ángulo $2\theta$ sobre la horizontal. La pendiente de una recta es la tangente de su ángulo.
+
+![El rayo, el espejo y el rayo reflejado.](assets/l25_exercises_ej12.svg){#fig-l25-ej12 width="100%" fig-alt="Un rayo horizontal llega desde la izquierda a un punto del espejo, que es una recta que sube hacia la derecha. Una línea discontinua prolonga la horizontal hacia la derecha. El rayo reflejado sale de ese punto hacia arriba y a la derecha, más empinado que el espejo. Hay dos ángulos con la letra theta: uno entre la horizontal y el espejo, otro entre el espejo y el rayo reflejado."}
+
+**(a)** El espejo tiene pendiente $\frac{1}{3}$. ¿Qué pendiente tiene el rayo reflejado? ¿Es el doble de la del espejo?
+
+**(b)** ¿Y si el espejo tiene pendiente $2$? ¿Qué dice el signo? ¿A cuántos grados va el rayo?
+
+**(c)** ¿Qué pendiente del espejo manda el rayo derecho hacia arriba? ¿Qué dice entonces la fórmula?
+
+**(d)** El rayo tiene que subir hacia la derecha con pendiente $\frac{12}{5}$. ¿Qué pendiente necesita el espejo? Compruébala.
+
+::: {.solucion title="Pista"}
+En (d), $\theta$ es la mitad de $2\theta$. Dibuja un triángulo rectángulo con la pendiente del rayo.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $\frac{3}{4}$, más del doble; (b) $-\frac{4}{3}$: el rayo sube hacia la izquierda, a unos $126.9^\circ$; (c) $1$; la fórmula tiene un
+denominador $0$; (d) $\frac{2}{3}$
+
+**(a)** La pendiente del espejo es $\tan \theta$, y la del rayo, $\tan 2\theta = \frac{2\tan \theta}{1 - \tan^2 \theta}$:
+
+$$
+\begin{aligned}
+\frac{2 \cdot \frac{1}{3}}{1 - \left(\frac{1}{3}\right)^2} &= \frac{2}{3} \div \frac{8}{9} && \text{tangente del doble} \\[6pt]
+&= \frac{3}{4}
+\end{aligned}
+$$
+
+El doble de $\frac{1}{3}$ es $\frac{2}{3}$, y $\frac{3}{4}$ es mayor. Se duplica el ángulo, no la pendiente.
+
+**(b)** Con la misma fórmula:
+
+$$
+\begin{aligned}
+\frac{2 \cdot 2}{1 - 2^2} &= -\frac{4}{3} && \text{tangente del doble}
+\end{aligned}
+$$
+
+El espejo sube a $\tan^{-1} 2 \approx 63.43^\circ$, y el rayo va al doble, a unos $126.9^\circ$, un ángulo del cuadrante II. El signo menos dice eso: el rayo sube y
+vuelve hacia la izquierda.
+
+**(c)** Derecho hacia arriba es $2\theta = 90^\circ$, y entonces $\theta = 45^\circ$. La pendiente del espejo es $\tan 45^\circ = 1$. En la fórmula, $1 - 1^2 = 0$: el
+denominador es $0$, y no hay resultado. Es lo que debe pasar, porque una recta vertical no tiene pendiente.
+
+**(d)** El rayo sube hacia la derecha: $2\theta$ es agudo. En un triángulo rectángulo con cateto opuesto $12$ y adyacente $5$, la hipotenusa es $13$. Así,
+$\cos 2\theta = \frac{5}{13}$ y $\operatorname{sen} 2\theta = \frac{12}{13}$. El ángulo $\theta$ es la mitad de $2\theta$. La pendiente del espejo sale de la
+segunda fórmula de la tangente de la mitad, con $2\theta$ en el lugar de $\theta$: $\tan \theta = \frac{1 - \cos 2\theta}{\operatorname{sen} 2\theta}$.
+Con los números:
+
+$$
+\begin{aligned}
+\frac{1 - \frac{5}{13}}{\frac{12}{13}} &= \frac{8}{13} \div \frac{12}{13} && \text{tangente de la mitad} \\[6pt]
+&= \frac{2}{3}
+\end{aligned}
+$$
+
+La comprobación, con la tangente del doble: el numerador es $2 \cdot \frac{2}{3} = \frac{4}{3}$, y el denominador,
+$1 - \left(\frac{2}{3}\right)^2 = \frac{5}{9}$. El cociente es $\frac{12}{5}$, la pendiente pedida.
+:::
+
+::: {.error-comun}
+En (d), dividir la pendiente entre 2. Da un número mayor que $1$: por (c), ese espejo pasa de $45^\circ$ y manda el rayo hacia la izquierda. Lo que se divide
+entre 2 es el ángulo. La pendiente del espejo sale de la tangente de la mitad.
+:::
+
+## Demostrar {#sec-demostrar}
+
+Practica aquí la [sección 5 de la página de conceptos](l25_concept_angulo_doble_mitad.qmd#c5-forma). Cada demostración empieza con un lado y llega al otro,
+como en la [lección de identidades](l23_concept_identidades_trig.qmd#c3-un-lado). Cada identidad vale para todo ángulo en que sus dos lados están definidos.
+
+#### Ejercicio 13 (Básico)
+
+Demuestra cada identidad. En (a), ¿qué forma de $\cos 2\theta$ elegiste, y por qué?
+
+**(a)** $\frac{1 + \cos 2\theta}{\operatorname{sen} 2\theta} = \cot \theta$
+
+**(b)** $\cot \theta \operatorname{sen} 2\theta = 1 + \cos 2\theta$
+
+::: {.solucion}
+**Respuesta:** las dos son identidades. En (a), la segunda forma, $2\cos^2 \theta - 1$: su $-1$ quita el $1$.
+
+**(a)** Arriba, $1 + \left(2\cos^2 \theta - 1\right)$ es $2\cos^2 \theta$:
+
+$$
+\begin{aligned}
+\frac{1 + \cos 2\theta}{\operatorname{sen} 2\theta} &= \frac{2\cos^2 \theta}{2\operatorname{sen} \theta \cos \theta} && \text{segunda forma; seno del doble} \\[6pt]
+&= \frac{\cos \theta}{\operatorname{sen} \theta} && \text{se cancela } 2\cos \theta \\[6pt]
+&= \cot \theta && \text{cociente}
+\end{aligned}
+$$
+
+**(b)** Aquí el $1$ no se quita: se pone. Al final, la segunda forma da $2\cos^2 \theta = 1 + \cos 2\theta$:
+
+$$
+\begin{aligned}
+\cot \theta \operatorname{sen} 2\theta &= \frac{\cos \theta}{\operatorname{sen} \theta} \cdot 2\operatorname{sen} \theta \cos \theta && \text{cociente; seno del doble} \\[6pt]
+&= 2\cos^2 \theta && \text{se cancela } {\operatorname{sen} \theta} \\[6pt]
+&= 1 + \cos 2\theta && \text{segunda forma}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Cancelar el 2 de los dos $2\theta$:
+
+$$
+\begin{aligned}
+\frac{\cos 2\theta}{\operatorname{sen} 2\theta} &= \frac{\cos \theta}{\operatorname{sen} \theta} && \text{Incorrecto: ese 2 no es un factor}
+\end{aligned}
+$$
+
+Cada 2 está dentro de una función, con el ángulo. Lo correcto es abrir primero $\operatorname{sen} 2\theta$ y $\cos 2\theta$ con sus fórmulas, y cancelar después
+los factores que aparecen.
+:::
+
+#### Ejercicio 14 (Intermedio)
+
+Demuestra cada identidad:
+
+**(a)** $\tan \theta + \cot \theta = 2\csc 2\theta$
+
+**(b)** $\frac{1 - \tan^2 \theta}{1 + \tan^2 \theta} = \cos 2\theta$
+
+**(c)** $1 + \tan \theta \tan \frac{\theta}{2} = \sec \theta$
+
+::: {.solucion title="Pista"}
+En (c), ¿qué fórmula de $\tan \frac{\theta}{2}$ tiene $\operatorname{sen} \theta$ en el denominador?
+:::
+
+::: {.solucion}
+**Respuesta:** las tres son identidades.
+
+**(a)** El 2 de la fórmula del seno del doble no está. Se pone, arriba y abajo:
+
+$$
+\begin{aligned}
+\tan \theta + \cot \theta &= \frac{\operatorname{sen} \theta}{\cos \theta} + \frac{\cos \theta}{\operatorname{sen} \theta} && \text{cocientes} \\[6pt]
+&= \frac{\operatorname{sen}^2 \theta + \cos^2 \theta}{\operatorname{sen} \theta \cos \theta} && \text{un solo denominador} \\[6pt]
+&= \frac{1}{\operatorname{sen} \theta \cos \theta} && \text{pitagórica} \\[6pt]
+&= \frac{2}{2\operatorname{sen} \theta \cos \theta} && \text{por 2, arriba y abajo} \\[6pt]
+&= \frac{2}{\operatorname{sen} 2\theta} && \text{seno del doble} \\[6pt]
+&= 2\csc 2\theta && \text{recíproca}
+\end{aligned}
+$$
+
+**(b)** El lado izquierdo no tiene ningún doble. Aparece al final, con la primera forma:
+
+$$
+\begin{aligned}
+\frac{1 - \tan^2 \theta}{1 + \tan^2 \theta} &= \frac{1 - \tan^2 \theta}{\sec^2 \theta} && \text{pitagórica} \\[6pt]
+&= \cos^2 \theta - \operatorname{sen}^2 \theta && \text{por } {\cos^2 \theta} \\[6pt]
+&= \cos 2\theta && \text{primera forma}
+\end{aligned}
+$$
+
+En el segundo paso, dividir entre $\sec^2 \theta$ es multiplicar por $\cos^2 \theta$, y $\tan^2 \theta$ por $\cos^2 \theta$ es $\operatorname{sen}^2 \theta$.
+
+**(c)** La segunda fórmula de la tangente de la mitad tiene $\operatorname{sen} \theta$ en el denominador, que se cancela con el de $\tan \theta$:
+
+$$
+\begin{aligned}
+1 + \tan \theta \tan \frac{\theta}{2} &= 1 + \frac{\operatorname{sen} \theta}{\cos \theta} \cdot \frac{1 - \cos \theta}{\operatorname{sen} \theta} && \text{tangente de la mitad} \\[6pt]
+&= 1 + \frac{1 - \cos \theta}{\cos \theta} && \text{se cancela } {\operatorname{sen} \theta} \\[6pt]
+&= \frac{1}{\cos \theta} && \text{un solo denominador} \\[6pt]
+&= \sec \theta && \text{recíproca}
+\end{aligned}
+$$
+
+La segunda fórmula pide $\operatorname{sen} \theta \neq 0$. Si $\operatorname{sen} \theta = 0$ y los dos lados están definidos, $\theta$ es un múltiplo de
+$360^\circ$, y ahí los dos lados valen $1$.
+:::
+
+::: {.error-comun}
+En (a), tomar el producto por el seno del doble:
+
+$$
+\begin{aligned}
+\frac{1}{\operatorname{sen} \theta \cos \theta} &= \csc 2\theta && \text{Incorrecto: falta el 2}
+\end{aligned}
+$$
+
+El seno del doble es $2\operatorname{sen} \theta \cos \theta$, con el 2. Lo correcto es poner un 2 arriba y otro abajo; el de arriba se queda, y sale $2\csc 2\theta$.
+:::
+
+#### Ejercicio 15 (Avanzado)
+
+**(a)** Demuestra que $\cos 3\theta = \left(2\cos 2\theta - 1\right)\cos \theta$.
+
+**(b)** La página de conceptos tiene el [seno del triple](l25_concept_angulo_doble_mitad.qmd#c5-triple). Úsalo para demostrar que
+$\operatorname{sen}^3 \theta = \frac{3\operatorname{sen} \theta - \operatorname{sen} 3\theta}{4}$, una fórmula que baja un cubo.
+
+**(c)** Usa (b) para escribir $4\operatorname{sen}^3\left(2\theta\right)$ sin potencias.
+
+::: {.solucion title="Pista"}
+En (a), baja la potencia de $\operatorname{sen}^2 \theta$ antes de juntar.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) y (b) son identidades; (c) $3\operatorname{sen} 2\theta - \operatorname{sen} 6\theta$
+
+**(a)** El triple es el doble más el ángulo:
+
+$$
+\begin{aligned}
+\cos 3\theta &= \cos\left(2\theta + \theta\right) \\
+&= \cos 2\theta \cos \theta - \operatorname{sen} 2\theta \operatorname{sen} \theta && \text{coseno de una suma} \\
+&= \cos 2\theta \cos \theta - 2\operatorname{sen}^2 \theta \cos \theta && \text{seno del doble} \\
+&= \left(\cos 2\theta - 2\operatorname{sen}^2 \theta\right)\cos \theta && \text{factor común} \\
+&= \left(\cos 2\theta - \left(1 - \cos 2\theta\right)\right)\cos \theta && \text{se baja la potencia} \\
+&= \left(2\cos 2\theta - 1\right)\cos \theta && \text{se juntan términos}
+\end{aligned}
+$$
+
+**(b)** En la fórmula de la página de conceptos se deja solo el cubo:
+
+$$
+\begin{aligned}
+\operatorname{sen} 3\theta &= 3\operatorname{sen} \theta - 4\operatorname{sen}^3 \theta && \text{seno del triple} \\[6pt]
+4\operatorname{sen}^3 \theta &= 3\operatorname{sen} \theta - \operatorname{sen} 3\theta \\[6pt]
+\operatorname{sen}^3 \theta &= \frac{3\operatorname{sen} \theta - \operatorname{sen} 3\theta}{4} && \text{entre 4}
+\end{aligned}
+$$
+
+**(c)** Con $2\theta$ en el lugar de $\theta$, el triple es $3 \cdot 2\theta = 6\theta$:
+
+$$
+\begin{aligned}
+4\operatorname{sen}^3\left(2\theta\right) &= 4 \cdot \frac{3\operatorname{sen} 2\theta - \operatorname{sen} 6\theta}{4} && \text{por (b)} \\[6pt]
+&= 3\operatorname{sen} 2\theta - \operatorname{sen} 6\theta
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (c), cambiar el ángulo en un solo lugar:
+
+$$
+\begin{aligned}
+4\operatorname{sen}^3\left(2\theta\right) &= 3\operatorname{sen} 2\theta - \operatorname{sen} 3\theta && \text{Incorrecto: el triple también cambia}
+\end{aligned}
+$$
+
+Si $2\theta$ está en el lugar de $\theta$, lo está en los dos senos. Lo correcto es $\operatorname{sen} 6\theta$ en el segundo.
+:::
+
+## Juicio {#sec-juicio}
+
+Aquí decides si un resultado es posible, si una afirmación vale siempre, y dónde está el error.
+
+#### Ejercicio 16 (Intermedio)
+
+Tres personas muestran su trabajo. En cada caso, ¿está bien? Di cómo lo ves; si está mal, halla el error y corrígelo.
+
+**(a)** "$\theta$ es agudo y su seno es $\frac{3}{5}$. Entonces $\operatorname{sen} 2\theta$ es:"
+
+$$
+\begin{aligned}
+2 \cdot \frac{3}{5} &= \frac{6}{5}
+\end{aligned}
+$$
+
+**(b)** "$\theta$ es agudo y su coseno es $\frac{1}{4}$. Hallé $\cos 2\theta$ así:"
+
+$$
+\begin{aligned}
+2\left(\frac{1}{4}\right)^2 - 1 &= \frac{1}{8} - 1 \\[6pt]
+&= -\frac{7}{8}
+\end{aligned}
+$$
+
+"Salió negativo, y $\theta$ es agudo: tengo que haberme equivocado."
+
+**(c)** "$\theta$ está entre $360^\circ$ y $450^\circ$, y su coseno es $\frac{1}{8}$. Entonces $\theta$ está en el cuadrante I, su mitad también, y
+$\operatorname{sen} \frac{\theta}{2}$ es:"
+
+$$
+\begin{aligned}
+\sqrt{\frac{1 - \frac{1}{8}}{2}} &= \sqrt{\frac{7}{16}} \\[6pt]
+&= \frac{\sqrt{7}}{4}
+\end{aligned}
+$$
+
+::: {.solucion}
+**Respuesta:** (a) mal; es $\frac{24}{25}$; (b) la cuenta está bien y la duda no; (c) mal; es $-\frac{\sqrt{7}}{4}$
+
+**(a)** Se ve de inmediato: $\frac{6}{5}$ es mayor que $1$, y un seno no puede serlo. La persona sacó el 2 fuera del seno: halló $2\operatorname{sen} \theta$. Como $\theta$
+es agudo, $\cos \theta = \frac{4}{5}$, y la fórmula $2\operatorname{sen} \theta \cos \theta$ da
+
+$$
+\begin{aligned}
+2 \cdot \frac{3}{5} \cdot \frac{4}{5} &= \frac{24}{25} && \text{seno del doble}
+\end{aligned}
+$$
+
+**(b)** La cuenta es la segunda forma y está bien. Lo que falla es la duda: el doble de un ángulo agudo puede ser obtuso. Aquí
+$\theta \approx 75.52^\circ$ y $2\theta \approx 151.0^\circ$, que está en el cuadrante II, donde el coseno es negativo. Cambiar el signo para que "cuadre" con el
+cuadrante I dañaría un resultado correcto.
+
+**(c)** El tamaño es posible, y por eso el error no se ve en el número. La raíz está bien; el signo, no. Si $\theta$ está entre $360^\circ$ y $450^\circ$, su mitad está
+entre $180^\circ$ y $225^\circ$, en el cuadrante III, donde el seno es negativo. El valor correcto es $-\frac{\sqrt{7}}{4}$. Es cierto que $\theta$ está en el cuadrante
+I, pero con una vuelta de más, y esa vuelta es media vuelta en la mitad.
+:::
+
+#### Ejercicio 17 (Avanzado)
+
+El voltaje de un tomacorriente sube y baja. Su valor mayor es $170$ voltios, y a los $t$ segundos es $V(t) = 170\operatorname{sen} 120\pi t$. En el tomacorriente, sin
+embargo, dice $120$ voltios. El calor que da un calentador en cada momento es proporcional al cuadrado del voltaje.
+
+**(a)** Escribe $V(t)^2$ sin potencias.
+
+**(b)** ¿Alrededor de qué número sube y baja $V(t)^2$? ¿Cuáles son su período y su frecuencia? ¿Y la frecuencia de $V(t)$?
+
+**(c)** Halla la raíz cuadrada de ese número. ¿Dónde la has visto?
+
+**(d)** Alguien dice: "El calor sube y baja tantas veces por segundo como ciclos hace el voltaje". ¿Está bien? ¿Por qué?
+
+::: {.solucion title="Pista"}
+En (a), usa la fórmula que baja la potencia del seno, con $120\pi t$ en el lugar de $\theta$. En (b), el período y la frecuencia son los del
+[movimiento armónico](../u03_trig_numeros_reales/l16_concept_movimiento_armonico.qmd#c1-frecuencia).
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $14450 - 14450\cos 240\pi t$; (b) $14450$; período de $\frac{1}{120}$ de segundo; frecuencia de $120$ hertz, y la del voltaje, $60$
+hertz; (c) $85\sqrt{2} \approx 120.2$ voltios, casi los $120$ del tomacorriente; (d) no: el doble de veces
+
+**(a)** El cuadrado de $170$ es $28900$. El doble de $120\pi t$ es $240\pi t$:
+
+$$
+\begin{aligned}
+28900\operatorname{sen}^2\left(120\pi t\right) &= 28900 \cdot \frac{1 - \cos 240\pi t}{2} && \text{se baja la potencia} \\[6pt]
+&= 14450 - 14450\cos 240\pi t
+\end{aligned}
+$$
+
+**(b)** La línea central está a la altura $14450$. El período, en segundos:
+
+$$
+\begin{aligned}
+\frac{2\pi}{240\pi} &= \frac{1}{120}
+\end{aligned}
+$$
+
+La frecuencia es $120$ ciclos por segundo, $120$ hertz. En $V(t)$ el coeficiente de $t$ es $120\pi$, la mitad: su período es el doble, y su frecuencia, $60$ hertz.
+
+**(c)** La raíz, en voltios:
+
+$$
+\begin{aligned}
+\sqrt{14450} &= 85\sqrt{2} \\
+&\approx 120.2
+\end{aligned}
+$$
+
+Son, casi, los $120$ voltios que dice el tomacorriente. Un voltaje que no cambiara, de $85\sqrt{2}$ voltios, tendría siempre el cuadrado en
+$14450$, el número alrededor del cual sube y baja $V(t)^2$. En promedio, el calentador daría el mismo calor. Por eso ese valor se llama *voltaje
+eficaz*.
+
+**(d)** No está bien. El voltaje hace $60$ ciclos por segundo, y el calor sube y baja $120$ veces, el doble. Cuando el voltaje es negativo, su cuadrado es positivo: cada
+ciclo de $V(t)$ da dos de $V(t)^2$. Es lo que hace la fórmula: el ángulo se duplica.
+:::
+
+::: {.error-comun}
+En (b), tomar como línea central del cuadrado la mitad de $170$, o $0$, que es la del voltaje. El cuadrado va de $0$ a $28900$: su línea central está a la
+mitad, en $14450$.
+:::
+
+#### Ejercicio 18 (Intermedio)
+
+¿Verdadero o falso? Da la razón.
+
+**(1)** Ningún ángulo cumple $\operatorname{sen} 2\theta = 2\operatorname{sen} \theta$.
+
+**(2)** Si $\theta$ es agudo, $\operatorname{sen} 2\theta < 2\operatorname{sen} \theta$.
+
+**(3)** Basta con $\cos \theta$ para saber $\cos 2\theta$, sin el cuadrante.
+
+**(4)** Basta con $\cos \theta$ para saber $\operatorname{sen} 2\theta$, sin el cuadrante.
+
+**(5)** Si $\theta$ está en el cuadrante I, $\frac{\theta}{2}$ también.
+
+**(6)** Si $\operatorname{sen} \theta \neq 0$, $\tan \frac{\theta}{2}$ y $\operatorname{sen} \theta$ tienen el mismo signo.
+
+**(7)** Si $\tan \theta$ está definida, $\tan 2\theta$ también lo está.
+
+**(8)** Dividiendo entre 2 un ángulo de la tabla, una o varias veces, se puede llegar a $20^\circ$.
+
+::: {.solucion}
+**Respuesta:** (1) F, (2) V, (3) V, (4) F, (5) F, (6) V, (7) F, (8) F
+
+**(1) Falso.** Con $\theta = 0^\circ$, los dos lados son $0$. No es una identidad, pero eso no quiere decir que no se cumpla nunca.
+
+**(2) Verdadero.** $\operatorname{sen} 2\theta$ es $2\operatorname{sen} \theta$ por $\cos \theta$. Si $\theta$ es agudo, $\cos \theta$ es menor que $1$ y $\operatorname{sen} \theta$ es positivo: el
+producto es menor que $2\operatorname{sen} \theta$.
+
+**(3) Verdadero.** La segunda forma, $2\cos^2 \theta - 1$, usa solo el coseno.
+
+**(4) Falso.** Los ángulos $60^\circ$ y $300^\circ$ tienen el mismo coseno, pero los senos de sus dobles son opuestos. Hace falta el signo de $\operatorname{sen} \theta$.
+
+**(5) Falso.** El ángulo $390^\circ$ está en el cuadrante I, y su mitad, $195^\circ$, en el III.
+
+**(6) Verdadero.** La primera fórmula de la tangente de la mitad es $\frac{\operatorname{sen} \theta}{1 + \cos \theta}$. Si $\operatorname{sen} \theta \neq 0$, el coseno no es $-1$, y
+$1 + \cos \theta$ es positivo: el signo es el de $\operatorname{sen} \theta$.
+
+**(7) Falso.** $\tan 45^\circ$ está definida, pero el doble es $90^\circ$, que no tiene tangente.
+
+**(8) Falso.** Hacia atrás, se duplica: de $20^\circ$ se pasa a $40^\circ$, $80^\circ$, $160^\circ$, y así sigue. Duplicar no da nunca un múltiplo de 3 si el número no lo era, y
+todos los ángulos de la tabla son múltiplos de 3.
+:::
+
+## Casos especiales y errores comunes {#sec-casos}
+
+Cada bloque muestra un paso incorrecto, por qué lo es, y el correcto.
+
+::: {.error-comun}
+**Un 6 delante y el ángulo sin su mitad:**
+
+$$
+\begin{aligned}
+\operatorname{sen} 6\theta &= 6\operatorname{sen} \theta \cos \theta && \text{Incorrecto: el número de delante es 2}
+\end{aligned}
+$$
+
+En $\theta = 30^\circ$, el lado izquierdo vale $0$ y el derecho, $\frac{3\sqrt{3}}{2}$. El ángulo $6\theta$ es el doble de $3\theta$:
+
+$$
+\begin{aligned}
+\operatorname{sen} 6\theta &= 2\operatorname{sen} 3\theta \cos 3\theta && \text{seno del doble}
+\end{aligned}
+$$
+
+El ángulo se parte en dos, y el número de delante es siempre 2.
+:::
+
+::: {.error-comun}
+**La potencia bajada y el ángulo sin duplicar:**
+
+$$
+\begin{aligned}
+\cos^2\left(3\theta\right) &= \frac{1 + \cos 3\theta}{2} && \text{Incorrecto: el ángulo se duplica}
+\end{aligned}
+$$
+
+En $\theta = 60^\circ$, el lado izquierdo vale $1$ y el derecho, $0$. Al bajar la potencia, el ángulo pasa a su doble:
+
+$$
+\begin{aligned}
+\cos^2\left(3\theta\right) &= \frac{1 + \cos 6\theta}{2} && \text{se baja la potencia}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Un coseno negativo que pierde su signo.** Con $\cos \theta = -\frac{1}{3}$ y $\theta$ entre $90^\circ$ y $180^\circ$:
+
+$$
+\begin{aligned}
+\operatorname{sen} \frac{\theta}{2} &= \sqrt{\frac{1 - \frac{1}{3}}{2}} && \text{Incorrecto: se perdió el signo del coseno}
+\end{aligned}
+$$
+
+Así sale $\frac{\sqrt{3}}{3}$. La fórmula resta $\cos \theta$, y aquí $\cos \theta$ es negativo. El número va entre paréntesis, con su signo:
+
+$$
+\begin{aligned}
+\sqrt{\frac{1 - \left(-\frac{1}{3}\right)}{2}} &= \sqrt{\frac{2}{3}} \\[12pt]
+&= \frac{\sqrt{6}}{3}
+\end{aligned}
+$$
+
+La mitad está entre $45^\circ$ y $90^\circ$: su seno es positivo.
+:::
+
+::: {.error-comun}
+**La mitad sacada fuera del seno:**
+
+$$
+\begin{aligned}
+\operatorname{sen} \frac{\theta}{2} &= \frac{\operatorname{sen} \theta}{2} && \text{Incorrecto: se divide el ángulo}
+\end{aligned}
+$$
+
+En $\theta = 90^\circ$, el lado izquierdo vale $\frac{\sqrt{2}}{2}$ y el derecho, $\frac{1}{2}$. Lo correcto es la fórmula del seno del semiángulo, con el signo más,
+porque $45^\circ$ está en el cuadrante I:
+
+$$
+\begin{aligned}
+\operatorname{sen} 45^\circ &= \sqrt{\frac{1 - \cos 90^\circ}{2}} && \text{seno de la mitad} \\[6pt]
+&= \frac{\sqrt{2}}{2}
+\end{aligned}
+$$
+:::
