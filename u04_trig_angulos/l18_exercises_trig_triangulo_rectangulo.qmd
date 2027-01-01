@@ -1,0 +1,2093 @@
+---
+title: "Trigonometría del triángulo rectángulo: ejercicios"
+unit: "D"
+lesson: 18
+type: exercises
+tags: [triángulo rectángulo, relaciones trigonométricas, ángulos especiales, resolver un triángulo, ángulo de elevación, ángulo de depresión]
+difficulty: introductory
+---
+
+# Trigonometría del triángulo rectángulo: ejercicios
+
+> **Página de conceptos:** [Trigonometría del triángulo rectángulo](l18_concept_trig_triangulo_rectangulo.qmd). Léela primero.
+
+En esta página, un ángulo en grados lleva siempre su signo, también dentro de una función, como en $\tan 50^\circ$; sin ese signo está en
+radianes. En un triángulo $ABC$ el ángulo recto está siempre en $C$, y $a$, $b$ y $c$ son los lados que están frente a $A$, $B$ y $C$. Las
+respuestas se dan exactas si el ángulo está en la tabla de $30^\circ$, $45^\circ$ y $60^\circ$; si no, con la expresión y su decimal, con varias
+cifras significativas: aquí, 4. Un resultado que es un número entero se escribe como es. Las cuentas siguen con la expresión, no con el decimal
+redondeado. Intenta cada ejercicio antes de abrir la solución.
+
+## Las seis relaciones {#sec-relaciones}
+
+Practica aquí la [sección 1 de la página de conceptos](l18_concept_trig_triangulo_rectangulo.qmd#c1-lados): los nombres de los lados y los seis
+cocientes. El Ejercicio 3 usa además un dato de la [sección 2](l18_concept_trig_triangulo_rectangulo.qmd#c2-calculadora): la tangente de un ángulo
+agudo crece con el ángulo.
+
+#### Ejercicio 1 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+En el triángulo rectángulo de la figura, las longitudes están en centímetros. Halla las seis relaciones de $\theta$, exactas. Redondea también el
+seno y el coseno.
+
+![Un triángulo rectángulo con dos de sus lados.](assets/l18_exercises_ej1.svg){#fig-l18-ej1 width="100%" fig-alt="Un triángulo rectángulo con el lado más largo, negro, abajo y sin medida. El ángulo recto está arriba, a la izquierda. El ángulo theta está abajo, a la derecha. El lado que está frente a theta, rojo, mide 12; el lado que va de theta al ángulo recto, azul, mide 35."}
+
+::: {.guiado}
+El lado que falta mide [$37$]{.casilla}&nbsp;cm. Redondeados, el seno de $\theta$ es [$\frac{12}{37} \approx 0.3243$]{.casilla} y el coseno es
+[$\frac{35}{37} \approx 0.9459$]{.casilla}
+
+::: {.paso}
+La tangente de $\theta$ es
+
+- $\frac{35}{12}$
+
+  Está al revés: es el cateto adyacente entre el opuesto, que es la cotangente.
+
+- [$\frac{12}{35}$]{.correcta}
+
+- $\frac{12}{37}$
+
+  Aquí se divide entre la hipotenusa: es el seno. La tangente usa los dos catetos.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** el lado que falta mide $37$&nbsp;cm, y $\operatorname{sen} \theta = \frac{12}{37} \approx 0.3243$,
+$\cos \theta = \frac{35}{37} \approx 0.9459$, $\tan \theta = \frac{12}{35}$, $\csc \theta = \frac{37}{12}$, $\sec \theta = \frac{37}{35}$,
+$\cot \theta = \frac{35}{12}$
+
+Primero, los nombres. El lado de 12&nbsp;cm está frente a $\theta$: es el cateto opuesto. El de 35&nbsp;cm va de $\theta$ al ángulo recto: es el
+cateto adyacente. Falta la hipotenusa, $c$, frente al ángulo recto. El teorema de Pitágoras dice que $c^2 = 12^2 + 35^2$, y una longitud es
+positiva:
+
+$$
+\begin{aligned}
+c &= \sqrt{12^2 + 35^2} \\
+&= \sqrt{1369} \\
+&= 37
+\end{aligned}
+$$
+
+Con los tres lados se escriben el seno, el coseno y la tangente:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= \frac{12}{37} && \text{opuesto entre hipotenusa} \\[6pt]
+&\approx 0.3243
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\cos \theta &= \frac{35}{37} && \text{adyacente entre hipotenusa} \\[6pt]
+&\approx 0.9459
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\tan \theta &= \frac{12}{35} && \text{opuesto entre adyacente}
+\end{aligned}
+$$
+
+Las otras tres son sus recíprocas, en el mismo orden:
+
+$$
+\begin{aligned}
+\csc \theta &= \frac{37}{12} \\[6pt]
+\sec \theta &= \frac{37}{35} \\[6pt]
+\cot \theta &= \frac{35}{12}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Cambiar un cateto por el otro:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= \frac{35}{37} && \text{Incorrecto: el cateto de 35 cm toca a } \theta \text{, no está enfrente}
+\end{aligned}
+$$
+
+La posición del cateto en el dibujo no decide su nombre: el opuesto es el que no toca a $\theta$. Aquí es el de 12&nbsp;cm:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= \frac{\text{opuesto}}{\text{hipotenusa}} \\[6pt]
+&= \frac{12}{37}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+En el triángulo rectángulo de la figura, las longitudes están en centímetros. Halla las seis relaciones de $\theta$, exactas. Redondea también el
+seno y el coseno.
+
+![Un triángulo rectángulo con dos de sus lados.](assets/l18_exercises_ej1_v2.svg){#fig-l18-ej1-v2 width="100%" fig-alt="Un triángulo rectángulo con el ángulo recto abajo, a la izquierda. El ángulo theta está arriba, a la izquierda. El lado que va de theta al ángulo recto, vertical y azul, mide 16. El lado más largo, negro, baja de theta hacia la derecha y mide 65. El lado de abajo, rojo, está frente a theta y no tiene medida."}
+
+::: {.guiado}
+El lado que falta mide [$63$]{.casilla}&nbsp;cm. Redondeados, el seno de $\theta$ es [$\frac{63}{65} \approx 0.9692$]{.casilla} y el coseno es
+[$\frac{16}{65} \approx 0.2462$]{.casilla}
+
+::: {.paso}
+La tangente de $\theta$ es
+
+- $\frac{16}{63}$
+
+  Está al revés: es el cateto adyacente entre el opuesto, que es la cotangente.
+
+- $\frac{63}{65}$
+
+  Aquí se divide entre la hipotenusa: es el seno. La tangente usa los dos catetos.
+
+- [$\frac{63}{16}$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** el lado que falta mide $63$&nbsp;cm, y $\operatorname{sen} \theta = \frac{63}{65} \approx 0.9692$,
+$\cos \theta = \frac{16}{65} \approx 0.2462$, $\tan \theta = \frac{63}{16}$, $\csc \theta = \frac{65}{63}$, $\sec \theta = \frac{65}{16}$,
+$\cot \theta = \frac{16}{63}$
+
+El lado de 65&nbsp;cm está frente al ángulo recto: es la hipotenusa. El de 16&nbsp;cm va de $\theta$ al ángulo recto: es el cateto adyacente. Falta
+el cateto opuesto, $a$. El teorema de Pitágoras dice que $a^2 + 16^2 = 65^2$, y una longitud es positiva:
+
+$$
+\begin{aligned}
+a &= \sqrt{65^2 - 16^2} \\
+&= \sqrt{3969} \\
+&= 63
+\end{aligned}
+$$
+
+Con los tres lados se escriben el seno, el coseno y la tangente:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= \frac{63}{65} && \text{opuesto entre hipotenusa} \\[6pt]
+&\approx 0.9692
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\cos \theta &= \frac{16}{65} && \text{adyacente entre hipotenusa} \\[6pt]
+&\approx 0.2462
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\tan \theta &= \frac{63}{16} && \text{opuesto entre adyacente}
+\end{aligned}
+$$
+
+Las otras tres son sus recíprocas, en el mismo orden:
+
+$$
+\begin{aligned}
+\csc \theta &= \frac{65}{63} \\[6pt]
+\sec \theta &= \frac{65}{16} \\[6pt]
+\cot \theta &= \frac{16}{63}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+En el triángulo rectángulo de la figura, las longitudes están en centímetros. Halla las seis relaciones de $\theta$, exactas. Redondea también el
+seno y el coseno.
+
+![Un triángulo rectángulo con dos de sus lados.](assets/l18_exercises_ej1_v3.svg){#fig-l18-ej1-v3 width="100%" fig-alt="Un triángulo rectángulo con el ángulo recto arriba, a la izquierda. El ángulo theta está arriba, a la derecha. El lado de arriba, azul, va de theta al ángulo recto y no tiene medida. El lado vertical de la izquierda, rojo, está frente a theta y mide 28. El lado más largo, negro, baja de theta hacia la izquierda y mide 53."}
+
+::: {.guiado}
+El lado que falta mide [$45$]{.casilla}&nbsp;cm. Redondeados, el seno de $\theta$ es [$\frac{28}{53} \approx 0.5283$]{.casilla} y el coseno es
+[$\frac{45}{53} \approx 0.8491$]{.casilla}
+
+::: {.paso}
+La tangente de $\theta$ es
+
+- [$\frac{28}{45}$]{.correcta}
+
+- $\frac{45}{28}$
+
+  Está al revés: es el cateto adyacente entre el opuesto, que es la cotangente.
+
+- $\frac{28}{53}$
+
+  Aquí se divide entre la hipotenusa: es el seno. La tangente usa los dos catetos.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** el lado que falta mide $45$&nbsp;cm, y $\operatorname{sen} \theta = \frac{28}{53} \approx 0.5283$,
+$\cos \theta = \frac{45}{53} \approx 0.8491$, $\tan \theta = \frac{28}{45}$, $\csc \theta = \frac{53}{28}$, $\sec \theta = \frac{53}{45}$,
+$\cot \theta = \frac{45}{28}$
+
+El lado de 53&nbsp;cm está frente al ángulo recto: es la hipotenusa. El de 28&nbsp;cm está frente a $\theta$: es el cateto opuesto. Falta el cateto
+adyacente, $b$. El teorema de Pitágoras dice que $b^2 + 28^2 = 53^2$, y una longitud es positiva:
+
+$$
+\begin{aligned}
+b &= \sqrt{53^2 - 28^2} \\
+&= \sqrt{2025} \\
+&= 45
+\end{aligned}
+$$
+
+Con los tres lados se escriben el seno, el coseno y la tangente:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= \frac{28}{53} && \text{opuesto entre hipotenusa} \\[6pt]
+&\approx 0.5283
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\cos \theta &= \frac{45}{53} && \text{adyacente entre hipotenusa} \\[6pt]
+&\approx 0.8491
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\tan \theta &= \frac{28}{45} && \text{opuesto entre adyacente}
+\end{aligned}
+$$
+
+Las otras tres son sus recíprocas, en el mismo orden:
+
+$$
+\begin{aligned}
+\csc \theta &= \frac{53}{28} \\[6pt]
+\sec \theta &= \frac{53}{45} \\[6pt]
+\cot \theta &= \frac{45}{28}
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 2 (Intermedio)
+
+El ángulo $\theta$ es agudo. En cada parte, dibuja un triángulo rectángulo que tenga la relación dada y halla las otras cinco relaciones de
+$\theta$, exactas.
+
+**(a)** $\tan \theta = \frac{5}{2}$
+
+**(b)** $\sec \theta = \frac{9}{4}$
+
+**(c)** $\csc \theta = \sqrt{10}$
+
+::: {.solucion}
+**Respuesta:**
+
+- **(a)** $\operatorname{sen} \theta = \frac{5\sqrt{29}}{29}$, $\cos \theta = \frac{2\sqrt{29}}{29}$, $\csc \theta = \frac{\sqrt{29}}{5}$,
+  $\sec \theta = \frac{\sqrt{29}}{2}$, $\cot \theta = \frac{2}{5}$
+
+- **(b)** $\operatorname{sen} \theta = \frac{\sqrt{65}}{9}$, $\cos \theta = \frac{4}{9}$, $\tan \theta = \frac{\sqrt{65}}{4}$,
+  $\csc \theta = \frac{9\sqrt{65}}{65}$, $\cot \theta = \frac{4\sqrt{65}}{65}$
+
+- **(c)** $\operatorname{sen} \theta = \frac{\sqrt{10}}{10}$, $\cos \theta = \frac{3\sqrt{10}}{10}$, $\tan \theta = \frac{1}{3}$,
+  $\sec \theta = \frac{\sqrt{10}}{3}$, $\cot \theta = 3$
+
+La relación dada dice dos lados de un triángulo que sirve; el tercero sale del teorema de Pitágoras.
+
+![Un triángulo para cada parte. No comparten la escala.](assets/l18_exercises_ej2.svg){#fig-l18-ej2 width="100%" fig-alt="Tres triángulos rectángulos, cada uno con theta abajo a la izquierda y el ángulo recto abajo a la derecha. El cateto opuesto a theta es rojo, el adyacente es azul y la hipotenusa es negra. En (a), opuesto 5, adyacente 2, hipotenusa raíz de 29. En (b), opuesto raíz de 65, adyacente 4, hipotenusa 9. En (c), opuesto 1, adyacente 3, hipotenusa raíz de 10."}
+
+**(a)** La tangente es opuesto entre adyacente: sirven los catetos 5 y 2. Falta la hipotenusa:
+
+$$
+\begin{aligned}
+c &= \sqrt{5^2 + 2^2} \\
+&= \sqrt{29}
+\end{aligned}
+$$
+
+El seno y el coseno, sin raíz en el denominador:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= \frac{5}{\sqrt{29}} \\[12pt]
+&= \frac{5\sqrt{29}}{29}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\cos \theta &= \frac{2}{\sqrt{29}} \\[12pt]
+&= \frac{2\sqrt{29}}{29}
+\end{aligned}
+$$
+
+Las otras tres son recíprocas, y se leen en el triángulo:
+
+$$
+\begin{aligned}
+\csc \theta &= \frac{\sqrt{29}}{5} \\[6pt]
+\sec \theta &= \frac{\sqrt{29}}{2} \\[6pt]
+\cot \theta &= \frac{2}{5}
+\end{aligned}
+$$
+
+**(b)** La secante es hipotenusa entre adyacente: sirven la hipotenusa 9 y el cateto adyacente 4. Falta el opuesto, y $a^2 + 4^2 = 9^2$:
+
+$$
+\begin{aligned}
+a &= \sqrt{9^2 - 4^2} \\
+&= \sqrt{65}
+\end{aligned}
+$$
+
+El seno, el coseno y la tangente se leen directamente. A las otras dos hay que quitarles la raíz del denominador:
+
+$$
+\begin{aligned}
+\csc \theta &= \frac{9}{\sqrt{65}} \\[12pt]
+&= \frac{9\sqrt{65}}{65}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\cot \theta &= \frac{4}{\sqrt{65}} \\[12pt]
+&= \frac{4\sqrt{65}}{65}
+\end{aligned}
+$$
+
+**(c)** La cosecante es hipotenusa entre opuesto, y $\sqrt{10} = \frac{\sqrt{10}}{1}$: sirven la hipotenusa $\sqrt{10}$ y el cateto opuesto 1. Falta
+el adyacente:
+
+$$
+\begin{aligned}
+b &= \sqrt{\left(\sqrt{10}\right)^2 - 1^2} \\
+&= \sqrt{9} \\
+&= 3
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= \frac{1}{\sqrt{10}} \\[12pt]
+&= \frac{\sqrt{10}}{10}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\cos \theta &= \frac{3}{\sqrt{10}} \\[12pt]
+&= \frac{3\sqrt{10}}{10}
+\end{aligned}
+$$
+
+Las otras tres se leen en el triángulo, con opuesto 1, adyacente 3 e hipotenusa $\sqrt{10}$: $\tan \theta = \frac{1}{3}$,
+$\sec \theta = \frac{\sqrt{10}}{3}$ y $\cot \theta = 3$.
+:::
+
+::: {.error-comun}
+En (b), sumar los cuadrados como si 9 fuera un cateto:
+
+$$
+\begin{aligned}
+a &= \sqrt{9^2 + 4^2} && \text{Incorrecto: 9 es la hipotenusa} \\
+&= \sqrt{97}
+\end{aligned}
+$$
+
+En $\sec \theta$ la hipotenusa va arriba. Su cuadrado es la suma de los otros dos, así que el del cateto sale de una resta:
+
+$$
+\begin{aligned}
+a &= \sqrt{9^2 - 4^2} \\
+&= \sqrt{65}
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 3 (Intermedio)
+
+En cada uno de estos tres triángulos rectángulos hay un ángulo agudo $\theta$ marcado.
+
+| Triángulo | Cateto opuesto a $\theta$ (cm) | Cateto adyacente a $\theta$ (cm) |
+|:---:|:---:|:---:|
+| $P$ | 10 | 24 |
+| $Q$ | 15 | 36 |
+| $R$ | 17 | 40 |
+
+**(a)** Sin medir ángulos, ¿cuáles tienen el mismo $\theta$? ¿Cuál tiene el mayor?
+
+**(b)** Alguien dice: "cuanto más larga es la hipotenusa, mayor es $\theta$". Júzgalo con $P$ y $Q$.
+
+**(c)** Súmale 3&nbsp;cm a cada cateto de $P$. ¿Queda igual $\theta$? ¿Y si cada cateto se multiplica por 3?
+
+**(d)** Halla los catetos del triángulo que tiene el $\theta$ de $P$ y una hipotenusa de 1&nbsp;cm. ¿Qué relaciones de $\theta$ son? Si un triángulo
+cambia de tamaño y $\theta$ se queda igual, ¿qué les pasa a las seis relaciones? Di por qué, con tus palabras.
+
+::: {.solucion}
+**Respuesta:** (a) $P$ y $Q$ tienen el mismo; $R$ tiene el mayor. (b) Es falso. (c) Al sumar 3, no; al multiplicar por&nbsp;3, sí. (d) El opuesto mide
+$\frac{5}{13}$&nbsp;cm y el adyacente, $\frac{12}{13}$&nbsp;cm: son el seno y el coseno de $\theta$. Las seis relaciones se quedan iguales.
+
+**(a)** Los dos catetos dan la tangente:
+
+$$
+\begin{aligned}
+\frac{10}{24} &= \frac{5}{12} && \text{en } P \\[6pt]
+\frac{15}{36} &= \frac{5}{12} && \text{en } Q \\[6pt]
+\frac{17}{40} &= 0.4250 && \text{en } R
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{5}{12} &\approx 0.4167
+\end{aligned}
+$$
+
+La tangente de un ángulo agudo [crece con el ángulo](l18_concept_trig_triangulo_rectangulo.qmd#c2-calculadora). Por eso dos tangentes iguales son de
+ángulos iguales, y la mayor es del ángulo mayor, el de $R$.
+
+**(b)** Cada cateto de $Q$ mide 1.5 veces el de $P$, y entonces su hipotenusa también. La hipotenusa de $Q$ es más larga, y $\theta$ es el mismo: la
+frase es falsa. En $R$ la hipotenusa es la más larga y el ángulo es el mayor, pero un ejemplo que cumple la frase no la salva: basta uno que no la
+cumpla.
+
+**(c)** Al sumar, los catetos miden 13&nbsp;cm y 27&nbsp;cm, y $\frac{13}{27}$ no es igual a $\frac{5}{12}$: el ángulo cambia. Sumarles 3&nbsp;cm a los
+dos no conserva la forma del triángulo. Al multiplicar, miden 30&nbsp;cm y 72&nbsp;cm:
+
+$$
+\begin{aligned}
+\frac{30}{72} &= \frac{5}{12} && \text{la tangente no cambia}
+\end{aligned}
+$$
+
+**(d)** La hipotenusa de $P$:
+
+$$
+\begin{aligned}
+c &= \sqrt{10^2 + 24^2} \\
+&= \sqrt{676} \\
+&= 26
+\end{aligned}
+$$
+
+Para que la hipotenusa mida 1, los tres lados se dividen entre 26:
+
+$$
+\begin{aligned}
+\frac{10}{26} &= \frac{5}{13} && \text{opuesto entre hipotenusa: el seno} \\[6pt]
+\frac{24}{26} &= \frac{12}{13} && \text{adyacente entre hipotenusa: el coseno}
+\end{aligned}
+$$
+
+Al cambiar el tamaño, las seis se quedan iguales. Dos triángulos rectángulos con el mismo ángulo agudo
+[son semejantes](l18_concept_trig_triangulo_rectangulo.qmd#c1-semejantes): los lados de uno son los del otro multiplicados por un mismo número, y en
+cada cociente ese número está arriba y abajo y se cancela.
+:::
+
+#### Ejercicio 4 (Avanzado)
+
+Un triángulo rectángulo tiene catetos $a$ y $b$ e hipotenusa $c$. El ángulo $\alpha$ está frente a $a$, y $\beta$ está frente a $b$.
+
+**(a)** Demuestra que $\tan \alpha \tan \beta = 1$ y que $\operatorname{sen}^2 \alpha + \operatorname{sen}^2 \beta = 1$.
+
+**(b)** Alguien escribe $\operatorname{sen} \alpha + \operatorname{sen} \beta = 1$. Demuestra que la suma siempre es mayor que 1.
+
+**(c)** ¿Para qué $\alpha$ es $\operatorname{sen} \alpha = \cos \alpha$?
+
+::: {.solucion title="Pista"}
+Para (b), compara $(a + b)^2$ con $c^2$.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) y (b) se demuestran abajo. (c) Solo para $\alpha = 45^\circ$.
+
+**(a)** El cateto opuesto a $\alpha$ es $a$ y el adyacente es $b$. Para $\beta$ es al revés. Entonces $\tan \alpha = \frac{a}{b}$ y
+$\tan \beta = \frac{b}{a}$, y el producto $\tan \alpha \tan \beta$ es
+
+$$
+\begin{aligned}
+\frac{a}{b} \cdot \frac{b}{a} &= 1
+\end{aligned}
+$$
+
+Para los senos, los dos opuestos se dividen entre la misma hipotenusa: $\operatorname{sen} \alpha = \frac{a}{c}$ y
+$\operatorname{sen} \beta = \frac{b}{c}$. La suma $\operatorname{sen}^2 \alpha + \operatorname{sen}^2 \beta$ es
+
+$$
+\begin{aligned}
+\frac{a^2}{c^2} + \frac{b^2}{c^2} &= \frac{a^2 + b^2}{c^2}
+\end{aligned}
+$$
+
+Por el teorema de Pitágoras, $a^2 + b^2 = c^2$, y la fracción es
+
+$$
+\begin{aligned}
+\frac{c^2}{c^2} &= 1
+\end{aligned}
+$$
+
+**(b)** Se desarrolla el cuadrado de la suma de los catetos:
+
+$$
+\begin{aligned}
+(a + b)^2 &= a^2 + b^2 + 2ab \\
+&= c^2 + 2ab && \text{Pitágoras, porque el triángulo es rectángulo} \\
+&> c^2 && \text{porque } a \text{ y } b \text{ son positivos}
+\end{aligned}
+$$
+
+Como $a + b$ y $c$ son positivos, de $(a + b)^2 > c^2$ sale $a + b > c$. Al dividir entre $c$, que es positivo, la desigualdad se conserva:
+
+$$
+\frac{a}{c} + \frac{b}{c} > 1
+$$
+
+La izquierda es $\operatorname{sen} \alpha + \operatorname{sen} \beta$. Por ejemplo, con los lados 36, 77 y 85:
+
+$$
+\begin{aligned}
+\frac{36}{85} + \frac{77}{85} &= \frac{113}{85}
+\end{aligned}
+$$
+
+La igualdad falsa sale de quitarle el cuadrado a cada término de $\operatorname{sen}^2 \alpha + \operatorname{sen}^2 \beta = 1$. Eso no se puede: la
+raíz de una suma de números positivos no es la suma de las raíces.
+
+**(c)** $\operatorname{sen} \alpha = \cos \alpha$ dice que $\frac{a}{c} = \frac{b}{c}$, y eso ocurre solo si $a = b$. Entonces el triángulo es medio
+cuadrado: los dos ángulos agudos son iguales y suman $90^\circ$, así que
+
+$$
+\begin{aligned}
+\alpha &= \frac{90^\circ}{2} \\[6pt]
+&= 45^\circ
+\end{aligned}
+$$
+:::
+
+## Valores exactos y con la calculadora {#sec-valores}
+
+Practica aquí la [sección 2 de la página de conceptos](l18_concept_trig_triangulo_rectangulo.qmd#c2-circulo): las relaciones como funciones, los dos
+triángulos que conviene recordar y la calculadora en el modo del ángulo.
+
+#### Ejercicio 5 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Un triángulo rectángulo tiene un ángulo agudo $\theta = 60^\circ$ y una hipotenusa de 14&nbsp;cm. Sin calculadora, halla sus dos catetos, exactos.
+Después redondéalos.
+
+::: {.guiado}
+Redondeado si no es entero, el cateto opuesto a $\theta$ mide [$7\sqrt{3} \approx 12.12$]{.casilla}&nbsp;cm, y el adyacente mide
+[$7$]{.casilla}&nbsp;cm
+
+::: {.paso}
+El valor exacto de $\operatorname{sen} 60^\circ$ es
+
+- $\frac{1}{2}$
+
+  Ese es el seno de $30^\circ$. Frente a $60^\circ$ está el cateto más largo de medio triángulo equilátero.
+
+- $\frac{\sqrt{2}}{2}$
+
+  Ese es el seno de $45^\circ$, el de medio cuadrado.
+
+- [$\frac{\sqrt{3}}{2}$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** el opuesto mide $7\sqrt{3} \approx 12.12$&nbsp;cm y el adyacente, $7$&nbsp;cm
+
+Llama $a$ al cateto opuesto a $\theta$ y $b$ al adyacente. El seno tiene a $a$ y a la hipotenusa:
+
+$$
+\begin{aligned}
+\operatorname{sen} 60^\circ &= \frac{a}{14} \\[6pt]
+a &= 14\operatorname{sen} 60^\circ
+\end{aligned}
+$$
+
+El [valor exacto](l18_concept_trig_triangulo_rectangulo.qmd#c2-especiales) del seno de $60^\circ$ es $\frac{\sqrt{3}}{2}$:
+
+$$
+\begin{aligned}
+a &= 14 \cdot \frac{\sqrt{3}}{2} \\[6pt]
+&= 7\sqrt{3} \\
+&\approx 12.12
+\end{aligned}
+$$
+
+El coseno tiene a $b$ y a la hipotenusa:
+
+$$
+\begin{aligned}
+\cos 60^\circ &= \frac{b}{14} \\[6pt]
+b &= 14\cos 60^\circ
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+b &= 14 \cdot \frac{1}{2} \\[6pt]
+&= 7
+\end{aligned}
+$$
+
+**Comprobación.** $\left(7\sqrt{3}\right)^2 + 7^2 = 147 + 49 = 196$, que es $14^2$. Y el cateto más largo está frente a $60^\circ$, el mayor de los
+dos ángulos agudos.
+:::
+
+::: {.error-comun}
+Usar el seno de $30^\circ$ para el ángulo de $60^\circ$:
+
+$$
+\begin{aligned}
+a &= 14 \cdot \frac{1}{2} && \text{Incorrecto: } \tfrac{1}{2} \text{ es el seno de } 30^\circ \\[6pt]
+&= 7
+\end{aligned}
+$$
+
+Un dibujo lo avisa: el cateto opuesto a $60^\circ$ es el más largo de los dos. Con el seno correcto:
+
+$$
+\begin{aligned}
+a &= 14 \cdot \frac{\sqrt{3}}{2} \\[6pt]
+&= 7\sqrt{3}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Un triángulo rectángulo tiene un ángulo agudo $\theta = 45^\circ$ y una hipotenusa de 10&nbsp;cm. Sin calculadora, halla sus dos catetos, exactos.
+Después redondéalos.
+
+::: {.guiado}
+Redondeado si no es entero, el cateto opuesto a $\theta$ mide [$5\sqrt{2} \approx 7.071$]{.casilla}&nbsp;cm, y el adyacente mide
+[$5\sqrt{2} \approx 7.071$]{.casilla}&nbsp;cm
+
+::: {.paso}
+El valor exacto de $\operatorname{sen} 45^\circ$ es
+
+- [$\frac{\sqrt{2}}{2}$]{.correcta}
+
+- $\frac{1}{2}$
+
+  Ese es el seno de $30^\circ$, el del cateto más corto de medio triángulo equilátero.
+
+- $\frac{\sqrt{3}}{2}$
+
+  Ese es el seno de $60^\circ$, el del cateto más largo de medio triángulo equilátero.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** los dos catetos miden $5\sqrt{2} \approx 7.071$&nbsp;cm
+
+Llama $a$ al cateto opuesto a $\theta$ y $b$ al adyacente. El seno tiene a $a$ y a la hipotenusa:
+
+$$
+\begin{aligned}
+\operatorname{sen} 45^\circ &= \frac{a}{10} \\[6pt]
+a &= 10\operatorname{sen} 45^\circ
+\end{aligned}
+$$
+
+El [valor exacto](l18_concept_trig_triangulo_rectangulo.qmd#c2-especiales) del seno de $45^\circ$ es $\frac{\sqrt{2}}{2}$:
+
+$$
+\begin{aligned}
+a &= 10 \cdot \frac{\sqrt{2}}{2} \\[6pt]
+&= 5\sqrt{2} \\
+&\approx 7.071
+\end{aligned}
+$$
+
+El coseno tiene a $b$ y a la hipotenusa:
+
+$$
+\begin{aligned}
+\cos 45^\circ &= \frac{b}{10} \\[6pt]
+b &= 10\cos 45^\circ
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+b &= 10 \cdot \frac{\sqrt{2}}{2} \\[6pt]
+&= 5\sqrt{2} \\
+&\approx 7.071
+\end{aligned}
+$$
+
+**Comprobación.** $\left(5\sqrt{2}\right)^2 + \left(5\sqrt{2}\right)^2 = 50 + 50 = 100$, que es $10^2$. Los dos ángulos agudos son iguales, y los dos
+catetos también.
+:::
+::::
+
+:::: {.variante}
+Un triángulo rectángulo tiene un ángulo agudo $\theta = 30^\circ$ y una hipotenusa de 18&nbsp;cm. Sin calculadora, halla sus dos catetos, exactos.
+Después redondéalos.
+
+::: {.guiado}
+Redondeado si no es entero, el cateto opuesto a $\theta$ mide [$9$]{.casilla}&nbsp;cm, y el adyacente mide
+[$9\sqrt{3} \approx 15.59$]{.casilla}&nbsp;cm
+
+::: {.paso}
+El valor exacto de $\operatorname{sen} 30^\circ$ es
+
+- $\frac{\sqrt{2}}{2}$
+
+  Ese es el seno de $45^\circ$, el de medio cuadrado.
+
+- [$\frac{1}{2}$]{.correcta}
+
+- $\frac{\sqrt{3}}{2}$
+
+  Ese es el seno de $60^\circ$. Frente a $30^\circ$ está el cateto más corto de medio triángulo equilátero.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** el opuesto mide $9$&nbsp;cm y el adyacente, $9\sqrt{3} \approx 15.59$&nbsp;cm
+
+Llama $a$ al cateto opuesto a $\theta$ y $b$ al adyacente. El seno tiene a $a$ y a la hipotenusa:
+
+$$
+\begin{aligned}
+\operatorname{sen} 30^\circ &= \frac{a}{18} \\[6pt]
+a &= 18\operatorname{sen} 30^\circ
+\end{aligned}
+$$
+
+El [valor exacto](l18_concept_trig_triangulo_rectangulo.qmd#c2-especiales) del seno de $30^\circ$ es $\frac{1}{2}$:
+
+$$
+\begin{aligned}
+a &= 18 \cdot \frac{1}{2} \\[6pt]
+&= 9
+\end{aligned}
+$$
+
+El coseno tiene a $b$ y a la hipotenusa:
+
+$$
+\begin{aligned}
+\cos 30^\circ &= \frac{b}{18} \\[6pt]
+b &= 18\cos 30^\circ
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+b &= 18 \cdot \frac{\sqrt{3}}{2} \\[6pt]
+&= 9\sqrt{3} \\
+&\approx 15.59
+\end{aligned}
+$$
+
+**Comprobación.** $9^2 + \left(9\sqrt{3}\right)^2 = 81 + 243 = 324$, que es $18^2$. Y el cateto más corto está frente a $30^\circ$, el menor de los
+dos ángulos agudos.
+:::
+::::
+:::::
+
+#### Ejercicio 6 (Intermedio)
+
+Sin calculadora, halla el valor exacto:
+
+**(a)** $2\operatorname{sen} 60^\circ \cos 30^\circ$
+
+**(b)** $\tan 45^\circ + \sec 60^\circ$
+
+**(c)** $\operatorname{sen}^2 45^\circ + \tan^2 60^\circ$
+
+**(d)** $\csc \frac{\pi}{6} - 4\cos \frac{\pi}{3}$
+
+**(e)** Halla el ángulo agudo $\theta$, en grados, si $2\cos \theta = \sqrt{3}$, y luego el que cumple $\cot \theta = 1$.
+
+::: {.solucion}
+**Respuesta:** (a) $\frac{3}{2}$. (b) $3$. (c) $\frac{7}{2}$. (d) $0$. (e) $30^\circ$ y $45^\circ$.
+
+**(a)** El seno de $60^\circ$ y el coseno de $30^\circ$ son iguales:
+
+$$
+\begin{aligned}
+2\operatorname{sen} 60^\circ \cos 30^\circ &= 2 \cdot \frac{\sqrt{3}}{2} \cdot \frac{\sqrt{3}}{2} \\[6pt]
+&= \frac{3}{2}
+\end{aligned}
+$$
+
+**(b)** La secante es la recíproca del coseno, y $\cos 60^\circ = \frac{1}{2}$:
+
+$$
+\begin{aligned}
+\tan 45^\circ + \sec 60^\circ &= 1 + 2 \\
+&= 3
+\end{aligned}
+$$
+
+**(c)** Se eleva al cuadrado el valor de la función:
+
+$$
+\begin{aligned}
+\operatorname{sen}^2 45^\circ + \tan^2 60^\circ &= \left(\frac{\sqrt{2}}{2}\right)^2 + \left(\sqrt{3}\right)^2 \\[6pt]
+&= \frac{1}{2} + 3 \\[6pt]
+&= \frac{7}{2}
+\end{aligned}
+$$
+
+$\tan^2 60^\circ$ es $\left(\tan 60^\circ\right)^2$. No es la tangente de un ángulo de $60^2$ grados: el cuadrado es del valor, no del ángulo.
+
+**(d)** Aquí los ángulos están en radianes: $\frac{\pi}{6}$ es $30^\circ$ y $\frac{\pi}{3}$ es $60^\circ$.
+
+$$
+\begin{aligned}
+\csc \frac{\pi}{6} - 4\cos \frac{\pi}{3} &= 2 - 4 \cdot \frac{1}{2} \\[6pt]
+&= 0
+\end{aligned}
+$$
+
+**(e)** La primera igualdad es $\cos \theta = \frac{\sqrt{3}}{2}$, el coseno de $30^\circ$. Ningún otro ángulo agudo tiene ese coseno, porque el
+coseno baja de $0^\circ$ a $90^\circ$. En la segunda, la tangente es la recíproca de la cotangente, así que $\tan \theta = 1$: los dos catetos son
+iguales y el ángulo es de $45^\circ$.
+:::
+
+#### Ejercicio 7 (Intermedio)
+
+Halla con la calculadora, redondeado:
+
+**(a)** $\operatorname{sen} 40^\circ$
+
+**(b)** $\sec 72^\circ$
+
+**(c)** $\cot 15^\circ$
+
+**(d)** $\tan 0.8$, con el ángulo en radianes
+
+**(e)** Para el seno de (a), la pantalla de una compañera muestra $0.7451$. Sin otra calculadora, ¿cómo se puede saber que está mal? ¿Qué pasó?
+
+::: {.solucion}
+**Respuesta:** (a) $0.6428$. (b) $3.236$. (c) $3.732$. (d) $1.030$. (e) Es mayor que el seno de $45^\circ$, y tenía que ser menor. La calculadora
+estaba en modo de radianes.
+
+**(a)** En modo de grados:
+
+$$
+\begin{aligned}
+\operatorname{sen} 40^\circ &\approx 0.6428
+\end{aligned}
+$$
+
+**(b)** La secante es la recíproca del coseno, no la del seno:
+
+$$
+\begin{aligned}
+\sec 72^\circ &= \frac{1}{\cos 72^\circ} \\[6pt]
+&\approx 3.236
+\end{aligned}
+$$
+
+**(c)** La cotangente es la recíproca de la tangente:
+
+$$
+\begin{aligned}
+\cot 15^\circ &= \frac{1}{\tan 15^\circ} \\[6pt]
+&\approx 3.732
+\end{aligned}
+$$
+
+**(d)** Sin signo de grados, el ángulo está en radianes: hay que cambiar el modo. En modo de grados saldría la tangente de $0.8^\circ$, que es mucho
+menor.
+
+$$
+\begin{aligned}
+\tan 0.8 &\approx 1.030
+\end{aligned}
+$$
+
+**(e)** El seno de un ángulo agudo crece con el ángulo, y $40^\circ$ es menos que $45^\circ$. Su seno tiene que ser menor que este:
+
+$$
+\begin{aligned}
+\operatorname{sen} 45^\circ &= \frac{\sqrt{2}}{2} \\[6pt]
+&\approx 0.7071
+\end{aligned}
+$$
+
+La pantalla muestra más. Lo que muestra es $\operatorname{sen} 40$, el seno de 40&nbsp;radianes. Ver que el resultado es positivo y menor que 1 no
+bastaba: $0.7451$ también lo es.
+:::
+
+#### Ejercicio 8 (Intermedio)
+
+En un triángulo rectángulo, el cateto opuesto a $\theta$ mide 55&nbsp;cm y el adyacente, 48&nbsp;cm.
+
+**(a)** Pon $\theta$ en [posición normal](l17_concept_medida_angular.qmd#c2-normal). ¿En qué punto corta su lado terminal a la circunferencia unitaria?
+Explica por qué sus coordenadas son dos de las relaciones de $\theta$.
+
+**(b)** $\theta$ se mide en radianes. Sin calculadora, ¿es menor que $\frac{\pi}{4}$, está entre $\frac{\pi}{4}$ y $\frac{\pi}{3}$, o es mayor que
+$\frac{\pi}{3}$?
+
+**(c)** El triángulo se agranda al doble. ¿Cambia el punto?
+
+**(d)** Explica por qué $\sec \theta > 1$ para todo ángulo agudo, de dos maneras: con los lados del triángulo y con el punto de la circunferencia.
+
+::: {.solucion title="Pista"}
+Para (a), divide los tres lados entre la hipotenusa.
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+- **(a)** En $\left(\frac{48}{73}, \frac{55}{73}\right)$, que es aproximadamente $(0.6575, 0.7534)$.
+
+- **(b)** Está entre $\frac{\pi}{4}$ y $\frac{\pi}{3}$.
+
+- **(c)** No.
+
+- **(d)** La hipotenusa es más larga que el cateto adyacente; y $\sec \theta = \frac{1}{x}$, con $0 < x < 1$.
+
+**(a)** El punto es $\left(\cos \theta, \operatorname{sen} \theta\right)$, por la
+[sección 2 de la página de conceptos](l18_concept_trig_triangulo_rectangulo.qmd#c2-circulo). Hace falta la hipotenusa:
+
+$$
+\begin{aligned}
+c &= \sqrt{55^2 + 48^2} \\
+&= \sqrt{5329} \\
+&= 73
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\cos \theta &= \frac{48}{73} \\[6pt]
+&\approx 0.6575
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= \frac{55}{73} \\[6pt]
+&\approx 0.7534
+\end{aligned}
+$$
+
+¿Por qué esas dos relaciones? Al dividir los tres lados entre 73 queda un triángulo con el mismo $\theta$ e hipotenusa 1. En posición normal, el
+extremo de su hipotenusa está en el lado terminal y a distancia 1 del origen: es el punto que se busca. Sus coordenadas son los catetos de ese
+triángulo: $\frac{48}{73}$, adyacente entre hipotenusa, y $\frac{55}{73}$, opuesto entre hipotenusa.
+
+Los catetos mismos no son la respuesta: el punto de coordenadas 48 y 55 está sobre el lado terminal, pero a distancia 73 del origen, no a distancia 1.
+
+**(b)** Los dos senos de la tabla que sirven para comparar:
+
+$$
+\begin{aligned}
+\operatorname{sen} \frac{\pi}{4} &= \frac{\sqrt{2}}{2} \\[6pt]
+&\approx 0.7071
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\operatorname{sen} \frac{\pi}{3} &= \frac{\sqrt{3}}{2} \\[6pt]
+&\approx 0.8660
+\end{aligned}
+$$
+
+El seno de $\theta$, $0.7534$, está entre los dos. Como el seno crece de $0$ a $\frac{\pi}{2}$, $\theta$ está entre los dos ángulos.
+
+Otra manera, a mano y sin esos decimales, es con la tangente, $\tan \theta = \frac{55}{48}$:
+
+- es más que 1, que es $\tan \frac{\pi}{4}$, porque 55 es más que 48;
+- es menos que 1.5, porque 55 es menos que una vez y media 48. El cuadrado de 1.5 es 2.25, menos que 3, así que 1.5 es menos que $\sqrt{3}$, que es
+  $\tan \frac{\pi}{3}$.
+
+La tangente de un ángulo agudo también crece con el ángulo: $\theta$ está entre $\frac{\pi}{4}$ y $\frac{\pi}{3}$.
+
+**(c)** Los dos lados de cada cociente se duplican, y el 2 se cancela:
+
+$$
+\begin{aligned}
+\frac{2 \cdot 48}{2 \cdot 73} &= \frac{48}{73} \\[6pt]
+\frac{2 \cdot 55}{2 \cdot 73} &= \frac{55}{73}
+\end{aligned}
+$$
+
+**(d)** Con el triángulo: $\sec \theta$ es la hipotenusa entre el cateto adyacente. La hipotenusa es el lado más largo, así que el cociente es mayor
+que 1.
+
+Con la circunferencia: $\sec \theta = \frac{1}{x}$, donde $x$ es la primera coordenada del punto. El lado terminal de un ángulo agudo está en el
+primer cuadrante, donde $0 < x < 1$, y al dividir 1 entre un número positivo menor que 1 sale más de 1.
+:::
+
+## Resolver un triángulo {#sec-resolver}
+
+Practica aquí la [sección 3 de la página de conceptos](l18_concept_trig_triangulo_rectangulo.qmd#c3-hipotenusa): un dibujo, el otro ángulo agudo, la
+relación que tiene el lado que se busca y el que se conoce, y la calculadora una sola vez, al final.
+
+#### Ejercicio 9 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Resuelve el triángulo rectángulo $ABC$, con el ángulo recto en $C$, si $A = 41^\circ$ y $c = 20$&nbsp;cm.
+
+::: {.guiado}
+$B =$ [$49^\circ$]{.casilla}, $a \approx$ [$20\operatorname{sen} 41^\circ \approx 13.12$]{.casilla}&nbsp;cm y $b \approx$
+[$20\cos 41^\circ \approx 15.09$]{.casilla}&nbsp;cm
+
+::: {.paso}
+La ecuación que da el lado $a$ es
+
+- [$\operatorname{sen} 41^\circ = \frac{a}{20}$]{.correcta}
+
+- $\cos 41^\circ = \frac{a}{20}$
+
+  El coseno lleva el cateto adyacente a $A$, que es $b$. El lado $a$ está frente a $A$.
+
+- $\tan 41^\circ = \frac{a}{20}$
+
+  La tangente divide entre el cateto adyacente, y 20&nbsp;cm es la hipotenusa.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $B = 49^\circ$, $a = 20\operatorname{sen} 41^\circ \approx 13.12$&nbsp;cm y $b = 20\cos 41^\circ \approx 15.09$&nbsp;cm
+
+Haz un dibujo con lo que se sabe: el ángulo recto en $C$, los $41^\circ$ en $A$ y los 20&nbsp;cm en la hipotenusa, frente a $C$. Los dos ángulos
+agudos suman $90^\circ$:
+
+$$
+\begin{aligned}
+B &= 90^\circ - 41^\circ \\
+&= 49^\circ
+\end{aligned}
+$$
+
+El lado $a$ está frente a $A$, y se conoce la hipotenusa. La relación que tiene a los dos es el seno:
+
+$$
+\begin{aligned}
+\operatorname{sen} 41^\circ &= \frac{a}{20} \\[6pt]
+a &= 20\operatorname{sen} 41^\circ && \text{se multiplica por 20} \\
+&\approx 13.12
+\end{aligned}
+$$
+
+El lado $b$ es el cateto adyacente a $A$: se usa el coseno.
+
+$$
+\begin{aligned}
+\cos 41^\circ &= \frac{b}{20} \\[6pt]
+b &= 20\cos 41^\circ \\
+&\approx 15.09
+\end{aligned}
+$$
+
+**Comprobación por el tamaño.** La hipotenusa es el más largo de los tres lados. De los catetos, $b$ es más largo que $a$, y está frente a $B$, que es
+mayor que $A$.
+:::
+
+::: {.error-comun}
+Calcular en modo de radianes:
+
+$$
+\begin{aligned}
+a &= 20\operatorname{sen} 41 && \text{Incorrecto: sin el signo de grados, 41 son radianes} \\
+&\approx -3.172
+\end{aligned}
+$$
+
+Una longitud no es negativa: el signo avisa. El ángulo está en grados, y la calculadora también tiene que estarlo:
+
+$$
+\begin{aligned}
+a &= 20\operatorname{sen} 41^\circ \\
+&\approx 13.12
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Resuelve el triángulo rectángulo $ABC$, con el ángulo recto en $C$, si $A = 67^\circ$ y $c = 9$&nbsp;cm.
+
+::: {.guiado}
+$B =$ [$23^\circ$]{.casilla}, $a \approx$ [$9\operatorname{sen} 67^\circ \approx 8.285$]{.casilla}&nbsp;cm y $b \approx$
+[$9\cos 67^\circ \approx 3.517$]{.casilla}&nbsp;cm
+
+::: {.paso}
+La ecuación que da el lado $a$ es
+
+- $\cos 67^\circ = \frac{a}{9}$
+
+  El coseno lleva el cateto adyacente a $A$, que es $b$. El lado $a$ está frente a $A$.
+
+- $\tan 67^\circ = \frac{a}{9}$
+
+  La tangente divide entre el cateto adyacente, y 9&nbsp;cm es la hipotenusa.
+
+- [$\operatorname{sen} 67^\circ = \frac{a}{9}$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $B = 23^\circ$, $a = 9\operatorname{sen} 67^\circ \approx 8.285$&nbsp;cm y $b = 9\cos 67^\circ \approx 3.517$&nbsp;cm
+
+Haz un dibujo con lo que se sabe: el ángulo recto en $C$, los $67^\circ$ en $A$ y los 9&nbsp;cm en la hipotenusa, frente a $C$. Los dos ángulos agudos
+suman $90^\circ$:
+
+$$
+\begin{aligned}
+B &= 90^\circ - 67^\circ \\
+&= 23^\circ
+\end{aligned}
+$$
+
+El lado $a$ está frente a $A$, y se conoce la hipotenusa. La relación que tiene a los dos es el seno:
+
+$$
+\begin{aligned}
+\operatorname{sen} 67^\circ &= \frac{a}{9} \\[6pt]
+a &= 9\operatorname{sen} 67^\circ && \text{se multiplica por 9} \\
+&\approx 8.285
+\end{aligned}
+$$
+
+El lado $b$ es el cateto adyacente a $A$: se usa el coseno.
+
+$$
+\begin{aligned}
+\cos 67^\circ &= \frac{b}{9} \\[6pt]
+b &= 9\cos 67^\circ \\
+&\approx 3.517
+\end{aligned}
+$$
+
+**Comprobación por el tamaño.** La hipotenusa es el más largo de los tres lados. De los catetos, $a$ es más largo que $b$, y está frente a $A$, que es
+mayor que $B$.
+:::
+::::
+
+:::: {.variante}
+Resuelve el triángulo rectángulo $ABC$, con el ángulo recto en $C$, si $A = 23^\circ$ y $c = 150$&nbsp;cm.
+
+::: {.guiado}
+$B =$ [$67^\circ$]{.casilla}, $a \approx$ [$150\operatorname{sen} 23^\circ \approx 58.61$]{.casilla}&nbsp;cm y $b \approx$
+[$150\cos 23^\circ \approx 138.1$]{.casilla}&nbsp;cm
+
+::: {.paso}
+La ecuación que da el lado $a$ es
+
+- $\cos 23^\circ = \frac{a}{150}$
+
+  El coseno lleva el cateto adyacente a $A$, que es $b$. El lado $a$ está frente a $A$.
+
+- [$\operatorname{sen} 23^\circ = \frac{a}{150}$]{.correcta}
+
+- $\tan 23^\circ = \frac{a}{150}$
+
+  La tangente divide entre el cateto adyacente, y 150&nbsp;cm es la hipotenusa.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $B = 67^\circ$, $a = 150\operatorname{sen} 23^\circ \approx 58.61$&nbsp;cm y $b = 150\cos 23^\circ \approx 138.1$&nbsp;cm
+
+Haz un dibujo con lo que se sabe: el ángulo recto en $C$, los $23^\circ$ en $A$ y los 150&nbsp;cm en la hipotenusa, frente a $C$. Los dos ángulos
+agudos suman $90^\circ$:
+
+$$
+\begin{aligned}
+B &= 90^\circ - 23^\circ \\
+&= 67^\circ
+\end{aligned}
+$$
+
+El lado $a$ está frente a $A$, y se conoce la hipotenusa. La relación que tiene a los dos es el seno:
+
+$$
+\begin{aligned}
+\operatorname{sen} 23^\circ &= \frac{a}{150} \\[6pt]
+a &= 150\operatorname{sen} 23^\circ && \text{se multiplica por 150} \\
+&\approx 58.61
+\end{aligned}
+$$
+
+El lado $b$ es el cateto adyacente a $A$: se usa el coseno.
+
+$$
+\begin{aligned}
+\cos 23^\circ &= \frac{b}{150} \\[6pt]
+b &= 150\cos 23^\circ \\
+&\approx 138.1
+\end{aligned}
+$$
+
+**Comprobación por el tamaño.** La hipotenusa es el más largo de los tres lados. De los catetos, $b$ es más largo que $a$, y está frente a $B$, que es
+mayor que $A$.
+:::
+::::
+:::::
+
+#### Ejercicio 10 (Intermedio)
+
+Resuelve el triángulo rectángulo $ABC$, con el ángulo recto en $C$:
+
+**(a)** $A = 38^\circ$ y $b = 15$&nbsp;cm
+
+**(b)** $A = 71^\circ$ y $a = 24$&nbsp;cm
+
+**(c)** $B = \frac{\pi}{9}$, en radianes, y $a = 5$&nbsp;cm
+
+**(d)** Sin calculadora: $A = 60^\circ$ y $b = 4$&nbsp;cm
+
+::: {.solucion}
+**Respuesta:**
+
+- **(a)** $B = 52^\circ$, $a = 15\tan 38^\circ \approx 11.72$&nbsp;cm, $c = \frac{15}{\cos 38^\circ} \approx 19.04$&nbsp;cm
+
+- **(b)** $B = 19^\circ$, $b = \frac{24}{\tan 71^\circ} \approx 8.264$&nbsp;cm, $c = \frac{24}{\operatorname{sen} 71^\circ} \approx 25.38$&nbsp;cm
+
+- **(c)** $A = \frac{7\pi}{18}$, $b = 5\tan \frac{\pi}{9} \approx 1.820$&nbsp;cm, $c = \dfrac{5}{\cos \frac{\pi}{9}} \approx 5.321$&nbsp;cm
+
+- **(d)** $B = 30^\circ$, $a = 4\sqrt{3}$&nbsp;cm, $c = 8$&nbsp;cm
+
+**(a)** $B = 90^\circ - 38^\circ = 52^\circ$. Visto desde $A$, el lado conocido, $b$, es el cateto adyacente. La tangente tiene a $a$ y a $b$:
+
+$$
+\begin{aligned}
+\tan 38^\circ &= \frac{a}{15} \\[6pt]
+a &= 15\tan 38^\circ \\
+&\approx 11.72
+\end{aligned}
+$$
+
+El coseno tiene a $b$ y a $c$. Aquí lo que se busca está en el denominador, y al despejarlo se divide:
+
+$$
+\begin{aligned}
+\cos 38^\circ &= \frac{15}{c} \\[6pt]
+c &= \frac{15}{\cos 38^\circ} \\[6pt]
+&\approx 19.04
+\end{aligned}
+$$
+
+**(b)** $B = 90^\circ - 71^\circ = 19^\circ$. Ahora el lado conocido, $a$, es el cateto opuesto a $A$, y los dos que se buscan quedan en el
+denominador:
+
+$$
+\begin{aligned}
+\tan 71^\circ &= \frac{24}{b} \\[6pt]
+b &= \frac{24}{\tan 71^\circ} \\[6pt]
+&\approx 8.264
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\operatorname{sen} 71^\circ &= \frac{24}{c} \\[6pt]
+c &= \frac{24}{\operatorname{sen} 71^\circ} \\[6pt]
+&\approx 25.38
+\end{aligned}
+$$
+
+El error típico es escribir $b = a\tan A$, como si el lado conocido fuera el adyacente. Daría un $b$ más largo que $a$, y $b$ está frente al ángulo
+menor.
+
+**(c)** En radianes, los dos ángulos agudos suman $\frac{\pi}{2}$:
+
+$$
+\begin{aligned}
+A &= \frac{\pi}{2} - \frac{\pi}{9} \\[6pt]
+&= \frac{7\pi}{18}
+\end{aligned}
+$$
+
+El ángulo dado es $B$. Visto desde $B$, el lado $a$ es el cateto adyacente y $b$ es el opuesto. La calculadora va en modo de radianes:
+
+$$
+\begin{aligned}
+\tan \frac{\pi}{9} &= \frac{b}{5} \\[6pt]
+b &= 5\tan \frac{\pi}{9} \\[6pt]
+&\approx 1.820
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\cos \frac{\pi}{9} &= \frac{5}{c} \\[6pt]
+c &= \frac{5}{\cos \frac{\pi}{9}} \\[6pt]
+&\approx 5.321
+\end{aligned}
+$$
+
+**(d)** $B = 90^\circ - 60^\circ = 30^\circ$. Con los [valores exactos](l18_concept_trig_triangulo_rectangulo.qmd#c2-especiales) de la tangente y del
+coseno de $60^\circ$:
+
+$$
+\begin{aligned}
+a &= 4\tan 60^\circ \\
+&= 4\sqrt{3}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+c &= \frac{4}{\cos 60^\circ} \\[6pt]
+&= \frac{4}{1/2} \\[6pt]
+&= 8
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 11 (Avanzado)
+
+Un polígono con $n$ lados iguales tiene sus vértices en una circunferencia de radio 10&nbsp;cm.
+
+**(a)** Con $n = 6$, dibuja los radios a dos vértices seguidos y la altura, desde el centro, del triángulo que forman. Halla un lado del hexágono,
+exacto.
+
+**(b)** Halla el perímetro con $n = 12$.
+
+**(c)** Escribe el perímetro $P$ con $n$ y un radio $r$.
+
+**(d)** Halla el perímetro con $n = 100$. ¿Qué es más largo, ese perímetro o la circunferencia? ¿Es así para todo $n$? ¿Por qué?
+
+::: {.solucion title="Pista"}
+Para (a), la altura divide en dos partes iguales el ángulo del centro y el lado. Cada mitad es un triángulo rectángulo con hipotenusa $r$.
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+- **(a)** $10$&nbsp;cm
+
+- **(b)** $240\operatorname{sen} 15^\circ \approx 62.12$&nbsp;cm
+
+- **(c)** $P = 2nr\operatorname{sen} \frac{180^\circ}{n}$
+
+- **(d)** $2000\operatorname{sen} 1.8^\circ \approx 62.82$&nbsp;cm. La circunferencia es más larga, y lo es para todo $n$.
+
+![Los dos radios, la altura y una de las mitades, en el hexágono.](assets/l18_exercises_ej11.svg){#fig-l18-ej11 width="100%" fig-alt="Un hexágono negro con sus seis vértices en una circunferencia gris. Desde el centro salen dos radios, rotulados r, a los dos vértices de arriba. Entre ellos, una línea azul vertical va del centro al punto medio del lado de arriba, donde hay un ángulo recto. La mitad de la derecha es un triángulo rectángulo: la mitad del lado, roja y rotulada a, está frente al ángulo de 30 grados del centro; la línea azul es el cateto adyacente; el radio, negro y grueso, es la hipotenusa."}
+
+**(a)** Los seis ángulos del centro son iguales: cada uno mide $\frac{360^\circ}{6} = 60^\circ$. El triángulo tiene dos lados iguales, los radios, y
+por eso su altura parte en dos el ángulo y el lado. En una mitad, el ángulo del centro mide $30^\circ$, la hipotenusa es el radio y el cateto
+opuesto, $a$, es medio lado:
+
+$$
+\begin{aligned}
+a &= 10\operatorname{sen} 30^\circ \\
+&= 5
+\end{aligned}
+$$
+
+El lado entero es el doble:
+
+$$
+\begin{aligned}
+2 \cdot 5 &= 10
+\end{aligned}
+$$
+
+**(b)** El ángulo del centro mide $\frac{360^\circ}{12} = 30^\circ$, y su mitad, $15^\circ$. Un lado es $2 \cdot 10\operatorname{sen} 15^\circ$, y hay
+12:
+
+$$
+\begin{aligned}
+P &= 12 \cdot 2 \cdot 10\operatorname{sen} 15^\circ \\
+&= 240\operatorname{sen} 15^\circ \\
+&\approx 62.12
+\end{aligned}
+$$
+
+El ángulo que va en el seno es el de la mitad. El ángulo entero, $30^\circ$, es del triángulo que forman los dos radios, y ese no es rectángulo.
+
+**(c)** Son los mismos pasos con letras. La mitad del ángulo del centro es $\frac{360^\circ}{2n} = \frac{180^\circ}{n}$, medio lado es
+$r\operatorname{sen} \frac{180^\circ}{n}$, y hay $2n$ medios lados:
+
+$$
+P = 2nr\operatorname{sen} \frac{180^\circ}{n}
+$$
+
+**(d)** La mitad del ángulo es $\frac{180^\circ}{100} = 1.8^\circ$:
+
+$$
+\begin{aligned}
+P &= 2 \cdot 100 \cdot 10\operatorname{sen} 1.8^\circ \\
+&= 2000\operatorname{sen} 1.8^\circ \\
+&\approx 62.82
+\end{aligned}
+$$
+
+La circunferencia mide
+
+$$
+\begin{aligned}
+2\pi \cdot 10 &= 20\pi \\
+&\approx 62.83
+\end{aligned}
+$$
+
+Es un poco más larga que el perímetro, y lo es para todo $n$. Cada lado es el segmento recto entre dos vértices, y es más corto que el arco de
+circunferencia que los une. El perímetro es la suma de los $n$ lados, y la circunferencia, la de los $n$ arcos.
+:::
+
+## Situaciones {#sec-situaciones}
+
+Practica aquí la [sección 4 de la página de conceptos](l18_concept_trig_triangulo_rectangulo.qmd#c4-vision): los ángulos de elevación y de depresión, y
+los problemas con dos triángulos que comparten un lado.
+
+#### Ejercicio 12 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Desde un punto del suelo llano, a 18&nbsp;m del pie de un farol vertical, la punta del farol se ve con un ángulo de elevación de $50^\circ$. ¿Qué
+altura tiene el farol, y cuánto mide la línea de visión?
+
+::: {.guiado}
+Redondeadas, la altura es de [$18\tan 50^\circ \approx 21.45$]{.casilla}&nbsp;m y la línea de visión mide
+[$\frac{18}{\cos 50^\circ} \approx 28.00$]{.casilla}&nbsp;m
+
+::: {.paso}
+Para hallar la altura, la distancia de 18&nbsp;m se multiplica por
+
+- $\operatorname{sen} 50^\circ$
+
+  El seno lleva la hipotenusa, que es la línea de visión. Los 18&nbsp;m van por el suelo: son un cateto.
+
+- [$\tan 50^\circ$]{.correcta}
+
+- $\cos 50^\circ$
+
+  El coseno junta la distancia con la línea de visión. La altura no está en él.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** la altura es $18\tan 50^\circ \approx 21.45$&nbsp;m y la línea de visión mide $\frac{18}{\cos 50^\circ} \approx 28.00$&nbsp;m
+
+Haz un dibujo: el ángulo recto está al pie del farol, y el de $50^\circ$, en el punto del suelo, entre el suelo y la línea de visión. Visto desde ahí,
+la altura $h$ es el cateto opuesto, los 18&nbsp;m son el adyacente y la línea de visión, $v$, es la hipotenusa.
+
+La tangente tiene a $h$ y a los 18&nbsp;m:
+
+$$
+\begin{aligned}
+\tan 50^\circ &= \frac{h}{18} \\[6pt]
+h &= 18\tan 50^\circ \\
+&\approx 21.45
+\end{aligned}
+$$
+
+El coseno tiene a los 18&nbsp;m y a $v$:
+
+$$
+\begin{aligned}
+\cos 50^\circ &= \frac{18}{v} \\[6pt]
+v &= \frac{18}{\cos 50^\circ} \\[6pt]
+&\approx 28.00
+\end{aligned}
+$$
+
+**Comprobación por el tamaño.** La línea de visión es la más larga. El ángulo pasa de $45^\circ$, y la altura es mayor que la distancia.
+:::
+
+::: {.error-comun}
+Usar el seno con la distancia por el suelo:
+
+$$
+\begin{aligned}
+h &= 18\operatorname{sen} 50^\circ && \text{Incorrecto: los 18 m no son la hipotenusa} \\
+&\approx 13.79
+\end{aligned}
+$$
+
+La distancia va por el suelo y es el cateto adyacente. La relación de los dos catetos es la tangente:
+
+$$
+\begin{aligned}
+h &= 18\tan 50^\circ \\
+&\approx 21.45
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Desde un punto del suelo llano, a 45&nbsp;m del pie de un campanario vertical, la punta del campanario se ve con un ángulo de elevación de $27^\circ$.
+¿Qué altura tiene el campanario, y cuánto mide la línea de visión?
+
+::: {.guiado}
+Redondeadas, la altura es de [$45\tan 27^\circ \approx 22.93$]{.casilla}&nbsp;m y la línea de visión mide
+[$\frac{45}{\cos 27^\circ} \approx 50.50$]{.casilla}&nbsp;m
+
+::: {.paso}
+Para hallar la altura, la distancia de 45&nbsp;m se multiplica por
+
+- [$\tan 27^\circ$]{.correcta}
+
+- $\operatorname{sen} 27^\circ$
+
+  El seno lleva la hipotenusa, que es la línea de visión. Los 45&nbsp;m van por el suelo: son un cateto.
+
+- $\cos 27^\circ$
+
+  El coseno junta la distancia con la línea de visión. La altura no está en él.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** la altura es $45\tan 27^\circ \approx 22.93$&nbsp;m y la línea de visión mide $\frac{45}{\cos 27^\circ} \approx 50.50$&nbsp;m
+
+Haz un dibujo: el ángulo recto está al pie del campanario, y el de $27^\circ$, en el punto del suelo, entre el suelo y la línea de visión. Visto desde
+ahí, la altura $h$ es el cateto opuesto, los 45&nbsp;m son el adyacente y la línea de visión, $v$, es la hipotenusa.
+
+La tangente tiene a $h$ y a los 45&nbsp;m:
+
+$$
+\begin{aligned}
+\tan 27^\circ &= \frac{h}{45} \\[6pt]
+h &= 45\tan 27^\circ \\
+&\approx 22.93
+\end{aligned}
+$$
+
+El coseno tiene a los 45&nbsp;m y a $v$:
+
+$$
+\begin{aligned}
+\cos 27^\circ &= \frac{45}{v} \\[6pt]
+v &= \frac{45}{\cos 27^\circ} \\[6pt]
+&\approx 50.50
+\end{aligned}
+$$
+
+**Comprobación por el tamaño.** La línea de visión es la más larga. El ángulo no llega a $45^\circ$, y la altura es menor que la distancia.
+:::
+::::
+
+:::: {.variante}
+Desde un punto del suelo llano, a 120&nbsp;m del pie de una antena vertical, la punta de la antena se ve con un ángulo de elevación de $14^\circ$. ¿Qué
+altura tiene la antena, y cuánto mide la línea de visión?
+
+::: {.guiado}
+Redondeadas, la altura es de [$120\tan 14^\circ \approx 29.92$]{.casilla}&nbsp;m y la línea de visión mide
+[$\frac{120}{\cos 14^\circ} \approx 123.7$]{.casilla}&nbsp;m
+
+::: {.paso}
+Para hallar la altura, la distancia de 120&nbsp;m se multiplica por
+
+- $\operatorname{sen} 14^\circ$
+
+  El seno lleva la hipotenusa, que es la línea de visión. Los 120&nbsp;m van por el suelo: son un cateto.
+
+- $\cos 14^\circ$
+
+  El coseno junta la distancia con la línea de visión. La altura no está en él.
+
+- [$\tan 14^\circ$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** la altura es $120\tan 14^\circ \approx 29.92$&nbsp;m y la línea de visión mide $\frac{120}{\cos 14^\circ} \approx 123.7$&nbsp;m
+
+Haz un dibujo: el ángulo recto está al pie de la antena, y el de $14^\circ$, en el punto del suelo, entre el suelo y la línea de visión. Visto desde
+ahí, la altura $h$ es el cateto opuesto, los 120&nbsp;m son el adyacente y la línea de visión, $v$, es la hipotenusa.
+
+La tangente tiene a $h$ y a los 120&nbsp;m:
+
+$$
+\begin{aligned}
+\tan 14^\circ &= \frac{h}{120} \\[6pt]
+h &= 120\tan 14^\circ \\
+&\approx 29.92
+\end{aligned}
+$$
+
+El coseno tiene a los 120&nbsp;m y a $v$:
+
+$$
+\begin{aligned}
+\cos 14^\circ &= \frac{120}{v} \\[6pt]
+v &= \frac{120}{\cos 14^\circ} \\[6pt]
+&\approx 123.7
+\end{aligned}
+$$
+
+**Comprobación por el tamaño.** La línea de visión es la más larga. El ángulo no llega a $45^\circ$, y la altura es menor que la distancia.
+:::
+::::
+:::::
+
+#### Ejercicio 13 (Intermedio)
+
+El cable de una tirolesa va en línea recta de una plataforma a otra, sobre un terreno llano. Las plataformas están a 35&nbsp;m y a 5&nbsp;m del suelo.
+Desde la más alta, la más baja se ve con un ángulo de depresión de $12^\circ$.
+
+![La tirolesa.](assets/l18_exercises_ej13.svg){#fig-l18-ej13 width="100%" fig-alt="Dos plataformas sobre un suelo llano: la de la izquierda, a 35 metros de altura; la de la derecha, a 5 metros. Un cable negro recto baja de la primera a la segunda. Desde la plataforma alta sale una horizontal gris de rayas, y entre ella y el cable se marca un ángulo de 12 grados. Un letrero dice que el dibujo no está a escala."}
+
+**(a)** ¿Cuánto mide el cable?
+
+**(b)** ¿A qué distancia, por el suelo, está una plataforma de la otra?
+
+**(c)** Una norma pide que, por cada metro que baja, el cable avance al menos 5&nbsp;m por el suelo. ¿La cumple esta tirolesa? Di con qué relación del
+ángulo lo decides.
+
+**(d)** Con las mismas alturas, ¿cuál es la menor distancia por el suelo que permite la norma?
+
+::: {.solucion}
+**Respuesta:** (a) $\frac{30}{\operatorname{sen} 12^\circ} \approx 144.3$&nbsp;m. (b) $\frac{30}{\tan 12^\circ} \approx 141.1$&nbsp;m. (c) No la cumple;
+se decide con la tangente o con la cotangente. (d) $150$&nbsp;m.
+
+**(a)** El triángulo está entre la horizontal de la plataforma alta y el cable. Su ángulo es el de depresión, $12^\circ$. El cateto opuesto es lo que
+baja el cable, que es la diferencia de las dos alturas, no los 35&nbsp;m:
+
+$$
+\begin{aligned}
+35 - 5 &= 30
+\end{aligned}
+$$
+
+El cable, $c$, es la hipotenusa:
+
+$$
+\begin{aligned}
+\operatorname{sen} 12^\circ &= \frac{30}{c} \\[6pt]
+c &= \frac{30}{\operatorname{sen} 12^\circ} \\[6pt]
+&\approx 144.3
+\end{aligned}
+$$
+
+**(b)** La distancia por el suelo, $x$, es igual al cateto adyacente:
+
+$$
+\begin{aligned}
+\tan 12^\circ &= \frac{30}{x} \\[6pt]
+x &= \frac{30}{\tan 12^\circ} \\[6pt]
+&\approx 141.1
+\end{aligned}
+$$
+
+**(c)** La tangente dice cuántos metros baja el cable por cada metro que avanza:
+
+$$
+\begin{aligned}
+\tan 12^\circ &\approx 0.2126
+\end{aligned}
+$$
+
+Si por cada metro que baja avanza al menos 5&nbsp;m, por cada metro que avanza baja a lo más
+
+$$
+\begin{aligned}
+\frac{1}{5} &= 0.2
+\end{aligned}
+$$
+
+Esta baja más: no cumple la norma. La cotangente da el mismo veredicto. Dice cuánto avanza el cable por cada metro que baja, y tendría que ser al menos 5:
+
+$$
+\begin{aligned}
+\cot 12^\circ &= \frac{1}{\tan 12^\circ} \\[6pt]
+&\approx 4.705
+\end{aligned}
+$$
+
+**(d)** Baja 30&nbsp;m, y por cada uno tiene que avanzar al menos 5&nbsp;m:
+
+$$
+\begin{aligned}
+5 \cdot 30 &= 150
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 14 (Intermedio)
+
+Dos vigas rectas sostienen un techo de dos aguas. Empiezan al mismo nivel, una a cada lado, y se juntan arriba. La viga izquierda mide 6&nbsp;m y forma
+un ángulo de $25^\circ$ con la horizontal; la derecha forma uno de $40^\circ$.
+
+![Las dos vigas del techo.](assets/l18_exercises_ej14.svg){#fig-l18-ej14 width="100%" fig-alt="Dos vigas negras suben desde los extremos de una línea horizontal azul y se juntan arriba. La de la izquierda mide 6 metros y forma un ángulo de 25 grados con la horizontal. La de la derecha es más corta y forma un ángulo de 40 grados."}
+
+**(a)** ¿A qué altura, sobre el nivel donde empiezan las vigas, está el punto donde se juntan?
+
+**(b)** ¿Cuánto mide la viga derecha?
+
+**(c)** ¿Qué distancia hay entre los dos puntos donde empiezan las vigas?
+
+::: {.solucion title="Pista"}
+Para (b), dibuja la altura desde el punto más alto: forma dos triángulos rectángulos.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $6\operatorname{sen} 25^\circ \approx 2.536$&nbsp;m. (b)
+$\frac{6\operatorname{sen} 25^\circ}{\operatorname{sen} 40^\circ} \approx 3.945$&nbsp;m. (c)
+$6\cos 25^\circ + \frac{6\operatorname{sen} 25^\circ}{\tan 40^\circ} \approx 8.460$&nbsp;m
+
+**(a)** La altura, $h$, es un lado de los dos triángulos. En el de la izquierda está frente a los $25^\circ$, y la viga de 6&nbsp;m es la hipotenusa:
+
+$$
+\begin{aligned}
+h &= 6\operatorname{sen} 25^\circ \\
+&\approx 2.536
+\end{aligned}
+$$
+
+**(b)** En el triángulo de la derecha, $h$ está frente a los $40^\circ$ y la viga, $c$, es la hipotenusa. La altura sigue como
+$6\operatorname{sen} 25^\circ$, sin redondear:
+
+$$
+\begin{aligned}
+\operatorname{sen} 40^\circ &= \frac{6\operatorname{sen} 25^\circ}{c} \\[6pt]
+c &= \frac{6\operatorname{sen} 25^\circ}{\operatorname{sen} 40^\circ} \\[6pt]
+&\approx 3.945
+\end{aligned}
+$$
+
+**(c)** La distancia tiene dos partes, una en cada triángulo. La de la izquierda es $6\cos 25^\circ$. La de la derecha, $x$, es el cateto adyacente a
+los $40^\circ$: de $\tan 40^\circ = \frac{h}{x}$ sale $x = \frac{h}{\tan 40^\circ}$. La suma, con $h$ como $6\operatorname{sen} 25^\circ$:
+
+$$
+\begin{aligned}
+6\cos 25^\circ + \frac{6\operatorname{sen} 25^\circ}{\tan 40^\circ} &\approx 8.460
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (c), al hallar la distancia, multiplicar la altura por la tangente de $40^\circ$ en lugar de dividirla:
+
+$$
+\begin{aligned}
+&6\cos 25^\circ + 6\operatorname{sen} 25^\circ \cdot \tan 40^\circ && \text{Incorrecto: la parte que se busca está abajo} \\
+&\approx 7.566
+\end{aligned}
+$$
+
+La tangente es la altura entre la parte que se busca, así que al despejar se divide:
+
+$$
+\begin{aligned}
+6\cos 25^\circ + \frac{6\operatorname{sen} 25^\circ}{\tan 40^\circ} &\approx 8.460
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 15 (Avanzado)
+
+Una peña sale del mar y no se puede llegar a ella. Desde un punto de la playa, al nivel del mar, su punto más alto se ve con un ángulo de elevación de
+$40^\circ$. Desde otro punto, 50&nbsp;m más atrás en la misma línea, se ve con uno de $25^\circ$.
+
+![La peña y los dos puntos desde donde se mira.](assets/l18_exercises_ej15.svg){#fig-l18-ej15 width="100%" fig-alt="Una peña gris a la derecha, con su altura h marcada por una línea roja de rayas que baja hasta el nivel del mar. A la izquierda, sobre una línea horizontal azul, hay dos puntos separados por 50 metros. Desde el más lejano, una línea de visión sube a la cima con un ángulo de 25 grados; desde el más cercano, otra sube con uno de 40 grados. La distancia del punto cercano al pie de la altura lleva la letra x."}
+
+**(a)** Llama $x$ a la distancia del punto más cercano al pie de la altura, y $h$ a la altura. Escribe $h$ de dos maneras.
+
+**(b)** Halla $x$ y $h$.
+
+**(c)** Ahora hay $d$ metros entre los dos puntos. El ángulo de elevación es $\beta$ desde el más cercano y $\alpha$ desde el más lejano: aquí son
+ángulos de dos triángulos diferentes. Escribe una fórmula para $h$.
+
+**(d)** ¿Por qué $\beta$ tiene que ser mayor que $\alpha$? ¿Qué dice la fórmula si son iguales?
+
+::: {.solucion title="Pista"}
+Para (b), iguala las dos expresiones de $h$: queda una ecuación con $x$ solamente.
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+- **(a)** $h = x\tan 40^\circ$ y $h = (x + 50)\tan 25^\circ$
+
+- **(b)** $x \approx 62.54$&nbsp;m y $h \approx 52.48$&nbsp;m
+
+- **(c)** $h = \dfrac{d\tan \alpha \tan \beta}{\tan \beta - \tan \alpha}$
+
+- **(d)** La misma altura, desde más cerca, da una tangente mayor. Si fueran iguales, el denominador sería 0.
+
+**(a)** La altura es el cateto opuesto en los dos triángulos. El adyacente es $x$ en el pequeño y $x + 50$ en el grande. De cada tangente se despeja
+$h$: $h = x\tan 40^\circ$ y $h = (x + 50)\tan 25^\circ$.
+
+**(b)** Las dos expresiones son la misma altura:
+
+$$
+\begin{aligned}
+x\tan 40^\circ &= (x + 50)\tan 25^\circ \\
+x\tan 40^\circ - x\tan 25^\circ &= 50\tan 25^\circ && \text{los términos con } x \text{, a un lado} \\
+x\left(\tan 40^\circ - \tan 25^\circ\right) &= 50\tan 25^\circ && \text{factor común} \\
+x &= \frac{50\tan 25^\circ}{\tan 40^\circ - \tan 25^\circ} \\[6pt]
+&\approx 62.54
+\end{aligned}
+$$
+
+La altura es $x\tan 40^\circ$, con la expresión de $x$:
+
+$$
+\begin{aligned}
+h &= \frac{50\tan 25^\circ \tan 40^\circ}{\tan 40^\circ - \tan 25^\circ} \\[6pt]
+&\approx 52.48
+\end{aligned}
+$$
+
+**(c)** Son los mismos pasos, con $d$ en lugar de 50, $\beta$ en lugar de $40^\circ$ y $\alpha$ en lugar de $25^\circ$. La distancia queda
+$x = \frac{d\tan \alpha}{\tan \beta - \tan \alpha}$, y al multiplicarla por $\tan \beta$:
+
+$$
+h = \frac{d\tan \alpha \tan \beta}{\tan \beta - \tan \alpha}
+$$
+
+**(d)** Las dos tangentes tienen arriba la misma altura, y la de $\beta$ tiene abajo una distancia más corta: es mayor. Como la tangente de un ángulo
+agudo crece con el ángulo, $\beta$ es mayor que $\alpha$.
+
+Si fueran iguales, el denominador $\tan \beta - \tan \alpha$ sería 0, y la fórmula no daría ninguna altura. Es lo que tiene que pasar: desde dos
+distancias diferentes, en la misma línea y del mismo lado, una cima más alta que el nivel del mar no se ve con el mismo ángulo.
+:::
+
+::: {.error-comun}
+En (b), tomar los 50&nbsp;m como el cateto entero:
+
+$$
+\begin{aligned}
+h &= 50\tan 25^\circ && \text{Incorrecto: el cateto mide } x + 50 \text{ metros} \\
+&\approx 23.32
+\end{aligned}
+$$
+
+Los 50&nbsp;m son solo la distancia entre los dos puntos. Falta lo que hay del punto cercano al pie de la altura:
+
+$$
+\begin{aligned}
+h &= (x + 50)\tan 25^\circ
+\end{aligned}
+$$
+:::
+
+## Juicio {#sec-juicio}
+
+Estos dos ejercicios usan toda la lección: decidir con números si una medida sirve, y decidir si una afirmación es verdadera.
+
+#### Ejercicio 16 (Avanzado)
+
+La altura del asta de una bandera se mide desde el suelo, que es llano, en tres lugares. Las distancias son exactas. El ángulo se lee con un teléfono, en
+grados enteros, y puede fallar hasta en un grado, de más o de menos.
+
+| Lugar | Distancia al pie del asta (m) | Ángulo de elevación |
+|:---|:---:|:---:|
+| Cerca | 6 | $74^\circ$ |
+| En el medio | 20 | $46^\circ$ |
+| Lejos | 60 | $19^\circ$ |
+
+**(a)** Halla la altura con la medida de cada lugar.
+
+**(b)** Para cada lugar, hállala con un grado menos y con un grado más.
+
+**(c)** Ana dice: "cuanto más cerca, mejor". Beto dice: "cuanto más lejos, mejor". ¿Tiene razón alguno de los dos, en estas tres medidas?
+
+**(d)** Para cambiar la cuerda, alguien alquila una grúa que llega a 21.6&nbsp;m. Con cada una de las tres medidas, ¿se puede estar seguro de que llega a
+la punta?
+
+**(e)** Con la tangente y la distancia, explica las diferencias que encontraste en (b). ¿Qué ángulo de elevación buscarías para medir?
+
+::: {.solucion title="Pista"}
+Para (d): con cada medida, ¿cuál es la mayor altura que puede tener el asta?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $20.92$&nbsp;m, $20.71$&nbsp;m y $20.66$&nbsp;m. (b) Cerca, $19.63$&nbsp;m y $22.39$&nbsp;m; en el medio, $20$&nbsp;m y
+$21.45$&nbsp;m; lejos, $19.50$&nbsp;m y $21.84$&nbsp;m. (c) Ninguno: la mejor es la del medio. (d) Cerca, no; en el medio, sí; lejos, no. (e) Uno cerca
+de $45^\circ$.
+
+**(a)** La altura es la distancia por la tangente del ángulo:
+
+$$
+\begin{aligned}
+6\tan 74^\circ &\approx 20.92 && \text{cerca} \\
+20\tan 46^\circ &\approx 20.71 && \text{en el medio} \\
+60\tan 19^\circ &\approx 20.66 && \text{lejos}
+\end{aligned}
+$$
+
+**(b)** Con un grado menos:
+
+$$
+\begin{aligned}
+6\tan 73^\circ &\approx 19.63 && \text{cerca} \\
+20\tan 45^\circ &= 20 && \text{en el medio} \\
+60\tan 18^\circ &\approx 19.50 && \text{lejos}
+\end{aligned}
+$$
+
+Con un grado más:
+
+$$
+\begin{aligned}
+6\tan 75^\circ &\approx 22.39 && \text{cerca} \\
+20\tan 47^\circ &\approx 21.45 && \text{en el medio} \\
+60\tan 20^\circ &\approx 21.84 && \text{lejos}
+\end{aligned}
+$$
+
+**(c)** Lo que hay de la altura menor a la mayor, calculado con las expresiones:
+
+$$
+\begin{aligned}
+6\tan 75^\circ - 6\tan 73^\circ &\approx 2.767 && \text{cerca} \\
+20\tan 47^\circ - 20\tan 45^\circ &\approx 1.447 && \text{en el medio} \\
+60\tan 20^\circ - 60\tan 18^\circ &\approx 2.343 && \text{lejos}
+\end{aligned}
+$$
+
+Ninguno de los dos tiene razón. La medida del medio es la que menos cambia con un grado, y no es ni la más cercana ni la más lejana.
+
+**(d)** La tangente crece con el ángulo, así que la mayor altura posible es la de un grado más. Con la medida de cerca puede ser de $22.39$&nbsp;m, y con
+la de lejos, de $21.84$&nbsp;m: las dos pasan de 21.6&nbsp;m, y no se puede estar seguro. Con la del medio es a lo más de $21.45$&nbsp;m, y la grúa llega.
+
+Comparar la grúa solo con las alturas de (a) daría "sí" en los tres lugares. Lo que cuenta es la mayor altura posible, no la que se leyó.
+
+**(e)** La altura es la distancia por la tangente, y cada factor pesa en un lugar diferente. Cerca, el ángulo está próximo a $90^\circ$, donde un grado
+cambia mucho la tangente. Lejos, la tangente cambia poco, pero ese cambio se multiplica por una distancia grande. Un ángulo cerca de $45^\circ$ evita los
+dos extremos.
+:::
+
+#### Ejercicio 17 (Intermedio)
+
+Di si cada afirmación es verdadera o falsa, y por qué.
+
+**(1)** El seno de un ángulo agudo siempre es menor que 1.
+
+**(2)** Si un ángulo agudo se duplica, su seno se duplica.
+
+**(3)** Si $\tan \theta = \frac{2}{5}$ en un triángulo rectángulo, sus catetos miden 2 y 5.
+
+**(4)** $\operatorname{sen} 25^\circ = \cos 65^\circ$.
+
+**(5)** Si desde un punto de un techo se ve un carro con un ángulo de depresión de $21^\circ$, desde el carro ese punto del techo se ve con un ángulo de
+elevación de $21^\circ$.
+
+**(6)** Con un ángulo agudo y uno cualquiera de los lados se puede resolver un triángulo rectángulo.
+
+**(7)** Con sus dos ángulos agudos se puede resolver un triángulo rectángulo.
+
+**(8)** La tangente de un ángulo agudo siempre es menor que 1.
+
+::: {.solucion}
+**Respuesta:** (1) Verdadera. (2) Falsa. (3) Falsa. (4) Verdadera. (5) Verdadera. (6) Verdadera. (7) Falsa. (8)&nbsp;Falsa.
+
+**(1) Verdadera.** El seno es el cateto opuesto entre la hipotenusa, y el cateto es más corto.
+
+**(2) Falsa.** Un ejemplo basta: el seno de $30^\circ$ es $\frac{1}{2}$, y el de $60^\circ$ es $\frac{\sqrt{3}}{2}$, que no es el doble. El seno crece con
+el ángulo, pero no en proporción.
+
+**(3) Falsa.** La tangente dice el cociente de los catetos, no su tamaño. También puede ser un triángulo con catetos 8 y 20:
+
+$$
+\begin{aligned}
+\frac{8}{20} &= \frac{2}{5}
+\end{aligned}
+$$
+
+**(4) Verdadera.** $25^\circ + 65^\circ = 90^\circ$: son los dos ángulos agudos de un mismo triángulo rectángulo. El cateto opuesto a uno es el adyacente
+al otro, y la hipotenusa es la misma.
+
+**(5) Verdadera.** La horizontal del techo y la del carro son paralelas, y la línea de visión las corta a las dos: forma con ellas ángulos iguales.
+
+**(6) Verdadera.** El otro ángulo agudo sale de una resta. Cada uno de los otros dos lados está en una relación con el lado conocido, y de ahí se despeja.
+
+**(7) Falsa.** Hay triángulos rectángulos de todos los tamaños con esos dos ángulos. Para resolver uno hace falta al menos una longitud.
+
+**(8) Falsa.** La tangente de $45^\circ$ es 1, y de ahí en adelante es mayor. Por ejemplo, la de $60^\circ$ es $\sqrt{3}$. Es menor que 1 solo si el
+ángulo mide menos de $45^\circ$.
+:::
+
+## Casos especiales y errores comunes {#sec-casos}
+
+La página de conceptos tiene [otros cuatro errores](l18_concept_trig_triangulo_rectangulo.qmd#errores-comunes). Estos son diferentes.
+
+::: {.error-comun}
+**Redondear la relación demasiado pronto.** Un globo está a 200&nbsp;m de altura y se ve con un ángulo de elevación de $6^\circ$. ¿A qué distancia, por el
+suelo llano, está el punto que queda justo debajo? La tangente es $\tan 6^\circ \approx 0.1051$, y alguien escribe $0.11$:
+
+$$
+\begin{aligned}
+\frac{200}{\tan 6^\circ} &= \frac{200}{0.11} && \text{Incorrecto: la tangente se redondeó antes de dividir} \\[6pt]
+&\approx 1818
+\end{aligned}
+$$
+
+La expresión se deja entera y se redondea una sola vez, al final:
+
+$$
+\begin{aligned}
+\frac{200}{\tan 6^\circ} &\approx 1903
+\end{aligned}
+$$
+
+El punto está a unos 1903&nbsp;m. El redondeo de la tangente movió la respuesta más de 80&nbsp;m.
+:::
+
+::: {.error-comun}
+**Usar las relaciones en un triángulo sin ángulo recto.** Un triángulo equilátero tiene lados de 4&nbsp;cm y ángulos de $60^\circ$. Alguien divide un lado
+entre otro:
+
+$$
+\begin{aligned}
+\operatorname{sen} 60^\circ &= \frac{4}{4} && \text{Incorrecto: en ese triángulo no hay hipotenusa} \\[6pt]
+&= 1
+\end{aligned}
+$$
+
+Las relaciones son cocientes de los lados de un triángulo rectángulo. La altura del equilátero forma uno, con catetos de 2&nbsp;cm (medio lado) y
+$2\sqrt{3}$&nbsp;cm (la altura), e hipotenusa de 4&nbsp;cm:
+
+$$
+\begin{aligned}
+\operatorname{sen} 60^\circ &= \frac{2\sqrt{3}}{4} \\[6pt]
+&= \frac{\sqrt{3}}{2}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Aceptar un triángulo que no existe.** Alguien busca un ángulo agudo con este seno, y dibuja un cateto opuesto de 5 y una hipotenusa de 4:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= \frac{5}{4} && \text{Incorrecto: ningún cateto es más largo que la hipotenusa}
+\end{aligned}
+$$
+
+Ese triángulo no se puede dibujar, y ningún ángulo tiene ese seno. Antes de seguir, mira el cociente: el seno y el coseno de un ángulo agudo siempre son
+menores que 1. El número $\frac{5}{4}$ sí puede ser una cosecante, con la hipotenusa arriba, y entonces
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= \frac{\text{opuesto}}{\text{hipotenusa}} \\[6pt]
+&= \frac{4}{5}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Tomar la hipotenusa por el cateto adyacente.** Los dos lados tocan al ángulo, y es fácil confundirlos. En el
+[triángulo de catetos 20 y 21](l18_concept_trig_triangulo_rectangulo.qmd#c1-relaciones), con hipotenusa 29, el ángulo $\alpha$ está frente a 20:
+
+$$
+\begin{aligned}
+\tan \alpha &= \frac{20}{29} && \text{Incorrecto: 29 es la hipotenusa, y ese cociente es el seno}
+\end{aligned}
+$$
+
+Busca primero la hipotenusa, que está frente al ángulo recto. El otro lado que toca a $\alpha$ es el cateto adyacente:
+
+$$
+\begin{aligned}
+\tan \alpha &= \frac{\text{opuesto}}{\text{adyacente}} \\[6pt]
+&= \frac{20}{21}
+\end{aligned}
+$$
+:::

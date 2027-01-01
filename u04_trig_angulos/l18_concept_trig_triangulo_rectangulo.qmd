@@ -1,0 +1,611 @@
+---
+title: "Trigonometría del triángulo rectángulo"
+unit: "D"
+lesson: 18
+type: concept
+tags: [triángulo rectángulo, triángulos semejantes, relaciones trigonométricas, ángulos especiales, resolver un triángulo, ángulo de elevación, ángulo de depresión]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Objetivos de aprendizaje
+
+Al terminar esta lección podrás:
+
+- **Explicar** (a) por qué las seis relaciones de un ángulo agudo no dependen del tamaño del triángulo rectángulo; (b) por qué son las funciones de la L12, con el triángulo dentro de una circunferencia. *(Comprender)*
+- **Hallar** las seis relaciones de un ángulo agudo (a) a partir de dos lados del triángulo; (b) a partir de una de ellas. *(Aplicar)*
+- **Evaluar** las relaciones de un ángulo agudo (a) de forma exacta, para $30^\circ$, $45^\circ$ y $60^\circ$; (b) con la calculadora, en grados o en radianes. *(Aplicar)*
+- **Resolver** un triángulo rectángulo a partir de un ángulo agudo y (a) la hipotenusa; (b) un cateto. *(Aplicar)*
+- **Resolver** problemas con un ángulo de elevación, un ángulo de depresión u otra inclinación, (a) con un triángulo rectángulo; (b) con dos que tienen un lado en común. *(Aplicar)*
+- **Juzgar** (a) afirmaciones sobre las relaciones y sobre los triángulos rectángulos; (b) si un diseño o una medición cumple un criterio, y decir qué lo cumpliría. *(Evaluar)*
+
+> **Dónde encaja:** La [L17](l17_concept_medida_angular.qmd) midió los ángulos, en grados y en radianes.
+> Esta lección usa un ángulo y una longitud que se pueden medir para hallar otra que no se puede.
+
+> **Práctica:** [Ejercicios resueltos](l18_exercises_trig_triangulo_rectangulo.qmd)
+
+> **En clase y después.** La clase recorre Por qué importa y las secciones de la 1 a la 4. Lo
+> marcado **Para leer después** amplía la lección. Los errores comunes, la pregunta frecuente y los
+> ejercicios son para repasar.
+
+## Por qué importa {#por-que-importa}
+
+Estás en la orilla de un río y quieres saber cuánto mide de ancho, pero no lo puedes cruzar. En la otra orilla, justo frente a ti, hay un árbol. Caminas 30&nbsp;m por la orilla, que es recta, y miras el árbol otra vez. La línea que va de ti al árbol forma con la orilla un ángulo de $52^\circ$.
+
+![El río visto desde arriba: lo que se puede medir desde una orilla.](assets/l18_rio.svg){#fig-l18-rio width="100%" fig-alt="Un río visto desde arriba, entre dos orillas paralelas. En la orilla de arriba hay un árbol. En la de abajo, justo frente al árbol, está el inicio, con un ángulo recto marcado. Desde el inicio se caminan 30 metros hacia la derecha por la orilla. Desde allí, una línea llega al árbol y forma con la orilla un ángulo de 52 grados. El ancho del río, del inicio al árbol, tiene un signo de pregunta."}
+
+Dos preguntas:
+
+1. ¿Cuánto mide de ancho el río? Tienes una hoja de papel, una regla y un transportador.
+2. ¿Y sin medir en un dibujo?
+
+La [sección 1](#c1-semejantes) contesta la primera, y la [sección 3](#c3-cateto), la segunda.
+
+## 1. Seis cocientes
+
+[]{#c1-lados}**Los lados tienen nombre.** Un **triángulo rectángulo** tiene un **ángulo recto**, de $90^\circ$. Los tres ángulos de un triángulo suman $180^\circ$, así que los otros dos suman $90^\circ$. Cada uno de esos dos mide más de $0^\circ$ y menos de $90^\circ$: son **ángulos agudos**.
+
+La **hipotenusa** es el lado que está frente al ángulo recto. Es el más largo de los tres. Los otros dos lados son los catetos, y su nombre depende del ángulo agudo desde el que se miran:
+
+- el **cateto opuesto** a un ángulo agudo es el que está frente a ese ángulo;
+- el **cateto adyacente** a un ángulo agudo es el que forma ese ángulo junto con la hipotenusa.
+
+![El mismo triángulo, visto desde cada uno de sus ángulos agudos.](assets/l18_lados.svg){#fig-l18-lados width="100%" fig-alt="El mismo triángulo rectángulo dos veces. El ángulo alfa está abajo a la izquierda, el ángulo recto abajo a la derecha y el ángulo beta arriba. A la izquierda, visto desde alfa: el lado vertical, en rojo, es el cateto opuesto, y el horizontal, en azul, es el cateto adyacente. A la derecha, visto desde beta: el lado horizontal, en rojo, es el cateto opuesto, y el vertical, en azul, es el cateto adyacente. En los dos, el lado inclinado, en negro, es la hipotenusa."}
+
+Visto desde el otro ángulo agudo, cada cateto cambia de nombre. La hipotenusa conserva el suyo.
+
+Dos lados dan el tercero, por el **teorema de Pitágoras**. Si $a$ y $b$ son los catetos y $c$ es la hipotenusa,
+
+$$
+a^2 + b^2 = c^2
+$$
+
+En el triángulo de la figura, el cateto opuesto a $\alpha$ mide 20&nbsp;cm y el opuesto a $\beta$ mide 21&nbsp;cm. La hipotenusa, en centímetros, es
+
+$$
+c = \sqrt{20^2 + 21^2} = \sqrt{841} = 29
+$$
+
+### Un triángulo de papel {#c1-semejantes}
+
+La primera pregunta del río se contesta con un dibujo. En la hoja, traza con el transportador un triángulo rectángulo que tenga un ángulo de $52^\circ$, del tamaño que quieras. Luego mide sus catetos con la regla. En este, el lado que representa la orilla mide 5&nbsp;cm y el otro mide 6.4&nbsp;cm.
+
+![El triángulo del papel y el del río tienen los mismos ángulos.](assets/l18_semejantes.svg){#fig-l18-semejantes width="100%" fig-alt="Dos triángulos rectángulos de la misma forma, uno pequeño a la izquierda, que dice en el papel, y uno más grande a la derecha, que dice en el río. En los dos, el ángulo marcado, abajo a la derecha, es de 52 grados. En el del papel, el cateto adyacente, en azul, mide 5 centímetros, y el opuesto, en rojo, 6.4 centímetros. En el del río, el adyacente mide 30 metros y el opuesto tiene un signo de pregunta."}
+
+¿Qué tiene que ver el papel con el río? Si dos triángulos rectángulos tienen un ángulo agudo igual, tienen iguales los tres ángulos. La geometría dice que entonces son **semejantes**: los lados de uno son los del otro multiplicados por un mismo número $n$. Por eso, al dividir un lado entre otro,
+
+$$
+\frac{n \cdot \text{opuesto}}{n \cdot \text{adyacente}} = \frac{\text{opuesto}}{\text{adyacente}}
+$$
+
+El número $n$ está arriba y abajo, y se cancela. El cociente de dos lados es el mismo en los dos triángulos.
+
+**El río.** En el papel, el cociente del lado opuesto entre el adyacente es
+
+$$
+\frac{6.4}{5} = 1.28
+$$
+
+En el río es el mismo. El ancho, en metros, es ese cociente por lo que caminaste:
+
+$$
+30 \cdot 1.28 = 38.4
+$$
+
+El río mide unos 38.4&nbsp;m de ancho. Esa es la respuesta a la primera pregunta, y es tan exacta como la regla y el transportador. El triángulo del río es 600&nbsp;veces el del papel: 30&nbsp;m son 3000&nbsp;cm, y $5 \cdot 600 = 3000$. Pero el cociente es el mismo.
+
+Si el cociente depende solo del ángulo, se puede conocer de una vez por todas, sin medir en un dibujo. Merece un nombre.
+
+### Las seis relaciones {#c1-relaciones}
+
+Con los tres lados de un triángulo rectángulo se forman seis cocientes. Son las **relaciones trigonométricas** de un ángulo agudo $\theta$ (también se llaman razones trigonométricas). El seno es el cateto opuesto entre la hipotenusa; el coseno es el adyacente entre la hipotenusa, y la tangente es el opuesto entre el adyacente. Las otras tres son los mismos cocientes al revés:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= \frac{\text{opuesto}}{\text{hipotenusa}} & \quad \cos \theta &= \frac{\text{adyacente}}{\text{hipotenusa}} & \quad \tan \theta &= \frac{\text{opuesto}}{\text{adyacente}} \\[12pt]
+\csc \theta &= \frac{\text{hipotenusa}}{\text{opuesto}} & \quad \sec \theta &= \frac{\text{hipotenusa}}{\text{adyacente}} & \quad \cot \theta &= \frac{\text{adyacente}}{\text{opuesto}}
+\end{aligned}
+$$
+
+Cada una de abajo es la recíproca de la que tiene encima: $\csc$ de $\operatorname{sen}$, $\sec$ de $\cos$ y $\cot$ de $\tan$. Los nombres son los de [las funciones de la L12](../u03_trig_numeros_reales/l12_concept_funciones_trig_reales.qmd#c1-nombres), y la [sección 2](#c2-circulo) dice por qué.
+
+::: {.callout-note title="Dependen del ángulo, no del tamaño"}
+Dos triángulos rectángulos con un mismo ángulo agudo $\theta$ son semejantes, así que dan los mismos seis cocientes.
+:::
+
+La hipotenusa es el lado más largo. Por eso el seno y el coseno de un ángulo agudo son menores que 1.
+
+**Un ejemplo.** En el triángulo de catetos 20 y 21 e hipotenusa 29, el cateto opuesto a $\alpha$ es 20 y el adyacente es 21. Desde $\beta$ es al revés. Los seis cocientes de cada uno:
+
+| Ángulo | $\operatorname{sen}$ | $\cos$ | $\tan$ | $\csc$ | $\sec$ | $\cot$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| $\alpha$ | $\dfrac{20}{29}$ | $\dfrac{21}{29}$ | $\dfrac{20}{21}$ | $\dfrac{29}{20}$ | $\dfrac{29}{21}$ | $\dfrac{21}{20}$ |
+| $\beta$ | $\dfrac{21}{29}$ | $\dfrac{20}{29}$ | $\dfrac{21}{20}$ | $\dfrac{29}{21}$ | $\dfrac{29}{20}$ | $\dfrac{20}{21}$ |
+
+Son los mismos seis números, intercambiados, porque el cateto opuesto a un ángulo agudo es el adyacente al otro. Así pasa en todo triángulo rectángulo: si $\alpha + \beta = 90^\circ$,
+
+$$
+\operatorname{sen} \beta = \cos \alpha \qquad \tan \beta = \cot \alpha \qquad \sec \beta = \csc \alpha
+$$
+
+y lo mismo con $\alpha$ y $\beta$ intercambiados.
+
+### De una, las otras cinco {#c1-una}
+
+Una relación es un cociente de dos lados. Para hallar las otras cinco, traza un triángulo rectángulo con esos dos lados, halla el tercero con el teorema de Pitágoras y lee los demás cocientes.
+
+**Un ejemplo.** El coseno de un ángulo agudo $\theta$ es $\frac{5}{8}$. El coseno es el adyacente entre la hipotenusa, así que sirve un triángulo con adyacente 5 e hipotenusa 8.
+
+![Un triángulo en el que $\cos \theta = \frac{5}{8}$.](assets/l18_una.svg){#fig-l18-una width="100%" fig-alt="Un triángulo rectángulo con el ángulo theta marcado abajo a la izquierda y el ángulo recto abajo a la derecha. El cateto adyacente a theta, horizontal y en azul, mide 5. La hipotenusa, en negro, mide 8. El cateto opuesto, vertical y en rojo, mide raíz de 39."}
+
+La hipotenusa ya se conoce. Por eso los cuadrados se restan, y el cateto opuesto es
+
+$$
+\sqrt{8^2 - 5^2} = \sqrt{39}
+$$
+
+Con 5, 8 y $\sqrt{39}$ se leen las seis:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= \frac{\sqrt{39}}{8} \\[6pt]
+\cos \theta &= \frac{5}{8} \\[6pt]
+\tan \theta &= \frac{\sqrt{39}}{5} \\[6pt]
+\csc \theta &= \frac{8}{\sqrt{39}} = \frac{8\sqrt{39}}{39} \\[12pt]
+\sec \theta &= \frac{8}{5} \\[6pt]
+\cot \theta &= \frac{5}{\sqrt{39}} = \frac{5\sqrt{39}}{39}
+\end{aligned}
+$$
+
+El coseno no dice que los lados midan 5 y 8. Dice cuál es su cociente. Con los lados el doble de largos, 10, 16 y $2\sqrt{39}$, cada cociente es el mismo. Si en otro triángulo rectángulo el cateto adyacente a un ángulo agudo, entre la hipotenusa, también es $\frac{5}{8}$, esos dos lados miden $5n$ y $8n$ para algún número $n$, y el teorema de Pitágoras da $n\sqrt{39}$ para el tercero. Es el mismo triángulo en otro tamaño: ese ángulo es igual a $\theta$ y tiene las mismas seis relaciones.
+
+## 2. Las funciones de la L12, otra vez
+
+[]{#c2-circulo}**El triángulo dentro de la circunferencia.** En la [L12](../u03_trig_numeros_reales/l12_concept_funciones_trig_reales.qmd#c1-nombres), el seno era la $y$ de un punto. Aquí es un cociente de lados. Es el mismo seno.
+
+Para verlo, pon el ángulo agudo $\theta$ en [posición normal](l17_concept_medida_angular.qmd#c2-normal), con el cateto adyacente en el eje $x$ y la hipotenusa, de longitud $c$, en el lado terminal.
+
+![Dos triángulos con el mismo ángulo: uno de hipotenusa 1 y otro de hipotenusa $c$.](assets/l18_circulo.svg){#fig-l18-circulo width="100%" fig-alt="El primer cuadrante, con un arco de circunferencia de radio 1 y otro de radio c, más grande, los dos con centro en el origen. Un lado terminal forma el ángulo theta con el eje x y corta los dos arcos. Desde cada punto de corte baja un cateto rojo hasta el eje x. El triángulo pequeño tiene hipotenusa 1; su cateto sobre el eje, en azul, dice coseno de theta, y su cateto vertical, en rojo, dice seno de theta. El triángulo grande tiene hipotenusa c, y el extremo de su hipotenusa es el punto c coseno de theta, c seno de theta."}
+
+El extremo de la hipotenusa está en la circunferencia de radio $c$ con centro en el origen. La L12 halló [las coordenadas de un punto así](../u03_trig_numeros_reales/l12_concept_funciones_trig_reales.qmd#c5-laguna): son $\left(c\cos \theta, c\operatorname{sen} \theta\right)$. Las dos son positivas, porque el lado terminal de un ángulo agudo está en el primer cuadrante. Y esas coordenadas son los catetos: el adyacente mide $c\cos \theta$ y el opuesto mide $c\operatorname{sen} \theta$. Entonces
+
+$$
+\frac{\text{opuesto}}{\text{hipotenusa}} = \frac{c\operatorname{sen} \theta}{c} = \operatorname{sen} \theta
+$$
+
+A la izquierda está el seno de esta lección, y a la derecha, el de la L12. Con los otros cinco cocientes pasa lo mismo: $c$ se cancela y queda la función de la L12. Por ejemplo, entre los dos catetos:
+
+$$
+\frac{\text{opuesto}}{\text{adyacente}} = \frac{c\operatorname{sen} \theta}{c\cos \theta} = \tan \theta
+$$
+
+Que $c$ se cancele dice otra vez que el tamaño no cuenta. Y si $c = 1$, los catetos son el coseno y el seno mismos.
+
+En la L12, $\theta$ es un número: la medida del ángulo en radianes. Así, $\operatorname{sen} 30^\circ$ es el seno del ángulo de $30^\circ$, que mide $\frac{\pi}{6}$&nbsp;radianes:
+
+$$
+\operatorname{sen} 30^\circ = \operatorname{sen} \frac{\pi}{6}
+$$
+
+Por eso la tabla y las identidades de la L12 sirven también aquí.
+
+### Dos triángulos que conviene recordar {#c2-especiales}
+
+Los valores exactos de $30^\circ$, $45^\circ$ y $60^\circ$ no hay que memorizarlos. Se leen de dos triángulos.
+
+![Medio cuadrado y medio triángulo equilátero.](assets/l18_especiales.svg){#fig-l18-especiales width="100%" fig-alt="A la izquierda, un cuadrado cortado por su diagonal. La mitad de abajo es un triángulo rectángulo con dos catetos de 1, uno azul y otro rojo, una hipotenusa negra de raíz de 2 y dos ángulos de 45 grados. A la derecha, un triángulo equilátero cortado por su altura. La mitad derecha es un triángulo rectángulo con un ángulo de 30 grados arriba y uno de 60 grados abajo a la derecha. El cateto opuesto al de 30 grados, en rojo, mide 1; el adyacente, que es la altura, en azul, mide raíz de 3, y la hipotenusa, en negro, mide 2."}
+
+- **Medio cuadrado.** La diagonal corta un cuadrado de lado 1 en dos triángulos rectángulos. Cada uno tiene dos catetos de 1 y dos ángulos de $45^\circ$.
+- **Medio triángulo equilátero.** Sus lados miden 2 y sus ángulos, $60^\circ$. La altura corta por la mitad la base y el ángulo de arriba. Queda un cateto de 1 frente a un ángulo de $30^\circ$, y una hipotenusa de 2.
+
+El teorema de Pitágoras da el lado que falta en cada uno. La hipotenusa de medio cuadrado es
+
+$$
+\sqrt{1^2 + 1^2} = \sqrt{2}
+$$
+
+y el otro cateto de medio triángulo equilátero, que está frente a $60^\circ$, es
+
+$$
+\sqrt{2^2 - 1^2} = \sqrt{3}
+$$
+
+Ahora se lee. Desde $30^\circ$, el opuesto es 1, el adyacente es $\sqrt{3}$ y la hipotenusa es 2. Desde $60^\circ$, los catetos se cambian. Por ejemplo,
+
+$$
+\tan 30^\circ = \frac{1}{\sqrt{3}} = \frac{\sqrt{3}}{3}
+$$
+
+Los seis valores de cada ángulo:
+
+| Grados | Radianes | $\operatorname{sen}$ | $\cos$ | $\tan$ | $\csc$ | $\sec$ | $\cot$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| $30^\circ$ | $\dfrac{\pi}{6}$ | $\dfrac{1}{2}$ | $\dfrac{\sqrt{3}}{2}$ | $\dfrac{\sqrt{3}}{3}$ | $2$ | $\dfrac{2\sqrt{3}}{3}$ | $\sqrt{3}$ |
+| $45^\circ$ | $\dfrac{\pi}{4}$ | $\dfrac{\sqrt{2}}{2}$ | $\dfrac{\sqrt{2}}{2}$ | $1$ | $\sqrt{2}$ | $\sqrt{2}$ | $1$ |
+| $60^\circ$ | $\dfrac{\pi}{3}$ | $\dfrac{\sqrt{3}}{2}$ | $\dfrac{1}{2}$ | $\sqrt{3}$ | $\dfrac{2\sqrt{3}}{3}$ | $2$ | $\dfrac{\sqrt{3}}{3}$ |
+
+Son los de [la tabla de la L12](../u03_trig_numeros_reales/l12_concept_funciones_trig_reales.qmd#c1-tabla). La L11 sacó los de $30^\circ$ y $60^\circ$ de [un hexágono](../u03_trig_numeros_reales/l11_concept_circulo_unitario.qmd#c3-hexagono), y los de $45^\circ$, de una simetría.
+
+**Un ejemplo.** Un triángulo rectángulo tiene un ángulo de $30^\circ$ y una hipotenusa de 22&nbsp;cm. Sus catetos, en centímetros, salen del seno y del coseno. El opuesto a $30^\circ$ es
+
+$$
+22\operatorname{sen} 30^\circ = 22 \cdot \frac{1}{2} = 11
+$$
+
+y el adyacente es
+
+$$
+22\cos 30^\circ = 22 \cdot \frac{\sqrt{3}}{2} = 11\sqrt{3} \approx 19.05
+$$
+
+El primero es exacto. El segundo tiene un valor exacto, $11\sqrt{3}$, y uno redondeado. Los resultados redondeados se dan aquí con 4 cifras significativas.
+
+### Con la calculadora, en el modo del ángulo {#c2-calculadora}
+
+Para otros ángulos está la calculadora, [como en la L12](../u03_trig_numeros_reales/l12_concept_funciones_trig_reales.qmd#c3-calculadora): las teclas dan el seno, el coseno y la tangente, y $\csc$, $\sec$ y $\cot$ son sus recíprocos.
+
+Lo nuevo es la unidad. Los ángulos de un triángulo casi siempre vienen en grados, así que la calculadora tiene que estar en [modo de grados](l17_concept_medida_angular.qmd#pregunta-frecuente). Si el ángulo no lleva el signo de grados, está en radianes, y el modo es el de radianes.
+
+::: {.callout-tip title="Una prueba antes de empezar"}
+Escribe 30 y pide el seno. En modo de grados sale 0.5. En modo de radianes sale $-0.9880$.
+:::
+
+La tabla sirve para saber si un resultado es razonable. El seno y la tangente de un ángulo agudo crecen con el ángulo, y el coseno baja: la [L14](../u03_trig_numeros_reales/l14_concept_mas_graficas_trig.qmd#c1-tangente) lo vio para los números entre 0 y $\frac{\pi}{2}$. Por eso, si el ángulo está entre $30^\circ$ y $60^\circ$, la tabla dice entre qué dos valores está el resultado. Para la tangente de un ángulo de más de $60^\circ$ solo da un límite por abajo: es mayor que $\sqrt{3}$.
+
+**Tres ejemplos.**
+
+1. El seno de $35^\circ$, en modo de grados:
+
+    $$
+    \operatorname{sen} 35^\circ \approx 0.5736
+    $$
+
+    Está entre $\operatorname{sen} 30^\circ = \frac{1}{2}$ y $\operatorname{sen} 45^\circ = \frac{\sqrt{2}}{2}$, como debe ser: $\frac{\sqrt{2}}{2}$ es más que 0.7.
+
+2. La secante de $50^\circ$, en modo de grados. Es el recíproco del coseno, que se toma antes de redondear:
+
+    $$
+    \sec 50^\circ = \frac{1}{\cos 50^\circ} \approx 1.556
+    $$
+
+3. El coseno de 0.6. No hay signo de grados, así que va en modo de radianes:
+
+    $$
+    \cos 0.6 \approx 0.8253
+    $$
+
+## 3. Resolver un triángulo rectángulo
+
+[]{#c3-hipotenusa}**Con un ángulo y la hipotenusa.** **Resolver un triángulo** es hallar sus tres lados y sus tres ángulos. Si es rectángulo, basta conocer un ángulo agudo y un lado.
+
+Las letras serán siempre las mismas. Los vértices son $A$, $B$ y $C$, con el ángulo recto en $C$. Cada ángulo se llama como su vértice. Los lados $a$, $b$ y $c$ están frente a $A$, $B$ y $C$, así que $c$ es la hipotenusa.
+
+![Las letras de un triángulo rectángulo. Se conocen $A$ y $c$.](assets/l18_resolver.svg){#fig-l18-resolver width="100%" fig-alt="Un triángulo rectángulo con los vértices A, abajo a la izquierda, B, arriba a la derecha, y C, abajo a la derecha, donde está el ángulo recto. El ángulo A está marcado y mide 35 grados. El lado a, en rojo, está frente a A; el lado b, en azul, está frente a B, y la hipotenusa c, en negro, está frente a C y mide 14 centímetros."}
+
+El orden para resolver:
+
+1. Haz un dibujo con lo que se conoce.
+2. Halla el otro ángulo agudo: $90^\circ$ menos el que se conoce.
+3. Para cada lado que falta, escoge la relación que tiene ese lado y el conocido.
+4. Escribe la ecuación y deja el lado solo.
+5. Usa la calculadora una vez, al final, en el modo del ángulo.
+6. Comprueba: la hipotenusa es el lado más largo, y el cateto más largo está frente al ángulo agudo mayor.
+
+Si se conocen $A$ y $c$, el seno tiene a $a$ y a $c$, y el coseno tiene a $b$ y a $c$:
+
+$$
+\begin{aligned}
+\operatorname{sen} A &= \frac{a}{c} \\[6pt]
+a &= c\operatorname{sen} A
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\cos A &= \frac{b}{c} \\[6pt]
+b &= c\cos A
+\end{aligned}
+$$
+
+**Un ejemplo.** En el triángulo de la figura, $A = 35^\circ$ y $c = 14$&nbsp;cm. El otro ángulo agudo es
+
+$$
+B = 90^\circ - 35^\circ = 55^\circ
+$$
+
+y los catetos, en centímetros, son
+
+$$
+a = 14\operatorname{sen} 35^\circ \approx 8.030
+$$
+
+$$
+b = 14\cos 35^\circ \approx 11.47
+$$
+
+Comprobemos. La suma $a^2 + b^2$ tiene que ser $c^2 = 14^2 = 196$, y con los valores redondeados sale muy cerca. Además, $a$ es el cateto más corto, como debe ser: está frente al ángulo agudo menor.
+
+### Con un ángulo y un cateto {#c3-cateto}
+
+Ahora el lado conocido es un cateto. Para escoger la relación, hazte dos preguntas, mirando desde el ángulo:
+
+- ¿qué lado conozco?
+- ¿qué lado busco?
+
+La relación que tiene esos dos lados es la que sirve. A veces el lado que se busca queda en el denominador. Entonces primero se multiplica por él y luego se divide:
+
+$$
+\begin{aligned}
+\cos A &= \frac{b}{c} \\[6pt]
+c\cos A &= b \\[6pt]
+c &= \frac{b}{\cos A}
+\end{aligned}
+$$
+
+**(1) El río, sin medir en un dibujo.** Desde el ángulo de $52^\circ$, los 30&nbsp;m caminados son el cateto adyacente, y el ancho, $x$, es el opuesto. La relación de los dos es la tangente, y $\tan 52^\circ \approx 1.280$:
+
+$$
+\begin{aligned}
+\tan 52^\circ &= \frac{x}{30} \\[6pt]
+x &= 30\tan 52^\circ \approx 38.40
+\end{aligned}
+$$
+
+El río mide unos 38.40&nbsp;m de ancho. Esa es la respuesta a la segunda pregunta: una tecla y un producto, en lugar de un dibujo.
+
+**(2) Se conoce el adyacente.** En el triángulo $ABC$, $A = 28^\circ$ y $b = 9$&nbsp;cm. Entonces
+
+$$
+B = 90^\circ - 28^\circ = 62^\circ
+$$
+
+El lado $a$ es el opuesto a $A$. Con $b$, que es el adyacente, está en la tangente:
+
+$$
+\begin{aligned}
+\tan 28^\circ &= \frac{a}{9} \\[6pt]
+a &= 9\tan 28^\circ \approx 4.785
+\end{aligned}
+$$
+
+La hipotenusa y el adyacente están en el coseno, y $c$ queda en el denominador:
+
+$$
+\begin{aligned}
+\cos 28^\circ &= \frac{9}{c} \\[6pt]
+c &= \frac{9}{\cos 28^\circ} \approx 10.19
+\end{aligned}
+$$
+
+Los lados miden unos 4.785&nbsp;cm y 10.19&nbsp;cm. La hipotenusa es el más largo de los tres, y $b$, que está frente a $62^\circ$, es más largo que $a$.
+
+**(3) Se conoce el opuesto.** En otro triángulo $ABC$, $A = 64^\circ$ y $a = 17$&nbsp;cm. Entonces
+
+$$
+B = 90^\circ - 64^\circ = 26^\circ
+$$
+
+Los dos lados que faltan quedan en el denominador. Con la tangente sale $b$:
+
+$$
+\begin{aligned}
+\tan 64^\circ &= \frac{17}{b} \\[6pt]
+b &= \frac{17}{\tan 64^\circ} \approx 8.291
+\end{aligned}
+$$
+
+y con el seno sale $c$:
+
+$$
+\begin{aligned}
+\operatorname{sen} 64^\circ &= \frac{17}{c} \\[6pt]
+c &= \frac{17}{\operatorname{sen} 64^\circ} \approx 18.91
+\end{aligned}
+$$
+
+Los lados miden unos 8.291&nbsp;cm y 18.91&nbsp;cm.
+
+## 4. Mirar hacia arriba y hacia abajo
+
+[]{#c4-vision}**Elevación y depresión.** Cuando miras un objeto, la **línea de visión** va de tus ojos al objeto. El ángulo que forma con la horizontal que pasa por tus ojos tiene dos nombres:
+
+- **ángulo de elevación**, si el objeto está más alto que tus ojos;
+- **ángulo de depresión**, si está más bajo.
+
+![A la izquierda, un ángulo de elevación. A la derecha, uno de depresión y el de elevación que es igual a él.](assets/l18_vision.svg){#fig-l18-vision width="100%" fig-alt="Dos dibujos. A la izquierda, los ojos de una persona están a 1.6 metros del suelo y a 25 metros de una pared. Una horizontal azul va de los ojos a la pared; una línea de visión negra sube hasta el borde del techo y forma con la horizontal un ángulo de 32 grados; el pedazo de pared entre la horizontal y el borde está en rojo. A la derecha, un dron está a 60 metros sobre el suelo, y una línea de visión negra baja hasta la entrada, en el suelo. En el dron, el ángulo entre una horizontal gris punteada y la línea de visión es de 24 grados. En la entrada, el ángulo entre el suelo y la línea de visión también es de 24 grados."}
+
+::: {.callout-important title="Desde la horizontal"}
+Los dos ángulos se miden desde la horizontal, no desde la vertical.
+:::
+
+El de depresión tiene una dificultad: está fuera del triángulo que forman la altura, el suelo y la línea de visión. Pero la horizontal de los ojos y el suelo llano son paralelos, así que la línea de visión forma el mismo ángulo con los dos. Visto desde el objeto, el lugar de los ojos tiene un ángulo de elevación igual al de depresión, y ese sí está en el triángulo.
+
+**(1) El techo de la escuela.** Una persona mira el borde del techo de una escuela. Sus ojos están a 1.6&nbsp;m del suelo y a 25&nbsp;m de la pared, y el ángulo de elevación es de $32^\circ$. Desde ese ángulo, los 25&nbsp;m son el cateto adyacente, y lo que sube el techo sobre los ojos es el opuesto. En metros, es
+
+$$
+25\tan 32^\circ \approx 15.62
+$$
+
+Eso se cuenta desde los ojos. Para la altura $h$ sobre el suelo se suma la altura de los ojos:
+
+$$
+h = 1.6 + 25\tan 32^\circ \approx 17.22
+$$
+
+El borde del techo está a unos 17.22&nbsp;m del suelo.
+
+**(2) El dron.** Un dron vuela a 60&nbsp;m sobre un suelo llano y ve la entrada de una vereda con un ángulo de depresión de $24^\circ$. Desde la entrada, el dron se ve con un ángulo de elevación de $24^\circ$. En ese triángulo, los 60&nbsp;m son el cateto opuesto. La distancia por el suelo, $x$, es el adyacente:
+
+$$
+\begin{aligned}
+\tan 24^\circ &= \frac{60}{x} \\[6pt]
+x &= \frac{60}{\tan 24^\circ} \approx 134.8
+\end{aligned}
+$$
+
+La distancia en línea recta, $d$, es la hipotenusa:
+
+$$
+\begin{aligned}
+\operatorname{sen} 24^\circ &= \frac{60}{d} \\[6pt]
+d &= \frac{60}{\operatorname{sen} 24^\circ} \approx 147.5
+\end{aligned}
+$$
+
+La entrada está a unos 134.8&nbsp;m por el suelo y a unos 147.5&nbsp;m en línea recta.
+
+### Dos triángulos con un lado en común {#c4-dos}
+
+A veces, en el triángulo del lado que se busca no se conoce ningún otro lado. Busca entonces un segundo triángulo que tenga un lado en común con él. Resuelve primero ese, y lleva el lado común al otro como expresión, sin redondear.
+
+**Un ejemplo.** De un mismo punto de una torre salen dos cables hasta el suelo llano, uno hacia cada lado. El primero mide 40&nbsp;m y forma con el suelo un ángulo de $58^\circ$. El segundo forma con el suelo un ángulo de $47^\circ$. ¿Cuánto mide el segundo? ¿Qué distancia hay entre los dos anclajes?
+
+![La torre y sus dos cables.](assets/l18_cables.svg){#fig-l18-cables width="100%" fig-alt="Una torre vertical sobre el suelo llano. De un mismo punto de la torre bajan dos cables, uno a cada lado. El de la izquierda mide 40 metros y forma con el suelo un ángulo de 58 grados. El de la derecha forma con el suelo un ángulo de 47 grados y tiene un signo de pregunta. La altura desde el suelo hasta el punto de los cables es una línea punteada con la letra h."}
+
+En el triángulo del segundo cable se conoce un ángulo agudo, pero ningún lado. La altura $h$ está en los dos triángulos. En el primero es el cateto opuesto a $58^\circ$, en metros:
+
+$$
+h = 40\operatorname{sen} 58^\circ \approx 33.92
+$$
+
+En el segundo es el cateto opuesto a $47^\circ$, y el cable, $d$, es la hipotenusa:
+
+$$
+\begin{aligned}
+\operatorname{sen} 47^\circ &= \frac{h}{d} \\[6pt]
+d &= \frac{h}{\operatorname{sen} 47^\circ} = \frac{40\operatorname{sen} 58^\circ}{\operatorname{sen} 47^\circ} \approx 46.38
+\end{aligned}
+$$
+
+El segundo cable mide unos 46.38&nbsp;m. Si $h$ se redondea antes de tiempo a 34&nbsp;m, el cable cambia:
+
+$$
+\frac{34}{\operatorname{sen} 47^\circ} \approx 46.49
+$$
+
+El pie de la torre está entre los dos anclajes, así que la distancia entre ellos es la suma de los dos catetos del suelo. El primero es adyacente a $58^\circ$ y mide $40\cos 58^\circ$. El segundo, $x$, es adyacente a $47^\circ$, y su relación con $h$ es la tangente:
+
+$$
+\begin{aligned}
+\tan 47^\circ &= \frac{h}{x} \\[6pt]
+x &= \frac{h}{\tan 47^\circ}
+\end{aligned}
+$$
+
+La suma, con $h$ como $40\operatorname{sen} 58^\circ$, es
+
+$$
+40\cos 58^\circ + \frac{40\operatorname{sen} 58^\circ}{\tan 47^\circ} \approx 52.83
+$$
+
+Entre los anclajes hay unos 52.83&nbsp;m.
+
+## Para leer después {#leer-despues}
+
+### ¿Cuánto cuesta un grado de más?
+
+Un ángulo se mide, y una medición puede fallar. Si el ángulo del río fuera de un grado más, ¿cuánto cambiaría el ancho? Depende de dónde se mida.
+
+El ancho es lo que se camina por la tangente del ángulo. Compara dos lugares de la misma orilla: uno a 30&nbsp;m del inicio, donde el ángulo es de $52^\circ$, y otro a solo 8&nbsp;m, donde es de $78^\circ$. Con un grado de más, el ancho cambia en
+
+$$
+30\tan 53^\circ - 30\tan 52^\circ \approx 1.413
+$$
+
+$$
+8\tan 79^\circ - 8\tan 78^\circ \approx 3.519
+$$
+
+Todo junto, en metros:
+
+| Caminado | Ángulo | Ancho | Ancho con un grado más | Diferencia |
+|:---:|:---:|:---:|:---:|:---:|
+| 30 | $52^\circ$ | 38.40 | 39.81 | 1.413 |
+| 8 | $78^\circ$ | 37.64 | 41.16 | 3.519 |
+
+Los dos anchos, 38.40 y 37.64, son parecidos, como debe ser: es un solo río, y los ángulos están redondeados a grados enteros. Pero desde el lugar cercano, un grado cambia la respuesta más del doble que desde el otro. La razón está en la tangente: cerca de $90^\circ$ crece muy rápido, y allí un grado la cambia mucho más.
+
+Supón que se quiere el ancho con un error de menos de 2&nbsp;m si el ángulo es de un grado más. ¿Cumple cada lugar?
+
+- Con 30&nbsp;m caminados, **sí:** 1.413 es menos que 2.
+- Con 8&nbsp;m caminados, **no:** 3.519 es más que 2.
+
+De estos dos lugares, el que sirve es el más lejano. El lugar desde donde se mide importa. ¿Será entonces lo mejor caminar muchísimo? El [Ejercicio 16 de la página de ejercicios](l18_exercises_trig_triangulo_rectangulo.qmd#ejercicio-16-avanzado) lo pregunta, con un asta de bandera.
+
+## Errores comunes {#errores-comunes}
+
+1. **El modo equivocado.** En el triángulo con $A = 35^\circ$ y $c = 14$&nbsp;cm, el cateto es $a = 14\operatorname{sen} 35^\circ$. Con la calculadora en modo de radianes sale $-5.995$, y un lado no puede ser negativo. Otras veces sale un número positivo y el error no se nota. La prueba con el seno de 30 lo descubre.
+
+2. **Los catetos cambiados.** En el mismo triángulo, $a = 14\cos 35^\circ \approx 11.47$ es un error: $a$ es el cateto opuesto a $A$, y el coseno usa el adyacente. Lo correcto es $a = 14\operatorname{sen} 35^\circ \approx 8.030$. Lo que lo delata: con 11.47, el cateto que está frente al ángulo agudo menor sería el más largo.
+
+3. **Multiplicar cuando el lado está en el denominador.** Con $A = 28^\circ$ y $b = 9$&nbsp;cm, es un error escribir $c = 9\cos 28^\circ \approx 7.947$. El lado $c$ está en el denominador, así que al despejarlo se divide:
+
+    $$
+    \begin{aligned}
+    \cos 28^\circ &= \frac{9}{c} \\[6pt]
+    c &= \frac{9}{\cos 28^\circ} \approx 10.19
+    \end{aligned}
+    $$
+
+    Lo que lo delata: con 7.947, la hipotenusa sería más corta que un cateto.
+
+4. **La depresión medida desde la vertical.** El dron vuela a 60&nbsp;m y ve la entrada con $24^\circ$ de depresión. Si los $24^\circ$ se ponen entre la altura y la línea de visión, sale $60\tan 24^\circ \approx 26.71$ para la distancia por el suelo. Lo correcto es
+
+    $$
+    \frac{60}{\tan 24^\circ} \approx 134.8
+    $$
+
+    Lo que lo delata: con menos de $45^\circ$ de depresión, la entrada está más lejos por el suelo que lo alto que vuela el dron.
+
+## Pregunta frecuente {#pregunta-frecuente}
+
+**¿Y si conozco dos lados y ningún ángulo agudo?** El teorema de Pitágoras da el tercer lado, y con los tres lados se leen las seis relaciones. Lo que falta es el ángulo.
+
+A veces una de sus relaciones está en la tabla, y la tabla da el ángulo. Por ejemplo, con $a = 6$&nbsp;cm y $c = 12$&nbsp;cm,
+
+$$
+\operatorname{sen} A = \frac{6}{12} = \frac{1}{2}
+$$
+
+Ese es el seno de $30^\circ$, y ningún otro ángulo agudo lo tiene, porque el seno crece con el ángulo. Entonces $A = 30^\circ$ y $B = 60^\circ$. El cateto que falta, en centímetros, es
+
+$$
+b = \sqrt{12^2 - 6^2} = \sqrt{108} = 6\sqrt{3}
+$$
+
+Si $a = 5$&nbsp;cm y $c = 12$&nbsp;cm, en cambio, $\operatorname{sen} A = \frac{5}{12}$, que no está en la tabla. Hay que volver del seno al ángulo. Eso lo hacen [las funciones inversas de la L15](../u03_trig_numeros_reales/l15_concept_funciones_trig_inversas.qmd#c1-seno), y la L20 las usa en triángulos.
+
+## Ejercicios
+
+- En la [página de ejercicios](l18_exercises_trig_triangulo_rectangulo.qmd):
+    - [Las seis relaciones](l18_exercises_trig_triangulo_rectangulo.qmd#sec-relaciones) (Ejercicios 1 a 4): de dos lados a las seis, de una a las demás, triángulos con el mismo ángulo, y tres igualdades y una desigualdad.
+    - [Valores exactos y con la calculadora](l18_exercises_trig_triangulo_rectangulo.qmd#sec-valores) (Ejercicios 5 a 8): los ángulos especiales, el modo del ángulo, y del triángulo al punto.
+    - [Resolver un triángulo](l18_exercises_trig_triangulo_rectangulo.qmd#sec-resolver) (Ejercicios 9 a 11): con la hipotenusa, con un cateto, y un polígono dentro de una circunferencia.
+    - [Situaciones](l18_exercises_trig_triangulo_rectangulo.qmd#sec-situaciones) (Ejercicios 12 a 15): una altura desde el suelo, una tirolesa, un techo de dos aguas, y una peña que no se puede alcanzar.
+    - [Juicio](l18_exercises_trig_triangulo_rectangulo.qmd#sec-juicio) (Ejercicios 16 y 17): desde dónde medir, y ocho afirmaciones.
+    - [Casos especiales y errores comunes](l18_exercises_trig_triangulo_rectangulo.qmd#sec-casos).
+- **Ejercicios del texto:** sección 6.2, impares 1-61.
+
+## Resumen
+
+| Idea | Fórmula | Cuidado |
+|---|---|---|
+| seno y cosecante | $\begin{aligned} \operatorname{sen} \theta &= \dfrac{\text{opuesto}}{\text{hipotenusa}} \\[10pt] \csc \theta &= \dfrac{\text{hipotenusa}}{\text{opuesto}} \end{aligned}$ | opuesto y adyacente cambian con el ángulo |
+| coseno y secante | $\begin{aligned} \cos \theta &= \dfrac{\text{adyacente}}{\text{hipotenusa}} \\[10pt] \sec \theta &= \dfrac{\text{hipotenusa}}{\text{adyacente}} \end{aligned}$ | opuesto y adyacente cambian con el ángulo |
+| tangente y cotangente | $\begin{aligned} \tan \theta &= \dfrac{\text{opuesto}}{\text{adyacente}} \\[10pt] \cot \theta &= \dfrac{\text{adyacente}}{\text{opuesto}} \end{aligned}$ | opuesto y adyacente cambian con el ángulo |
+| ángulos agudos | $A + B = 90^\circ$ | $\operatorname{sen} B = \cos A$ |
+| $30^\circ$, $45^\circ$, $60^\circ$ | lados $1$, $1$, $\sqrt{2}$ y lados $1$, $\sqrt{3}$, $2$ | 1 está frente a $30^\circ$ |
+| un lado que se busca | $a = c\operatorname{sen} A$, $c = \dfrac{b}{\cos A}$ | si está en el denominador, se divide |
+| elevación y depresión | | desde la horizontal |
+
+## Ideas clave
+
+- En un triángulo rectángulo, $\operatorname{sen} \theta$ es el cateto opuesto entre la hipotenusa, $\cos \theta$ es el adyacente entre la hipotenusa y $\tan \theta$ es el opuesto entre el adyacente; $\csc \theta$, $\sec \theta$ y $\cot \theta$ son sus recíprocos. Una sola da las otras cinco: se traza un triángulo que la tenga, y el teorema de Pitágoras da el lado que falta.
+- Las relaciones de un ángulo agudo son las seis funciones de la L12, con el ángulo en radianes o en grados. Los valores de $30^\circ$, $45^\circ$ y $60^\circ$ son exactos y salen de dos triángulos. Para los demás, la calculadora tiene que estar en el modo de la unidad del ángulo.
+- Para resolver un triángulo rectángulo bastan un ángulo agudo y un lado. Se escoge la relación que junta el lado conocido con el que se busca; si el que se busca queda en el denominador, se divide. Al final, la hipotenusa tiene que ser el lado más largo.
+- Los ángulos de elevación y de depresión se miden desde la horizontal, no desde la vertical. El ángulo de depresión con que se ve un punto desde arriba es igual al de elevación con que se ve el lugar de arriba desde ese punto.
+- Las seis relaciones dependen del ángulo, no del tamaño del triángulo: si los tres lados se multiplican por el mismo número, los cocientes no cambian. Por eso un triángulo pequeño en un papel sirve para medir uno que no se puede recorrer.
+
+## Lecturas adicionales
+
+- **Texto del curso:** Stewart, Redlin y Watson, *Precálculo*, sexta edición, sección 6.2 (trigonometría de triángulos rectángulos).
