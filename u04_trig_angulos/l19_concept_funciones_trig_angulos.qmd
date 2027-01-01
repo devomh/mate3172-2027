@@ -1,0 +1,649 @@
+---
+title: "Funciones trigonométricas de ángulos"
+unit: "D"
+lesson: 19
+type: concept
+tags: [lado terminal, ángulo cuadrantal, ángulo de referencia, signos por cuadrante, identidades fundamentales, área de un triángulo, segmento circular]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Objetivos de aprendizaje
+
+Al terminar esta lección podrás:
+
+- **Hallar** las seis funciones de un ángulo (a) a partir de un punto de su lado terminal; (b) si el ángulo es cuadrantal, y decir cuáles no están definidas. *(Aplicar)*
+- **Explicar** (a) por qué los seis valores no dependen del punto del lado terminal; (b) por qué el valor en un ángulo es, salvo el signo, el valor en su ángulo de referencia. *(Comprender)*
+- **Usar** el ángulo de referencia: (a) hallarlo, en grados o en radianes, y hallar los ángulos que lo tienen; (b) hallar con él el valor de una función, con su signo. *(Aplicar)*
+- **Usar** el cuadrante del ángulo para (a) escribir una función en términos de otra; (b) hallar las otras cinco a partir de una. *(Aplicar)*
+- **Hallar** el área (a) de un triángulo a partir de dos lados y el ángulo entre ellos; (b) de un segmento circular. *(Aplicar)*
+- **Juzgar** (a) afirmaciones sobre las funciones de ángulos; (b) si una situación con un ángulo cumple un criterio, y decir qué ángulos lo cumplen. *(Evaluar)*
+
+> **Dónde encaja:** La [L18](l18_concept_trig_triangulo_rectangulo.qmd) halló las seis relaciones de un ángulo agudo con un triángulo rectángulo.
+> Esta lección las lleva a cualquier ángulo, también a los que no caben en un triángulo rectángulo.
+
+> **Práctica:** [Ejercicios resueltos](l19_exercises_funciones_trig_angulos.qmd)
+
+> **En clase y después.** La clase recorre Por qué importa y las secciones de la 1 a la 4. Lo
+> marcado **Para leer después** amplía la lección. Los errores comunes, la pregunta frecuente y los
+> ejercicios son para repasar.
+
+## Por qué importa {#por-que-importa}
+
+Se venden dos terrenos triangulares y llanos. En cada uno, dos cercas salen de la misma esquina: una mide 40&nbsp;m y la otra, 30&nbsp;m. En el primer terreno, las dos cercas forman un ángulo de $50^\circ$. En el segundo, forman uno de $130^\circ$.
+
+![Los dos terrenos, vistos desde arriba y a la misma escala.](assets/l19_terrenos.svg){#fig-l19-terrenos width="100%" fig-alt="Dos triángulos a la misma escala, uno al lado del otro. En los dos, el lado de abajo mide 40 metros, y de su extremo izquierdo sale otro lado de 30 metros. En el de la izquierda, el ángulo entre esos dos lados es de 50 grados. En el de la derecha es de 130 grados, y el lado de 30 metros se inclina hacia la izquierda, hacia afuera."}
+
+Dos preguntas:
+
+1. ¿Cuál de los dos terrenos es más grande?
+2. El ángulo de $50^\circ$ tiene un seno: la L18 lo lee de un triángulo rectángulo. Pero ningún triángulo rectángulo tiene un ángulo de más de $90^\circ$. ¿Qué sería el seno de $130^\circ$? ¿Y serviría para algo?
+
+La [sección 1](#c1-definicion) empieza por la segunda. La [sección 4](#c4-area) vuelve a los terrenos.
+
+## 1. Un punto del lado terminal
+
+[]{#c1-definicion}**Del triángulo al punto.** Pon un ángulo agudo $\theta$ en [posición normal](l17_concept_medida_angular.qmd#c2-normal) y escoge en su lado terminal un punto $P(x, y)$ que no sea el origen. Ese punto forma con el eje $x$ un triángulo rectángulo. Su cateto adyacente a $\theta$ es $x$, su cateto opuesto es $y$, y su hipotenusa es $r$, la distancia de $P$ al origen. Por las [relaciones de la L18](l18_concept_trig_triangulo_rectangulo.qmd#c1-relaciones), el seno de $\theta$ es $\frac{y}{r}$.
+
+Ese cociente no necesita el triángulo. Necesita el punto, y el lado terminal de cualquier ángulo tiene puntos. Por eso el mismo cociente sirve para definir el seno de un ángulo que no es agudo, y lo mismo pasa con las otras cinco funciones.
+
+::: {.callout-note title="Las seis funciones de un ángulo"}
+Sea $\theta$ un ángulo en posición normal. Sea $P(x, y)$ un punto de su lado terminal, distinto del origen, y sea $r = \sqrt{x^2 + y^2}$ su distancia al origen. Entonces
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= \frac{y}{r} \\[6pt]
+\cos \theta &= \frac{x}{r} \\[6pt]
+\tan \theta &= \frac{y}{x} \quad \text{si } x \neq 0 \\[6pt]
+\csc \theta &= \frac{r}{y} \quad \text{si } y \neq 0 \\[6pt]
+\sec \theta &= \frac{r}{x} \quad \text{si } x \neq 0 \\[6pt]
+\cot \theta &= \frac{x}{y} \quad \text{si } y \neq 0
+\end{aligned}
+$$
+:::
+
+Las coordenadas $x$ y $y$ llevan su signo. En cambio, $r$ es una distancia, y es positiva porque $P$ no es el origen. Por eso el seno y el coseno no necesitan condición.
+
+**Un ejemplo.** El lado terminal de $\theta$ pasa por el punto $(-24, 7)$, en el cuadrante II.
+
+![El ángulo $\theta$, el punto $P$ y el triángulo que forma con el eje $x$.](assets/l19_definicion.svg){#fig-l19-definicion width="100%" fig-alt="Un ángulo theta en posición normal. El lado inicial, en negro, está en el eje x positivo. El giro, un arco rojo con flecha, llega hasta el lado terminal, un rayo azul del cuadrante II, poco inclinado. Sobre el rayo está el punto P, de coordenadas menos 24 y 7. Dos líneas punteadas, una vertical de P al eje x y otra por el eje hasta el origen, forman con el rayo un triángulo rectángulo. El pedazo de rayo entre el origen y P dice r."}
+
+La distancia del punto al origen es
+
+$$
+r = \sqrt{(-24)^2 + 7^2} = \sqrt{576 + 49} = \sqrt{625} = 25
+$$
+
+Con $x = -24$, $y = 7$ y $r = 25$ se leen las seis:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= \frac{7}{25} \\[6pt]
+\cos \theta &= \frac{-24}{25} = -\frac{24}{25} \\[6pt]
+\tan \theta &= \frac{7}{-24} = -\frac{7}{24} \\[6pt]
+\csc \theta &= \frac{25}{7} \\[6pt]
+\sec \theta &= \frac{25}{-24} = -\frac{25}{24} \\[6pt]
+\cot \theta &= \frac{-24}{7} = -\frac{24}{7}
+\end{aligned}
+$$
+
+El seno es positivo, porque $y$ es positiva. El coseno es negativo, porque $x$ es negativa.
+
+### ¿Y con otro punto? {#c1-cualquiera}
+
+El lado terminal tiene muchos puntos, y la definición deja escoger uno. ¿Cambian los valores si escoges otro?
+
+Otro punto del mismo lado terminal es $(kx, ky)$, con $k > 0$: está en la misma dirección, más lejos o más cerca. Como $k$ es positivo, $\sqrt{k^2} = k$, y su distancia al origen es
+
+$$
+\sqrt{(kx)^2 + (ky)^2} = \sqrt{k^2(x^2 + y^2)} = k\sqrt{x^2 + y^2}
+$$
+
+Es decir, $kr$. En el seno, $k$ se cancela:
+
+$$
+\frac{ky}{kr} = \frac{y}{r}
+$$
+
+En las otras cinco se cancela igual, porque $x$, $y$ y $r$ quedan las tres multiplicadas por $k$. El valor es del ángulo, no del punto.
+
+![Tres puntos de un mismo lado terminal y sus tres triángulos.](assets/l19_cualquiera.svg){#fig-l19-cualquiera width="100%" fig-alt="Un lado terminal azul en el cuadrante I, con el giro theta en rojo, y la circunferencia unitaria en gris. Sobre el lado terminal hay tres puntos negros. El primero está en la circunferencia y es el punto coseno de theta, seno de theta. Más lejos está el punto x, y, y más lejos todavía el punto kx, ky. De cada uno baja una línea punteada al eje x. Con el lado terminal y el eje forman tres triángulos rectángulos, uno dentro del otro."}
+
+En la figura, los puntos son, del más cercano al origen al más lejano, $(\cos \theta, \operatorname{sen} \theta)$, $(x, y)$ y $(kx, ky)$. Sus tres triángulos tienen el mismo ángulo $\theta$ y los lados en la misma proporción. Por eso cada cociente sale igual en los tres.
+
+**En el ejemplo.** El punto $(-48, 14)$ está en el mismo lado terminal que $(-24, 7)$, el doble de lejos: $k = 2$, y su distancia al origen es 50. El punto a distancia 1 es $\left(-\frac{24}{25}, \frac{7}{25}\right)$, con $k = \frac{1}{25}$. Los tres dan el mismo seno. Con los dos últimos,
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= \frac{14}{50} = \frac{7}{25} \\[6pt]
+\operatorname{sen} \theta &= \frac{7/25}{1} = \frac{7}{25}
+\end{aligned}
+$$
+
+**El punto a distancia 1.** Con $k = \frac{1}{r}$, el punto $(kx, ky)$ es $\left(\frac{x}{r}, \frac{y}{r}\right)$, es decir, $(\cos \theta, \operatorname{sen} \theta)$. Está en la circunferencia unitaria. Con $\theta$ en radianes, es el punto terminal del número $\theta$, así que estas funciones son [las de la L12](../u03_trig_numeros_reales/l12_concept_funciones_trig_reales.qmd#c1-nombres). Sus signos, sus dominios y sus identidades sirven aquí.
+
+**Ángulos coterminales.** Dos [ángulos coterminales](l17_concept_medida_angular.qmd#c2-coterminal) comparten el lado terminal, y con él sus puntos. Por eso tienen los mismos seis valores.
+
+### Cuando el lado terminal está en un eje {#c1-ejes}
+
+Un **ángulo cuadrantal** es el que tiene su lado terminal en un eje. Ahí una coordenada de $P$ es 0, y solo una, porque $P$ no es el origen. Las dos funciones que dividen entre esa coordenada no están definidas:
+
+- en el eje $y$, $x = 0$, y no están definidas $\tan$ ni $\sec$;
+- en el eje $x$, $y = 0$, y no están definidas $\csc$ ni $\cot$.
+
+Aquí no hay triángulo, y no hace falta una tabla. Toma el punto del lado terminal que está a distancia 1 y lee los seis cocientes con $r = 1$.
+
+**Dos ejemplos.** El lado terminal de $270^\circ$ baja por el eje $y$: su punto a distancia 1 es $(0, -1)$. El ángulo de $540^\circ$ es una vuelta más que uno de $180^\circ$:
+
+$$
+540^\circ - 360^\circ = 180^\circ
+$$
+
+Su lado terminal está en el lado negativo del eje $x$, y su punto es $(-1, 0)$.
+
+| Función | Cociente | $270^\circ$, con $(0, -1)$ | $540^\circ$, con $(-1, 0)$ |
+|---|---|---|---|
+| $\operatorname{sen}$ | $\dfrac{y}{r}$ | $-1$ | $0$ |
+| $\cos$ | $\dfrac{x}{r}$ | $0$ | $-1$ |
+| $\tan$ | $\dfrac{y}{x}$ | no está definida | $0$ |
+| $\csc$ | $\dfrac{r}{y}$ | $-1$ | no está definida |
+| $\sec$ | $\dfrac{r}{x}$ | no está definida | $-1$ |
+| $\cot$ | $\dfrac{x}{y}$ | $0$ | no está definida |
+
+## 2. El ángulo de referencia
+
+[]{#c2-signos}**El signo lo da el cuadrante.** Como $r$ es positiva, el signo de cada función lo deciden los signos de $x$ y $y$. Son [los signos de la L12](../u03_trig_numeros_reales/l12_concept_funciones_trig_reales.qmd#c2-signos), ahora con el cuadrante del lado terminal:
+
+| Cuadrante | $x$ | $y$ | Funciones positivas |
+|---|---|---|---|
+| I | $+$ | $+$ | las seis |
+| II | $-$ | $+$ | $\operatorname{sen}$ y $\csc$ |
+| III | $-$ | $-$ | $\tan$ y $\cot$ |
+| IV | $+$ | $-$ | $\cos$ y $\sec$ |
+
+Las que no aparecen en la fila de un cuadrante son negativas en él. La tabla se usa en los dos sentidos:
+
+1. **De los signos al cuadrante.** La tangente y el coseno de un ángulo son negativos. La tangente es negativa en II y en IV. El coseno es negativo en II y en III. El único que está en las dos listas es el cuadrante II.
+2. **Del ángulo al signo.** ¿Qué signo tiene $\sec 200^\circ$? El ángulo está entre $180^\circ$ y $270^\circ$, en el cuadrante III. Ahí $x$ es negativa, así que la secante es negativa.
+
+### El ángulo agudo con el eje $x$ {#c2-referencia}
+
+El cuadrante da el signo. Falta el número, y ese lo da un ángulo agudo.
+
+::: {.callout-note title="Ángulo de referencia"}
+El **ángulo de referencia** de un ángulo $\theta$ que no es cuadrantal es el ángulo agudo $\bar{\theta}$ entre su lado terminal y el eje $x$. Un ángulo cuadrantal no tiene ángulo de referencia.
+:::
+
+Se mide siempre desde el eje $x$, desde la mitad del eje que queda más cerca del lado terminal. Nunca desde el eje $y$.
+
+![El giro $\theta$ (rojo) y su ángulo de referencia $\bar{\theta}$ (gris), con el lado terminal en cada cuadrante.](assets/l19_referencia.svg){#fig-l19-referencia .figura-alta width="100%" fig-alt="Cuatro ángulos en posición normal, uno por cuadrante, colocados como los cuadrantes: II y I arriba, III y IV abajo. En cada uno, el giro theta es un arco rojo desde el eje x positivo hasta el lado terminal, azul, y el ángulo de referencia, theta con barra, es un sector gris entre el lado terminal y la mitad más cercana del eje x. En el cuadrante I, el sector gris y el giro abarcan lo mismo. En II y III, el sector está junto al eje x negativo. En IV, está junto al eje x positivo, debajo de él."}
+
+Con $\theta$ en la [primera vuelta](l17_concept_medida_angular.qmd#c2-una-vuelta), cada cuadrante tiene su fórmula:
+
+| Cuadrante de $\theta$ | $\bar{\theta}$ en grados | $\bar{\theta}$ en radianes |
+|---|---|---|
+| I | $\theta$ | $\theta$ |
+| II | $180^\circ - \theta$ | $\pi - \theta$ |
+| III | $\theta - 180^\circ$ | $\theta - \pi$ |
+| IV | $360^\circ - \theta$ | $2\pi - \theta$ |
+
+En radianes, es el [número de referencia de la L11](../u03_trig_numeros_reales/l11_concept_circulo_unitario.qmd#c4-referencia), menos en los ejes: allí el número de referencia es 0 o $\frac{\pi}{2}$, y aquí no hay ángulo de referencia, porque ninguno de los dos es agudo.
+
+**Cuatro ejemplos.**
+
+**(1)** $218^\circ$ está en la primera vuelta, en el cuadrante III. Se resta $180^\circ$:
+
+$$
+218^\circ - 180^\circ = 38^\circ
+$$
+
+El ángulo de referencia es $38^\circ$.
+
+**(2)** $-625^\circ$ no está en la primera vuelta. Con dos vueltas más, lo está:
+
+$$
+-625^\circ + 2 \cdot 360^\circ = 95^\circ
+$$
+
+El ángulo de $95^\circ$ está en el cuadrante II:
+
+$$
+180^\circ - 95^\circ = 85^\circ
+$$
+
+El ángulo de referencia es $85^\circ$.
+
+**(3)** $\frac{13\pi}{5}$ es más que una vuelta:
+
+$$
+\frac{13\pi}{5} - 2\pi = \frac{3\pi}{5}
+$$
+
+El ángulo $\frac{3\pi}{5}$ está entre $\frac{\pi}{2}$ y $\pi$, en el cuadrante II:
+
+$$
+\pi - \frac{3\pi}{5} = \frac{2\pi}{5}
+$$
+
+El ángulo de referencia es $\frac{2\pi}{5}$.
+
+**(4)** $5$, sin el signo de grado, son 5 radianes. Como $\frac{3\pi}{2} \approx 4.712$ y $2\pi \approx 6.283$, el ángulo está en la primera vuelta, en el cuadrante IV:
+
+$$
+2\pi - 5 \approx 1.283
+$$
+
+El ángulo de referencia es $2\pi - 5$, cerca de 1.283 radianes. Un decimal redondeado lleva aquí 4 cifras significativas.
+
+**De vuelta.** Un ángulo agudo $\alpha$ es la referencia de cuatro ángulos de la primera vuelta, uno en cada cuadrante:
+
+$$
+\alpha, \qquad 180^\circ - \alpha, \qquad 180^\circ + \alpha, \qquad 360^\circ - \alpha
+$$
+
+Con $\alpha = 38^\circ$, la referencia del ejemplo (1), son $38^\circ$, $142^\circ$, $218^\circ$ y $322^\circ$.
+
+### El mismo triángulo, otro signo {#c2-evaluar}
+
+¿Para qué sirve el ángulo de referencia? Si $\theta$ no es cuadrantal, un punto $P(x, y)$ de su lado terminal forma con el eje $x$ un triángulo rectángulo. Sus catetos miden $|x|$ y $|y|$, porque una longitud no es negativa. Su hipotenusa mide $r$, y el ángulo agudo que está en el origen es $\bar{\theta}$. Por la L18, en ese triángulo
+
+$$
+\operatorname{sen} \bar{\theta} = \frac{|y|}{r}
+$$
+
+El seno de $\theta$ es $\frac{y}{r}$: el mismo número, salvo quizás el signo. Con las otras cinco funciones pasa lo mismo, porque $|x|$ y $|y|$ son $x$ y $y$ sin su signo. El triángulo da el número, y el cuadrante da el signo.
+
+::: {.callout-important title="El valor de una función, en cuatro pasos"}
+
+1. Lleva el ángulo a la primera vuelta y di en qué cuadrante está.
+2. Halla su ángulo de referencia $\bar{\theta}$.
+3. Di qué signo tiene la función en ese cuadrante.
+4. Halla el valor de la función en $\bar{\theta}$ y ponle ese signo.
+
+Para $\csc$, $\sec$ y $\cot$, halla primero el seno, el coseno o la tangente. El recíproco se toma al final.
+
+Si el lado terminal está en un eje, estos pasos no se usan: el valor se lee de un punto, como en la [sección 1](#c1-ejes).
+:::
+
+Si $\bar{\theta}$ es $30^\circ$, $45^\circ$ o $60^\circ$, el valor sale exacto, de [los dos triángulos de la L18](l18_concept_trig_triangulo_rectangulo.qmd#c2-especiales).
+
+**Cuatro ejemplos.**
+
+**(1)** $\operatorname{sen} 315^\circ$. El ángulo está en la primera vuelta, en el cuadrante IV. Su referencia es $360^\circ - 315^\circ = 45^\circ$. En IV el seno es negativo:
+
+$$
+\operatorname{sen} 315^\circ = -\operatorname{sen} 45^\circ = -\frac{\sqrt{2}}{2}
+$$
+
+**(2)** $\tan(-240^\circ)$. En la primera vuelta es $-240^\circ + 360^\circ = 120^\circ$, del cuadrante II. Su referencia es $180^\circ - 120^\circ = 60^\circ$. En II la tangente es negativa:
+
+$$
+\tan(-240^\circ) = \tan 120^\circ = -\tan 60^\circ = -\sqrt{3}
+$$
+
+**(3)** $\csc\left(-\frac{19\pi}{3}\right)$. Se suman cuatro vueltas, $8\pi$:
+
+$$
+-\frac{19\pi}{3} + 8\pi = \frac{5\pi}{3}
+$$
+
+El ángulo $\frac{5\pi}{3}$ está en el cuadrante IV, y su referencia es
+
+$$
+2\pi - \frac{5\pi}{3} = \frac{\pi}{3}
+$$
+
+Primero, el seno, que en IV es negativo:
+
+$$
+\operatorname{sen}\left(-\frac{19\pi}{3}\right) = -\operatorname{sen} \frac{\pi}{3} = -\frac{\sqrt{3}}{2}
+$$
+
+Al final, su recíproco:
+
+$$
+\csc\left(-\frac{19\pi}{3}\right) = -\frac{2}{\sqrt{3}} = -\frac{2\sqrt{3}}{3}
+$$
+
+**(4)** $\operatorname{sen} 130^\circ$, el del segundo terreno. El ángulo está en el cuadrante II, y su referencia es $180^\circ - 130^\circ = 50^\circ$: el ángulo del primer terreno. En II el seno es positivo:
+
+$$
+\operatorname{sen} 130^\circ = \operatorname{sen} 50^\circ \approx 0.7660
+$$
+
+Los dos ángulos de los terrenos tienen el mismo seno. La calculadora, en modo de grados, da ese número para cualquiera de los dos.
+
+![Los ángulos de $50^\circ$ y de $130^\circ$: dos puntos a la misma altura.](assets/l19_espejo.svg){#fig-l19-espejo width="100%" fig-alt="La circunferencia unitaria, en gris, con dos lados terminales azules, uno a 50 grados, en el cuadrante I, y otro a 130 grados, en el cuadrante II. Cada uno corta la circunferencia en un punto negro, y los dos puntos están a la misma altura. Desde cada punto baja una línea punteada al eje x y se forma un triángulo rectángulo. Los dos triángulos son iguales, uno el reflejo del otro en el eje y. En los dos, el ángulo del origen, un sector gris, mide 50 grados."}
+
+El triángulo de la izquierda es el reflejo del de la derecha en el eje $y$. Los dos puntos tienen la misma altura, y por eso el mismo seno. Sus coordenadas $x$ tienen signos opuestos: $\cos 130^\circ = -\cos 50^\circ$.
+
+## 3. Las identidades y el cuadrante
+
+[]{#c3-una-en-otra}**Una función en términos de otra.** Las [identidades fundamentales de la L12](../u03_trig_numeros_reales/l12_concept_funciones_trig_reales.qmd#c4-pitagoras) valen también para un ángulo $\theta$, siempre que sus dos lados estén definidos. Las recíprocas:
+
+$$
+\begin{aligned}
+\csc \theta &= \frac{1}{\operatorname{sen} \theta} \\[6pt]
+\sec \theta &= \frac{1}{\cos \theta} \\[6pt]
+\cot \theta &= \frac{1}{\tan \theta}
+\end{aligned}
+$$
+
+Las de los cocientes:
+
+$$
+\begin{aligned}
+\tan \theta &= \frac{\operatorname{sen} \theta}{\cos \theta} \\[6pt]
+\cot \theta &= \frac{\cos \theta}{\operatorname{sen} \theta}
+\end{aligned}
+$$
+
+Las pitagóricas:
+
+$$
+\begin{aligned}
+\operatorname{sen}^2 \theta + \cos^2 \theta &= 1 \\
+\tan^2 \theta + 1 &= \sec^2 \theta \\
+1 + \cot^2 \theta &= \csc^2 \theta
+\end{aligned}
+$$
+
+La primera pitagórica se ve otra vez desde el punto $P(x, y)$. El seno es $\frac{y}{r}$ y el coseno es $\frac{x}{r}$, y la suma de sus cuadrados es
+
+$$
+\left(\frac{y}{r}\right)^2 + \left(\frac{x}{r}\right)^2 = \frac{y^2}{r^2} + \frac{x^2}{r^2} = \frac{y^2 + x^2}{r^2}
+$$
+
+Como $r = \sqrt{x^2 + y^2}$, el numerador es $r^2$, y el cociente es
+
+$$
+\frac{r^2}{r^2} = 1
+$$
+
+**Cómo se usan.** Para escribir una función en términos de otra, toma la identidad que tiene solo esas dos. Si no hay ninguna así, pasa por otra función, como en el ejemplo (2); a veces hacen falta dos. Si queda un cuadrado, al sacar la raíz hay dos signos posibles, y el cuadrante escoge uno.
+
+**(1) $\cos \theta$ en términos de $\operatorname{sen} \theta$.** La identidad que los junta es la primera pitagórica:
+
+$$
+\cos^2 \theta = 1 - \operatorname{sen}^2 \theta
+$$
+
+Al sacar la raíz,
+
+$$
+\cos \theta = \pm\sqrt{1 - \operatorname{sen}^2 \theta}
+$$
+
+El signo es $+$ si $\theta$ está en I o en IV, y $-$ si está en II o en III. Sin el cuadrante, queda el $\pm$.
+
+**(2) $\tan \theta$ en términos de $\cos \theta$, con $\theta$ en el cuadrante IV.** La tangente es el seno entre el coseno. Falta escribir el seno con el coseno. En IV el seno es negativo, así que la raíz lleva el signo $-$:
+
+$$
+\operatorname{sen} \theta = -\sqrt{1 - \cos^2 \theta}
+$$
+
+Se divide entre el coseno:
+
+$$
+\tan \theta = -\frac{\sqrt{1 - \cos^2 \theta}}{\cos \theta}
+$$
+
+**Una comprobación.** El ángulo de $300^\circ$ está en el cuadrante IV, y su referencia es $60^\circ$. Su coseno es $\frac{1}{2}$ y su seno es $-\frac{\sqrt{3}}{2}$, así que su tangente es $-\sqrt{3}$. La fórmula, con el coseno solo, da
+
+$$
+-\frac{\sqrt{1 - \left(\frac{1}{2}\right)^2}}{\frac{1}{2}} = -\frac{\sqrt{\frac{3}{4}}}{\frac{1}{2}} = -\frac{\frac{\sqrt{3}}{2}}{\frac{1}{2}} = -\sqrt{3}
+$$
+
+Es la misma tangente.
+
+### De una, las demás, con un triángulo {#c3-de-una}
+
+La L12 fue de un valor [a los otros cinco con identidades](../u03_trig_numeros_reales/l12_concept_funciones_trig_reales.qmd#c4-todas). Con un triángulo se calcula un solo lado, y los seis valores se leen del triángulo:
+
+1. Di en qué cuadrante está $\theta$.
+2. Traza un triángulo rectángulo con el ángulo $\bar{\theta}$ y el cociente dado, sin su signo, [como en la L18](l18_concept_trig_triangulo_rectangulo.qmd#c1-una).
+3. Halla el lado que falta con el teorema de Pitágoras.
+4. Lee las seis funciones del triángulo y ponle a cada una el signo del cuadrante.
+
+**(1) Con la tangente.** $\tan \theta = -\frac{5}{3}$ y $\cos \theta > 0$.
+
+La tangente es negativa en II y en IV. El coseno es positivo en I y en IV. Entonces $\theta$ está en el cuadrante IV.
+
+La tangente es el cateto opuesto entre el adyacente. Sin el signo, sirve un triángulo con opuesto 5 y adyacente 3. Su hipotenusa es
+
+$$
+\sqrt{5^2 + 3^2} = \sqrt{34}
+$$
+
+![El triángulo de $\bar{\theta}$, con el lado terminal en el cuadrante IV.](assets/l19_de_una.svg){#fig-l19-de-una width="100%" fig-alt="Un ángulo theta en posición normal con su lado terminal, azul, en el cuadrante IV. El giro, en rojo, pasa por los cuadrantes I, II y III. Sobre el lado terminal está el punto 3, menos 5. Con el eje x forma un triángulo rectángulo de líneas punteadas: el cateto sobre el eje mide 3, el vertical mide 5 y la hipotenusa mide raíz de 34. El ángulo del triángulo en el origen, un sector gris, es theta con barra."}
+
+En IV son positivos el coseno y la secante. Los otros cuatro valores llevan el signo $-$:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= -\frac{5}{\sqrt{34}} = -\frac{5\sqrt{34}}{34} \\[12pt]
+\cos \theta &= \frac{3}{\sqrt{34}} = \frac{3\sqrt{34}}{34} \\[12pt]
+\tan \theta &= -\frac{5}{3} \\[6pt]
+\csc \theta &= -\frac{\sqrt{34}}{5} \\[6pt]
+\sec \theta &= \frac{\sqrt{34}}{3} \\[6pt]
+\cot \theta &= -\frac{3}{5}
+\end{aligned}
+$$
+
+En coordenadas es lo mismo: el punto $(3, -5)$ está en el lado terminal, con $r = \sqrt{34}$, y los seis cocientes de la definición ya traen su signo.
+
+Sin el cuadrante habría dos respuestas, porque una tangente negativa puede ser de un ángulo de II o de uno de IV.
+
+**(2) Con la cosecante.** $\csc \theta = -\frac{7}{3}$, con $\theta$ en el cuadrante III.
+
+La cosecante es la hipotenusa entre el cateto opuesto. Sin el signo, la hipotenusa es 7 y el opuesto es 3. La hipotenusa ya se conoce, así que los cuadrados se restan, y el adyacente es
+
+$$
+\sqrt{7^2 - 3^2} = \sqrt{40} = 2\sqrt{10}
+$$
+
+En III son positivas la tangente y la cotangente. Las otras cuatro son negativas:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= -\frac{3}{7} \\[6pt]
+\cos \theta &= -\frac{2\sqrt{10}}{7} \\[6pt]
+\tan \theta &= \frac{3}{2\sqrt{10}} = \frac{3\sqrt{10}}{20} \\[12pt]
+\csc \theta &= -\frac{7}{3} \\[6pt]
+\sec \theta &= -\frac{7}{2\sqrt{10}} = -\frac{7\sqrt{10}}{20} \\[12pt]
+\cot \theta &= \frac{2\sqrt{10}}{3}
+\end{aligned}
+$$
+
+## 4. Áreas con un seno
+
+[]{#c4-area}**El área de un triángulo.** De un triángulo se conocen dos lados, $a$ y $b$, y el ángulo $\theta$ entre ellos. Su área es la mitad de la base por la altura. Toma $a$ como base. Falta la altura $h$, que baja desde el extremo de $b$ hasta la recta de la base.
+
+![La altura $h$ sobre el lado $a$, con $\theta$ agudo y con $\theta$ obtuso.](assets/l19_area.svg){#fig-l19-area width="100%" fig-alt="Dos triángulos de interior rojo pálido, cada uno con el lado a abajo, el lado b hacia arriba desde el extremo izquierdo de a, y el ángulo theta entre los dos. La altura h es una línea roja punteada desde el extremo de arriba de b. En el primer triángulo, theta es agudo y la altura cae dentro, sobre el lado a. En el segundo, theta es obtuso y la altura cae fuera, a la izquierda, sobre la prolongación de a. Allí forma un triángulo rectángulo con b, y su ángulo junto a theta, en gris, es 180 grados menos theta."}
+
+- **Si $\theta$ es agudo,** $h$ es el cateto opuesto a $\theta$ en un triángulo rectángulo de hipotenusa $b$. Por la L18, $h = b\operatorname{sen} \theta$.
+- **Si $\theta$ es obtuso,** es decir, de más de $90^\circ$ y menos de $180^\circ$, la altura cae fuera del triángulo. Es un cateto de un triángulo rectángulo de hipotenusa $b$, con el ángulo $180^\circ - \theta$. Ese ángulo es $\bar{\theta}$, y en el cuadrante II el seno es positivo:
+
+$$
+h = b\operatorname{sen}(180^\circ - \theta) = b\operatorname{sen} \theta
+$$
+
+- **Si $\theta$ es recto,** la altura es el lado $b$. La fórmula también lo dice, porque $\operatorname{sen} 90^\circ = 1$.
+
+En los tres casos, $h = b\operatorname{sen} \theta$:
+
+::: {.callout-note title="Área de un triángulo con dos lados y el ángulo entre ellos"}
+$$
+A = \frac{1}{2}ab\operatorname{sen} \theta
+$$
+:::
+
+**(1) Los dos terrenos.** La mitad del producto de las cercas es $\frac{1}{2} \cdot 40 \cdot 30 = 600$. Las áreas, en metros cuadrados, son
+
+$$
+\begin{aligned}
+600\operatorname{sen} 50^\circ &\approx 459.6 \\
+600\operatorname{sen} 130^\circ &\approx 459.6
+\end{aligned}
+$$
+
+Ninguno es más grande. Aunque no tienen la misma forma, comparten la base de 40&nbsp;m y tienen la misma altura, en metros:
+
+$$
+30\operatorname{sen} 130^\circ = 30\operatorname{sen} 50^\circ \approx 22.98
+$$
+
+El seno de $130^\circ$ existe, y sirve para medir un terreno.
+
+**(2) Un área exacta.** Dos lados de un triángulo miden 12&nbsp;cm y 7&nbsp;cm, y el ángulo entre ellos es de $135^\circ$. Su referencia es $45^\circ$, y el seno es positivo en II. El área, en centímetros cuadrados, es
+
+$$
+\frac{1}{2} \cdot 12 \cdot 7\operatorname{sen} 135^\circ = 42 \cdot \frac{\sqrt{2}}{2} = 21\sqrt{2} \approx 29.70
+$$
+
+**(3) ¿Y con otro ángulo?** Con las mismas cercas de 40&nbsp;m y 30&nbsp;m, el área es $600\operatorname{sen} \theta$. El seno es a lo más 1, y entre $0^\circ$ y $180^\circ$ solo llega a 1 en $90^\circ$. El terreno más grande es el del ángulo de $90^\circ$, con 600&nbsp;m$^2$.
+
+Un comprador pide por lo menos 300&nbsp;m$^2$. ¿Qué ángulos sirven? Tiene que ser $600\operatorname{sen} \theta \geq 300$, es decir,
+
+$$
+\operatorname{sen} \theta \geq \frac{1}{2}
+$$
+
+El seno vale $\frac{1}{2}$ en $30^\circ$ y también en $150^\circ$, que tiene la misma referencia. De $0^\circ$ a $90^\circ$ el seno sube, y de $90^\circ$ a $180^\circ$ baja. Por eso sirven los ángulos desde $30^\circ$ hasta $150^\circ$, los dos incluidos. Los dos terrenos sirven.
+
+### Entre una cuerda y su arco {#c4-segmento}
+
+Una **cuerda** es el segmento que une dos puntos de una circunferencia. Los dos puntos parten la circunferencia en dos arcos. El más corto es el **arco menor** de la cuerda. Un diámetro no tiene arco menor, porque sus dos arcos son iguales. Un **segmento circular** es la región entre una cuerda y su arco menor.
+
+![El segmento circular (rojo) es el sector menos el triángulo (gris).](assets/l19_segmento.svg){#fig-l19-segmento width="100%" fig-alt="Un círculo con dos radios, cada uno con la letra r, que forman en el centro el ángulo theta, mayor que un ángulo recto. Una cuerda une los extremos de los dos radios. El triángulo de los dos radios y la cuerda está en gris. La región entre la cuerda y el arco corto, arriba, está en rojo pálido y dice segmento circular."}
+
+Traza los radios hasta los dos extremos de la cuerda. Con la cuerda forman un triángulo de lados $r$ y $r$, con el ángulo central $\theta$ entre ellos. El triángulo y el segmento circular juntos son el [sector circular de la L17](l17_concept_medida_angular.qmd#c3-sector). El área del segmento es la del sector menos la del triángulo. Con $\theta$ entre 0 y $\pi$ radianes, es
+
+$$
+\frac{1}{2}r^2\theta - \frac{1}{2}r^2\operatorname{sen} \theta
+$$
+
+::: {.callout-important title="Los radianes del sector"}
+En el primer término, $\theta$ tiene que estar en radianes: así es la fórmula del sector. En el seno puede estar en grados o en radianes, según el modo de la calculadora.
+:::
+
+**Un ejemplo.** Un círculo tiene 10&nbsp;cm de radio, y una cuerda tiene un ángulo central de $150^\circ$. En radianes, el ángulo es
+
+$$
+150^\circ \cdot \frac{\pi}{180^\circ} = \frac{5\pi}{6}
+$$
+
+El área del sector, en centímetros cuadrados, es
+
+$$
+\frac{1}{2} \cdot 10^2 \cdot \frac{5\pi}{6} = \frac{125\pi}{3}
+$$
+
+El ángulo $\frac{5\pi}{6}$ está en II, con referencia $\frac{\pi}{6}$, y su seno es $\frac{1}{2}$. El área del triángulo es
+
+$$
+\frac{1}{2} \cdot 10^2 \operatorname{sen} \frac{5\pi}{6} = 50 \cdot \frac{1}{2} = 25
+$$
+
+La del segmento circular es
+
+$$
+\frac{125\pi}{3} - 25 \approx 105.9
+$$
+
+El segmento circular mide unos 105.9&nbsp;cm$^2$.
+
+## Para leer después {#leer-despues}
+
+### ¿Y la parte grande del círculo?
+
+La cuerda deja otra región al otro lado: la parte grande del círculo. Su área sale por resta, la del círculo menos la del segmento circular. Pero la fórmula de la sección 4 también la da, sin ningún cambio.
+
+El ángulo central de la parte grande está entre $\pi$ y $2\pi$. Ahí el seno es negativo, así que restar $\frac{1}{2}r^2\operatorname{sen} \theta$ es sumar un área positiva: la del triángulo. Eso es justo lo que la parte grande tiene además de su sector.
+
+**En el ejemplo.** El radio es de 10&nbsp;cm, y el ángulo de la parte grande es $360^\circ - 150^\circ = 210^\circ$. En radianes es
+
+$$
+210^\circ \cdot \frac{\pi}{180^\circ} = \frac{7\pi}{6}
+$$
+
+Su sector, en centímetros cuadrados, es
+
+$$
+\frac{1}{2} \cdot 10^2 \cdot \frac{7\pi}{6} = \frac{175\pi}{3}
+$$
+
+El ángulo está en el cuadrante III, con referencia $\frac{\pi}{6}$:
+
+$$
+\operatorname{sen} \frac{7\pi}{6} = -\operatorname{sen} \frac{\pi}{6} = -\frac{1}{2}
+$$
+
+La fórmula da
+
+$$
+\frac{175\pi}{3} - 50 \cdot \left(-\frac{1}{2}\right) = \frac{175\pi}{3} + 25 \approx 208.3
+$$
+
+El círculo completo mide $\pi \cdot 10^2 = 100\pi \approx 314.2$. Las dos partes lo suman:
+
+$$
+\left(\frac{125\pi}{3} - 25\right) + \left(\frac{175\pi}{3} + 25\right) = \frac{300\pi}{3} = 100\pi
+$$
+
+Entonces $\frac{1}{2}r^2(\theta - \operatorname{sen} \theta)$ sirve a los dos lados de la cuerda. Con $\theta = \pi$, la cuerda es un diámetro. El seno es 0, el triángulo desaparece y queda $\frac{1}{2}\pi r^2$, medio círculo.
+
+Ningún triángulo tiene un ángulo de $210^\circ$. Aun así, su seno hace aquí un trabajo: suma el triángulo que la parte grande necesita.
+
+## Errores comunes {#errores-comunes}
+
+1. **Olvidar el signo.** Es un error decir que el seno de $315^\circ$ es $\frac{\sqrt{2}}{2}$. Ese es el seno de su referencia, $45^\circ$. Lo correcto es $-\frac{\sqrt{2}}{2}$. Lo que lo delata: en el cuadrante IV el punto está debajo del eje $x$, y su coordenada $y$ es negativa.
+
+2. **Medir la referencia desde el eje $y$.** Para $218^\circ$, es un error restar $270^\circ - 218^\circ = 52^\circ$: eso es lo que falta hasta el eje $y$. En III se le resta $180^\circ$ al ángulo, y la referencia es $218^\circ - 180^\circ = 38^\circ$. Lo que lo delata: en III, $180^\circ$ más la referencia tiene que devolver el ángulo. Con $38^\circ$ se vuelve a $218^\circ$. Con $52^\circ$ sale $232^\circ$, que es otro ángulo.
+
+3. **Tomar las coordenadas por el seno y el coseno.** Si el lado terminal pasa por $(-24, 7)$, es un error decir que el seno es 7. Falta dividir entre $r = 25$: el seno es $\frac{7}{25}$. Lo que lo delata: ningún seno es mayor que 1. La coordenada $y$ es el seno solo si el punto está a distancia 1, o si $y = 0$.
+
+4. **Dejar los grados en el sector.** En el círculo de 10&nbsp;cm de radio, con el ángulo de $150^\circ$, es un error calcular $\frac{1}{2} \cdot 10^2 \cdot 150 = 7500$. Con el ángulo en radianes, el sector mide $\frac{125\pi}{3} \approx 130.9$&nbsp;cm$^2$. Lo que lo delata: el círculo completo mide unos 314.2&nbsp;cm$^2$, y un sector no puede ser más grande que su círculo.
+
+## Pregunta frecuente {#pregunta-frecuente}
+
+**Si la calculadora acepta cualquier ángulo, ¿para qué el de referencia?** Por tres razones.
+
+- **Da el valor exacto,** si la referencia está en la tabla. Para $\operatorname{sen} 315^\circ$, la referencia da $-\frac{\sqrt{2}}{2}$, y no un decimal redondeado.
+- **Dice el signo antes de pulsar una tecla.** Si el resultado sale con el otro signo, el modo o lo que se pulsó está mal. El signo correcto, por sí solo, no prueba que todo esté bien.
+- **Sirve para volver del valor al ángulo.** La calculadora hace eso solo en parte. En la primera vuelta hay dos ángulos cuyo seno es 0.7660, redondeado: los de los terrenos, $50^\circ$ y $130^\circ$. La tecla del [seno inverso](../u03_trig_numeros_reales/l15_concept_funciones_trig_inversas.qmd#c1-seno) da un solo número para cada valor: aquí, en modo de grados, cerca de $50^\circ$. El otro ángulo sale de la referencia: $180^\circ - 50^\circ = 130^\circ$. La L20 y la L21 necesitan los dos.
+
+## Ejercicios
+
+- En la [página de ejercicios](l19_exercises_funciones_trig_angulos.qmd):
+    - [Desde un punto](l19_exercises_funciones_trig_angulos.qmd#sec-definicion) (Ejercicios 1 a 4): de un punto a los seis valores, cuatro puntos, los ejes, y un lado terminal sobre una recta.
+    - [El ángulo de referencia](l19_exercises_funciones_trig_angulos.qmd#sec-referencia) (Ejercicios 5 a 8): de ida y de vuelta, valores exactos, y por qué basta un ángulo agudo.
+    - [Identidades y cuadrantes](l19_exercises_funciones_trig_angulos.qmd#sec-identidades) (Ejercicios 9 a 12): de una función a las otras cinco, y una fórmula para cada cuadrante.
+    - [Áreas](l19_exercises_funciones_trig_angulos.qmd#sec-areas) (Ejercicios 13 a 16): triángulos, del área al ángulo, pedazos de círculo, y un tanque acostado.
+    - [Juicio](l19_exercises_funciones_trig_angulos.qmd#sec-juicio) (Ejercicios 17 y 18): un panel y una bomba, y ocho afirmaciones.
+    - [Casos especiales y errores comunes](l19_exercises_funciones_trig_angulos.qmd#sec-casos).
+- **Ejercicios del texto:** sección 6.3, impares 1-65.
+
+## Resumen
+
+| Idea | Fórmula | Cuidado |
+|---|---|---|
+| las seis funciones | $\begin{aligned} \operatorname{sen} \theta &= \dfrac{y}{r} \\[10pt] \cos \theta &= \dfrac{x}{r} \\[10pt] \tan \theta &= \dfrac{y}{x} \end{aligned}$<br>y sus recíprocas | $r$ es positiva; $x$ y $y$ llevan su signo |
+| ángulo cuadrantal | una coordenada es 0 | dos funciones no están definidas |
+| ángulo de referencia | $\begin{aligned} \text{I: } & \theta \\ \text{II: } & 180^\circ - \theta \\ \text{III: } & \theta - 180^\circ \\ \text{IV: } & 360^\circ - \theta \end{aligned}$ | desde el eje $x$, nunca desde el eje $y$ |
+| valor en $\theta$ | el de $\bar{\theta}$, con el signo del cuadrante | primero, la primera vuelta |
+| una función en términos de otra | una identidad | el cuadrante decide el signo de la raíz |
+| área de un triángulo | $\dfrac{1}{2}ab\operatorname{sen} \theta$ | $\theta$ está entre $a$ y $b$ |
+| área de un segmento circular | $\dfrac{1}{2}r^2\theta - \dfrac{1}{2}r^2\operatorname{sen} \theta$ | $\theta$ menor que $\pi$, y en radianes en el sector |
+
+## Ideas clave
+
+- Con un punto $P(x, y)$ del lado terminal y $r = \sqrt{x^2 + y^2}$, $\operatorname{sen} \theta = \frac{y}{r}$, $\cos \theta = \frac{x}{r}$ y $\tan \theta = \frac{y}{x}$; las otras tres son $\csc \theta = \frac{r}{y}$, $\sec \theta = \frac{r}{x}$ y $\cot \theta = \frac{x}{y}$; cada una, si su denominador no es 0. Las coordenadas llevan su signo, y $r$ es positiva. Sirve cualquier punto del lado terminal, menos el origen.
+- Para hallar el valor de una función se lleva el ángulo a la primera vuelta, se halla su ángulo de referencia, siempre desde el eje $x$, y se pone el signo del cuadrante. Si el lado terminal está en un eje, el valor se lee de un punto, y dos de las seis funciones no están definidas.
+- Con una función y el cuadrante salen las otras cinco: un triángulo rectángulo da los números y el cuadrante da los signos. Si el lado terminal no está en un eje y no se sabe el cuadrante, quedan dos respuestas posibles.
+- El área de un triángulo es $\frac{1}{2}ab\operatorname{sen} \theta$, con $\theta$ entre los lados $a$ y $b$, sea agudo, recto u obtuso. La de un segmento circular, con un ángulo central menor que $\pi$, es la del sector menos la del triángulo, y en el sector el ángulo va en radianes.
+- Los ángulos $\alpha$, $180^\circ - \alpha$, $180^\circ + \alpha$ y $360^\circ - \alpha$, con $\alpha$ agudo, tienen el mismo ángulo de referencia: con puntos a la misma distancia del origen, sus lados terminales forman con el eje $x$ triángulos iguales. Por eso sus valores son los mismos, salvo el signo.
+
+## Lecturas adicionales
+
+- **Texto del curso:** Stewart, Redlin y Watson, *Precálculo*, sexta edición, sección 6.3 (funciones trigonométricas de ángulos).

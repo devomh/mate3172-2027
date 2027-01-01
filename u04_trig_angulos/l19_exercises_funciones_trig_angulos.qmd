@@ -1,0 +1,2268 @@
+---
+title: "Funciones trigonométricas de ángulos: ejercicios"
+unit: "D"
+lesson: 19
+type: exercises
+tags: [ángulo en posición normal, ángulo cuadrantal, ángulo de referencia, identidades fundamentales, área de un triángulo, segmento circular]
+difficulty: introductory
+---
+
+# Funciones trigonométricas de ángulos: ejercicios
+
+> **Página de conceptos:** [Funciones trigonométricas de ángulos](l19_concept_funciones_trig_angulos.qmd). Léela primero.
+
+En esta página, un ángulo en grados lleva siempre su signo, también dentro de una función, como en $\cos 510^\circ$; sin ese signo está en
+radianes. La primera vuelta es $[0^\circ, 360^\circ)$, o $[0, 2\pi)$ en radianes. Las respuestas se dan exactas. Si hace falta el valor de una función en
+un ángulo cuya referencia no está en la tabla de $30^\circ$, $45^\circ$ y $60^\circ$, se da la expresión y su decimal, con varias cifras
+significativas: aquí, 4. Un resultado que es un número entero se escribe como es. Las cuentas siguen con la expresión, no con el decimal redondeado. Intenta cada ejercicio antes de
+abrir la solución.
+
+## Desde un punto {#sec-definicion}
+
+Practica aquí la [sección 1 de la página de conceptos](l19_concept_funciones_trig_angulos.qmd#c1-definicion): las seis funciones de un ángulo
+desde un punto $P(x, y)$ de su lado terminal, con $r = \sqrt{x^2 + y^2}$.
+
+#### Ejercicio 1 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+El lado terminal de $\theta$ pasa por el punto $(-39, 80)$. Halla $r$ y las seis funciones de $\theta$, exactas. Redondea también el seno y el
+coseno.
+
+::: {.guiado}
+La distancia del punto al origen es $r =$ [$89$]{.casilla}. Redondeados, $\operatorname{sen} \theta \approx$
+[$\frac{80}{89} \approx 0.8989$]{.casilla} y $\cos \theta \approx$ [$-\frac{39}{89} \approx -0.4382$]{.casilla}
+
+::: {.paso}
+La tangente de $\theta$ es
+
+- $-\frac{39}{80}$
+
+  Está al revés: $\frac{x}{y}$ es la cotangente.
+
+- [$-\frac{80}{39}$]{.correcta}
+
+- $\frac{80}{39}$
+
+  Aquí se perdió el signo de $x$, que es negativa.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $r = 89$, $\operatorname{sen} \theta = \frac{80}{89} \approx 0.8989$, $\cos \theta = -\frac{39}{89} \approx -0.4382$,
+$\tan \theta = -\frac{80}{39}$, $\csc \theta = \frac{89}{80}$, $\sec \theta = -\frac{89}{39}$, $\cot \theta = -\frac{39}{80}$
+
+Aquí $x = -39$ y $y = 80$. Primero, la distancia al origen:
+
+$$
+\begin{aligned}
+r &= \sqrt{(-39)^2 + 80^2} \\
+&= \sqrt{7921} \\
+&= 89
+\end{aligned}
+$$
+
+Con $x$, $y$ y $r$ se escriben el seno, el coseno y la tangente, cada coordenada con su signo:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= \frac{80}{89} && \tfrac{y}{r} \\[6pt]
+\cos \theta &= -\frac{39}{89} && \tfrac{x}{r} \\[6pt]
+\tan \theta &= -\frac{80}{39} && \tfrac{y}{x}
+\end{aligned}
+$$
+
+Las otras tres son sus recíprocas:
+
+$$
+\begin{aligned}
+\csc \theta &= \frac{89}{80} && \text{recíproca del seno} \\[6pt]
+\sec \theta &= -\frac{89}{39} && \text{recíproca del coseno} \\[6pt]
+\cot \theta &= -\frac{39}{80} && \text{recíproca de la tangente}
+\end{aligned}
+$$
+
+Redondeados, el seno y el coseno son
+
+$$
+\begin{aligned}
+\frac{80}{89} &\approx 0.8989 \\[6pt]
+-\frac{39}{89} &\approx -0.4382
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Usar la longitud 39 del cateto en lugar de la coordenada $x = -39$:
+
+$$
+\begin{aligned}
+\cos \theta &= \frac{39}{89} && \text{Incorrecto: } x \text{ es } {-39} \text{, no } 39
+\end{aligned}
+$$
+
+En la definición van las coordenadas del punto, con su signo. El punto está a la izquierda del eje $y$, y el coseno es negativo:
+$\cos \theta = -\frac{39}{89}$.
+:::
+::::
+
+:::: {.variante}
+El lado terminal de $\theta$ pasa por el punto $(-20, -99)$. Halla $r$ y las seis funciones de $\theta$, exactas. Redondea también el seno y el
+coseno.
+
+::: {.guiado}
+La distancia del punto al origen es $r =$ [$101$]{.casilla}. Redondeados, $\operatorname{sen} \theta \approx$
+[$-\frac{99}{101} \approx -0.9802$]{.casilla} y $\cos \theta \approx$ [$-\frac{20}{101} \approx -0.1980$]{.casilla}
+
+::: {.paso}
+La tangente de $\theta$ es
+
+- [$\frac{99}{20}$]{.correcta}
+
+- $\frac{20}{99}$
+
+  Está al revés: $\frac{x}{y}$ es la cotangente.
+
+- $-\frac{99}{20}$
+
+  Las dos coordenadas son negativas, y su cociente es positivo.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $r = 101$, $\operatorname{sen} \theta = -\frac{99}{101} \approx -0.9802$, $\cos \theta = -\frac{20}{101} \approx -0.1980$,
+$\tan \theta = \frac{99}{20}$, $\csc \theta = -\frac{101}{99}$, $\sec \theta = -\frac{101}{20}$, $\cot \theta = \frac{20}{99}$
+
+Aquí $x = -20$ y $y = -99$:
+
+$$
+\begin{aligned}
+r &= \sqrt{(-20)^2 + (-99)^2} \\
+&= \sqrt{10201} \\
+&= 101
+\end{aligned}
+$$
+
+El seno, el coseno y la tangente, cada coordenada con su signo:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= -\frac{99}{101} && \tfrac{y}{r} \\[6pt]
+\cos \theta &= -\frac{20}{101} && \tfrac{x}{r} \\[6pt]
+\tan \theta &= \frac{99}{20} && \tfrac{y}{x}
+\end{aligned}
+$$
+
+Las otras tres son sus recíprocas:
+
+$$
+\begin{aligned}
+\csc \theta &= -\frac{101}{99} \\[6pt]
+\sec \theta &= -\frac{101}{20} \\[6pt]
+\cot \theta &= \frac{20}{99}
+\end{aligned}
+$$
+
+Redondeados, el seno y el coseno son
+
+$$
+\begin{aligned}
+-\frac{99}{101} &\approx -0.9802 \\[6pt]
+-\frac{20}{101} &\approx -0.1980
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+El lado terminal de $\theta$ pasa por el punto $(65, -72)$. Halla $r$ y las seis funciones de $\theta$, exactas. Redondea también el seno y el
+coseno.
+
+::: {.guiado}
+La distancia del punto al origen es $r =$ [$97$]{.casilla}. Redondeados, $\operatorname{sen} \theta \approx$
+[$-\frac{72}{97} \approx -0.7423$]{.casilla} y $\cos \theta \approx$ [$\frac{65}{97} \approx 0.6701$]{.casilla}
+
+::: {.paso}
+La tangente de $\theta$ es
+
+- $-\frac{65}{72}$
+
+  Está al revés: $\frac{x}{y}$ es la cotangente.
+
+- $\frac{72}{65}$
+
+  Aquí se perdió el signo de $y$, que es negativa.
+
+- [$-\frac{72}{65}$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $r = 97$, $\operatorname{sen} \theta = -\frac{72}{97} \approx -0.7423$, $\cos \theta = \frac{65}{97} \approx 0.6701$,
+$\tan \theta = -\frac{72}{65}$, $\csc \theta = -\frac{97}{72}$, $\sec \theta = \frac{97}{65}$, $\cot \theta = -\frac{65}{72}$
+
+Aquí $x = 65$ y $y = -72$:
+
+$$
+\begin{aligned}
+r &= \sqrt{65^2 + (-72)^2} \\
+&= \sqrt{9409} \\
+&= 97
+\end{aligned}
+$$
+
+El seno, el coseno y la tangente, cada coordenada con su signo:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= -\frac{72}{97} && \tfrac{y}{r} \\[6pt]
+\cos \theta &= \frac{65}{97} && \tfrac{x}{r} \\[6pt]
+\tan \theta &= -\frac{72}{65} && \tfrac{y}{x}
+\end{aligned}
+$$
+
+Las otras tres son sus recíprocas:
+
+$$
+\begin{aligned}
+\csc \theta &= -\frac{97}{72} \\[6pt]
+\sec \theta &= \frac{97}{65} \\[6pt]
+\cot \theta &= -\frac{65}{72}
+\end{aligned}
+$$
+
+Redondeados, el seno y el coseno son
+
+$$
+\begin{aligned}
+-\frac{72}{97} &\approx -0.7423 \\[6pt]
+\frac{65}{97} &\approx 0.6701
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 2 (Intermedio)
+
+Cuatro puntos: $P(-1, 4)$, $Q(-3, 12)$, $R(2, -8)$ y $S(-4, 1)$.
+
+**(a)** ¿Cuáles están en un mismo lado terminal?
+
+**(b)** Sin calculadora, compara las seis funciones del ángulo de $P$ con las del ángulo de $R$. Explica lo que encuentras con las coordenadas.
+
+**(c)** Halla el punto de la circunferencia unitaria que está en el lado terminal de $P$.
+
+**(d)** Otro punto de ese lado terminal tiene $y = 20$. ¿Cuál es su $x$?
+
+**(e)** Alguien dice: "$Q$ está más lejos del origen que $P$, así que su ángulo tiene un seno mayor". Explica por qué no.
+
+::: {.solucion title="Pista"}
+Para (a): ¿por qué número se multiplica un punto para obtener el otro? ¿Es positivo?
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** $P$ y $Q$.
+
+**(b)** La tangente y la cotangente son iguales; las otras cuatro cambian de signo.
+
+**(c)** $\left(-\frac{\sqrt{17}}{17}, \frac{4\sqrt{17}}{17}\right)$
+
+**(d)** $x = -5$
+
+**(e)** $y$ y $r$ crecen por el mismo factor, $3$, y ese factor se cancela.
+
+**(a)** Las coordenadas de $Q$ son $3$ veces las de $P$: un factor positivo deja el punto en el mismo lado terminal. Las de $R$ son $-2$ veces
+las de $P$: $R$ está en el rayo opuesto. $S$ no está en ninguno de los dos: para pasar de $x = -1$ a $x = -4$ el factor sería $4$, y con él $y$
+sería $16$, no $1$.
+
+**(b)** Para $P$, con $x = -1$ y $y = 4$, $r = \sqrt{1 + 16} = \sqrt{17}$. Sus seis funciones son
+
+$$
+\begin{aligned}
+\frac{4}{\sqrt{17}} &= \frac{4\sqrt{17}}{17} && \text{seno} \\[12pt]
+\frac{-1}{\sqrt{17}} &= -\frac{\sqrt{17}}{17} && \text{coseno} \\[12pt]
+\frac{4}{-1} &= -4 && \text{tangente}
+\end{aligned}
+$$
+
+y sus recíprocas: la cosecante es $\frac{\sqrt{17}}{4}$, la secante es $-\sqrt{17}$ y la cotangente es $-\frac{1}{4}$.
+
+Para $R$, con $x = 2$ y $y = -8$, $r = \sqrt{4 + 64} = 2\sqrt{17}$:
+
+$$
+\begin{aligned}
+\frac{-8}{2\sqrt{17}} &= -\frac{4\sqrt{17}}{17} && \text{seno} \\[12pt]
+\frac{2}{2\sqrt{17}} &= \frac{\sqrt{17}}{17} && \text{coseno} \\[12pt]
+\frac{-8}{2} &= -4 && \text{tangente}
+\end{aligned}
+$$
+
+y sus recíprocas: la cosecante es $-\frac{\sqrt{17}}{4}$, la secante es $\sqrt{17}$ y la cotangente es $-\frac{1}{4}$.
+
+De un rayo al opuesto cambian de signo las dos coordenadas, y $r$ no, porque es una distancia. Un cociente de $x$ y $y$ queda igual: los dos
+signos se cancelan. Un cociente con $r$ cambia de signo.
+
+**(c)** En la circunferencia unitaria la distancia al origen es $1$: se dividen las coordenadas de $P$ entre $r = \sqrt{17}$. El resultado es el
+par (coseno, seno) del ángulo de $P$: $\left(-\frac{\sqrt{17}}{17}, \frac{4\sqrt{17}}{17}\right)$.
+
+**(d)** El factor de $4$ a $20$ es $5$, positivo, y la otra coordenada se multiplica por el mismo:
+
+$$
+\begin{aligned}
+x &= 5(-1) \\
+&= -5
+\end{aligned}
+$$
+
+**(e)** $Q$ está más lejos, pero en el mismo lado terminal: es el mismo ángulo. Con $Q$, $y = 12$ y $r = 3\sqrt{17}$, y el seno sale igual:
+
+$$
+\begin{aligned}
+\frac{12}{3\sqrt{17}} &= \frac{4}{\sqrt{17}}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Poner $R$ con $P$ porque el cociente $\frac{y}{x}$ es el mismo:
+
+$$
+\begin{aligned}
+\frac{4}{\sqrt{17}} &= \frac{-8}{\sqrt{68}} && \text{Incorrecto: los senos de } P \text{ y de } R \text{ tienen signos distintos}
+\end{aligned}
+$$
+
+El cociente $\frac{y}{x}$ es $-4$ en los tres puntos, $P$, $Q$ y $R$, pero $R$ está en el cuadrante IV y los otros dos en el II. En un mismo lado
+terminal, el factor de un punto a otro es positivo.
+:::
+
+#### Ejercicio 3 (Intermedio)
+
+Dos ángulos: $450^\circ$ y $-1080^\circ$.
+
+**(a)** Halla un punto de cada lado terminal y las seis funciones. Di cuáles no están definidas, y qué denominador es $0$.
+
+**(b)** ¿Qué funciones están definidas en los dos ángulos? ¿Están definidas en todo ángulo?
+
+**(c)** ¿Cuántas funciones no están definidas en un ángulo cuadrantal? ¿Puede ser otro número? ¿Y en cualquier otro ángulo? Explica por qué.
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** Para $450^\circ$, el punto $(0, 1)$: $\operatorname{sen} 450^\circ = 1$, $\cos 450^\circ = 0$, $\csc 450^\circ = 1$,
+$\cot 450^\circ = 0$; la tangente y la secante no están definidas. Para $-1080^\circ$, el punto $(1, 0)$:
+$\operatorname{sen}(-1080^\circ) = 0$, $\cos(-1080^\circ) = 1$, $\tan(-1080^\circ) = 0$, $\sec(-1080^\circ) = 1$; la cosecante y la cotangente
+no están definidas.
+
+**(b)** El seno y el coseno, y lo están en todo ángulo.
+
+**(c)** Dos, siempre. En un ángulo que no es cuadrantal, ninguna.
+
+**(a)** Se quitan o se suman vueltas completas:
+
+$$
+\begin{aligned}
+450^\circ - 360^\circ &= 90^\circ \\
+-1080^\circ + 3 \cdot 360^\circ &= 0^\circ
+\end{aligned}
+$$
+
+El lado terminal de $450^\circ$ es la parte positiva del eje $y$. En $(0, 1)$, $x = 0$, $y = 1$ y $r = 1$:
+
+$$
+\begin{aligned}
+\operatorname{sen} 450^\circ &= 1 && \tfrac{y}{r} \\
+\cos 450^\circ &= 0 && \tfrac{x}{r} \\
+\csc 450^\circ &= 1 && \tfrac{r}{y} \\
+\cot 450^\circ &= 0 && \tfrac{x}{y}
+\end{aligned}
+$$
+
+La tangente, $\frac{y}{x}$, y la secante, $\frac{r}{x}$, no están definidas: su denominador es $x = 0$.
+
+El lado terminal de $-1080^\circ$ es la parte positiva del eje $x$. En $(1, 0)$, $x = 1$, $y = 0$ y $r = 1$:
+
+$$
+\begin{aligned}
+\operatorname{sen}(-1080^\circ) &= 0 && \tfrac{y}{r} \\
+\cos(-1080^\circ) &= 1 && \tfrac{x}{r} \\
+\tan(-1080^\circ) &= 0 && \tfrac{y}{x} \\
+\sec(-1080^\circ) &= 1 && \tfrac{r}{x}
+\end{aligned}
+$$
+
+La cosecante, $\frac{r}{y}$, y la cotangente, $\frac{x}{y}$, no están definidas: su denominador es $y = 0$. Ahí no se escribe $0$: una división
+entre $0$ no da un número, y el valor $0$ es otra cosa, como el de la tangente de este ángulo.
+
+**(b)** El seno y el coseno se dividen entre $r$, que nunca es $0$, porque el punto no es el origen.
+
+**(c)** En un eje, exactamente una de las coordenadas es $0$: las dos a la vez son $0$ solo en el origen. Cada coordenada es el denominador de
+dos funciones: $x$, el de la tangente y la secante; $y$, el de la cosecante y la cotangente. Por eso faltan dos, y no puede ser otro número. Si
+el ángulo no es cuadrantal, ninguna coordenada es $0$, y las seis están definidas.
+:::
+
+#### Ejercicio 4 (Avanzado)
+
+**(a)** El lado terminal de $\theta$ está en la recta $y = mx$. Muestra que $\tan \theta = m$, en cualquier cuadrante.
+
+**(b)** El lado terminal de $\theta$ está en la recta $3x + 8y = 0$, y $\operatorname{sen} \theta > 0$. Halla las seis funciones de $\theta$.
+
+**(c)** En la primera vuelta, dos ángulos tienen su lado terminal en la recta de (b). ¿Por cuánto se diferencian? Desde un punto, halla el seno
+y el coseno del que no es coterminal con $\theta$.
+
+**(d)** ¿Qué pasa con la recta $x = 0$?
+
+::: {.solucion title="Pista"}
+Para (b): escoge una $x$ con la que $y$ sea un número entero, en el cuadrante donde $y > 0$.
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** En un punto $(x, mx)$ de la recta, con $x \neq 0$, el cociente $\frac{y}{x}$ es $m$.
+
+**(b)** $\operatorname{sen} \theta = \frac{3\sqrt{73}}{73}$, $\cos \theta = -\frac{8\sqrt{73}}{73}$, $\tan \theta = -\frac{3}{8}$,
+$\csc \theta = \frac{\sqrt{73}}{3}$, $\sec \theta = -\frac{\sqrt{73}}{8}$, $\cot \theta = -\frac{8}{3}$
+
+**(c)** Por $180^\circ$. El seno es $-\frac{3\sqrt{73}}{73}$ y el coseno es $\frac{8\sqrt{73}}{73}$.
+
+**(d)** No tiene pendiente, y en ella la tangente no está definida.
+
+**(a)** Un punto del lado terminal es $(x, mx)$. No es el origen, así que $x \neq 0$, y se puede dividir:
+
+$$
+\begin{aligned}
+\frac{mx}{x} &= m
+\end{aligned}
+$$
+
+La cuenta es la misma con $x$ positiva y con $x$ negativa: no importa en cuál de los dos rayos de la recta está el lado terminal.
+
+**(b)** La recta es $y = -\frac{3}{8}x$: pasa por los cuadrantes II y IV. El seno es positivo, así que $y > 0$, y el lado terminal está en el II.
+Con $x = -8$ sale $y = 3$: el punto $(-8, 3)$.
+
+$$
+\begin{aligned}
+r &= \sqrt{(-8)^2 + 3^2} \\
+&= \sqrt{73}
+\end{aligned}
+$$
+
+El seno es $\frac{3}{\sqrt{73}}$ y el coseno es $\frac{-8}{\sqrt{73}}$. Sin la raíz en el denominador:
+
+$$
+\begin{aligned}
+\frac{3}{\sqrt{73}} &= \frac{3\sqrt{73}}{73} \\[12pt]
+\frac{-8}{\sqrt{73}} &= -\frac{8\sqrt{73}}{73}
+\end{aligned}
+$$
+
+Por (a), la tangente es la pendiente, $-\frac{3}{8}$. Las recíprocas son $\csc \theta = \frac{\sqrt{73}}{3}$,
+$\sec \theta = -\frac{\sqrt{73}}{8}$ y $\cot \theta = -\frac{8}{3}$.
+
+El punto $(8, -3)$ también está en la recta, pero no sirve aquí: está en el cuadrante IV, donde el seno es negativo.
+
+**(c)** Los dos lados terminales son los dos rayos de la recta, a media vuelta uno del otro: $180^\circ$. El otro ángulo pasa por $(8, -3)$, a la
+misma distancia $\sqrt{73}$:
+
+$$
+\begin{aligned}
+\frac{-3}{\sqrt{73}} &= -\frac{3\sqrt{73}}{73} && \text{seno} \\[12pt]
+\frac{8}{\sqrt{73}} &= \frac{8\sqrt{73}}{73} && \text{coseno}
+\end{aligned}
+$$
+
+**(d)** Es el eje $y$: una recta vertical, que no tiene pendiente. En sus puntos $x = 0$, y la tangente, $\frac{y}{x}$, no está definida. Las dos
+cosas faltan por la misma razón, una división entre $0$.
+:::
+
+## El ángulo de referencia {#sec-referencia}
+
+Practica aquí la [sección 2 de la página de conceptos](l19_concept_funciones_trig_angulos.qmd#c2-evaluar). Los pasos son cuatro: el ángulo en la
+primera vuelta y su cuadrante; su ángulo de referencia $\bar{\theta}$; el signo de la función en ese cuadrante; el valor en $\bar{\theta}$, con
+ese signo.
+
+#### Ejercicio 5 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Sin calculadora, halla el valor exacto de $\cos 510^\circ$.
+
+::: {.guiado}
+El valor de $\cos 510^\circ$ es
+
+- $\frac{\sqrt{3}}{2}$
+
+  Falta el signo: en el cuadrante II el coseno es negativo.
+
+- $-\frac{1}{2}$
+
+  Ese valor sale de medir el ángulo hasta el eje $y$. El ángulo de referencia se mide hasta el eje $x$.
+
+- [$-\frac{\sqrt{3}}{2}$]{.correcta}
+
+::: {.paso}
+En la primera vuelta, el ángulo es [$150^\circ$]{.casilla}
+:::
+
+::: {.paso}
+Su ángulo de referencia es [$30^\circ$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\cos 510^\circ = -\frac{\sqrt{3}}{2}$
+
+**La primera vuelta.** Se quita una vuelta:
+
+$$
+\begin{aligned}
+510^\circ - 360^\circ &= 150^\circ
+\end{aligned}
+$$
+
+El ángulo $150^\circ$ está entre $90^\circ$ y $180^\circ$: cuadrante II.
+
+**El ángulo de referencia.** En el cuadrante II, la parte más cercana del eje $x$ está en $180^\circ$:
+
+$$
+\begin{aligned}
+180^\circ - 150^\circ &= 30^\circ
+\end{aligned}
+$$
+
+El ángulo de referencia es $30^\circ$.
+
+![El ángulo de la primera vuelta y su ángulo de referencia.](assets/l19_exercises_ej5.svg){#fig-l19-ej5 width="100%" fig-alt="Un ángulo de 150 grados en posición normal: su lado terminal está en el cuadrante II. Un sector gris, entre el lado terminal y la parte negativa del eje x, mide 30 grados."}
+
+**El signo.** En el cuadrante II, $x$ es negativa, y el coseno también.
+
+**El valor.**
+
+$$
+\begin{aligned}
+\cos 510^\circ &= \cos 150^\circ \\
+&= -\cos 30^\circ \\
+&= -\frac{\sqrt{3}}{2}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Medir el ángulo de referencia hasta el eje $y$. Del lado terminal de $150^\circ$ al eje $y$ hay $60^\circ$, y con ese ángulo sale
+
+$$
+\begin{aligned}
+\cos 150^\circ &= -\cos 60^\circ && \text{Incorrecto: } 60^\circ \text{ se midió hasta el eje } y \\
+&= -\frac{1}{2}
+\end{aligned}
+$$
+
+El ángulo de referencia va del lado terminal al eje $x$. Es $30^\circ$:
+
+$$
+\begin{aligned}
+\cos 150^\circ &= -\cos 30^\circ \\
+&= -\frac{\sqrt{3}}{2}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Sin calculadora, halla el valor exacto de $\tan(-120^\circ)$.
+
+::: {.guiado}
+El valor de $\tan(-120^\circ)$ es
+
+- $-\sqrt{3}$
+
+  El signo lo da el cuadrante, no el signo del ángulo: en el III la tangente es positiva.
+
+- [$\sqrt{3}$]{.correcta}
+
+- $\frac{\sqrt{3}}{3}$
+
+  Ese valor sale de medir el ángulo hasta el eje $y$. El ángulo de referencia se mide hasta el eje $x$.
+
+::: {.paso}
+En la primera vuelta, el ángulo es [$240^\circ$]{.casilla}
+:::
+
+::: {.paso}
+Su ángulo de referencia es [$60^\circ$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\tan(-120^\circ) = \sqrt{3}$
+
+**La primera vuelta.** Se suma una vuelta:
+
+$$
+\begin{aligned}
+-120^\circ + 360^\circ &= 240^\circ
+\end{aligned}
+$$
+
+El ángulo $240^\circ$ está entre $180^\circ$ y $270^\circ$: cuadrante III.
+
+**El ángulo de referencia.** En el cuadrante III, la parte más cercana del eje $x$ está en $180^\circ$:
+
+$$
+\begin{aligned}
+240^\circ - 180^\circ &= 60^\circ
+\end{aligned}
+$$
+
+El ángulo de referencia es $60^\circ$.
+
+![El ángulo de la primera vuelta y su ángulo de referencia.](assets/l19_exercises_ej5_v2.svg){#fig-l19-ej5-v2 width="100%" fig-alt="Un ángulo de 240 grados en posición normal: su lado terminal está en el cuadrante III. Un sector gris, entre la parte negativa del eje x y el lado terminal, mide 60 grados."}
+
+**El signo.** En el cuadrante III, $x$ y $y$ son negativas, y su cociente, la tangente, es positivo.
+
+**El valor.**
+
+$$
+\begin{aligned}
+\tan(-120^\circ) &= \tan 240^\circ \\
+&= \tan 60^\circ \\
+&= \sqrt{3}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Sin calculadora, halla el valor exacto de $\operatorname{sen} 945^\circ$.
+
+::: {.guiado}
+El valor de $\operatorname{sen} 945^\circ$ es
+
+- [$-\frac{\sqrt{2}}{2}$]{.correcta}
+
+- $\frac{\sqrt{2}}{2}$
+
+  Falta el signo: en el cuadrante III el seno es negativo.
+
+- $-\sqrt{2}$
+
+  Ese es el recíproco del seno: la cosecante.
+
+::: {.paso}
+En la primera vuelta, el ángulo es [$225^\circ$]{.casilla}
+:::
+
+::: {.paso}
+Su ángulo de referencia es [$45^\circ$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\operatorname{sen} 945^\circ = -\frac{\sqrt{2}}{2}$
+
+**La primera vuelta.** Se quitan dos vueltas:
+
+$$
+\begin{aligned}
+945^\circ - 2 \cdot 360^\circ &= 225^\circ
+\end{aligned}
+$$
+
+El ángulo $225^\circ$ está entre $180^\circ$ y $270^\circ$: cuadrante III.
+
+**El ángulo de referencia.** En el cuadrante III, la parte más cercana del eje $x$ está en $180^\circ$:
+
+$$
+\begin{aligned}
+225^\circ - 180^\circ &= 45^\circ
+\end{aligned}
+$$
+
+El ángulo de referencia es $45^\circ$.
+
+![El ángulo de la primera vuelta y su ángulo de referencia.](assets/l19_exercises_ej5_v3.svg){#fig-l19-ej5-v3 width="100%" fig-alt="Un ángulo de 225 grados en posición normal: su lado terminal está en el cuadrante III. Un sector gris, entre la parte negativa del eje x y el lado terminal, mide 45 grados."}
+
+**El signo.** En el cuadrante III, $y$ es negativa, y el seno también.
+
+**El valor.**
+
+$$
+\begin{aligned}
+\operatorname{sen} 945^\circ &= \operatorname{sen} 225^\circ \\
+&= -\operatorname{sen} 45^\circ \\
+&= -\frac{\sqrt{2}}{2}
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 6 (Intermedio)
+
+Halla el ángulo de referencia de cada ángulo. El de (d), exacto y redondeado.
+
+**(a)** $157^\circ$
+
+**(b)** $1234^\circ$
+
+**(c)** $\frac{17\pi}{9}$
+
+**(d)** $-2.5$
+
+**(e)** Halla todos los ángulos de la primera vuelta, en grados, cuyo ángulo de referencia es $35^\circ$.
+
+**(f)** ¿Qué ángulos no tienen ángulo de referencia?
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** $23^\circ$
+
+**(b)** $26^\circ$
+
+**(c)** $\frac{\pi}{9}$
+
+**(d)** $\pi - 2.5 \approx 0.6416$
+
+**(e)** $35^\circ$, $145^\circ$, $215^\circ$ y $325^\circ$
+
+**(f)** Los cuadrantales.
+
+**(a)** $157^\circ$ ya está en la primera vuelta, en el cuadrante II:
+
+$$
+\begin{aligned}
+180^\circ - 157^\circ &= 23^\circ
+\end{aligned}
+$$
+
+**(b)** Se quitan tres vueltas. El ángulo que queda está en el cuadrante II:
+
+$$
+\begin{aligned}
+1234^\circ - 3 \cdot 360^\circ &= 154^\circ \\
+180^\circ - 154^\circ &= 26^\circ
+\end{aligned}
+$$
+
+**(c)** $\frac{17\pi}{9}$ ya está en la primera vuelta. Está entre $\frac{3\pi}{2}$ y $2\pi$: cuadrante IV. Ahí, lo que falta para la vuelta completa es
+
+$$
+\begin{aligned}
+2\pi - \frac{17\pi}{9} &= \frac{\pi}{9}
+\end{aligned}
+$$
+
+**(d)** Sin el signo de grados, $-2.5$ está en radianes. Leerlo como $-2.5^\circ$ es otro ángulo, casi sobre el eje $x$. Se suma una vuelta, $2\pi$:
+
+$$
+\begin{aligned}
+-2.5 + 2\pi &\approx 3.783
+\end{aligned}
+$$
+
+Este número está entre $\pi \approx 3.142$ y $\frac{3\pi}{2} \approx 4.712$: cuadrante III. Se le resta $\pi$, con la expresión y no con el decimal:
+
+$$
+\begin{aligned}
+(-2.5 + 2\pi) - \pi &= \pi - 2.5 \\
+&\approx 0.6416
+\end{aligned}
+$$
+
+**(e)** Hay uno en cada cuadrante, a $35^\circ$ del eje $x$. El del cuadrante I es $35^\circ$. Los otros son
+
+$$
+\begin{aligned}
+180^\circ - 35^\circ &= 145^\circ && \text{cuadrante II} \\
+180^\circ + 35^\circ &= 215^\circ && \text{cuadrante III} \\
+360^\circ - 35^\circ &= 325^\circ && \text{cuadrante IV}
+\end{aligned}
+$$
+
+**(f)** El lado terminal de un ángulo cuadrantal está en un eje: con el eje $x$ no hace un ángulo agudo, sino uno de $0^\circ$ o de $90^\circ$.
+:::
+
+#### Ejercicio 7 (Intermedio)
+
+Sin calculadora, halla el valor exacto.
+
+**(a)** $\cot 330^\circ$
+
+**(b)** $\csc 585^\circ$
+
+**(c)** $\tan \frac{17\pi}{6}$
+
+**(d)** $\operatorname{sen} 300^\circ \cos 150^\circ - \tan 225^\circ$
+
+**(e)** Halla todos los ángulos de la primera vuelta, en grados, con $\operatorname{sen} \theta = -\frac{\sqrt{3}}{2}$. Halla también los que
+cumplen a la vez $\tan \theta = -1$ y $\cos \theta < 0$.
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** $-\sqrt{3}$
+
+**(b)** $-\sqrt{2}$
+
+**(c)** $-\frac{\sqrt{3}}{3}$
+
+**(d)** $-\frac{1}{4}$
+
+**(e)** Con el seno: $240^\circ$ y $300^\circ$. Con la tangente y el coseno: solo $135^\circ$.
+
+**(a)** $330^\circ$ está en el cuadrante IV, y $360^\circ - 330^\circ = 30^\circ$. Ahí la tangente es negativa. Primero la tangente, y al final su
+recíproco:
+
+$$
+\begin{aligned}
+\tan 330^\circ &= -\tan 30^\circ \\
+&= -\frac{\sqrt{3}}{3}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\cot 330^\circ &= -\frac{3}{\sqrt{3}} \\[12pt]
+&= -\sqrt{3}
+\end{aligned}
+$$
+
+**(b)** $585^\circ - 360^\circ = 225^\circ$, en el cuadrante III, y $225^\circ - 180^\circ = 45^\circ$. Ahí el seno es negativo:
+
+$$
+\begin{aligned}
+\operatorname{sen} 585^\circ &= -\operatorname{sen} 45^\circ \\
+&= -\frac{\sqrt{2}}{2}
+\end{aligned}
+$$
+
+Ese no es todavía el valor que se pide. La cosecante es el recíproco del seno:
+
+$$
+\begin{aligned}
+\csc 585^\circ &= -\frac{2}{\sqrt{2}} \\[12pt]
+&= -\sqrt{2}
+\end{aligned}
+$$
+
+**(c)** Se quita una vuelta, $2\pi$, y el ángulo que queda está en el cuadrante II:
+
+$$
+\begin{aligned}
+\frac{17\pi}{6} - 2\pi &= \frac{5\pi}{6} \\[6pt]
+\pi - \frac{5\pi}{6} &= \frac{\pi}{6}
+\end{aligned}
+$$
+
+El ángulo de referencia es $\frac{\pi}{6}$, y en el cuadrante II la tangente es negativa:
+
+$$
+\begin{aligned}
+\tan \frac{17\pi}{6} &= -\tan \frac{\pi}{6} \\[6pt]
+&= -\frac{\sqrt{3}}{3}
+\end{aligned}
+$$
+
+**(d)** Los tres valores:
+
+$$
+\begin{aligned}
+\operatorname{sen} 300^\circ &= -\frac{\sqrt{3}}{2} && \text{IV, con referencia } 60^\circ \\[6pt]
+\cos 150^\circ &= -\frac{\sqrt{3}}{2} && \text{II, con referencia } 30^\circ \\[6pt]
+\tan 225^\circ &= 1 && \text{III, con referencia } 45^\circ
+\end{aligned}
+$$
+
+Se multiplica antes de restar:
+
+$$
+\begin{aligned}
+\left(-\frac{\sqrt{3}}{2}\right)\left(-\frac{\sqrt{3}}{2}\right) - 1 &= \frac{3}{4} - 1 \\[6pt]
+&= -\frac{1}{4}
+\end{aligned}
+$$
+
+**(e)** El seno $\frac{\sqrt{3}}{2}$ es el de $60^\circ$: esa es la referencia. El seno es negativo en los cuadrantes III y IV:
+
+$$
+\begin{aligned}
+180^\circ + 60^\circ &= 240^\circ && \text{cuadrante III} \\
+360^\circ - 60^\circ &= 300^\circ && \text{cuadrante IV}
+\end{aligned}
+$$
+
+La tangente $1$ es la de $45^\circ$. La tangente y el coseno son negativos a la vez solo en el cuadrante II:
+
+$$
+\begin{aligned}
+180^\circ - 45^\circ &= 135^\circ
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 8 (Avanzado)
+
+Para un ángulo agudo, redondeados: $\operatorname{sen} 20^\circ \approx 0.3420$, $\cos 20^\circ \approx 0.9397$ y
+$\tan 20^\circ \approx 0.3640$.
+
+**(a)** Con estos números, y sin usar las teclas trigonométricas, halla $\operatorname{sen} 160^\circ$, $\cos 160^\circ$, $\tan 340^\circ$,
+$\operatorname{sen}(-200^\circ)$ y $\operatorname{sen} 250^\circ$.
+
+**(b)** Con una figura, explica por qué $\cos(180^\circ + \alpha) = -\cos \alpha$ si $\alpha$ es agudo.
+
+**(c)** Muestra que $\cos(180^\circ + \theta) = -\cos \theta$ para todo ángulo $\theta$, también si no es agudo.
+
+::: {.solucion title="Pista"}
+Para el último valor de (a): ¿cuánto suman su ángulo de referencia y $20^\circ$?
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** $\operatorname{sen} 160^\circ \approx 0.3420$, $\cos 160^\circ \approx -0.9397$, $\tan 340^\circ \approx -0.3640$,
+$\operatorname{sen}(-200^\circ) \approx 0.3420$, $\operatorname{sen} 250^\circ \approx -0.9397$
+
+**(b)** Los dos lados terminales hacen con el eje $x$ el mismo ángulo agudo, $\alpha$, y en el cuadrante III $x$ es negativa.
+
+**(c)** Media vuelta más lleva el punto $P(x, y)$ al punto opuesto, $(-x, -y)$, a la misma distancia.
+
+**(a)** Los cuatro primeros tienen la referencia $20^\circ$. El ángulo $160^\circ$ está en el II, $340^\circ$ en el IV, y $-200^\circ$ es
+coterminal con $160^\circ$:
+
+$$
+\begin{aligned}
+\operatorname{sen} 160^\circ &= \operatorname{sen} 20^\circ \\
+&\approx 0.3420
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\cos 160^\circ &= -\cos 20^\circ \\
+&\approx -0.9397
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\tan 340^\circ &= -\tan 20^\circ \\
+&\approx -0.3640
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\operatorname{sen}(-200^\circ) &= \operatorname{sen} 160^\circ \\
+&\approx 0.3420
+\end{aligned}
+$$
+
+El último está en el cuadrante III, y su referencia es otra: $250^\circ - 180^\circ = 70^\circ$. Pero $70^\circ$ y $20^\circ$ suman $90^\circ$:
+son los dos ángulos agudos de un triángulo rectángulo, y el seno de uno es el coseno del otro
+([lección 18](l18_concept_trig_triangulo_rectangulo.qmd#c1-relaciones)):
+
+$$
+\begin{aligned}
+\operatorname{sen} 250^\circ &= -\operatorname{sen} 70^\circ \\
+&= -\cos 20^\circ \\
+&\approx -0.9397
+\end{aligned}
+$$
+
+**(b)** En cada lado terminal se toma un punto a la misma distancia $r$ del origen, y se baja o se sube un cateto hasta el eje $x$.
+
+![Dos lados terminales opuestos y sus triángulos con el eje $x$.](assets/l19_exercises_ej8.svg){#fig-l19-ej8 width="100%" fig-alt="Dos lados terminales opuestos: uno en el cuadrante I, en el ángulo alfa, y otro en el cuadrante III, en el ángulo 180 grados más alfa. En cada uno hay un punto a la distancia r del origen: P, de coordenadas x, y, y el punto de coordenadas menos x, menos y. Cada punto hace con el eje x un triángulo rectángulo, y en los dos el ángulo del origen es alfa."}
+
+Los dos triángulos son rectángulos y tienen el mismo ángulo agudo, $\alpha$. Por eso el cociente del cateto que está sobre el eje $x$ entre la
+hipotenusa, $\frac{|x|}{r}$, es el mismo en los dos: es $\cos \alpha$. En el cuadrante I la coordenada $x$ es positiva, y el coseno es ese
+cociente. En el III es negativa, y el coseno es ese cociente con signo menos.
+
+**(c)** Sea $P(x, y)$ un punto del lado terminal de $\theta$, a la distancia $r$. Sumar $180^\circ$ es dar media vuelta más, y eso lleva $P$ al punto
+opuesto, $(-x, -y)$. Su distancia al origen también es $r$. Por la definición, el coseno de $180^\circ + \theta$ es la primera coordenada de ese
+punto entre $r$:
+
+$$
+\begin{aligned}
+\frac{-x}{r} &= -\frac{x}{r}
+\end{aligned}
+$$
+
+y $\frac{x}{r}$ es $\cos \theta$. No se usó ningún triángulo ni ningún cuadrante: vale para todo ángulo, también si el lado terminal está en un
+eje. Comprobarlo con un solo ángulo, como $20^\circ$, no basta: eso lo muestra para ese ángulo, no para todos.
+:::
+
+## Identidades y cuadrantes {#sec-identidades}
+
+Practica aquí la [sección 3 de la página de conceptos](l19_concept_funciones_trig_angulos.qmd#c3-una-en-otra): una función escrita con otra, y
+las seis a partir de una. Los tamaños salen de un triángulo o de una identidad; los signos, del cuadrante.
+
+#### Ejercicio 9 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+$\operatorname{sen} \theta = \frac{3}{4}$ y $\theta$ está en el cuadrante II. Con un triángulo rectángulo, halla las otras cinco funciones,
+exactas. Redondea también el coseno y la tangente.
+
+::: {.guiado}
+Redondeados, $\cos \theta \approx$ [$-\frac{\sqrt{7}}{4} \approx -0.6614$]{.casilla} y $\tan \theta \approx$
+[$-\frac{3\sqrt{7}}{7} \approx -1.134$]{.casilla}
+
+::: {.paso}
+En el triángulo, el lado que falta mide, redondeado, [$\sqrt{7} \approx 2.646$]{.casilla}
+:::
+
+::: {.paso}
+En el cuadrante II, los signos son
+
+- [seno $+$, coseno $-$, tangente $-$]{.correcta}
+
+- seno $+$, coseno $+$, tangente $+$
+
+  Esos son los del cuadrante I, los del triángulo. Aquí $x$ es negativa.
+
+- seno $+$, coseno $-$, tangente $+$
+
+  La tangente es $\frac{y}{x}$: positiva entre negativa es negativa.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\cos \theta = -\frac{\sqrt{7}}{4} \approx -0.6614$, $\tan \theta = -\frac{3\sqrt{7}}{7} \approx -1.134$,
+$\csc \theta = \frac{4}{3}$, $\sec \theta = -\frac{4\sqrt{7}}{7}$, $\cot \theta = -\frac{\sqrt{7}}{3}$
+
+**El triángulo.** El ángulo de referencia $\bar{\theta}$ es un ángulo agudo con seno $\frac{3}{4}$: el cateto opuesto mide $3$ y la hipotenusa,
+$4$. Falta el cateto adyacente:
+
+$$
+\begin{aligned}
+\sqrt{4^2 - 3^2} &= \sqrt{7} \\
+&\approx 2.646
+\end{aligned}
+$$
+
+**Los signos.** En el cuadrante II, $x$ es negativa y $y$ es positiva: el seno es positivo, y el coseno y la tangente son negativos.
+
+**Los valores.** El tamaño sale del triángulo, y el signo, del cuadrante:
+
+$$
+\begin{aligned}
+\cos \theta &= -\frac{\sqrt{7}}{4} && \text{adyacente entre hipotenusa} \\[12pt]
+\tan \theta &= -\frac{3}{\sqrt{7}} && \text{opuesto entre adyacente} \\[12pt]
+&= -\frac{3\sqrt{7}}{7}
+\end{aligned}
+$$
+
+Las recíprocas:
+
+$$
+\begin{aligned}
+\csc \theta &= \frac{4}{3} && \text{recíproca del seno} \\[12pt]
+\sec \theta &= -\frac{4}{\sqrt{7}} && \text{recíproca del coseno} \\[12pt]
+&= -\frac{4\sqrt{7}}{7} \\[12pt]
+\cot \theta &= -\frac{\sqrt{7}}{3} && \text{recíproca de la tangente}
+\end{aligned}
+$$
+
+Redondeados, el coseno y la tangente son
+
+$$
+\begin{aligned}
+-\frac{\sqrt{7}}{4} &\approx -0.6614 \\[12pt]
+-\frac{3\sqrt{7}}{7} &\approx -1.134
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Leer el coseno del triángulo y no ponerle el signo:
+
+$$
+\begin{aligned}
+\cos \theta &= \frac{\sqrt{7}}{4} && \text{Incorrecto: ese es el coseno de } \bar{\theta} \text{, no el de } \theta
+\end{aligned}
+$$
+
+Los lados de un triángulo son positivos: el triángulo no sabe en qué cuadrante está $\theta$. En el II el coseno es negativo:
+$\cos \theta = -\frac{\sqrt{7}}{4}$.
+:::
+::::
+
+:::: {.variante}
+$\cos \theta = \frac{2}{5}$ y $\theta$ está en el cuadrante IV. Con un triángulo rectángulo, halla las otras cinco funciones, exactas. Redondea
+también el seno y la tangente.
+
+::: {.guiado}
+Redondeados, $\operatorname{sen} \theta \approx$ [$-\frac{\sqrt{21}}{5} \approx -0.9165$]{.casilla} y $\tan \theta \approx$
+[$-\frac{\sqrt{21}}{2} \approx -2.291$]{.casilla}
+
+::: {.paso}
+En el triángulo, el lado que falta mide, redondeado, [$\sqrt{21} \approx 4.583$]{.casilla}
+:::
+
+::: {.paso}
+En el cuadrante IV, los signos son
+
+- seno $+$, coseno $+$, tangente $+$
+
+  Esos son los del cuadrante I, los del triángulo. Aquí $y$ es negativa.
+
+- seno $-$, coseno $+$, tangente $+$
+
+  La tangente es $\frac{y}{x}$: negativa entre positiva es negativa.
+
+- [seno $-$, coseno $+$, tangente $-$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\operatorname{sen} \theta = -\frac{\sqrt{21}}{5} \approx -0.9165$, $\tan \theta = -\frac{\sqrt{21}}{2} \approx -2.291$,
+$\csc \theta = -\frac{5\sqrt{21}}{21}$, $\sec \theta = \frac{5}{2}$, $\cot \theta = -\frac{2\sqrt{21}}{21}$
+
+**El triángulo.** El coseno de $\bar{\theta}$ es $\frac{2}{5}$: el cateto adyacente mide $2$ y la hipotenusa, $5$. Falta el cateto opuesto:
+
+$$
+\begin{aligned}
+\sqrt{5^2 - 2^2} &= \sqrt{21} \\
+&\approx 4.583
+\end{aligned}
+$$
+
+**Los signos.** En el cuadrante IV, $x$ es positiva y $y$ es negativa: el coseno es positivo, y el seno y la tangente son negativos.
+
+**Los valores.**
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= -\frac{\sqrt{21}}{5} && \text{opuesto entre hipotenusa} \\[12pt]
+\tan \theta &= -\frac{\sqrt{21}}{2} && \text{opuesto entre adyacente}
+\end{aligned}
+$$
+
+Las recíprocas:
+
+$$
+\begin{aligned}
+\csc \theta &= -\frac{5}{\sqrt{21}} && \text{recíproca del seno} \\[12pt]
+&= -\frac{5\sqrt{21}}{21} \\[12pt]
+\sec \theta &= \frac{5}{2} && \text{recíproca del coseno} \\[12pt]
+\cot \theta &= -\frac{2}{\sqrt{21}} && \text{recíproca de la tangente} \\[12pt]
+&= -\frac{2\sqrt{21}}{21}
+\end{aligned}
+$$
+
+Redondeados, el seno y la tangente son
+
+$$
+\begin{aligned}
+-\frac{\sqrt{21}}{5} &\approx -0.9165 \\[12pt]
+-\frac{\sqrt{21}}{2} &\approx -2.291
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+$\tan \theta = \frac{6}{5}$ y $\theta$ está en el cuadrante III. Con un triángulo rectángulo, halla las otras cinco funciones, exactas. Redondea
+también el seno y el coseno.
+
+::: {.guiado}
+Redondeados, $\operatorname{sen} \theta \approx$ [$-\frac{6\sqrt{61}}{61} \approx -0.7682$]{.casilla} y $\cos \theta \approx$
+[$-\frac{5\sqrt{61}}{61} \approx -0.6402$]{.casilla}
+
+::: {.paso}
+En el triángulo, el lado que falta mide, redondeado, [$\sqrt{61} \approx 7.810$]{.casilla}
+:::
+
+::: {.paso}
+En el cuadrante III, los signos son
+
+- seno $+$, coseno $+$, tangente $+$
+
+  Esos son los del cuadrante I, los del triángulo. Aquí $x$ y $y$ son negativas.
+
+- [seno $-$, coseno $-$, tangente $+$]{.correcta}
+
+- seno $-$, coseno $-$, tangente $-$
+
+  La tangente es $\frac{y}{x}$: negativa entre negativa es positiva.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\operatorname{sen} \theta = -\frac{6\sqrt{61}}{61} \approx -0.7682$, $\cos \theta = -\frac{5\sqrt{61}}{61} \approx -0.6402$,
+$\csc \theta = -\frac{\sqrt{61}}{6}$, $\sec \theta = -\frac{\sqrt{61}}{5}$, $\cot \theta = \frac{5}{6}$
+
+**El triángulo.** La tangente de $\bar{\theta}$ es $\frac{6}{5}$: el cateto opuesto mide $6$ y el adyacente, $5$. Falta la hipotenusa:
+
+$$
+\begin{aligned}
+\sqrt{6^2 + 5^2} &= \sqrt{61} \\
+&\approx 7.810
+\end{aligned}
+$$
+
+**Los signos.** En el cuadrante III, $x$ y $y$ son negativas: el seno y el coseno son negativos, y la tangente es positiva.
+
+**Los valores.**
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= -\frac{6}{\sqrt{61}} && \text{opuesto entre hipotenusa} \\[12pt]
+&= -\frac{6\sqrt{61}}{61} \\[12pt]
+\cos \theta &= -\frac{5}{\sqrt{61}} && \text{adyacente entre hipotenusa} \\[12pt]
+&= -\frac{5\sqrt{61}}{61}
+\end{aligned}
+$$
+
+Las recíprocas:
+
+$$
+\begin{aligned}
+\csc \theta &= -\frac{\sqrt{61}}{6} && \text{recíproca del seno} \\[12pt]
+\sec \theta &= -\frac{\sqrt{61}}{5} && \text{recíproca del coseno} \\[12pt]
+\cot \theta &= \frac{5}{6} && \text{recíproca de la tangente}
+\end{aligned}
+$$
+
+Redondeados, el seno y el coseno son
+
+$$
+\begin{aligned}
+-\frac{6\sqrt{61}}{61} &\approx -0.7682 \\[12pt]
+-\frac{5\sqrt{61}}{61} &\approx -0.6402
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 10 (Intermedio)
+
+**(a)** $\sec \theta = -4$ y $\tan \theta > 0$. Halla el cuadrante de $\theta$ y las otras cinco funciones, exactas.
+
+**(b)** $\cot \theta = -\frac{2}{7}$ y $\operatorname{sen} \theta > 0$. Halla el cuadrante de $\theta$ y las otras cinco funciones, exactas.
+
+**(c)** $\operatorname{sen} \theta = -\frac{3}{10}$, y no se sabe nada más. Halla los valores posibles de $\cos \theta$ y de $\tan \theta$.
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** Cuadrante III: $\operatorname{sen} \theta = -\frac{\sqrt{15}}{4}$, $\cos \theta = -\frac{1}{4}$, $\tan \theta = \sqrt{15}$,
+$\csc \theta = -\frac{4\sqrt{15}}{15}$, $\cot \theta = \frac{\sqrt{15}}{15}$
+
+**(b)** Cuadrante II: $\operatorname{sen} \theta = \frac{7\sqrt{53}}{53}$, $\cos \theta = -\frac{2\sqrt{53}}{53}$, $\tan \theta = -\frac{7}{2}$,
+$\csc \theta = \frac{\sqrt{53}}{7}$, $\sec \theta = -\frac{\sqrt{53}}{2}$
+
+**(c)** En el cuadrante III, $\cos \theta = -\frac{\sqrt{91}}{10}$ y $\tan \theta = \frac{3\sqrt{91}}{91}$. En el IV,
+$\cos \theta = \frac{\sqrt{91}}{10}$ y $\tan \theta = -\frac{3\sqrt{91}}{91}$.
+
+**(a)** La secante es negativa, así que el coseno también: $\theta$ está en II o en III. De esos dos, la tangente es positiva en el III.
+
+El coseno es $-\frac{1}{4}$. En el triángulo, el cateto adyacente mide $1$ y la hipotenusa, $4$. El cateto opuesto mide
+
+$$
+\begin{aligned}
+\sqrt{4^2 - 1^2} &= \sqrt{15}
+\end{aligned}
+$$
+
+En el III el seno es negativo y la tangente es positiva: $\operatorname{sen} \theta = -\frac{\sqrt{15}}{4}$ y $\tan \theta = \sqrt{15}$. Dos de las
+recíprocas piden quitar la raíz del denominador:
+
+$$
+\begin{aligned}
+\csc \theta &= -\frac{4}{\sqrt{15}} \\[12pt]
+&= -\frac{4\sqrt{15}}{15} \\[12pt]
+\cot \theta &= \frac{1}{\sqrt{15}} \\[12pt]
+&= \frac{\sqrt{15}}{15}
+\end{aligned}
+$$
+
+**(b)** La cotangente es negativa en II y en IV. De esos dos, el seno es positivo en el II. La cotangente sola no decide: también es negativa en
+el IV, donde el coseno es positivo.
+
+La cotangente es adyacente entre opuesto: $2$ y $7$. La hipotenusa mide
+
+$$
+\begin{aligned}
+\sqrt{2^2 + 7^2} &= \sqrt{53}
+\end{aligned}
+$$
+
+En el II el seno es positivo y el coseno es negativo:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= \frac{7}{\sqrt{53}} \\[12pt]
+&= \frac{7\sqrt{53}}{53} \\[12pt]
+\cos \theta &= -\frac{2}{\sqrt{53}} \\[12pt]
+&= -\frac{2\sqrt{53}}{53}
+\end{aligned}
+$$
+
+Las recíprocas de la cotangente, del seno y del coseno son $\tan \theta = -\frac{7}{2}$, $\csc \theta = \frac{\sqrt{53}}{7}$ y
+$\sec \theta = -\frac{\sqrt{53}}{2}$.
+
+**(c)** El seno es negativo en dos cuadrantes, III y IV, y los dos son posibles. El cateto opuesto mide $3$ y la hipotenusa, $10$; el adyacente mide
+
+$$
+\begin{aligned}
+\sqrt{10^2 - 3^2} &= \sqrt{91}
+\end{aligned}
+$$
+
+El tamaño del coseno es $\frac{\sqrt{91}}{10}$, y el de la tangente es
+
+$$
+\begin{aligned}
+\frac{3}{\sqrt{91}} &= \frac{3\sqrt{91}}{91}
+\end{aligned}
+$$
+
+En el III el coseno es negativo y la tangente es positiva. En el IV, al revés.
+:::
+
+#### Ejercicio 11 (Intermedio)
+
+Escribe
+
+**(a)** $\tan \theta$ en términos de $\sec \theta$, con $\theta$ en el cuadrante II. Comprueba la fórmula con $150^\circ$.
+
+**(b)** $\csc \theta$ en términos de $\cos \theta$, con $\theta$ en el cuadrante IV.
+
+**(c)** $\cot \theta$ en términos de $\csc \theta$, con $\theta$ en el cuadrante III.
+
+**(d)** Alguien escribe $\operatorname{sen} \theta = \sqrt{1 - \cos^2 \theta}$ para todo ángulo. Halla un ángulo con el que falla. ¿En qué
+cuadrantes se cumple?
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** $\tan \theta = -\sqrt{\sec^2 \theta - 1}$
+
+**(b)** $\csc \theta = -\frac{1}{\sqrt{1 - \cos^2 \theta}}$
+
+**(c)** $\cot \theta = \sqrt{\csc^2 \theta - 1}$
+
+**(d)** Falla, por ejemplo, con $210^\circ$. Se cumple en los cuadrantes I y II.
+
+**(a)** La identidad pitagórica que une las dos funciones es
+
+$$
+\begin{aligned}
+\tan^2 \theta + 1 &= \sec^2 \theta \\
+\tan^2 \theta &= \sec^2 \theta - 1
+\end{aligned}
+$$
+
+La tangente es una de las dos raíces de $\sec^2 \theta - 1$. En el cuadrante II es negativa, y se toma la raíz con signo menos:
+$\tan \theta = -\sqrt{\sec^2 \theta - 1}$.
+
+**Comprobación.** Con $150^\circ$, $\sec 150^\circ = -\frac{2\sqrt{3}}{3}$ y $\tan 150^\circ = -\frac{\sqrt{3}}{3}$. La fórmula da lo mismo:
+
+$$
+\begin{aligned}
+-\sqrt{\left(-\frac{2\sqrt{3}}{3}\right)^2 - 1} &= -\sqrt{\frac{1}{3}} \\[12pt]
+&= -\frac{\sqrt{3}}{3}
+\end{aligned}
+$$
+
+**(b)** La cosecante es el recíproco del seno, y el seno sale de la primera identidad:
+
+$$
+\begin{aligned}
+\operatorname{sen}^2 \theta + \cos^2 \theta &= 1 \\
+\operatorname{sen}^2 \theta &= 1 - \cos^2 \theta
+\end{aligned}
+$$
+
+En el cuadrante IV el seno es negativo: $\operatorname{sen} \theta = -\sqrt{1 - \cos^2 \theta}$. Su recíproco es la fórmula de la respuesta.
+
+**(c)** La tercera identidad:
+
+$$
+\begin{aligned}
+1 + \cot^2 \theta &= \csc^2 \theta \\
+\cot^2 \theta &= \csc^2 \theta - 1
+\end{aligned}
+$$
+
+En el cuadrante III la cotangente es positiva, y la raíz va sin signo menos.
+
+**(d)** Con $210^\circ$, el seno es $-\frac{1}{2}$ y el coseno es $-\frac{\sqrt{3}}{2}$. La fórmula da otro número:
+
+$$
+\begin{aligned}
+\sqrt{1 - \left(-\frac{\sqrt{3}}{2}\right)^2} &= \sqrt{\frac{1}{4}} \\[12pt]
+&= \frac{1}{2}
+\end{aligned}
+$$
+
+Una raíz nunca es negativa. La fórmula se cumple en los cuadrantes I y II, donde el seno es positivo, y falla en III y IV.
+:::
+
+::: {.error-comun}
+Sacar la raíz término por término. Con $\theta = 60^\circ$, $\sec 60^\circ = 2$:
+
+$$
+\begin{aligned}
+\sqrt{2^2 - 1} &= 2 - 1 && \text{Incorrecto: la raíz de una resta no es la resta de las raíces}
+\end{aligned}
+$$
+
+Primero se resta y después se saca la raíz. Así sale $\tan 60^\circ$:
+
+$$
+\begin{aligned}
+\sqrt{2^2 - 1} &= \sqrt{3}
+\end{aligned}
+$$
+
+Por eso $\sqrt{\sec^2 \theta - 1}$ se queda como está: en general no es $\sec \theta - 1$.
+:::
+
+#### Ejercicio 12 (Avanzado)
+
+**(a)** Con $x$, $y$ y $r$, demuestra que $\tan^2 \theta + 1 = \sec^2 \theta$. ¿Para qué ángulos dice algo?
+
+**(b)** $\theta$ está en el cuadrante III y $\operatorname{sen} \theta = 2\cos \theta$. Halla $\operatorname{sen} \theta$ y $\cos \theta$.
+
+**(c)** Alguien simplifica $\sqrt{1 + \cot^2 \theta}$ a $\csc \theta$. ¿En qué cuadrantes es correcto? ¿Cuánto es en los otros?
+
+::: {.solucion title="Pista"}
+Para (b): divide entre $\cos \theta$.
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** Sale de $x^2 + y^2 = r^2$, al dividir entre $x^2$. Dice algo para los ángulos con $x \neq 0$.
+
+**(b)** $\operatorname{sen} \theta = -\frac{2\sqrt{5}}{5}$ y $\cos \theta = -\frac{\sqrt{5}}{5}$
+
+**(c)** Es correcto en los cuadrantes I y II. En III y IV es $-\csc \theta$.
+
+**(a)** Sea $P(x, y)$ un punto del lado terminal de $\theta$, con $x \neq 0$. Entonces $\tan \theta = \frac{y}{x}$ y
+$\sec \theta = \frac{r}{x}$. Con el denominador común $x^2$:
+
+$$
+\begin{aligned}
+\left(\frac{y}{x}\right)^2 + 1 &= \frac{y^2 + x^2}{x^2}
+\end{aligned}
+$$
+
+Por la definición de $r$, $y^2 + x^2 = r^2$, y el numerador es $r^2$:
+
+$$
+\begin{aligned}
+\frac{r^2}{x^2} &= \left(\frac{r}{x}\right)^2
+\end{aligned}
+$$
+
+Ese es $\sec^2 \theta$. Si el lado terminal está en el eje $y$, $x = 0$: la tangente y la secante no están definidas, y la identidad no dice nada.
+Para todos los demás ángulos se cumple.
+
+**(b)** En el cuadrante III, $\cos \theta$ no es $0$, y se pueden dividir los dos lados de la igualdad entre $\cos \theta$: queda
+$\tan \theta = 2$. Falta un punto del cuadrante III con $\frac{y}{x} = 2$. Sirve $(-1, -2)$:
+
+$$
+\begin{aligned}
+r &= \sqrt{(-1)^2 + (-2)^2} \\
+&= \sqrt{5}
+\end{aligned}
+$$
+
+El seno es $\frac{y}{r}$ y el coseno es $\frac{x}{r}$:
+
+$$
+\begin{aligned}
+\frac{-2}{\sqrt{5}} &= -\frac{2\sqrt{5}}{5} && \text{seno} \\[12pt]
+\frac{-1}{\sqrt{5}} &= -\frac{\sqrt{5}}{5} && \text{coseno}
+\end{aligned}
+$$
+
+El primero es el doble del segundo, como pide el enunciado.
+
+**(c)** Por la tercera identidad pitagórica, $1 + \cot^2 \theta = \csc^2 \theta$, y la raíz de un cuadrado es el valor absoluto:
+$\sqrt{\csc^2 \theta} = \lvert \csc \theta \rvert$. Una raíz nunca es negativa, y $\csc \theta$ puede serlo. En I y II la cosecante es positiva, como el
+seno, y la raíz es $\csc \theta$. En III y IV es negativa, y la raíz es $-\csc \theta$, que ahí es un número positivo.
+:::
+
+## Áreas {#sec-areas}
+
+Practica aquí la [sección 4 de la página de conceptos](l19_concept_funciones_trig_angulos.qmd#c4-area): el área de un triángulo con dos lados y el
+ángulo entre ellos, y la de un segmento circular.
+
+#### Ejercicio 13 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Dos lados de un triángulo miden 14&nbsp;cm y 9&nbsp;cm, y el ángulo entre ellos es de $112^\circ$. Halla el área. Halla primero la altura $h$ sobre
+el lado de 14&nbsp;cm.
+
+::: {.guiado}
+El ángulo de referencia de $112^\circ$ es [$68^\circ$]{.casilla}. Redondeadas, la altura mide
+[$9 \operatorname{sen} 68^\circ \approx 8.345$]{.casilla}&nbsp;cm y el área,
+[$63 \operatorname{sen} 68^\circ \approx 58.41$]{.casilla}&nbsp;cm$^2$.
+
+::: {.paso}
+La altura sobre el lado de 14&nbsp;cm es
+
+- $9 \cos 68^\circ$
+
+  Ese es el cateto horizontal del triángulo de la altura. La altura está frente al ángulo.
+
+- [$9 \operatorname{sen} 68^\circ$]{.correcta}
+
+- $14 \operatorname{sen} 68^\circ$
+
+  Esa es la altura sobre el otro lado, el de 9&nbsp;cm.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** el ángulo de referencia es $68^\circ$, la altura es $h = 9 \operatorname{sen} 68^\circ \approx 8.345$&nbsp;cm y el área es
+$63 \operatorname{sen} 68^\circ \approx 58.41$&nbsp;cm$^2$
+
+**La altura.** El ángulo es obtuso, y la altura cae fuera del triángulo, sobre la prolongación del lado de 14&nbsp;cm. El ángulo entre esa
+prolongación y el lado de 9&nbsp;cm es el de referencia:
+
+$$
+\begin{aligned}
+180^\circ - 112^\circ &= 68^\circ
+\end{aligned}
+$$
+
+![El triángulo y la altura sobre el lado de abajo.](assets/l19_exercises_ej13.svg){#fig-l19-ej13 width="100%" fig-alt="Un triángulo con un lado de 14 centímetros abajo. De su extremo izquierdo sale un lado de 9 centímetros, hacia arriba y a la izquierda; el ángulo entre los dos mide 112 grados. La altura h, roja y discontinua, baja desde el vértice de arriba hasta la prolongación del lado de abajo, fuera del triángulo."}
+
+La altura es el cateto opuesto a ese ángulo, en un triángulo rectángulo con hipotenusa de 9&nbsp;cm:
+
+$$
+\begin{aligned}
+h &= 9 \operatorname{sen} 68^\circ \\
+&\approx 8.345
+\end{aligned}
+$$
+
+**El área.** La mitad de la base por la altura:
+
+$$
+\begin{aligned}
+\frac{1}{2} \cdot 14 \cdot 9 \operatorname{sen} 68^\circ &= 63 \operatorname{sen} 68^\circ \\
+&\approx 58.41
+\end{aligned}
+$$
+
+Con la fórmula del área se escribe directamente $\operatorname{sen} 112^\circ$, que es igual a $\operatorname{sen} 68^\circ$.
+:::
+
+::: {.error-comun}
+Olvidar la mitad. Si $A$ es el área del triángulo, en cm$^2$:
+
+$$
+\begin{aligned}
+A &= 14 \cdot 9 \operatorname{sen} 68^\circ && \text{Incorrecto: falta el factor } \tfrac{1}{2} \\
+&\approx 116.8
+\end{aligned}
+$$
+
+Ese número es el área del paralelogramo que tiene esos dos lados y ese ángulo. El triángulo es la mitad:
+
+$$
+\begin{aligned}
+A &= \frac{1}{2} \cdot 14 \cdot 9 \operatorname{sen} 68^\circ \\
+&\approx 58.41
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Dos lados de un triángulo miden 25&nbsp;m y 16&nbsp;m, y el ángulo entre ellos es de $64^\circ$. Halla el área. Halla primero la altura $h$ sobre
+el lado de 25&nbsp;m.
+
+::: {.guiado}
+El ángulo de referencia de $64^\circ$ es [$64^\circ$]{.casilla}. Redondeadas, la altura mide
+[$16 \operatorname{sen} 64^\circ \approx 14.38$]{.casilla}&nbsp;m y el área,
+[$200 \operatorname{sen} 64^\circ \approx 179.8$]{.casilla}&nbsp;m$^2$.
+
+::: {.paso}
+La altura sobre el lado de 25&nbsp;m es
+
+- $16 \cos 64^\circ$
+
+  Ese es el cateto horizontal del triángulo de la altura. La altura está frente al ángulo.
+
+- $25 \operatorname{sen} 64^\circ$
+
+  Esa es la altura sobre el otro lado, el de 16&nbsp;m.
+
+- [$16 \operatorname{sen} 64^\circ$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** el ángulo de referencia es $64^\circ$, la altura es $h = 16 \operatorname{sen} 64^\circ \approx 14.38$&nbsp;m y el área es
+$200 \operatorname{sen} 64^\circ \approx 179.8$&nbsp;m$^2$
+
+**La altura.** El ángulo es agudo: su ángulo de referencia es él mismo, $64^\circ$. La altura cae dentro del triángulo.
+
+![El triángulo y la altura sobre el lado de abajo.](assets/l19_exercises_ej13_v2.svg){#fig-l19-ej13-v2 width="100%" fig-alt="Un triángulo con un lado de 25 metros abajo. De su extremo izquierdo sale un lado de 16 metros, hacia arriba y a la derecha; el ángulo entre los dos mide 64 grados. La altura h, roja y discontinua, baja desde el vértice de arriba hasta el lado de abajo, dentro del triángulo."}
+
+La altura es el cateto opuesto a ese ángulo, en un triángulo rectángulo con hipotenusa de 16&nbsp;m:
+
+$$
+\begin{aligned}
+h &= 16 \operatorname{sen} 64^\circ \\
+&\approx 14.38
+\end{aligned}
+$$
+
+**El área.** La mitad de la base por la altura:
+
+$$
+\begin{aligned}
+\frac{1}{2} \cdot 25 \cdot 16 \operatorname{sen} 64^\circ &= 200 \operatorname{sen} 64^\circ \\
+&\approx 179.8
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Dos lados de un triángulo miden 20&nbsp;m y 13&nbsp;m, y el ángulo entre ellos es de $97^\circ$. Halla el área. Halla primero la altura $h$ sobre
+el lado de 20&nbsp;m.
+
+::: {.guiado}
+El ángulo de referencia de $97^\circ$ es [$83^\circ$]{.casilla}. Redondeadas, la altura mide
+[$13 \operatorname{sen} 83^\circ \approx 12.90$]{.casilla}&nbsp;m y el área,
+[$130 \operatorname{sen} 83^\circ \approx 129.0$]{.casilla}&nbsp;m$^2$.
+
+::: {.paso}
+La altura sobre el lado de 20&nbsp;m es
+
+- [$13 \operatorname{sen} 83^\circ$]{.correcta}
+
+- $13 \cos 83^\circ$
+
+  Ese es el cateto horizontal del triángulo de la altura. La altura está frente al ángulo.
+
+- $20 \operatorname{sen} 83^\circ$
+
+  Esa es la altura sobre el otro lado, el de 13&nbsp;m.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** el ángulo de referencia es $83^\circ$, la altura es $h = 13 \operatorname{sen} 83^\circ \approx 12.90$&nbsp;m y el área es
+$130 \operatorname{sen} 83^\circ \approx 129.0$&nbsp;m$^2$
+
+**La altura.** El ángulo es obtuso, y la altura cae fuera del triángulo. El ángulo entre la prolongación del lado de 20&nbsp;m y el lado de
+13&nbsp;m es el de referencia:
+
+$$
+\begin{aligned}
+180^\circ - 97^\circ &= 83^\circ
+\end{aligned}
+$$
+
+![El triángulo y la altura sobre el lado de abajo.](assets/l19_exercises_ej13_v3.svg){#fig-l19-ej13-v3 width="100%" fig-alt="Un triángulo con un lado de 20 metros abajo. De su extremo izquierdo sale un lado de 13 metros, hacia arriba y un poco a la izquierda; el ángulo entre los dos mide 97 grados. La altura h, roja y discontinua, baja desde el vértice de arriba hasta la prolongación del lado de abajo, fuera del triángulo."}
+
+La altura es el cateto opuesto a ese ángulo, en un triángulo rectángulo con hipotenusa de 13&nbsp;m:
+
+$$
+\begin{aligned}
+h &= 13 \operatorname{sen} 83^\circ \\
+&\approx 12.90
+\end{aligned}
+$$
+
+**El área.** La mitad de la base por la altura:
+
+$$
+\begin{aligned}
+\frac{1}{2} \cdot 20 \cdot 13 \operatorname{sen} 83^\circ &= 130 \operatorname{sen} 83^\circ \\
+&\approx 129.0
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 14 (Intermedio)
+
+**(a)** Dos lados de un triángulo miden 16&nbsp;cm y 5&nbsp;cm, y su área es de $20\sqrt{3}$&nbsp;cm$^2$. Halla el ángulo entre esos lados, sin
+calculadora. ¿Hay uno solo?
+
+**(b)** En un triángulo dos lados son iguales, el ángulo entre ellos es de $135^\circ$ y el área es de $36\sqrt{2}$&nbsp;cm$^2$. Halla esos lados.
+
+**(c)** Con los lados de (a), ¿puede ser el área de 45&nbsp;cm$^2$? ¿Cuál es la mayor, y con qué ángulo?
+
+::: {.solucion title="Pista"}
+Para (a): ¿qué ángulos entre $0^\circ$ y $180^\circ$ tienen ese seno?
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** Hay dos: $60^\circ$ y $120^\circ$.
+
+**(b)** Cada uno mide $12$&nbsp;cm.
+
+**(c)** No. La mayor es de $40$&nbsp;cm$^2$, con un ángulo de $90^\circ$.
+
+**(a)** Con la fórmula del área:
+
+$$
+\begin{aligned}
+\frac{1}{2} \cdot 16 \cdot 5 \operatorname{sen} \theta &= 20\sqrt{3} \\
+40 \operatorname{sen} \theta &= 20\sqrt{3} \\
+\operatorname{sen} \theta &= \frac{\sqrt{3}}{2}
+\end{aligned}
+$$
+
+El ángulo de un triángulo está entre $0^\circ$ y $180^\circ$, en el cuadrante I o en el II si no es recto. El seno es positivo en los dos, y la
+referencia es $60^\circ$: los ángulos son $60^\circ$ y $180^\circ - 60^\circ = 120^\circ$. Dar solo el agudo deja fuera un triángulo que también
+cumple.
+
+**(b)** El ángulo de referencia de $135^\circ$ es $45^\circ$, y en el II el seno es positivo: $\operatorname{sen} 135^\circ = \frac{\sqrt{2}}{2}$. Si
+$a$ es la medida de cada lado, en centímetros:
+
+$$
+\begin{aligned}
+\frac{1}{2} a^2 \cdot \frac{\sqrt{2}}{2} &= 36\sqrt{2} \\[12pt]
+\frac{\sqrt{2}}{4} a^2 &= 36\sqrt{2} \\[12pt]
+a^2 &= 144
+\end{aligned}
+$$
+
+Una longitud es positiva:
+
+$$
+\begin{aligned}
+\sqrt{144} &= 12
+\end{aligned}
+$$
+
+**(c)** El área es $40 \operatorname{sen} \theta$. Para tener 45&nbsp;cm$^2$, el seno tendría que ser
+
+$$
+\begin{aligned}
+\frac{45}{40} &= \frac{9}{8}
+\end{aligned}
+$$
+
+Ese número es mayor que $1$, y ningún seno lo es. El mayor valor del seno es $1$, y entre $0^\circ$ y $180^\circ$ se alcanza solo en $90^\circ$:
+el área mayor es de $40$&nbsp;cm$^2$, la del triángulo rectángulo con esos dos catetos.
+:::
+
+#### Ejercicio 15 (Intermedio)
+
+Halla el área del segmento circular:
+
+**(a)** el radio mide 6&nbsp;cm y el ángulo central es $\frac{\pi}{2}$;
+
+**(b)** el radio mide 14&nbsp;cm y el ángulo central es de $110^\circ$.
+
+**(c)** En (b), ¿cuál es el área del resto del círculo?
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** $9\pi - 18 \approx 10.27$&nbsp;cm$^2$
+
+**(b)** $\frac{539\pi}{9} - 98 \operatorname{sen} 110^\circ \approx 96.06$&nbsp;cm$^2$
+
+**(c)** $\frac{1225\pi}{9} + 98 \operatorname{sen} 110^\circ \approx 519.7$&nbsp;cm$^2$
+
+El segmento es el sector menos el triángulo que forman la cuerda y los dos radios.
+
+**(a)** El ángulo no lleva signo de grados: está en radianes.
+
+$$
+\begin{aligned}
+\frac{1}{2} \cdot 6^2 \cdot \frac{\pi}{2} &= 9\pi && \text{el sector} \\[6pt]
+\frac{1}{2} \cdot 6^2 \operatorname{sen} \frac{\pi}{2} &= 18 && \text{el triángulo} \\[6pt]
+9\pi - 18 &\approx 10.27 && \text{el segmento}
+\end{aligned}
+$$
+
+**(b)** En el sector el ángulo va en radianes:
+
+$$
+\begin{aligned}
+110^\circ \cdot \frac{\pi}{180^\circ} &= \frac{11\pi}{18}
+\end{aligned}
+$$
+
+El sector:
+
+$$
+\begin{aligned}
+\frac{1}{2} \cdot 14^2 \cdot \frac{11\pi}{18} &= \frac{539\pi}{9} \\[6pt]
+&\approx 188.1
+\end{aligned}
+$$
+
+El triángulo, con dos lados de 14&nbsp;cm y $110^\circ$ entre ellos:
+
+$$
+\begin{aligned}
+\frac{1}{2} \cdot 14^2 \operatorname{sen} 110^\circ &= 98 \operatorname{sen} 110^\circ \\
+&\approx 92.09
+\end{aligned}
+$$
+
+El segmento, con las expresiones y no con los decimales:
+
+$$
+\begin{aligned}
+\frac{539\pi}{9} - 98 \operatorname{sen} 110^\circ &\approx 96.06
+\end{aligned}
+$$
+
+**(c)** El círculo completo menos el segmento:
+
+$$
+\begin{aligned}
+\pi \cdot 14^2 - \left(\frac{539\pi}{9} - 98 \operatorname{sen} 110^\circ\right) &= \frac{1225\pi}{9} + 98 \operatorname{sen} 110^\circ \\[6pt]
+&\approx 519.7
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (b), escribir el seno de 110 en la calculadora en modo de radianes. Si $A$ es el área del segmento, en cm$^2$:
+
+$$
+\begin{aligned}
+A &= \frac{539\pi}{9} - 98 \operatorname{sen} 110 && \text{Incorrecto: sin el signo de grados, 110 son radianes} \\[6pt]
+&\approx 192.5
+\end{aligned}
+$$
+
+El resultado avisa: es mayor que el sector, de unos 188.1&nbsp;cm$^2$, y el segmento es solo una parte de él. Con el ángulo en grados:
+
+$$
+\begin{aligned}
+A &= \frac{539\pi}{9} - 98 \operatorname{sen} 110^\circ \\[6pt]
+&\approx 96.06
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 16 (Avanzado)
+
+Un tanque cilíndrico está acostado. Su radio mide 60&nbsp;cm, su largo es de 150&nbsp;cm y el agua tiene una profundidad de 30&nbsp;cm. La figura
+muestra uno de sus extremos, que es un círculo.
+
+![Un extremo del tanque, con el agua.](assets/l19_exercises_ej16.svg){#fig-l19-ej16 width="100%" fig-alt="Un círculo con un radio marcado de 60 centímetros. La parte de abajo está llena de agua, de color azul pálido, hasta una línea horizontal. La profundidad del agua, medida en su parte más honda, es de 30 centímetros."}
+
+**(a)** La línea del agua es una cuerda del extremo. Halla el ángulo central de esa cuerda, sin calculadora.
+
+**(b)** Halla el área de la parte mojada del extremo, y los litros de agua. Un litro es 1000&nbsp;cm$^3$; el volumen es esa área por el largo.
+
+**(c)** Entra más agua, y la profundidad es ahora de 90&nbsp;cm. ¿Cuántos litros hay? ¿Por cuánto se multiplicó la profundidad, y por cuánto el agua?
+
+::: {.solucion title="Pista"}
+Para (a): ¿a qué distancia del centro está la línea del agua?
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** $120^\circ$
+
+**(b)** $1200\pi - 900\sqrt{3} \approx 2211$&nbsp;cm$^2$; unos $331.7$ litros.
+
+**(c)** Unos $1365$ litros. La profundidad se multiplicó por $3$, y el agua, por $4.115$, redondeado.
+
+**(a)** Del centro al fondo hay 60&nbsp;cm, y el agua ocupa 30&nbsp;cm: la línea del agua está a $60 - 30 = 30$&nbsp;cm del centro. La altura
+desde el centro hasta la cuerda es perpendicular a ella y parte en dos mitades iguales el ángulo central. Con un radio y media cuerda forma un
+triángulo rectángulo: la hipotenusa es el radio, y el cateto adyacente a la mitad del ángulo mide 30&nbsp;cm. El coseno de esa mitad es
+
+$$
+\begin{aligned}
+\frac{30}{60} &= \frac{1}{2}
+\end{aligned}
+$$
+
+La mitad es $60^\circ$, y el ángulo central es $120^\circ$.
+
+**(b)** La parte mojada es un segmento circular con un ángulo central de $120^\circ$, que es $\frac{2\pi}{3}$ en radianes:
+
+$$
+\begin{aligned}
+\frac{1}{2} \cdot 60^2 \cdot \frac{2\pi}{3} &= 1200\pi && \text{el sector} \\[6pt]
+\frac{1}{2} \cdot 60^2 \operatorname{sen} 120^\circ &= 900\sqrt{3} && \text{el triángulo} \\[6pt]
+1200\pi - 900\sqrt{3} &\approx 2211 && \text{el segmento}
+\end{aligned}
+$$
+
+El volumen es esa área por 150&nbsp;cm, y se divide entre $1000$ para pasar a litros:
+
+$$
+\begin{aligned}
+\frac{150(1200\pi - 900\sqrt{3})}{1000} &\approx 331.7
+\end{aligned}
+$$
+
+**(c)** Ahora el agua pasa del centro, y su parte ya no es un segmento circular. Lo es la parte seca, la de arriba: su altura es
+$120 - 90 = 30$&nbsp;cm, igual que la del agua en (b), y tiene la misma área. La parte mojada es el círculo menos ese segmento:
+
+$$
+\begin{aligned}
+\pi \cdot 60^2 - (1200\pi - 900\sqrt{3}) &= 2400\pi + 900\sqrt{3} \\
+&\approx 9099
+\end{aligned}
+$$
+
+En litros:
+
+$$
+\begin{aligned}
+\frac{150(2400\pi + 900\sqrt{3})}{1000} &\approx 1365
+\end{aligned}
+$$
+
+La profundidad se multiplicó por $3$. El agua, por
+
+$$
+\begin{aligned}
+\frac{2400\pi + 900\sqrt{3}}{1200\pi - 900\sqrt{3}} &\approx 4.115
+\end{aligned}
+$$
+
+El agua crece más que la profundidad porque el tanque es más ancho en el medio que en el fondo.
+:::
+
+::: {.error-comun}
+En (b), dejar el triángulo dentro. Si $A$ es el área de la parte mojada, en cm$^2$:
+
+$$
+\begin{aligned}
+A &= 1200\pi && \text{Incorrecto: ese es el sector, que llega hasta el centro} \\
+&\approx 3770
+\end{aligned}
+$$
+
+Entre el centro y la línea del agua no hay agua: ese triángulo se resta.
+
+$$
+\begin{aligned}
+A &= 1200\pi - 900\sqrt{3} \\
+&\approx 2211
+\end{aligned}
+$$
+
+En (a) hay otro error que no se ve: tomar la profundidad por la distancia del centro al agua. Aquí las dos miden 30&nbsp;cm, y el ángulo sale bien
+por casualidad. Con la profundidad de (c) el cociente sería $\frac{90}{60}$, mayor que $1$, y ningún coseno lo es.
+:::
+
+## Juicio {#sec-juicio}
+
+Aquí se juzga con las cuatro secciones: una situación con un criterio y ocho afirmaciones.
+
+#### Ejercicio 17 (Avanzado)
+
+Un panel solar está acostado en el suelo. En un día claro en que el sol pasa justo por encima, el ángulo $\theta$ del sol, medido desde el
+horizonte del este, va de $0^\circ$ a $180^\circ$. Un modelo de la potencia del panel es $400\operatorname{sen} \theta$ vatios. El sol avanza
+$15^\circ$ en una hora. Una bomba de agua necesita al menos 300 vatios.
+
+**(a)** Halla la potencia con $40^\circ$ y con $140^\circ$, y explica lo que ves.
+
+**(b)** ¿Trabaja la bomba con $45^\circ$? ¿Y con $130^\circ$? Halla, probando, los grados enteros con los que trabaja.
+
+**(c)** El dueño quiere que la bomba trabaje 6 horas seguidas. ¿Es posible? Si no, ¿qué número necesitaría, por lo menos, la fórmula en lugar de 400?
+
+**(d)** ¿Qué da la fórmula con $200^\circ$, y qué da el panel?
+
+**(e)** Ana dice: "después de $90^\circ$ el coseno es negativo, así que la potencia también". Júzgalo.
+
+::: {.solucion title="Pista"}
+Para (b): por el ángulo de referencia, basta probar con ángulos agudos.
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** Unos $257.1$ vatios con los dos: tienen la misma referencia, y el seno es positivo en los dos.
+
+**(b)** Con $45^\circ$, no: unos $282.8$ vatios. Con $130^\circ$, sí: unos $306.4$ vatios. Trabaja desde $49^\circ$ hasta $131^\circ$.
+
+**(c)** No: son menos de 6 horas. La fórmula necesitaría por lo menos $300\sqrt{2} \approx 424.3$ en lugar de 400.
+
+**(d)** La fórmula da unos $-136.8$ vatios; el panel da $0$.
+
+**(e)** Falso: la potencia sigue al seno, que es positivo hasta $180^\circ$.
+
+**(a)** El ángulo de referencia de $140^\circ$ es $180^\circ - 140^\circ = 40^\circ$, y en el cuadrante II el seno es positivo:
+
+$$
+\begin{aligned}
+400 \operatorname{sen} 140^\circ &= 400 \operatorname{sen} 40^\circ \\
+&\approx 257.1
+\end{aligned}
+$$
+
+A la misma altura sobre el horizonte, antes o después del mediodía, la potencia es la misma.
+
+**(b)** Con $45^\circ$:
+
+$$
+\begin{aligned}
+400 \operatorname{sen} 45^\circ &= 200\sqrt{2} \\
+&\approx 282.8
+\end{aligned}
+$$
+
+No llega a 300. Con $130^\circ$ la referencia es $50^\circ$:
+
+$$
+\begin{aligned}
+400 \operatorname{sen} 130^\circ &= 400 \operatorname{sen} 50^\circ \\
+&\approx 306.4
+\end{aligned}
+$$
+
+Sí llega. Entre $0^\circ$ y $90^\circ$ el seno crece con el ángulo, así que basta hallar el primer grado entero que llega. Está entre $45^\circ$ y
+$50^\circ$:
+
+$$
+\begin{aligned}
+400 \operatorname{sen} 48^\circ &\approx 297.3 \\
+400 \operatorname{sen} 49^\circ &\approx 301.9
+\end{aligned}
+$$
+
+El primero es $49^\circ$. Después del mediodía la potencia baja, y la bomba también se para. El último grado entero es el del cuadrante II con esa
+misma referencia:
+
+$$
+\begin{aligned}
+180^\circ - 49^\circ &= 131^\circ
+\end{aligned}
+$$
+
+**(c)** Del primero al último hay $131^\circ - 49^\circ = 82^\circ$. En horas:
+
+$$
+\begin{aligned}
+\frac{82}{15} &\approx 5.467
+\end{aligned}
+$$
+
+La bomba puede empezar un poco antes de $49^\circ$ y parar un poco después de $131^\circ$, pero con $48^\circ$ y con $132^\circ$ ya no trabaja.
+Entre esos dos hay $84^\circ$:
+
+$$
+\begin{aligned}
+\frac{84}{15} &= 5.6
+\end{aligned}
+$$
+
+Tampoco llega a 6. Seis horas son $6 \cdot 15^\circ = 90^\circ$, y las mejores son las que tienen el mediodía en el centro: de $45^\circ$ a
+$135^\circ$. En los dos extremos el seno es $\frac{\sqrt{2}}{2}$, el menor valor de esas horas, y ahí la potencia tiene que ser de al menos 300
+vatios. Si $k$ es el menor número que sirve en la fórmula:
+
+$$
+\begin{aligned}
+\frac{\sqrt{2}}{2} k &= 300 \\[12pt]
+k &= 300\sqrt{2}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+300\sqrt{2} &\approx 424.3
+\end{aligned}
+$$
+
+**(d)** $200^\circ$ está en el cuadrante III, con referencia $20^\circ$, y ahí el seno es negativo:
+
+$$
+\begin{aligned}
+400 \operatorname{sen} 200^\circ &= -400 \operatorname{sen} 20^\circ \\
+&\approx -136.8
+\end{aligned}
+$$
+
+Con $200^\circ$ el sol está debajo del horizonte, y el panel da $0$ vatios. El modelo termina en $180^\circ$: más allá, la fórmula da un número, pero
+no la potencia.
+
+**(e)** Es cierto que entre $90^\circ$ y $180^\circ$ el coseno es negativo, pero la potencia no depende de su signo: es $400$ por el seno. En el
+cuadrante II el seno es positivo, como muestra $140^\circ$ en (a). En $180^\circ$ la potencia es $0$.
+:::
+
+#### Ejercicio 18 (Intermedio)
+
+Di si cada afirmación es verdadera o falsa, y da la razón.
+
+**(1)** Dos puntos de un mismo lado terminal, ninguno el origen, dan los mismos seis valores.
+
+**(2)** Donde la secante de un ángulo está definida, es al menos $1$ o a lo más $-1$.
+
+**(3)** El ángulo de referencia de $250^\circ$ es $20^\circ$.
+
+**(4)** $\operatorname{sen}(180^\circ - \theta) = \operatorname{sen} \theta$ para todo ángulo $\theta$.
+
+**(5)** Si $\cos \theta = -\frac{1}{2}$ y $\theta$ está en la primera vuelta, entonces $\theta = 120^\circ$.
+
+**(6)** Si $\tan \theta > 0$ y $\operatorname{sen} \theta < 0$, entonces $\cos \theta < 0$.
+
+**(7)** Si $\theta$ está en el cuadrante III, entonces $\tan \theta = -\sqrt{\sec^2 \theta - 1}$.
+
+**(8)** Si dos triángulos tienen un lado de 9&nbsp;cm, otro de 12&nbsp;cm y la misma área, el ángulo entre esos dos lados es el mismo.
+
+::: {.solucion}
+**Respuesta:** son verdaderas (1), (2), (4) y (6); son falsas (3), (5), (7) y (8).
+
+**(1)** Verdadera. Las coordenadas de un punto son las del otro por un factor positivo. La distancia $r$ se multiplica por el mismo factor, y en
+cada cociente se cancela.
+
+**(2)** Verdadera. La secante es $\frac{r}{x}$, y $r$ es al menos $|x|$: la distancia al origen no es menor que la distancia al eje $y$. El tamaño
+del cociente es al menos $1$, y el signo es el de $x$.
+
+**(3)** Falsa. $20^\circ$ es lo que hay hasta el eje $y$, en $270^\circ$. El ángulo de referencia se mide hasta el eje $x$:
+
+$$
+\begin{aligned}
+250^\circ - 180^\circ &= 70^\circ
+\end{aligned}
+$$
+
+**(4)** Verdadera. Los dos lados terminales son reflejos uno del otro en el eje $y$: un punto $(x, y)$ de uno corresponde al punto $(-x, y)$ del
+otro, con la misma $y$ y la misma $r$. El ángulo cambia, pero el seno, $\frac{y}{r}$, no cambia de signo.
+
+**(5)** Falsa. El coseno también es negativo en el cuadrante III. Con la misma referencia, $60^\circ$, está
+
+$$
+\begin{aligned}
+180^\circ + 60^\circ &= 240^\circ
+\end{aligned}
+$$
+
+y $\cos 240^\circ = -\frac{1}{2}$. Son dos ángulos: $120^\circ$ y $240^\circ$.
+
+**(6)** Verdadera. La tangente es el seno entre el coseno. Si es positiva, los dos tienen el mismo signo, y el seno es negativo. Es el cuadrante III.
+
+**(7)** Falsa. En el cuadrante III la tangente es positiva. Con $225^\circ$, $\tan 225^\circ = 1$ y $\sec 225^\circ = -\sqrt{2}$, y la fórmula da
+
+$$
+\begin{aligned}
+-\sqrt{\left(-\sqrt{2}\right)^2 - 1} &= -1
+\end{aligned}
+$$
+
+En el III se cumple $\tan \theta = \sqrt{\sec^2 \theta - 1}$.
+
+**(8)** Falsa. Un ángulo agudo y el obtuso con el que suma $180^\circ$ tienen el mismo seno. Con $40^\circ$ y con $140^\circ$ el área es la misma,
+en cm$^2$:
+
+$$
+\begin{aligned}
+\frac{1}{2} \cdot 9 \cdot 12 \operatorname{sen} 40^\circ &\approx 34.71 \\[6pt]
+\frac{1}{2} \cdot 9 \cdot 12 \operatorname{sen} 140^\circ &\approx 34.71
+\end{aligned}
+$$
+
+Lo que sí es igual en los dos triángulos es el seno de ese ángulo.
+:::
+
+## Casos especiales y errores comunes {#sec-casos}
+
+Cuatro errores más. Los de la página de conceptos están en su sección
+[Errores comunes](l19_concept_funciones_trig_angulos.qmd#errores-comunes).
+
+::: {.error-comun}
+**Una $r$ negativa.** El lado terminal pasa por $(-5, -12)$, en el cuadrante III, y alguien le pone a $r$ el signo de las coordenadas:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= \frac{-12}{-13} && \text{Incorrecto: } r \text{ es una distancia, nunca negativa} \\[6pt]
+&= \frac{12}{13}
+\end{aligned}
+$$
+
+El signo va en $x$ y en $y$. La distancia es positiva en los cuatro cuadrantes:
+
+$$
+\begin{aligned}
+r &= \sqrt{(-5)^2 + (-12)^2} \\
+&= 13
+\end{aligned}
+$$
+
+El seno es $\frac{y}{r}$, negativo en el cuadrante III: $\operatorname{sen} \theta = -\frac{12}{13}$.
+:::
+
+::: {.error-comun}
+**La referencia antes de la primera vuelta.** Si $\alpha$ es el ángulo de referencia de $580^\circ$, alguien resta $180^\circ$ de una vez:
+
+$$
+\begin{aligned}
+\alpha &= 580^\circ - 180^\circ && \text{Incorrecto: } 580^\circ \text{ no está en la primera vuelta} \\
+&= 400^\circ
+\end{aligned}
+$$
+
+Un ángulo de referencia es agudo, y $400^\circ$ no lo es. Primero se lleva el ángulo a la primera vuelta; el que queda está en el cuadrante III, y
+ahí sí se resta $180^\circ$:
+
+$$
+\begin{aligned}
+580^\circ - 360^\circ &= 220^\circ \\
+220^\circ - 180^\circ &= 40^\circ
+\end{aligned}
+$$
+
+El ángulo de referencia es $\alpha = 40^\circ$.
+:::
+
+::: {.error-comun}
+**El numerador para $y$ y el denominador para $x$, sin mirar el cuadrante.** Si $\tan \theta = \frac{5}{2}$ y $\theta$ está en el cuadrante III,
+alguien toma el punto $(2, 5)$:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= \frac{5}{\sqrt{29}} && \text{Incorrecto: } (2, 5) \text{ está en el cuadrante I} \\[12pt]
+&= \frac{5\sqrt{29}}{29}
+\end{aligned}
+$$
+
+El cociente $\frac{y}{x}$ es el mismo en dos puntos opuestos, así que la tangente sola no dice cuál es. En el cuadrante III el punto es $(-2, -5)$:
+
+$$
+\begin{aligned}
+\frac{-5}{\sqrt{29}} &= -\frac{5\sqrt{29}}{29} && \text{el seno}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Un ángulo que no está entre los dos lados.** Un triángulo rectángulo tiene lados de 6, 8 y 10&nbsp;cm. El seno del ángulo entre el lado de
+6&nbsp;cm y el de 10&nbsp;cm es $\frac{8}{10} = \frac{4}{5}$. Si $A$ es el área, en cm$^2$, alguien usa ese seno con los dos catetos:
+
+$$
+\begin{aligned}
+A &= \frac{1}{2} \cdot 6 \cdot 8 \cdot \frac{4}{5} && \text{Incorrecto: ese ángulo no está entre los lados de 6 y 8} \\[6pt]
+&= 19.2
+\end{aligned}
+$$
+
+Ese seno va con los dos lados del ángulo, el de 6&nbsp;cm y la hipotenusa:
+
+$$
+\begin{aligned}
+A &= \frac{1}{2} \cdot 6 \cdot 10 \cdot \frac{4}{5} \\[6pt]
+&= 24
+\end{aligned}
+$$
+
+Con los dos catetos, el ángulo entre ellos es el recto, y $\frac{1}{2} \cdot 6 \cdot 8 = 24$ también.
+:::
