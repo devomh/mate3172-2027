@@ -60,7 +60,9 @@
 - [L22 · Ley de cosenos](https://devomh.github.io/mate3172-2027/u04_trig_angulos/l22_concept_ley_cosenos.md)
 - [L22 · Ejercicios](https://devomh.github.io/mate3172-2027/u04_trig_angulos/l22_exercises_ley_cosenos.md)
 
-## Unidad V — Identidades trigonométricas (L23)
+## Unidad V — Identidades trigonométricas (L23–L24)
 
 - [L23 · Identidades trigonométricas](https://devomh.github.io/mate3172-2027/u05_identidades/l23_concept_identidades_trig.md)
 - [L23 · Ejercicios](https://devomh.github.io/mate3172-2027/u05_identidades/l23_exercises_identidades_trig.md)
+- [L24 · Adición y sustracción](https://devomh.github.io/mate3172-2027/u05_identidades/l24_concept_adicion_sustraccion.md)
+- [L24 · Ejercicios](https://devomh.github.io/mate3172-2027/u05_identidades/l24_exercises_adicion_sustraccion.md)

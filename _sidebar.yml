@@ -100,9 +100,13 @@ website:
         href: u04_trig_angulos/l22_concept_ley_cosenos.qmd
       - text: <span class="nav-lnum">L22 · </span>Ejercicios
         href: u04_trig_angulos/l22_exercises_ley_cosenos.qmd
-    - section: Unidad V — Identidades trigonométricas (L23)
+    - section: Unidad V — Identidades trigonométricas (L23–L24)
       contents:
       - text: L23 · Identidades trigonométricas
         href: u05_identidades/l23_concept_identidades_trig.qmd
       - text: <span class="nav-lnum">L23 · </span>Ejercicios
         href: u05_identidades/l23_exercises_identidades_trig.qmd
+      - text: L24 · Adición y sustracción
+        href: u05_identidades/l24_concept_adicion_sustraccion.qmd
+      - text: <span class="nav-lnum">L24 · </span>Ejercicios
+        href: u05_identidades/l24_exercises_adicion_sustraccion.qmd

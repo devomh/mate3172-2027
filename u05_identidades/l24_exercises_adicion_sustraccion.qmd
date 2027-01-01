@@ -1,0 +1,1741 @@
+---
+title: "Fórmulas de adición y sustracción: ejercicios"
+unit: "E"
+lesson: 24
+type: exercises
+tags: [fórmulas de adición y sustracción, seno de una suma, coseno de una suma, tangente de una suma, valor exacto, demostrar una identidad]
+difficulty: introductory
+---
+
+# Fórmulas de adición y sustracción: ejercicios
+
+> **Página de conceptos:** [Fórmulas de adición y sustracción](l24_concept_adicion_sustraccion.qmd). Léela primero.
+
+En esta página, *la tabla* son los valores exactos de $30^\circ$, $45^\circ$ y $60^\circ$, los de los ejes, y los de los ángulos que tienen a
+uno de aquellos tres como ángulo de referencia. *Abrir* una función de una suma es escribirla con su fórmula.
+
+Las fórmulas valen igual con los ángulos en grados o en radianes. Los grados llevan su signo; los radianes, ninguno. Un resultado con la
+calculadora se da con varias cifras significativas: aquí, 4. Intenta cada ejercicio antes de abrir la solución.
+
+## Las fórmulas {#sec-formulas}
+
+Practica aquí la [sección 1 de la página de conceptos](l24_concept_adicion_sustraccion.qmd#c1-seno): de dónde salen los dos términos del seno de
+una suma, y cómo una fórmula da otra.
+
+#### Ejercicio 1 (Básico)
+
+**(a)** Halla $\operatorname{sen}\left(120^\circ + 30^\circ\right)$ con la fórmula del seno de una suma. Halla después el seno de esa suma por el
+ángulo de referencia. ¿Coinciden? ¿Cuánto vale $\operatorname{sen} 120^\circ + \operatorname{sen} 30^\circ$?
+
+**(b)** ¿Puede esa suma de dos senos ser el seno de algún ángulo? ¿Cómo lo sabes?
+
+**(c)** Con $\beta = 0^\circ$, ¿cuánto valen $\operatorname{sen}\left(\alpha + \beta\right)$ y $\operatorname{sen} \alpha + \operatorname{sen} \beta$?
+Entonces, ¿es una identidad $\operatorname{sen}\left(\alpha + \beta\right) = \operatorname{sen} \alpha + \operatorname{sen} \beta$?
+
+::: {.solucion}
+**Respuesta:** (a) $\frac{1}{2}$ de las dos maneras; la suma de los dos senos vale $\frac{\sqrt{3} + 1}{2} \approx 1.366$. (b) No: es
+mayor que $1$. (c) Los dos valen $\operatorname{sen} \alpha$; aun así, no es una identidad.
+
+**(a)** Con la fórmula:
+
+$$
+\begin{aligned}
+\operatorname{sen}\left(120^\circ + 30^\circ\right) &= \operatorname{sen} 120^\circ \cos 30^\circ + \cos 120^\circ \operatorname{sen} 30^\circ && \text{seno de una suma} \\[6pt]
+&= \frac{\sqrt{3}}{2} \cdot \frac{\sqrt{3}}{2} + \left(-\frac{1}{2}\right) \cdot \frac{1}{2} && \text{valores de la tabla} \\[6pt]
+&= \frac{3}{4} - \frac{1}{4} && \text{se multiplica} \\[6pt]
+&= \frac{1}{2}
+\end{aligned}
+$$
+
+Por el ángulo de referencia: la suma es $150^\circ$, en el cuadrante II, donde el seno es positivo, y su ángulo de referencia es $30^\circ$.
+
+$$
+\begin{aligned}
+\operatorname{sen} 150^\circ &= \operatorname{sen} 30^\circ && \text{ángulo de referencia} \\
+&= \frac{1}{2}
+\end{aligned}
+$$
+
+Coinciden. La suma de los dos senos es otro número:
+
+$$
+\begin{aligned}
+\operatorname{sen} 120^\circ + \operatorname{sen} 30^\circ &= \frac{\sqrt{3}}{2} + \frac{1}{2} && \text{valores de la tabla} \\[6pt]
+&= \frac{\sqrt{3} + 1}{2} \\[6pt]
+&\approx 1.366
+\end{aligned}
+$$
+
+**(b)** No. El seno de un ángulo está entre $-1$ y $1$, y esta suma es mayor que $1$.
+
+**(c)** $\operatorname{sen}\left(\alpha + 0^\circ\right)$ es $\operatorname{sen} \alpha$. Y $\operatorname{sen} \alpha + \operatorname{sen} 0^\circ$ es
+$\operatorname{sen} \alpha + 0$, también $\operatorname{sen} \alpha$. Son iguales, sea cual sea $\alpha$.
+
+Eso da infinitos pares en los que la igualdad se cumple, y no basta: una identidad se cumple para todos los pares. El par de (a), $120^\circ$ y
+$30^\circ$, es un contraejemplo. El seno no se reparte en una suma.
+:::
+
+#### Ejercicio 2 (Intermedio)
+
+El brazo de un camión tiene dos tramos, como en la [sección 1 de la página de conceptos](l24_concept_adicion_sustraccion.qmd#c1-seno), pero con otros
+números. El primero sube $20^\circ$ sobre la horizontal. El segundo mide $6$&nbsp;m y gira $50^\circ$ hacia arriba desde la recta del primero. Separa
+el segundo tramo en dos piezas: una a lo largo de esa recta y otra perpendicular a ella.
+
+![El segundo tramo y sus dos piezas.](assets/l24_exercises_ej2.svg){#fig-l24-ej2 width="100%" fig-alt="Dibujo en negro. Desde un punto de una recta horizontal sale el primer tramo, que sube 20 grados hacia la derecha. En su extremo empieza el segundo tramo, de 6 metros, que sube más. La recta del primer tramo sigue, en línea fina, más allá de ese extremo, y el segundo tramo forma con ella un ángulo de 50 grados. Dos piezas en línea discontinua forman con el segundo tramo un triángulo rectángulo: una va a lo largo de la recta prolongada y la otra, perpendicular a ella, llega a la punta del brazo. No hay alturas marcadas."}
+
+**(a)** ¿Cuánto mide cada pieza?
+
+**(b)** ¿Cuánto sube cada una? ¿Y las dos juntas?
+
+**(c)** ¿Cuánto avanza cada una en horizontal? ¿Cuál retrocede, y por qué?
+
+**(d)** Escribe lo de (b) y lo de (c) con un segundo tramo de $1$&nbsp;m y con los ángulos $\alpha$, del primer tramo sobre la horizontal, y $\beta$, del
+giro. ¿Qué fórmulas son?
+
+::: {.solucion}
+**Respuesta:** (a) $6\cos 50^\circ \approx 3.857$&nbsp;m, a lo largo de la recta, y $6\operatorname{sen} 50^\circ \approx 4.596$&nbsp;m, la
+perpendicular. (b) Suben $1.319$&nbsp;m y $4.319$&nbsp;m; juntas, $5.638$&nbsp;m. (c) La primera avanza $3.624$&nbsp;m y la perpendicular retrocede $1.572$&nbsp;m; juntas
+avanzan $2.052$&nbsp;m. (d) El seno y el coseno de una suma.
+
+**(a)** El segundo tramo es la hipotenusa de un triángulo rectángulo con un ángulo de $50^\circ$. La pieza a lo largo de la recta es el cateto
+adyacente, $6\cos 50^\circ \approx 3.857$&nbsp;m. La perpendicular es el cateto opuesto, $6\operatorname{sen} 50^\circ \approx 4.596$&nbsp;m.
+
+**(b)** La primera pieza forma $20^\circ$ con la horizontal: sube su largo por $\operatorname{sen} 20^\circ$, es decir,
+$6\operatorname{sen} 20^\circ \cos 50^\circ \approx 1.319$&nbsp;m.
+
+La otra es perpendicular a una recta que subió $20^\circ$, así que se aparta $20^\circ$ de la vertical: sube su largo por $\cos 20^\circ$, es decir,
+$6\cos 20^\circ \operatorname{sen} 50^\circ \approx 4.319$&nbsp;m. Las dos juntas:
+
+$$
+\begin{aligned}
+6\operatorname{sen} 20^\circ \cos 50^\circ + 6\cos 20^\circ \operatorname{sen} 50^\circ &= 6\operatorname{sen} 70^\circ && \text{seno de una suma} \\
+&\approx 5.638
+\end{aligned}
+$$
+
+Es lo que sube el segundo tramo entero, que está a $20^\circ + 50^\circ = 70^\circ$ sobre la horizontal.
+
+**(c)** La primera pieza avanza $6\cos 20^\circ \cos 50^\circ \approx 3.624$&nbsp;m. La perpendicular retrocede
+$6\operatorname{sen} 20^\circ \operatorname{sen} 50^\circ \approx 1.572$&nbsp;m: como la recta del primer tramo sube, su perpendicular se inclina hacia atrás.
+
+$$
+\begin{aligned}
+6\cos 20^\circ \cos 50^\circ - 6\operatorname{sen} 20^\circ \operatorname{sen} 50^\circ &= 6\cos 70^\circ && \text{coseno de una suma} \\
+&\approx 2.052
+\end{aligned}
+$$
+
+**(d)** Lo que suben las dos piezas es el seno de la suma:
+
+$$
+\begin{aligned}
+\operatorname{sen}\left(\alpha + \beta\right) &= \operatorname{sen} \alpha \cos \beta + \cos \alpha \operatorname{sen} \beta
+\end{aligned}
+$$
+
+Lo que avanzan es el coseno de la suma, y su signo menos es la pieza que retrocede:
+
+$$
+\begin{aligned}
+\cos\left(\alpha + \beta\right) &= \cos \alpha \cos \beta - \operatorname{sen} \alpha \operatorname{sen} \beta
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Tomar $20^\circ$ como el ángulo de la segunda pieza con la horizontal:
+
+$$
+\begin{aligned}
+&6\operatorname{sen} 20^\circ \cos 50^\circ + 6\operatorname{sen} 20^\circ \operatorname{sen} 50^\circ \\
+&= 6\operatorname{sen} 70^\circ && \text{Incorrecto: ese ángulo es con la vertical}
+\end{aligned}
+$$
+
+La pieza perpendicular se aparta $20^\circ$ de la vertical. Lo que sube es $6\cos 20^\circ \operatorname{sen} 50^\circ$, con el coseno.
+:::
+
+#### Ejercicio 3 (Avanzado)
+
+**(a)** Supón que solo recuerdas la fórmula del coseno de una suma y las identidades de la L23. Demuestra con ellas la fórmula de
+$\operatorname{sen}\left(\alpha - \beta\right)$. Demuestra después, con esa, la de $\operatorname{sen}\left(\alpha + \beta\right)$.
+
+**(b)** Con la fórmula de la tangente de una suma, demuestra la de $\tan\left(\alpha - \beta\right)$.
+
+::: {.solucion title="Pista"}
+**(a)** $90^\circ - \left(\alpha - \beta\right) = \left(90^\circ - \alpha\right) + \beta$
+:::
+
+::: {.solucion}
+**Respuesta:** Las tres igualdades son identidades.
+
+**(a)** La página de conceptos va del seno al coseno; aquí se va del coseno al seno, con una
+[identidad de cofunción](l23_concept_identidades_trig.qmd#c1-cofuncion). Para la diferencia:
+
+$$
+\begin{aligned}
+\operatorname{sen}\left(\alpha - \beta\right) &= \cos\left(90^\circ - \left(\alpha - \beta\right)\right) && \text{cofunción} \\
+&= \cos\left(\left(90^\circ - \alpha\right) + \beta\right) && \text{se agrupa como suma} \\
+&= \cos\left(90^\circ - \alpha\right) \cos \beta - \operatorname{sen}\left(90^\circ - \alpha\right) \operatorname{sen} \beta && \text{coseno de una suma} \\
+&= \operatorname{sen} \alpha \cos \beta - \cos \alpha \operatorname{sen} \beta && \text{cofunción, dos veces}
+\end{aligned}
+$$
+
+Para la suma, se escribe como una diferencia:
+
+$$
+\begin{aligned}
+\operatorname{sen}\left(\alpha + \beta\right) &= \operatorname{sen}\left(\alpha - \left(-\beta\right)\right) && \text{sumar } {\beta} \text{ es restar } {-\beta} \\
+&= \operatorname{sen} \alpha \cos\left(-\beta\right) - \cos \alpha \operatorname{sen}\left(-\beta\right) && \text{seno de una diferencia} \\
+&= \operatorname{sen} \alpha \cos \beta + \cos \alpha \operatorname{sen} \beta && \text{par-impar}
+\end{aligned}
+$$
+
+En la parte [Para leer después de la página de conceptos](l24_concept_adicion_sustraccion.qmd#leer-despues), el coseno de una suma se demuestra para todo
+ángulo. Con eso, estas dos fórmulas también quedan demostradas para todo ángulo.
+
+**(b)** Donde las tangentes están definidas:
+
+$$
+\begin{aligned}
+\tan\left(\alpha - \beta\right) &= \tan\left(\alpha + \left(-\beta\right)\right) && \text{restar } {\beta} \text{ es sumar } {-\beta} \\[6pt]
+&= \frac{\tan \alpha + \tan\left(-\beta\right)}{1 - \tan \alpha \tan\left(-\beta\right)} && \text{tangente de una suma} \\[6pt]
+&= \frac{\tan \alpha - \tan \beta}{1 + \tan \alpha \tan \beta} && \text{la tangente es impar}
+\end{aligned}
+$$
+
+Cambian los dos signos porque $\tan\left(-\beta\right) = -\tan \beta$ está arriba y abajo.
+:::
+
+::: {.error-comun}
+Quitar el paréntesis en (a) sin cambiar el signo de $\beta$:
+
+$$
+\begin{aligned}
+90^\circ - \left(\alpha - \beta\right) &= 90^\circ - \alpha - \beta && \text{Incorrecto: el menos va a los dos términos}
+\end{aligned}
+$$
+
+Con ese paso saldría la fórmula de $\operatorname{sen}\left(\alpha + \beta\right)$, que no es lo que se pide. Lo correcto es $90^\circ - \alpha + \beta$.
+:::
+
+## Valores exactos {#sec-valores}
+
+Practica aquí la [sección 2 de la página de conceptos](l24_concept_adicion_sustraccion.qmd#c2-valor): un ángulo nuevo como suma o diferencia de dos de
+la tabla, y la fórmula leída [de derecha a izquierda](l24_concept_adicion_sustraccion.qmd#c2-al-reves).
+
+#### Ejercicio 4 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Halla el valor exacto de $\operatorname{sen} 165^\circ$. Escríbelo como $\operatorname{sen}\left(120^\circ + 45^\circ\right)$ y comprueba tu resultado con
+la calculadora, en modo de grados.
+
+::: {.guiado}
+Con la calculadora, $\operatorname{sen} 165^\circ$ vale [$\operatorname{sen} 165^\circ \approx 0.2588$]{.casilla}
+
+::: {.paso}
+Abierto con su fórmula, $\operatorname{sen}\left(120^\circ + 45^\circ\right)$ es
+
+- [$\operatorname{sen} 120^\circ \cos 45^\circ + \cos 120^\circ \operatorname{sen} 45^\circ$]{.correcta}
+
+- $\operatorname{sen} 120^\circ \cos 45^\circ - \cos 120^\circ \operatorname{sen} 45^\circ$
+
+  Esa es la fórmula de la diferencia. En el seno, el signo es el mismo del ángulo.
+
+- $\operatorname{sen} 120^\circ + \operatorname{sen} 45^\circ$
+
+  El seno no se reparte en una suma: cada término cruza un seno con un coseno.
+:::
+
+::: {.paso}
+Con los valores de la tabla, el valor exacto es
+
+- $\frac{\sqrt{6} + \sqrt{2}}{4}$
+
+  Sale con el signo de la diferencia. Recuerda que $\cos 120^\circ$ es negativo.
+
+- [$\frac{\sqrt{6} - \sqrt{2}}{4}$]{.correcta}
+
+- $\frac{\sqrt{3} + \sqrt{2}}{2}$
+
+  Sale al repartir el seno. Es mayor que $1$, y un seno no puede serlo.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\frac{\sqrt{6} - \sqrt{2}}{4}$
+
+$$
+\begin{aligned}
+\operatorname{sen} 165^\circ &= \operatorname{sen}\left(120^\circ + 45^\circ\right) && \text{dos ángulos de la tabla} \\[6pt]
+&= \operatorname{sen} 120^\circ \cos 45^\circ + \cos 120^\circ \operatorname{sen} 45^\circ && \text{seno de una suma} \\[6pt]
+&= \frac{\sqrt{3}}{2} \cdot \frac{\sqrt{2}}{2} + \left(-\frac{1}{2}\right) \cdot \frac{\sqrt{2}}{2} && \text{valores de la tabla} \\[6pt]
+&= \frac{\sqrt{6} - \sqrt{2}}{4} && \sqrt{3} \cdot \sqrt{2} = \sqrt{6} \\[6pt]
+&\approx 0.2588
+\end{aligned}
+$$
+
+La calculadora da lo mismo para $\operatorname{sen} 165^\circ$. El signo también cuadra: $165^\circ$ está en el cuadrante II, donde el seno es positivo.
+:::
+
+::: {.error-comun}
+Repartir el seno en la suma:
+
+$$
+\begin{aligned}
+\operatorname{sen}\left(120^\circ + 45^\circ\right) &= \operatorname{sen} 120^\circ + \operatorname{sen} 45^\circ && \text{Incorrecto: el seno no se reparte}
+\end{aligned}
+$$
+
+El lado derecho es mayor que $1$: no es el seno de ningún ángulo. Lo correcto es abrir la suma con su fórmula, que tiene dos productos.
+:::
+::::
+
+:::: {.variante}
+Halla el valor exacto de $\cos 345^\circ$. Escríbelo como $\cos\left(300^\circ + 45^\circ\right)$ y comprueba tu resultado con la calculadora, en modo de
+grados.
+
+::: {.guiado}
+Con la calculadora, $\cos 345^\circ$ vale [$\cos 345^\circ \approx 0.9659$]{.casilla}
+
+::: {.paso}
+Abierto con su fórmula, $\cos\left(300^\circ + 45^\circ\right)$ es
+
+- $\cos 300^\circ \cos 45^\circ + \operatorname{sen} 300^\circ \operatorname{sen} 45^\circ$
+
+  Esa es la fórmula de la diferencia. En el coseno, el signo es el contrario del que tiene el ángulo.
+
+- [$\cos 300^\circ \cos 45^\circ - \operatorname{sen} 300^\circ \operatorname{sen} 45^\circ$]{.correcta}
+
+- $\cos 300^\circ + \cos 45^\circ$
+
+  El coseno tampoco se reparte en una suma: su fórmula tiene dos productos.
+:::
+
+::: {.paso}
+Con los valores de la tabla, el valor exacto es
+
+- $\frac{\sqrt{2} - \sqrt{6}}{4}$
+
+  Sale con el signo de la diferencia. Es negativo, y el coseno de $345^\circ$, en el cuadrante IV, es positivo.
+
+- $\frac{1 + \sqrt{2}}{2}$
+
+  Sale al repartir el coseno. Es mayor que $1$, y un coseno no puede serlo.
+
+- [$\frac{\sqrt{2} + \sqrt{6}}{4}$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\frac{\sqrt{2} + \sqrt{6}}{4}$
+
+$$
+\begin{aligned}
+\cos 345^\circ &= \cos\left(300^\circ + 45^\circ\right) && \text{dos ángulos de la tabla} \\[6pt]
+&= \cos 300^\circ \cos 45^\circ - \operatorname{sen} 300^\circ \operatorname{sen} 45^\circ && \text{coseno de una suma} \\[6pt]
+&= \frac{1}{2} \cdot \frac{\sqrt{2}}{2} - \left(-\frac{\sqrt{3}}{2}\right) \cdot \frac{\sqrt{2}}{2} && \text{valores de la tabla} \\[6pt]
+&= \frac{\sqrt{2} + \sqrt{6}}{4} && \sqrt{3} \cdot \sqrt{2} = \sqrt{6} \\[6pt]
+&\approx 0.9659
+\end{aligned}
+$$
+
+La calculadora da lo mismo para $\cos 345^\circ$, y el signo es el del coseno en el cuadrante IV.
+:::
+::::
+
+:::: {.variante}
+Halla el valor exacto de $\operatorname{sen} 195^\circ$. Escríbelo como $\operatorname{sen}\left(240^\circ - 45^\circ\right)$ y comprueba tu resultado con
+la calculadora, en modo de grados.
+
+::: {.guiado}
+Con la calculadora, $\operatorname{sen} 195^\circ$ vale [$\operatorname{sen} 195^\circ \approx -0.2588$]{.casilla}
+
+::: {.paso}
+Abierto con su fórmula, $\operatorname{sen}\left(240^\circ - 45^\circ\right)$ es
+
+- $\operatorname{sen} 240^\circ \cos 45^\circ + \cos 240^\circ \operatorname{sen} 45^\circ$
+
+  Esa es la fórmula de la suma. En el seno, el signo es el mismo del ángulo.
+
+- $\operatorname{sen} 240^\circ - \operatorname{sen} 45^\circ$
+
+  El seno tampoco se reparte en una resta: cada término cruza un seno con un coseno.
+
+- [$\operatorname{sen} 240^\circ \cos 45^\circ - \cos 240^\circ \operatorname{sen} 45^\circ$]{.correcta}
+:::
+
+::: {.paso}
+Con los valores de la tabla, el valor exacto es
+
+- [$\frac{\sqrt{2} - \sqrt{6}}{4}$]{.correcta}
+
+- $-\frac{\sqrt{6} + \sqrt{2}}{4}$
+
+  Sale con el signo de la suma. Recuerda que $\cos 240^\circ$ es negativo.
+
+- $-\frac{\sqrt{3} + \sqrt{2}}{2}$
+
+  Sale al repartir el seno. Es menor que $-1$, y un seno no puede serlo.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\frac{\sqrt{2} - \sqrt{6}}{4}$
+
+$$
+\begin{aligned}
+\operatorname{sen} 195^\circ &= \operatorname{sen}\left(240^\circ - 45^\circ\right) && \text{dos ángulos de la tabla} \\[6pt]
+&= \operatorname{sen} 240^\circ \cos 45^\circ - \cos 240^\circ \operatorname{sen} 45^\circ && \text{seno de una diferencia} \\[6pt]
+&= \left(-\frac{\sqrt{3}}{2}\right) \cdot \frac{\sqrt{2}}{2} - \left(-\frac{1}{2}\right) \cdot \frac{\sqrt{2}}{2} && \text{valores de la tabla} \\[6pt]
+&= \frac{\sqrt{2} - \sqrt{6}}{4} && \sqrt{3} \cdot \sqrt{2} = \sqrt{6} \\[6pt]
+&\approx -0.2588
+\end{aligned}
+$$
+
+La calculadora da lo mismo para $\operatorname{sen} 195^\circ$, y el signo es el del seno en el cuadrante III.
+:::
+::::
+:::::
+
+#### Ejercicio 5 (Intermedio)
+
+**(a)** Halla el valor exacto de $\operatorname{sen} \frac{23\pi}{12}$ de dos maneras: con $\frac{5\pi}{3} + \frac{\pi}{4}$ y con
+$\frac{5\pi}{4} + \frac{2\pi}{3}$. ¿Coinciden?
+
+**(b)** Halla el valor exacto de $\sec \frac{\pi}{12}$, sin raíces en el denominador.
+
+::: {.solucion title="Pista"}
+**(b)** No hay una fórmula para la secante: halla primero el coseno. Después, multiplica arriba y abajo por un conjugado.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $\frac{\sqrt{2} - \sqrt{6}}{4}$ de las dos maneras. (b) $\sqrt{6} - \sqrt{2}$
+
+**(a)** Con la primera suma:
+
+$$
+\begin{aligned}
+\operatorname{sen} \frac{23\pi}{12} &= \operatorname{sen}\left(\frac{5\pi}{3} + \frac{\pi}{4}\right) \\[6pt]
+&= \operatorname{sen} \frac{5\pi}{3} \cos \frac{\pi}{4} + \cos \frac{5\pi}{3} \operatorname{sen} \frac{\pi}{4} && \text{seno de una suma} \\[6pt]
+&= \left(-\frac{\sqrt{3}}{2}\right) \cdot \frac{\sqrt{2}}{2} + \frac{1}{2} \cdot \frac{\sqrt{2}}{2} && \text{valores de la tabla} \\[6pt]
+&= \frac{\sqrt{2} - \sqrt{6}}{4} \\[6pt]
+&\approx -0.2588
+\end{aligned}
+$$
+
+Con la segunda, los pasos son los mismos y los números, otros:
+
+$$
+\begin{aligned}
+\operatorname{sen} \frac{23\pi}{12} &= \operatorname{sen}\left(\frac{5\pi}{4} + \frac{2\pi}{3}\right) \\[6pt]
+&= \operatorname{sen} \frac{5\pi}{4} \cos \frac{2\pi}{3} + \cos \frac{5\pi}{4} \operatorname{sen} \frac{2\pi}{3} && \text{seno de una suma} \\[6pt]
+&= \left(-\frac{\sqrt{2}}{2}\right) \cdot \left(-\frac{1}{2}\right) + \left(-\frac{\sqrt{2}}{2}\right) \cdot \frac{\sqrt{3}}{2} && \text{valores de la tabla} \\[6pt]
+&= \frac{\sqrt{2} - \sqrt{6}}{4}
+\end{aligned}
+$$
+
+Coinciden: es el mismo ángulo, escrito de dos maneras.
+
+**(b)** Primero, el coseno:
+
+$$
+\begin{aligned}
+\cos \frac{\pi}{12} &= \cos\left(\frac{\pi}{3} - \frac{\pi}{4}\right) \\[6pt]
+&= \cos \frac{\pi}{3} \cos \frac{\pi}{4} + \operatorname{sen} \frac{\pi}{3} \operatorname{sen} \frac{\pi}{4} && \text{coseno de una diferencia} \\[6pt]
+&= \frac{1}{2} \cdot \frac{\sqrt{2}}{2} + \frac{\sqrt{3}}{2} \cdot \frac{\sqrt{2}}{2} && \text{valores de la tabla} \\[6pt]
+&= \frac{\sqrt{6} + \sqrt{2}}{4}
+\end{aligned}
+$$
+
+La secante es su recíproco. El conjugado de $\sqrt{6} + \sqrt{2}$ es $\sqrt{6} - \sqrt{2}$:
+
+$$
+\begin{aligned}
+\sec \frac{\pi}{12} &= \frac{4}{\sqrt{6} + \sqrt{2}} && \text{recíproco del coseno} \\[12pt]
+&= \frac{4\left(\sqrt{6} - \sqrt{2}\right)}{6 - 2} && \text{por el conjugado, arriba y abajo} \\[6pt]
+&= \sqrt{6} - \sqrt{2} && \text{se cancela el } {4} \\[6pt]
+&\approx 1.035
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Repartir la secante en la diferencia:
+
+$$
+\begin{aligned}
+\sec \frac{\pi}{12} &= \sec \frac{\pi}{3} - \sec \frac{\pi}{4} && \text{Incorrecto: la secante tampoco se reparte}
+\end{aligned}
+$$
+
+El lado derecho está entre $0$ y $1$, y ninguna secante lo está: es el recíproco de un coseno. Lo correcto es abrir el coseno y tomar después el
+recíproco.
+:::
+
+#### Ejercicio 6 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Escribe la expresión como una sola función de un solo ángulo y halla su valor exacto:
+
+$$
+\operatorname{sen} 200^\circ \cos 50^\circ - \cos 200^\circ \operatorname{sen} 50^\circ
+$$
+
+::: {.guiado}
+Con la calculadora, en modo de grados, la expresión vale [$0.5$]{.casilla}
+
+::: {.paso}
+Como una sola función, la expresión es
+
+- $\operatorname{sen} 250^\circ$
+
+  Ahí se sumaron los ángulos. Con cruces y un signo menos, es el seno de la diferencia.
+
+- [$\operatorname{sen} 150^\circ$]{.correcta}
+
+- $\cos 150^\circ$
+
+  Cada término cruza un seno con un coseno: la función es un seno.
+:::
+
+::: {.paso}
+Su valor exacto es
+
+- [$\frac{1}{2}$]{.correcta}
+
+- $-\frac{1}{2}$
+
+  El ángulo está en el cuadrante II, donde el seno es positivo.
+
+- $\frac{\sqrt{3}}{2}$
+
+  Ese es el seno de $60^\circ$. El ángulo de referencia aquí es $30^\circ$.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\operatorname{sen} 150^\circ = \frac{1}{2}$
+
+Cada término cruza un seno con un coseno: es la fórmula del seno, y el signo del ángulo es el mismo que se ve.
+
+$$
+\begin{aligned}
+\operatorname{sen} 200^\circ \cos 50^\circ - \cos 200^\circ \operatorname{sen} 50^\circ &= \operatorname{sen}\left(200^\circ - 50^\circ\right) && \text{seno de una diferencia} \\
+&= \operatorname{sen} 150^\circ \\
+&= \frac{1}{2} && \text{valor de la tabla} \\
+&= 0.5
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Sumar los ángulos, aunque el signo es menos y cada término cruza un seno con un coseno:
+
+$$
+\begin{aligned}
+\operatorname{sen} 200^\circ \cos 50^\circ - \cos 200^\circ \operatorname{sen} 50^\circ &= \operatorname{sen} 250^\circ && \text{Incorrecto: es una diferencia}
+\end{aligned}
+$$
+
+El signo cambia en las fórmulas del coseno, no en las del seno. Lo correcto es $\operatorname{sen}\left(200^\circ - 50^\circ\right)$.
+:::
+::::
+
+:::: {.variante}
+Escribe la expresión como una sola función de un solo ángulo y halla su valor exacto:
+
+$$
+\cos 190^\circ \cos 125^\circ - \operatorname{sen} 190^\circ \operatorname{sen} 125^\circ
+$$
+
+::: {.guiado}
+Con la calculadora, en modo de grados, la expresión vale [$\frac{\sqrt{2}}{2} \approx 0.7071$]{.casilla}
+
+::: {.paso}
+Como una sola función, la expresión es
+
+- [$\cos 315^\circ$]{.correcta}
+
+- $\cos 65^\circ$
+
+  Ahí se restaron los ángulos. En las fórmulas del coseno el signo es el contrario: un menos es el coseno de la suma.
+
+- $\operatorname{sen} 315^\circ$
+
+  Ningún término cruza un seno con un coseno: la función es un coseno.
+:::
+
+::: {.paso}
+Su valor exacto es
+
+- $-\frac{\sqrt{2}}{2}$
+
+  El ángulo está en el cuadrante IV, donde el coseno es positivo.
+
+- $\frac{1}{2}$
+
+  Ese es el coseno de $60^\circ$. El ángulo de referencia aquí es $45^\circ$.
+
+- [$\frac{\sqrt{2}}{2}$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\cos 315^\circ = \frac{\sqrt{2}}{2}$
+
+Un término tiene los dos cosenos y el otro, los dos senos: es la fórmula del coseno, y el signo del ángulo es el contrario del que se ve.
+
+$$
+\begin{aligned}
+\cos 190^\circ \cos 125^\circ - \operatorname{sen} 190^\circ \operatorname{sen} 125^\circ &= \cos\left(190^\circ + 125^\circ\right) && \text{coseno de una suma} \\
+&= \cos 315^\circ \\
+&= \frac{\sqrt{2}}{2} && \text{valor de la tabla} \\
+&\approx 0.7071
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Escribe la expresión como una sola función de un solo ángulo y halla su valor exacto:
+
+$$
+\operatorname{sen} 215^\circ \cos 85^\circ + \cos 215^\circ \operatorname{sen} 85^\circ
+$$
+
+::: {.guiado}
+Con la calculadora, en modo de grados, la expresión vale [$-\frac{\sqrt{3}}{2} \approx -0.8660$]{.casilla}
+
+::: {.paso}
+Como una sola función, la expresión es
+
+- $\operatorname{sen} 130^\circ$
+
+  Ahí se restaron los ángulos. Con cruces y un signo más, es el seno de la suma.
+
+- $\cos 300^\circ$
+
+  Cada término cruza un seno con un coseno: la función es un seno.
+
+- [$\operatorname{sen} 300^\circ$]{.correcta}
+:::
+
+::: {.paso}
+Su valor exacto es
+
+- $\frac{\sqrt{3}}{2}$
+
+  El ángulo está en el cuadrante IV, donde el seno es negativo.
+
+- [$-\frac{\sqrt{3}}{2}$]{.correcta}
+
+- $-\frac{1}{2}$
+
+  Ese valor es el de un ángulo de referencia de $30^\circ$. Aquí es $60^\circ$.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\operatorname{sen} 300^\circ = -\frac{\sqrt{3}}{2}$
+
+Cada término cruza un seno con un coseno: es la fórmula del seno, y el signo del ángulo es el mismo que se ve.
+
+$$
+\begin{aligned}
+\operatorname{sen} 215^\circ \cos 85^\circ + \cos 215^\circ \operatorname{sen} 85^\circ &= \operatorname{sen}\left(215^\circ + 85^\circ\right) && \text{seno de una suma} \\
+&= \operatorname{sen} 300^\circ \\
+&= -\frac{\sqrt{3}}{2} && \text{valor de la tabla} \\
+&\approx -0.8660
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 7 (Intermedio)
+
+Escribe cada expresión como una sola función. Si el ángulo es de la tabla, da su valor.
+
+**(a)** $\cos 4\theta \cos \theta + \operatorname{sen} 4\theta \operatorname{sen} \theta$
+
+**(b)** $\cos 65^\circ \cos 20^\circ + \cos 25^\circ \cos 70^\circ$
+
+**(c)** $\frac{1}{2}\cos \theta - \frac{\sqrt{3}}{2}\operatorname{sen} \theta$
+
+::: {.solucion title="Pista"}
+**(b)** Cambia dos de los cosenos por senos.
+
+**(c)** ¿De qué ángulo de la tabla son el coseno y el seno esos dos números?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $\cos 3\theta$. (b) $\cos 45^\circ = \frac{\sqrt{2}}{2}$. (c) $\cos\left(60^\circ + \theta\right)$, o también
+$\operatorname{sen}\left(30^\circ - \theta\right)$
+
+**(a)** Los cosenos juntos, los senos juntos y un signo más:
+
+$$
+\begin{aligned}
+\cos 4\theta \cos \theta + \operatorname{sen} 4\theta \operatorname{sen} \theta &= \cos\left(4\theta - \theta\right) && \text{coseno de una diferencia} \\
+&= \cos 3\theta
+\end{aligned}
+$$
+
+**(b)** $25^\circ$ y $65^\circ$ suman $90^\circ$, y también $70^\circ$ y $20^\circ$. Por cofunción, $\cos 25^\circ = \operatorname{sen} 65^\circ$ y
+$\cos 70^\circ = \operatorname{sen} 20^\circ$:
+
+$$
+\begin{aligned}
+&\cos 65^\circ \cos 20^\circ + \cos 25^\circ \cos 70^\circ \\
+&= \cos 65^\circ \cos 20^\circ + \operatorname{sen} 65^\circ \operatorname{sen} 20^\circ && \text{cofunción} \\
+&= \cos\left(65^\circ - 20^\circ\right) && \text{coseno de una diferencia} \\
+&= \cos 45^\circ \\
+&= \frac{\sqrt{2}}{2} && \text{valor de la tabla}
+\end{aligned}
+$$
+
+**(c)** $\frac{1}{2}$ y $\frac{\sqrt{3}}{2}$ son el coseno y el seno de $60^\circ$:
+
+$$
+\begin{aligned}
+\frac{1}{2}\cos \theta - \frac{\sqrt{3}}{2}\operatorname{sen} \theta &= \cos 60^\circ \cos \theta - \operatorname{sen} 60^\circ \operatorname{sen} \theta && \text{valores de la tabla} \\[6pt]
+&= \cos\left(60^\circ + \theta\right) && \text{coseno de una suma}
+\end{aligned}
+$$
+
+También son el seno y el coseno de $30^\circ$. Quien los lee así llega a otra respuesta correcta:
+
+$$
+\begin{aligned}
+\frac{1}{2}\cos \theta - \frac{\sqrt{3}}{2}\operatorname{sen} \theta &= \operatorname{sen} 30^\circ \cos \theta - \cos 30^\circ \operatorname{sen} \theta && \text{valores de la tabla} \\[6pt]
+&= \operatorname{sen}\left(30^\circ - \theta\right) && \text{seno de una diferencia}
+\end{aligned}
+$$
+
+Las dos son iguales, por cofunción: $30^\circ - \theta$ y $60^\circ + \theta$ suman $90^\circ$.
+:::
+
+::: {.error-comun}
+En (b), leer el signo más como el seno de una suma:
+
+$$
+\begin{aligned}
+\cos 65^\circ \cos 20^\circ + \operatorname{sen} 65^\circ \operatorname{sen} 20^\circ &= \operatorname{sen}\left(65^\circ + 20^\circ\right) && \text{Incorrecto: no hay cruces}
+\end{aligned}
+$$
+
+Ningún término cruza un seno con un coseno, así que es la fórmula del coseno, y ahí el signo más es el de la diferencia. Lo correcto es
+$\cos\left(65^\circ - 20^\circ\right)$.
+:::
+
+## Tangente de una suma {#sec-tangente}
+
+Practica aquí la [sección 3 de la página de conceptos](l24_concept_adicion_sustraccion.qmd#c3-tangente).
+
+#### Ejercicio 8 (Básico)
+
+Halla el valor exacto.
+
+**(a)** $\tan 285^\circ$, con $240^\circ + 45^\circ$
+
+**(b)** $\tan \frac{13\pi}{12}$, con $\frac{5\pi}{6} + \frac{\pi}{4}$
+
+**(c)** $\dfrac{\tan 100^\circ + \tan 20^\circ}{1 - \tan 100^\circ \tan 20^\circ}$
+
+::: {.solucion}
+**Respuesta:** (a) $-2 - \sqrt{3}$. (b) $2 - \sqrt{3}$. (c) $-\sqrt{3}$
+
+**(a)** La raíz del denominador se quita con su conjugado:
+
+$$
+\begin{aligned}
+\tan 285^\circ &= \tan\left(240^\circ + 45^\circ\right) && \text{dos ángulos de la tabla} \\[6pt]
+&= \frac{\tan 240^\circ + \tan 45^\circ}{1 - \tan 240^\circ \tan 45^\circ} && \text{tangente de una suma} \\[12pt]
+&= \frac{\sqrt{3} + 1}{1 - \sqrt{3}} && \text{valores de la tabla} \\[12pt]
+&= \frac{\left(1 + \sqrt{3}\right)^2}{1 - 3} && \text{por } {1 + \sqrt{3}} \text{, arriba y abajo} \\[6pt]
+&= \frac{4 + 2\sqrt{3}}{-2} && \text{se abre el cuadrado} \\[6pt]
+&= -2 - \sqrt{3} && \text{se divide entre } {-2} \\[6pt]
+&\approx -3.732
+\end{aligned}
+$$
+
+El signo cuadra: $285^\circ$ está en el cuadrante IV, donde la tangente es negativa.
+
+**(b)** El ángulo está en radianes:
+
+$$
+\begin{aligned}
+\tan \frac{13\pi}{12} &= \tan\left(\frac{5\pi}{6} + \frac{\pi}{4}\right) && \text{dos ángulos de la tabla} \\[6pt]
+&= \frac{\tan \frac{5\pi}{6} + \tan \frac{\pi}{4}}{1 - \tan \frac{5\pi}{6} \tan \frac{\pi}{4}} && \text{tangente de una suma} \\[12pt]
+&= \frac{-\frac{\sqrt{3}}{3} + 1}{1 - \left(-\frac{\sqrt{3}}{3}\right) \cdot 1} && \text{valores de la tabla} \\[12pt]
+&= \frac{3 - \sqrt{3}}{3 + \sqrt{3}} && \text{por } {3} \text{, arriba y abajo} \\[12pt]
+&= \frac{\left(3 - \sqrt{3}\right)^2}{9 - 3} && \text{por } {3 - \sqrt{3}} \text{, arriba y abajo} \\[6pt]
+&= \frac{12 - 6\sqrt{3}}{6} && \text{se abre el cuadrado} \\[6pt]
+&= 2 - \sqrt{3} && \text{se divide entre } {6} \\[6pt]
+&\approx 0.2679
+\end{aligned}
+$$
+
+El ángulo está en el cuadrante III, donde la tangente es positiva.
+
+**(c)** La expresión es el lado derecho de la fórmula, y se lee de derecha a izquierda:
+
+$$
+\begin{aligned}
+\frac{\tan 100^\circ + \tan 20^\circ}{1 - \tan 100^\circ \tan 20^\circ} &= \tan\left(100^\circ + 20^\circ\right) && \text{tangente de una suma} \\[6pt]
+&= \tan 120^\circ \\
+&= -\sqrt{3} && \text{valor de la tabla}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (b), perder un signo en el denominador:
+
+$$
+\begin{aligned}
+1 - \left(-\frac{\sqrt{3}}{3}\right) \cdot 1 &= 1 - \frac{\sqrt{3}}{3} && \text{Incorrecto: se resta un número negativo}
+\end{aligned}
+$$
+
+Con ese signo, el numerador y el denominador serían iguales y la fracción valdría $1$. Lo correcto es $1 + \frac{\sqrt{3}}{3}$.
+:::
+
+#### Ejercicio 9 (Intermedio)
+
+La pendiente de una recta es la tangente de su ángulo con la horizontal. Una rampa tiene una pendiente de $\frac{1}{4}$. Sobre ella hay un tablón, y su
+pendiente, medida desde la rampa, es $\frac{3}{5}$.
+
+![Un tablón sobre una rampa.](assets/l24_exercises_ej9.svg){#fig-l24-ej9 width="100%" fig-alt="Dibujo en negro. De un punto de una recta horizontal sale una rampa que sube hacia la derecha; el ángulo entre las dos es alfa. En un punto de la rampa se apoya un tablón que sube más que ella; el ángulo entre la rampa y el tablón es beta. Los ángulos no llevan números."}
+
+**(a)** ¿Cuál es la pendiente del tablón sobre la horizontal?
+
+**(b)** ¿Qué ángulo es?
+
+**(c)** Alguien suma las dos pendientes. ¿Qué pendiente y qué ángulo le salen? ¿Son correctos? Compáralos con los de (a) y (b).
+
+**(d)** Las tangentes de dos ángulos agudos son $2$ y $3$. Halla la tangente de su suma. ¿Qué dice su signo? ¿Cuántos grados mide la suma?
+
+::: {.solucion title="Pista"}
+**(d)** ¿Entre qué grados está la suma de dos ángulos agudos?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $1$. (b) $45^\circ$. (c) $0.85$ y unos $40.36^\circ$: no son correctos, los dos se quedan cortos. (d) La tangente es $-1$; la suma pasa de
+$90^\circ$ y mide $135^\circ$.
+
+**(a)** El tablón forma con la horizontal el ángulo $\alpha + \beta$, con $\tan \alpha = \frac{1}{4}$ y $\tan \beta = \frac{3}{5}$. La fórmula es
+
+$$
+\begin{aligned}
+\tan\left(\alpha + \beta\right) &= \frac{\tan \alpha + \tan \beta}{1 - \tan \alpha \tan \beta}
+\end{aligned}
+$$
+
+y con los números:
+
+$$
+\begin{aligned}
+\frac{\dfrac{1}{4} + \dfrac{3}{5}}{1 - \dfrac{1}{4} \cdot \dfrac{3}{5}} &= \frac{\dfrac{17}{20}}{\dfrac{17}{20}} && \text{se opera arriba y abajo} \\[28pt]
+&= 1
+\end{aligned}
+$$
+
+**(b)** Es la suma de dos ángulos agudos, y su tangente es $1$: mide $45^\circ$.
+
+**(c)** La suma de las pendientes es $\frac{1}{4} + \frac{3}{5} = 0.85$, y el ángulo que tiene esa tangente es $\tan^{-1} 0.85 \approx 40.36^\circ$. No son
+correctos: son menores que $1$ y que $45^\circ$. Falta dividir entre $1 - \tan \alpha \tan \beta$, que aquí es un número positivo menor que $1$, y eso agranda
+el resultado. Las pendientes no se suman; los ángulos, sí.
+
+**(d)** Con la misma fórmula:
+
+$$
+\begin{aligned}
+\frac{2 + 3}{1 - 2 \cdot 3} &= \frac{5}{-5} \\[6pt]
+&= -1
+\end{aligned}
+$$
+
+La suma de dos ángulos agudos está entre $0^\circ$ y $180^\circ$. Como su tangente es negativa, está entre $90^\circ$ y $180^\circ$, y ahí el ángulo de
+tangente $-1$ es $135^\circ$. La calculadora da $\tan^{-1}\left(-1\right) = -45^\circ$, que no puede ser una suma de ángulos agudos: hay que sumarle
+$180^\circ$.
+
+Una comprobación: los dos ángulos miden unos $63.43^\circ$ y $71.57^\circ$, y suman $135^\circ$.
+:::
+
+## Con un valor y el cuadrante de cada ángulo {#sec-cuadrante}
+
+Practica aquí la [sección 4 de la página de conceptos](l24_concept_adicion_sustraccion.qmd#c4-dos-angulos). Lo primero es hallar lo que falta, con el signo
+de su cuadrante, como en la
+[sección 3 de la página de conceptos de la L19](../u04_trig_angulos/l19_concept_funciones_trig_angulos.qmd#c3-de-una).
+
+#### Ejercicio 10 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+El ángulo $\alpha$ está en el cuadrante II y $\operatorname{sen} \alpha = \frac{7}{25}$. El ángulo $\beta$ está en el cuadrante I y
+$\cos \beta = \frac{3}{5}$. Halla el valor exacto de $\operatorname{sen}\left(\alpha - \beta\right)$.
+
+::: {.guiado}
+En forma decimal, $\operatorname{sen}\left(\alpha - \beta\right)$ vale [$\frac{117}{125} = 0.936$]{.casilla}
+
+::: {.paso}
+Los dos valores que faltan son
+
+- $\cos \alpha = \frac{24}{25}$ y $\operatorname{sen} \beta = \frac{4}{5}$
+
+  En el cuadrante II el coseno es negativo.
+
+- $\cos \alpha = -\frac{24}{25}$ y $\operatorname{sen} \beta = -\frac{4}{5}$
+
+  En el cuadrante I el seno es positivo.
+
+- [$\cos \alpha = -\frac{24}{25}$ y $\operatorname{sen} \beta = \frac{4}{5}$]{.correcta}
+:::
+
+::: {.paso}
+Con la fórmula del seno de una diferencia, el valor exacto es
+
+- [$\frac{117}{125}$]{.correcta}
+
+- $-\frac{3}{5}$
+
+  Sale si se toma positivo el coseno de $\alpha$.
+
+- $-\frac{44}{125}$
+
+  Ese es $\cos\left(\alpha - \beta\right)$: se usó la fórmula de la otra función.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\frac{117}{125}$
+
+Faltan el coseno de $\alpha$ y el seno de $\beta$. El tamaño de cada uno sale de un triángulo rectángulo, como en la página de conceptos, o de
+$\operatorname{sen}^2 \theta + \cos^2 \theta = 1$, que es lo que se usa aquí. El signo lo da el cuadrante. En el II, el coseno es negativo:
+
+$$
+\begin{aligned}
+\cos \alpha &= -\sqrt{1 - \left(\frac{7}{25}\right)^2} \\[6pt]
+&= -\frac{24}{25}
+\end{aligned}
+$$
+
+En el I, el seno es positivo:
+
+$$
+\begin{aligned}
+\operatorname{sen} \beta &= \sqrt{1 - \left(\frac{3}{5}\right)^2} \\[6pt]
+&= \frac{4}{5}
+\end{aligned}
+$$
+
+La fórmula es
+
+$$
+\begin{aligned}
+\operatorname{sen}\left(\alpha - \beta\right) &= \operatorname{sen} \alpha \cos \beta - \cos \alpha \operatorname{sen} \beta
+\end{aligned}
+$$
+
+y con los cuatro valores:
+
+$$
+\begin{aligned}
+\frac{7}{25} \cdot \frac{3}{5} - \left(-\frac{24}{25}\right) \cdot \frac{4}{5} &= \frac{21}{125} + \frac{96}{125} && \text{se multiplica} \\[6pt]
+&= \frac{117}{125} \\[6pt]
+&= 0.936
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Usar el coseno de $\alpha$ positivo, como lo da el triángulo:
+
+$$
+\begin{aligned}
+\cos \alpha &= \frac{24}{25} && \text{Incorrecto: falta el signo del cuadrante II}
+\end{aligned}
+$$
+
+El triángulo da el tamaño, $\frac{24}{25}$; el signo lo da el cuadrante. Con el signo perdido la cuenta da $-\frac{3}{5}$. Lo correcto es
+$\cos \alpha = -\frac{24}{25}$.
+:::
+::::
+
+:::: {.variante}
+El ángulo $\alpha$ está en el cuadrante III y $\cos \alpha = -\frac{8}{17}$. El ángulo $\beta$ está en el cuadrante I y
+$\operatorname{sen} \beta = \frac{4}{5}$. Halla el valor exacto de $\cos\left(\alpha + \beta\right)$.
+
+::: {.guiado}
+En forma decimal, $\cos\left(\alpha + \beta\right)$ vale [$\frac{36}{85} \approx 0.4235$]{.casilla}
+
+::: {.paso}
+Los dos valores que faltan son
+
+- [$\operatorname{sen} \alpha = -\frac{15}{17}$ y $\cos \beta = \frac{3}{5}$]{.correcta}
+
+- $\operatorname{sen} \alpha = \frac{15}{17}$ y $\cos \beta = \frac{3}{5}$
+
+  En el cuadrante III el seno es negativo.
+
+- $\operatorname{sen} \alpha = -\frac{15}{17}$ y $\cos \beta = -\frac{3}{5}$
+
+  En el cuadrante I el coseno es positivo.
+:::
+
+::: {.paso}
+Con la fórmula del coseno de una suma, el valor exacto es
+
+- $-\frac{84}{85}$
+
+  Sale si se toma positivo el seno de $\alpha$.
+
+- [$\frac{36}{85}$]{.correcta}
+
+- $-\frac{77}{85}$
+
+  Ese es $\operatorname{sen}\left(\alpha + \beta\right)$: se usó la fórmula de la otra función.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\frac{36}{85}$
+
+Faltan el seno de $\alpha$ y el coseno de $\beta$. En el cuadrante III, el seno es negativo:
+
+$$
+\begin{aligned}
+\operatorname{sen} \alpha &= -\sqrt{1 - \left(-\frac{8}{17}\right)^2} \\[6pt]
+&= -\frac{15}{17}
+\end{aligned}
+$$
+
+En el I, el coseno es positivo:
+
+$$
+\begin{aligned}
+\cos \beta &= \sqrt{1 - \left(\frac{4}{5}\right)^2} \\[6pt]
+&= \frac{3}{5}
+\end{aligned}
+$$
+
+La fórmula es
+
+$$
+\begin{aligned}
+\cos\left(\alpha + \beta\right) &= \cos \alpha \cos \beta - \operatorname{sen} \alpha \operatorname{sen} \beta
+\end{aligned}
+$$
+
+y con los cuatro valores:
+
+$$
+\begin{aligned}
+\left(-\frac{8}{17}\right) \cdot \frac{3}{5} - \left(-\frac{15}{17}\right) \cdot \frac{4}{5} &= -\frac{24}{85} + \frac{60}{85} && \text{se multiplica} \\[6pt]
+&= \frac{36}{85} \\[6pt]
+&\approx 0.4235
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+El ángulo $\alpha$ está en el cuadrante IV y $\operatorname{sen} \alpha = -\frac{21}{29}$. El ángulo $\beta$ está en el cuadrante II y
+$\cos \beta = -\frac{4}{5}$. Halla el valor exacto de $\operatorname{sen}\left(\alpha + \beta\right)$.
+
+::: {.guiado}
+En forma decimal, $\operatorname{sen}\left(\alpha + \beta\right)$ vale [$\frac{144}{145} \approx 0.9931$]{.casilla}
+
+::: {.paso}
+Los dos valores que faltan son
+
+- $\cos \alpha = -\frac{20}{29}$ y $\operatorname{sen} \beta = \frac{3}{5}$
+
+  En el cuadrante IV el coseno es positivo.
+
+- [$\cos \alpha = \frac{20}{29}$ y $\operatorname{sen} \beta = \frac{3}{5}$]{.correcta}
+
+- $\cos \alpha = \frac{20}{29}$ y $\operatorname{sen} \beta = -\frac{3}{5}$
+
+  En el cuadrante II el seno es positivo.
+:::
+
+::: {.paso}
+Con la fórmula del seno de una suma, el valor exacto es
+
+- $\frac{24}{145}$
+
+  Sale si se toma negativo el coseno de $\alpha$.
+
+- $-\frac{17}{145}$
+
+  Ese es $\cos\left(\alpha + \beta\right)$: se usó la fórmula de la otra función.
+
+- [$\frac{144}{145}$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\frac{144}{145}$
+
+Faltan el coseno de $\alpha$ y el seno de $\beta$. En el cuadrante IV, el coseno es positivo:
+
+$$
+\begin{aligned}
+\cos \alpha &= \sqrt{1 - \left(-\frac{21}{29}\right)^2} \\[6pt]
+&= \frac{20}{29}
+\end{aligned}
+$$
+
+En el II, el seno es positivo:
+
+$$
+\begin{aligned}
+\operatorname{sen} \beta &= \sqrt{1 - \left(-\frac{4}{5}\right)^2} \\[6pt]
+&= \frac{3}{5}
+\end{aligned}
+$$
+
+La fórmula es
+
+$$
+\begin{aligned}
+\operatorname{sen}\left(\alpha + \beta\right) &= \operatorname{sen} \alpha \cos \beta + \cos \alpha \operatorname{sen} \beta
+\end{aligned}
+$$
+
+y con los cuatro valores:
+
+$$
+\begin{aligned}
+\left(-\frac{21}{29}\right) \cdot \left(-\frac{4}{5}\right) + \frac{20}{29} \cdot \frac{3}{5} &= \frac{84}{145} + \frac{60}{145} && \text{se multiplica} \\[6pt]
+&= \frac{144}{145} \\[6pt]
+&\approx 0.9931
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 11 (Intermedio)
+
+El ángulo $\alpha$ está en el cuadrante IV y $\cos \alpha = \frac{1}{3}$. El ángulo $\beta$ está en el cuadrante II y
+$\operatorname{sen} \beta = \frac{2}{3}$.
+
+**(a)** Halla $\operatorname{sen} \alpha$ y $\cos \beta$.
+
+**(b)** Halla los valores exactos de $\operatorname{sen}\left(\alpha + \beta\right)$ y $\cos\left(\alpha + \beta\right)$.
+
+**(c)** ¿En qué cuadrante está $\alpha + \beta$?
+
+**(d)** Da dos pares de ángulos, en grados, cada uno con $\alpha$ en el cuadrante IV y $\beta$ en el II, cuyas sumas caigan en cuadrantes distintos.
+
+::: {.solucion title="Pista"}
+**(c)** Para ver el signo de $4\sqrt{2} - \sqrt{5}$, compara $\sqrt{32}$ con $\sqrt{5}$.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $\operatorname{sen} \alpha = -\frac{2\sqrt{2}}{3}$ y $\cos \beta = -\frac{\sqrt{5}}{3}$. (b) El seno es $\frac{2\sqrt{10} + 2}{9}$ y el
+coseno, $\frac{4\sqrt{2} - \sqrt{5}}{9}$. (c) En el I. (d) Por ejemplo, $280^\circ$ y $100^\circ$; $350^\circ$ y $170^\circ$.
+
+**(a)** En el cuadrante IV el seno es negativo:
+
+$$
+\begin{aligned}
+\operatorname{sen} \alpha &= -\sqrt{1 - \left(\frac{1}{3}\right)^2} \\[6pt]
+&= -\sqrt{\frac{8}{9}} \\[6pt]
+&= -\frac{2\sqrt{2}}{3}
+\end{aligned}
+$$
+
+En el II, el coseno es negativo:
+
+$$
+\begin{aligned}
+\cos \beta &= -\sqrt{1 - \left(\frac{2}{3}\right)^2} \\[6pt]
+&= -\sqrt{\frac{5}{9}} \\[6pt]
+&= -\frac{\sqrt{5}}{3}
+\end{aligned}
+$$
+
+**(b)** El seno de la suma, $\operatorname{sen} \alpha \cos \beta + \cos \alpha \operatorname{sen} \beta$, con los números:
+
+$$
+\begin{aligned}
+\left(-\frac{2\sqrt{2}}{3}\right) \cdot \left(-\frac{\sqrt{5}}{3}\right) + \frac{1}{3} \cdot \frac{2}{3} &= \frac{2\sqrt{10} + 2}{9} \\[6pt]
+&\approx 0.9250
+\end{aligned}
+$$
+
+El coseno de la suma, $\cos \alpha \cos \beta - \operatorname{sen} \alpha \operatorname{sen} \beta$, con los números:
+
+$$
+\begin{aligned}
+\frac{1}{3} \cdot \left(-\frac{\sqrt{5}}{3}\right) - \left(-\frac{2\sqrt{2}}{3}\right) \cdot \frac{2}{3} &= \frac{4\sqrt{2} - \sqrt{5}}{9} \\[6pt]
+&\approx 0.3801
+\end{aligned}
+$$
+
+**(c)** En el cuadrante I: ninguno de los dos valores es $0$ y los dos son positivos. El segundo lo es porque $4\sqrt{2} = \sqrt{32}$, que es mayor que
+$\sqrt{5}$.
+
+**(d)** Por ejemplo:
+
+- $280^\circ$ y $100^\circ$ suman $380^\circ$, una vuelta y $20^\circ$ más: cuadrante I.
+
+- $350^\circ$ y $170^\circ$ suman $520^\circ$, una vuelta y $160^\circ$ más: cuadrante II.
+
+Los cuadrantes de $\alpha$ y de $\beta$ no bastan para saber dónde cae la suma. Lo que decide en (c) son los valores.
+:::
+
+::: {.error-comun}
+Repartir la raíz en la resta:
+
+$$
+\begin{aligned}
+\sqrt{1 - \frac{1}{9}} &= 1 - \frac{1}{3} && \text{Incorrecto: la raíz no se reparte en una resta}
+\end{aligned}
+$$
+
+Primero se resta y después se toma la raíz. Lo correcto es $\sqrt{\frac{8}{9}} = \frac{2\sqrt{2}}{3}$.
+:::
+
+#### Ejercicio 12 (Avanzado)
+
+Un programa gira un punto $P(x, y)$ alrededor del origen, un ángulo $\beta$. $P$ está a la distancia $r$ del origen, en el lado terminal de $\alpha$. Después
+del giro está a la misma distancia, en el lado terminal de $\alpha + \beta$.
+
+![El punto $P$, antes y después del giro.](assets/l24_exercises_ej12.svg){#fig-l24-ej12 width="100%" fig-alt="Dibujo en negro. Una circunferencia con centro en el origen de los ejes x e y, de radio r. En el cuadrante I está el punto P de coordenadas x, y, en el lado terminal del ángulo alfa, medido desde el eje x positivo. Más arriba, en la misma circunferencia, está el punto girado. El ángulo desde el lado de P hasta el lado del punto girado es beta. Los ángulos no llevan números."}
+
+**(a)** Demuestra que sus nuevas coordenadas son $x\cos \beta - y\operatorname{sen} \beta$ y $x\operatorname{sen} \beta + y\cos \beta$.
+
+**(b)** Gira el punto $(4, 2)$ un ángulo de $60^\circ$. Comprueba que su distancia al origen no ha cambiado.
+
+**(c)** ¿Con qué $\beta$ de la primera vuelta va todo punto $(x, y)$ al punto $(-y, x)$?
+
+::: {.solucion title="Pista"}
+**(a)** Escribe $x$ e $y$ con $r$ y $\alpha$.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) Son identidades: se cumplen para todo $\alpha$ y todo $\beta$. (b) Las coordenadas son $2 - \sqrt{3}$ y $1 + 2\sqrt{3}$; el cuadrado de la distancia es $20$, antes y
+después. (c) $\beta = 90^\circ$
+
+**(a)** Por la [definición de seno y coseno](../u04_trig_angulos/l19_concept_funciones_trig_angulos.qmd#c1-definicion), $x = r\cos \alpha$ y
+$y = r\operatorname{sen} \alpha$. Después del giro, la primera coordenada es
+
+$$
+\begin{aligned}
+r\cos\left(\alpha + \beta\right) &= r\left(\cos \alpha \cos \beta - \operatorname{sen} \alpha \operatorname{sen} \beta\right) && \text{coseno de una suma} \\
+&= r\cos \alpha \cos \beta - r\operatorname{sen} \alpha \operatorname{sen} \beta && \text{se multiplica por } {r}
+\end{aligned}
+$$
+
+Aquí $r\cos \alpha$ es $x$ y $r\operatorname{sen} \alpha$ es $y$. Con ese cambio queda
+
+$$
+x\cos \beta - y\operatorname{sen} \beta
+$$
+
+La segunda coordenada es
+
+$$
+\begin{aligned}
+r\operatorname{sen}\left(\alpha + \beta\right) &= r\left(\operatorname{sen} \alpha \cos \beta + \cos \alpha \operatorname{sen} \beta\right) && \text{seno de una suma} \\
+&= r\operatorname{sen} \alpha \cos \beta + r\cos \alpha \operatorname{sen} \beta && \text{se multiplica por } {r}
+\end{aligned}
+$$
+
+y con el mismo cambio, $y\cos \beta + x\operatorname{sen} \beta$, es decir,
+
+$$
+x\operatorname{sen} \beta + y\cos \beta
+$$
+
+En la regla ya no aparece $\alpha$: bastan las coordenadas del punto y el giro.
+
+**(b)** Con $x = 4$, $y = 2$ y $\beta = 60^\circ$, la primera coordenada:
+
+$$
+\begin{aligned}
+4\cos 60^\circ - 2\operatorname{sen} 60^\circ &= 4 \cdot \frac{1}{2} - 2 \cdot \frac{\sqrt{3}}{2} \\[6pt]
+&= 2 - \sqrt{3} \\
+&\approx 0.2679
+\end{aligned}
+$$
+
+La segunda:
+
+$$
+\begin{aligned}
+4\operatorname{sen} 60^\circ + 2\cos 60^\circ &= 4 \cdot \frac{\sqrt{3}}{2} + 2 \cdot \frac{1}{2} \\[6pt]
+&= 1 + 2\sqrt{3} \\
+&\approx 4.464
+\end{aligned}
+$$
+
+El cuadrado de la distancia era $4^2 + 2^2 = 20$. Después del giro:
+
+$$
+\begin{aligned}
+\left(2 - \sqrt{3}\right)^2 + \left(1 + 2\sqrt{3}\right)^2 &= 7 - 4\sqrt{3} + 13 + 4\sqrt{3} && \text{se abren los cuadrados} \\
+&= 20
+\end{aligned}
+$$
+
+Es el mismo, y la distancia también. Cada coordenada nueva usa las dos viejas: no se gira cada una por su cuenta. Tampoco se les suman $60^\circ$: una
+coordenada es una longitud, no un ángulo.
+
+**(c)** Para que $x\cos \beta - y\operatorname{sen} \beta$ sea $-y$ con todo punto, hace falta que $\cos \beta = 0$ y $\operatorname{sen} \beta = 1$. En la primera
+vuelta eso es $\beta = 90^\circ$. La segunda coordenada queda entonces $x \cdot 1 + y \cdot 0 = x$, como se pide.
+:::
+
+## Demostrar {#sec-demostrar}
+
+Practica aquí la [sección 5 de la página de conceptos](l24_concept_adicion_sustraccion.qmd#c5-fijo). Una demostración empieza en
+[un lado y llega al otro](l23_concept_identidades_trig.qmd#c3-un-lado), como en la L23. Las igualdades se demuestran para los ángulos en que sus dos lados
+están definidos.
+
+#### Ejercicio 13 (Básico)
+
+Demuestra cada identidad.
+
+**(a)** $\cos\left(180^\circ - \theta\right) = -\cos \theta$
+
+**(b)** $\operatorname{sen}\left(270^\circ + \theta\right) = -\cos \theta$
+
+**(c)** $\tan\left(270^\circ - \theta\right) = \cot \theta$. ¿Por qué no sirve aquí la fórmula de la tangente?
+
+::: {.solucion}
+**Respuesta:** Las tres son identidades. En (c) la fórmula de la tangente no sirve porque la tangente del ángulo fijo no está definida.
+
+**(a)** Se abre el lado izquierdo:
+
+$$
+\begin{aligned}
+\cos\left(180^\circ - \theta\right) &= \cos 180^\circ \cos \theta + \operatorname{sen} 180^\circ \operatorname{sen} \theta && \text{coseno de una diferencia} \\
+&= \left(-1\right)\cos \theta + 0 \cdot \operatorname{sen} \theta && \text{valores de la tabla} \\
+&= -\cos \theta
+\end{aligned}
+$$
+
+**(b)** Con el seno, igual:
+
+$$
+\begin{aligned}
+\operatorname{sen}\left(270^\circ + \theta\right) &= \operatorname{sen} 270^\circ \cos \theta + \cos 270^\circ \operatorname{sen} \theta && \text{seno de una suma} \\
+&= \left(-1\right)\cos \theta + 0 \cdot \operatorname{sen} \theta && \text{valores de la tabla} \\
+&= -\cos \theta
+\end{aligned}
+$$
+
+**(c)** La fórmula de $\tan\left(\alpha - \beta\right)$ usa $\tan \alpha$, y $\tan 270^\circ$ no está definida. Se escribe la tangente como seno entre coseno y se
+abren los dos:
+
+$$
+\begin{aligned}
+\tan\left(270^\circ - \theta\right) &= \frac{\operatorname{sen}\left(270^\circ - \theta\right)}{\cos\left(270^\circ - \theta\right)} && \text{cociente} \\[6pt]
+&= \frac{\operatorname{sen} 270^\circ \cos \theta - \cos 270^\circ \operatorname{sen} \theta}{\cos 270^\circ \cos \theta + \operatorname{sen} 270^\circ \operatorname{sen} \theta} && \text{seno y coseno de una diferencia} \\[6pt]
+&= \frac{-\cos \theta}{-\operatorname{sen} \theta} && \text{valores de la tabla} \\[6pt]
+&= \cot \theta && \text{cociente}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (a), repartir el coseno en la resta:
+
+$$
+\begin{aligned}
+\cos\left(180^\circ - \theta\right) &= \cos 180^\circ - \cos \theta && \text{Incorrecto: el coseno no se reparte}
+\end{aligned}
+$$
+
+En $\theta = 90^\circ$ el lado izquierdo vale $0$ y el derecho, $-1$. Lo correcto es abrir el coseno de la diferencia con su fórmula.
+:::
+
+#### Ejercicio 14 (Intermedio)
+
+Demuestra cada identidad.
+
+**(a)** $\tan\left(135^\circ + \theta\right) = \dfrac{\tan \theta - 1}{1 + \tan \theta}$
+
+**(b)** $\operatorname{sen}\left(60^\circ + \theta\right) - \operatorname{sen}\left(60^\circ - \theta\right) = \operatorname{sen} \theta$
+
+**(c)** $\operatorname{sen}\left(\theta + 30^\circ\right) + \cos\left(\theta + 60^\circ\right) = \cos \theta$
+
+::: {.solucion}
+**Respuesta:** Las tres son identidades.
+
+**(a)** Aquí la fórmula de la tangente sí sirve: $\tan 135^\circ = -1$.
+
+$$
+\begin{aligned}
+\tan\left(135^\circ + \theta\right) &= \frac{\tan 135^\circ + \tan \theta}{1 - \tan 135^\circ \tan \theta} && \text{tangente de una suma} \\[6pt]
+&= \frac{\tan \theta - 1}{1 + \tan \theta} && \text{valor de la tabla}
+\end{aligned}
+$$
+
+**(b)** Se abren los dos senos, el segundo entre paréntesis:
+
+$$
+\begin{aligned}
+&\operatorname{sen}\left(60^\circ + \theta\right) - \operatorname{sen}\left(60^\circ - \theta\right) \\
+&= \operatorname{sen} 60^\circ \cos \theta + \cos 60^\circ \operatorname{sen} \theta - \left(\operatorname{sen} 60^\circ \cos \theta - \cos 60^\circ \operatorname{sen} \theta\right) \\
+&= 2\cos 60^\circ \operatorname{sen} \theta && \text{dos se cancelan} \\
+&= \operatorname{sen} \theta && \cos 60^\circ = \frac{1}{2}
+\end{aligned}
+$$
+
+El signo menos de delante va a los dos términos del paréntesis. Quien lo da solo al primero pierde el $2\cos 60^\circ \operatorname{sen} \theta$ y llega a $0$.
+
+**(c)** Se abren el seno y el coseno, ya con los valores de la tabla:
+
+$$
+\begin{aligned}
+&\operatorname{sen}\left(\theta + 30^\circ\right) + \cos\left(\theta + 60^\circ\right) \\[6pt]
+&= \frac{\sqrt{3}}{2}\operatorname{sen} \theta + \frac{1}{2}\cos \theta + \frac{1}{2}\cos \theta - \frac{\sqrt{3}}{2}\operatorname{sen} \theta && \text{seno y coseno de una suma} \\[6pt]
+&= \cos \theta && \text{los senos se cancelan}
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 15 (Avanzado)
+
+Demuestra las identidades de (a) y de (b).
+
+**(a)** $\cos\left(\alpha - \beta\right) - \cos\left(\alpha + \beta\right) = 2\operatorname{sen} \alpha \operatorname{sen} \beta$
+
+**(b)** $\dfrac{\cos\left(\alpha + \beta\right)}{\operatorname{sen} \alpha \cos \beta} = \cot \alpha - \tan \beta$
+
+**(c)** Usa (a) para hallar el valor exacto de $\operatorname{sen} 75^\circ \operatorname{sen} 15^\circ$.
+
+::: {.solucion title="Pista"}
+**(c)** ¿Cuánto valen $\alpha - \beta$ y $\alpha + \beta$?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) y (b) son identidades. (c) $\frac{1}{4}$
+
+**(a)** Se abren los dos cosenos, el segundo entre paréntesis:
+
+$$
+\begin{aligned}
+&\cos\left(\alpha - \beta\right) - \cos\left(\alpha + \beta\right) \\
+&= \cos \alpha \cos \beta + \operatorname{sen} \alpha \operatorname{sen} \beta - \left(\cos \alpha \cos \beta - \operatorname{sen} \alpha \operatorname{sen} \beta\right) \\
+&= 2\operatorname{sen} \alpha \operatorname{sen} \beta && \text{se cancela } {\cos \alpha \cos \beta}
+\end{aligned}
+$$
+
+**(b)** Se abre el numerador y la fracción se separa en dos:
+
+$$
+\begin{aligned}
+\frac{\cos\left(\alpha + \beta\right)}{\operatorname{sen} \alpha \cos \beta} &= \frac{\cos \alpha \cos \beta - \operatorname{sen} \alpha \operatorname{sen} \beta}{\operatorname{sen} \alpha \cos \beta} && \text{coseno de una suma} \\[6pt]
+&= \frac{\cos \alpha \cos \beta}{\operatorname{sen} \alpha \cos \beta} - \frac{\operatorname{sen} \alpha \operatorname{sen} \beta}{\operatorname{sen} \alpha \cos \beta} && \text{dos fracciones} \\[6pt]
+&= \cot \alpha - \tan \beta && \text{se cancela en cada una}
+\end{aligned}
+$$
+
+**(c)** Con $\alpha = 75^\circ$ y $\beta = 15^\circ$, la diferencia es $60^\circ$ y la suma, $90^\circ$, los dos de la tabla. La identidad de (a), de derecha a
+izquierda:
+
+$$
+\begin{aligned}
+2\operatorname{sen} 75^\circ \operatorname{sen} 15^\circ &= \cos 60^\circ - \cos 90^\circ && \text{por (a)} \\
+&= \frac{1}{2} && \text{valores de la tabla}
+\end{aligned}
+$$
+
+Ese es el doble del producto. El producto es la mitad:
+
+$$
+\begin{aligned}
+\operatorname{sen} 75^\circ \operatorname{sen} 15^\circ &= \frac{1}{2} \cdot \frac{1}{2} \\[6pt]
+&= \frac{1}{4}
+\end{aligned}
+$$
+
+No hizo falta el seno exacto de ninguno de los dos ángulos.
+:::
+
+::: {.error-comun}
+En (b), cancelar $\cos \beta$ en toda la fracción:
+
+$$
+\begin{aligned}
+\frac{\cos \alpha \cos \beta - \operatorname{sen} \alpha \operatorname{sen} \beta}{\operatorname{sen} \alpha \cos \beta} &= \frac{\cos \alpha - \operatorname{sen} \alpha \operatorname{sen} \beta}{\operatorname{sen} \alpha} && \text{Incorrecto: no es factor de todo}
+\end{aligned}
+$$
+
+En el segundo término del numerador, $\cos \beta$ no es un factor. Lo correcto es separar primero la fracción en dos y cancelar en cada una lo que sea factor
+arriba y abajo.
+:::
+
+## Juicio {#sec-juicio}
+
+Aquí decides si una cuenta o una afirmación puede ser cierta. Para una igualdad, un contraejemplo basta para decir que no es una identidad; para un resultado, el signo y el tamaño dicen mucho antes de repetir la cuenta.
+
+#### Ejercicio 16 (Intermedio)
+
+Tres personas muestran su trabajo. En cada caso: ¿puede ser correcto el resultado? Di cómo lo ves sin repetir la cuenta. Si está mal, halla el error y
+corrígelo.
+
+**(a)** La primera quería $\cos 255^\circ$. Escribió que es igual a
+
+$$
+\cos 210^\circ \cos 45^\circ + \operatorname{sen} 210^\circ \operatorname{sen} 45^\circ
+$$
+
+y obtuvo $-\frac{\sqrt{6} + \sqrt{2}}{4}$.
+
+**(b)** La segunda quería $\operatorname{sen} 375^\circ$. Escribió que es igual a
+
+$$
+\operatorname{sen} 330^\circ + \operatorname{sen} 45^\circ
+$$
+
+y obtuvo $\frac{\sqrt{2} - 1}{2}$.
+
+**(c)** La tercera dice: "Quería la tangente de la suma de $120^\circ$ y $150^\circ$, y el denominador de la fórmula me dio $0$. Tengo que haberme equivocado".
+
+::: {.solucion}
+**Respuesta:** (a) Mal: el signo de la fórmula; el valor es $\frac{\sqrt{2} - \sqrt{6}}{4}$. (b) Mal: repartió el seno; el valor es
+$\frac{\sqrt{6} - \sqrt{2}}{4}$. (c) La cuenta está bien: el denominador es cero porque esa suma no tiene tangente.
+
+**(a)** El resultado es, redondeado, $-0.9659$. No puede ser: $255^\circ$ está cerca de $270^\circ$, donde el coseno es $0$, y ahí un coseno no puede ser casi
+$-1$. El error está en el signo: $210^\circ + 45^\circ$ es una suma, y la fórmula que se usó es la del coseno de una diferencia. Lo correcto:
+
+$$
+\begin{aligned}
+\cos\left(210^\circ + 45^\circ\right) &= \cos 210^\circ \cos 45^\circ - \operatorname{sen} 210^\circ \operatorname{sen} 45^\circ && \text{coseno de una suma} \\[6pt]
+&= \left(-\frac{\sqrt{3}}{2}\right) \cdot \frac{\sqrt{2}}{2} - \left(-\frac{1}{2}\right) \cdot \frac{\sqrt{2}}{2} && \text{valores de la tabla} \\[6pt]
+&= \frac{\sqrt{2} - \sqrt{6}}{4} \\[6pt]
+&\approx -0.2588
+\end{aligned}
+$$
+
+**(b)** Este se ve menos. El resultado, $0.2071$ redondeado, es positivo y menor que $1$, y $375^\circ$ cae en el cuadrante I: el signo y el tamaño son posibles, y
+eso no basta para aceptarlo. Lo delata la calculadora: $\operatorname{sen} 375^\circ \approx 0.2588$. El error es repartir el seno en la suma. Lo correcto:
+
+$$
+\begin{aligned}
+\operatorname{sen}\left(330^\circ + 45^\circ\right) &= \operatorname{sen} 330^\circ \cos 45^\circ + \cos 330^\circ \operatorname{sen} 45^\circ && \text{seno de una suma} \\[6pt]
+&= \left(-\frac{1}{2}\right) \cdot \frac{\sqrt{2}}{2} + \frac{\sqrt{3}}{2} \cdot \frac{\sqrt{2}}{2} && \text{valores de la tabla} \\[6pt]
+&= \frac{\sqrt{6} - \sqrt{2}}{4} \\[6pt]
+&\approx 0.2588
+\end{aligned}
+$$
+
+**(c)** No se equivocó. El denominador es $1$ menos el producto de las dos tangentes, y ese producto es
+
+$$
+\begin{aligned}
+\tan 120^\circ \tan 150^\circ &= \left(-\sqrt{3}\right) \cdot \left(-\frac{\sqrt{3}}{3}\right) && \text{valores de la tabla} \\[6pt]
+&= 1
+\end{aligned}
+$$
+
+La suma de los dos ángulos es $270^\circ$, que no tiene tangente. El $0$ del denominador es la respuesta: la tangente de la suma no está definida.
+:::
+
+#### Ejercicio 17 (Avanzado)
+
+Una línea eléctrica tiene tres cables, y las tres corrientes regresan por un cuarto, el *neutro*. En el momento que corresponde al ángulo $\theta$, los
+amperios de cada cable son
+
+$$
+10\operatorname{sen} \theta, \qquad 10\operatorname{sen}\left(\theta - 120^\circ\right), \qquad 10\operatorname{sen}\left(\theta + 120^\circ\right)
+$$
+
+y el neutro lleva la suma de los tres.
+
+**(a)** Demuestra que el neutro lleva $0$ amperios en todo momento.
+
+**(b)** Compruébalo con los amperios de los tres cables en $\theta = 90^\circ$. ¿Qué significa aquí una corriente negativa?
+
+**(c)** Se corta el tercer cable. Escribe la suma de los dos primeros como un solo seno. ¿Cuál es ahora la mayor corriente del neutro?
+
+**(d)** Alguien dice: "con dos cables de $10$ amperios, el neutro tendrá que aguantar $20$". ¿Tiene razón? ¿Por qué?
+
+::: {.solucion title="Pista"}
+**(c)** Como en (c) del [Ejercicio 7](#ejercicio-7-intermedio): ¿qué ángulo tiene esos dos números como coseno y seno?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) La suma es $0$ para todo $\theta$. (b) $10$, $-5$ y $-5$; el signo dice en qué sentido va la corriente. (c)
+$10\operatorname{sen}\left(\theta - 60^\circ\right)$; la mayor corriente es de $10$ amperios. (d) No.
+
+**(a)** Se suman el segundo y el tercero, sin el factor $10$:
+
+$$
+\begin{aligned}
+&\operatorname{sen}\left(\theta - 120^\circ\right) + \operatorname{sen}\left(\theta + 120^\circ\right) \\
+&= \operatorname{sen} \theta \cos 120^\circ - \cos \theta \operatorname{sen} 120^\circ + \operatorname{sen} \theta \cos 120^\circ + \cos \theta \operatorname{sen} 120^\circ \\
+&= 2\cos 120^\circ \operatorname{sen} \theta && \text{dos se cancelan} \\
+&= -\operatorname{sen} \theta && \cos 120^\circ = -\frac{1}{2}
+\end{aligned}
+$$
+
+Es el opuesto de $\operatorname{sen} \theta$, el del primer cable. Los tres suman $0$, y con el factor $10$ también.
+
+**(b)** En $\theta = 90^\circ$, los tres cables llevan $10$, $-5$ y $-5$ amperios, que suman $0$. El signo dice el sentido: en ese momento, la corriente de
+los dos últimos va al revés que la del primero.
+
+**(c)** Sin el factor $10$:
+
+$$
+\begin{aligned}
+&\operatorname{sen} \theta + \operatorname{sen}\left(\theta - 120^\circ\right) \\[6pt]
+&= \operatorname{sen} \theta + \left(-\frac{1}{2}\right)\operatorname{sen} \theta - \frac{\sqrt{3}}{2}\cos \theta && \text{seno de una diferencia} \\[6pt]
+&= \frac{1}{2}\operatorname{sen} \theta - \frac{\sqrt{3}}{2}\cos \theta && \text{se juntan los senos} \\[6pt]
+&= \cos 60^\circ \operatorname{sen} \theta - \operatorname{sen} 60^\circ \cos \theta && \text{valores de la tabla} \\[6pt]
+&= \operatorname{sen}\left(\theta - 60^\circ\right) && \text{seno de una diferencia}
+\end{aligned}
+$$
+
+El neutro lleva $10\operatorname{sen}\left(\theta - 60^\circ\right)$ amperios. Otra respuesta correcta es $-10\operatorname{sen}\left(\theta + 120^\circ\right)$: por
+(a), los dos primeros suman el opuesto del tercero.
+
+$$
+\begin{aligned}
+10\operatorname{sen}\left(\theta - 60^\circ\right) &= -10\operatorname{sen}\left(\theta + 120^\circ\right)
+\end{aligned}
+$$
+
+Un seno no pasa de $1$, así que la mayor corriente es de $10$ amperios. Se alcanza, por ejemplo, en $\theta = 150^\circ$, donde el seno es
+$\operatorname{sen} 90^\circ$.
+
+**(d)** No tiene razón. Los dos cables no alcanzan su mayor valor en el mismo momento, y por eso los dos mayores valores no se suman. El neutro lleva $10$
+amperios como mucho, igual que cada cable. Sumar $10 + 10$ es repartir el mayor valor en la suma, como quien reparte el seno.
+:::
+
+#### Ejercicio 18 (Intermedio)
+
+¿Verdadero o falso? Da la razón.
+
+**(1)** Ningún par de ángulos cumple $\operatorname{sen}\left(\alpha + \beta\right) = \operatorname{sen} \alpha + \operatorname{sen} \beta$.
+
+**(2)** Si $\alpha$ y $\beta$ son agudos, $\cos\left(\alpha + \beta\right) < \cos \alpha \cos \beta$.
+
+**(3)** $\operatorname{sen}\left(\alpha + \beta\right)$ puede ser $0$ aunque ni $\operatorname{sen} \alpha$ ni $\operatorname{sen} \beta$ lo sean.
+
+**(4)** Si $\alpha$ y $\beta$ son agudos, $\alpha + \beta$ está en el cuadrante I.
+
+**(5)** Si $\tan \alpha$ y $\tan \beta$ están definidas, $\tan\left(\alpha + \beta\right)$ también lo está.
+
+**(6)** Sumando y restando ángulos de la tabla se puede llegar a $20^\circ$.
+
+**(7)** $\operatorname{sen} 40^\circ \cos 10^\circ - \cos 40^\circ \operatorname{sen} 10^\circ = \frac{1}{2}$
+
+**(8)** $\tan\left(\alpha - \beta\right) = -\tan\left(\beta - \alpha\right)$ es una identidad.
+
+::: {.solucion}
+**Respuesta:** (1) F, (2) V, (3) V, (4) F, (5) F, (6) F, (7) V, (8) V
+
+**(1) Falso.** Con $\beta = 0^\circ$ se cumple, sea cual sea $\alpha$. No es una identidad, pero eso no quiere decir que no se cumpla nunca.
+
+**(2) Verdadero.** $\cos\left(\alpha + \beta\right)$ es $\cos \alpha \cos \beta$ menos $\operatorname{sen} \alpha \operatorname{sen} \beta$. Si los dos ángulos son
+agudos, lo que se resta es positivo.
+
+**(3) Verdadero.** Con $120^\circ$ y $60^\circ$, la suma es $180^\circ$ y su seno es $0$; los senos de los dos son $\frac{\sqrt{3}}{2}$.
+
+**(4) Falso.** $60^\circ$ y $60^\circ$ son agudos y suman $120^\circ$, en el cuadrante II.
+
+**(5) Falso.** Las tangentes de $20^\circ$ y de $70^\circ$ están definidas, pero la suma es $90^\circ$, que no tiene tangente.
+
+**(6) Falso.** Los ángulos de la tabla son múltiplos de $15^\circ$, y al sumarlos o restarlos salen solo múltiplos de $15^\circ$. El ángulo de $20^\circ$ no lo es.
+
+**(7) Verdadero.** Es el seno de una diferencia, $\operatorname{sen}\left(40^\circ - 10^\circ\right)$, es decir, $\operatorname{sen} 30^\circ = \frac{1}{2}$.
+
+**(8) Verdadero.** $\beta - \alpha$ es el opuesto de $\alpha - \beta$, y la tangente es impar: los dos lados son iguales donde están definidos.
+:::
+
+## Casos especiales y errores comunes {#sec-casos}
+
+Otros errores están en la [página de conceptos](l24_concept_adicion_sustraccion.qmd#errores-comunes). Cuando dudes de un paso, prueba los dos lados con un
+ángulo de la tabla.
+
+::: {.error-comun}
+**Una segunda función que se resta, con el signo menos dado solo a su primer término:**
+
+$$
+\begin{aligned}
+&\operatorname{sen}\left(\theta + 45^\circ\right) - \operatorname{sen}\left(\theta - 45^\circ\right) \\
+&= \operatorname{sen} \theta \cos 45^\circ + \cos \theta \operatorname{sen} 45^\circ - \operatorname{sen} \theta \cos 45^\circ - \cos \theta \operatorname{sen} 45^\circ && \text{Incorrecto: un signo}
+\end{aligned}
+$$
+
+El signo del último término tenía que cambiar también. El segundo lado es $0$ para todo $\theta$. En $\theta = 60^\circ$, el primero vale $\frac{\sqrt{2}}{2}$, no $0$. Lo correcto es abrir la segunda función entre
+paréntesis:
+
+$$
+\begin{aligned}
+&\operatorname{sen}\left(\theta + 45^\circ\right) - \operatorname{sen}\left(\theta - 45^\circ\right) \\
+&= \operatorname{sen} \theta \cos 45^\circ + \cos \theta \operatorname{sen} 45^\circ - \left(\operatorname{sen} \theta \cos 45^\circ - \cos \theta \operatorname{sen} 45^\circ\right) \\
+&= 2\cos \theta \operatorname{sen} 45^\circ && \text{dos se cancelan} \\
+&= \sqrt{2}\cos \theta && \text{valor de la tabla}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**En el coseno, el signo leído como está:**
+
+$$
+\begin{aligned}
+\cos 40^\circ \cos 10^\circ + \operatorname{sen} 40^\circ \operatorname{sen} 10^\circ &= \cos 50^\circ && \text{Incorrecto: el signo es el contrario}
+\end{aligned}
+$$
+
+En las fórmulas del coseno, el signo más es el de la diferencia de los ángulos. Lo correcto:
+
+$$
+\begin{aligned}
+\cos 40^\circ \cos 10^\circ + \operatorname{sen} 40^\circ \operatorname{sen} 10^\circ &= \cos 30^\circ && \text{coseno de una diferencia} \\
+&= \frac{\sqrt{3}}{2} && \text{valor de la tabla}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**En la tangente, el signo del denominador copiado del de la diferencia:**
+
+$$
+\begin{aligned}
+\tan\left(\alpha - \beta\right) &= \frac{\tan \alpha - \tan \beta}{1 - \tan \alpha \tan \beta} && \text{Incorrecto: abajo va el signo contrario}
+\end{aligned}
+$$
+
+Con $\alpha = 45^\circ$ y $\beta = 30^\circ$, el lado izquierdo vale $2 - \sqrt{3} \approx 0.2679$ y el derecho, $1$. Lo correcto:
+
+$$
+\begin{aligned}
+\tan\left(\alpha - \beta\right) &= \frac{\tan \alpha - \tan \beta}{1 + \tan \alpha \tan \beta} && \text{tangente de una diferencia}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Las fracciones de $\pi$, sumadas arriba y abajo:**
+
+$$
+\begin{aligned}
+\frac{\pi}{4} + \frac{\pi}{6} &= \frac{2\pi}{10} && \text{Incorrecto: falta el denominador común}
+\end{aligned}
+$$
+
+En grados se ve enseguida: los ángulos son $45^\circ$ y $30^\circ$, que suman $75^\circ$, y $\frac{2\pi}{10}$ son $36^\circ$, menos que el primero solo. Lo
+correcto:
+
+$$
+\begin{aligned}
+\frac{\pi}{4} + \frac{\pi}{6} &= \frac{3\pi}{12} + \frac{2\pi}{12} && \text{denominador común} \\[6pt]
+&= \frac{5\pi}{12}
+\end{aligned}
+$$
+:::

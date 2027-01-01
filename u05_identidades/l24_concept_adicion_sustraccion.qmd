@@ -1,0 +1,534 @@
+---
+title: "Fórmulas de adición y sustracción"
+unit: "E"
+lesson: 24
+type: concept
+tags: [fórmulas de adición y sustracción, seno de una suma, coseno de una suma, tangente de una suma, valor exacto, demostrar una identidad]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Objetivos de aprendizaje
+
+Al terminar esta lección podrás:
+
+- **Explicar** (a) de dónde salen los dos términos del seno de una suma, y por qué no es la suma de los senos; (b) cómo una fórmula sale de otra. *(Comprender)*
+- **Hallar** el valor exacto (a) del seno o del coseno de un ángulo, escrito como suma o diferencia de dos de la tabla; (b) de su tangente; (c) de una expresión que es un lado de una fórmula. *(Aplicar)*
+- **Calcular,** con un valor y el cuadrante de cada uno de dos ángulos, (a) el seno y el coseno de su suma o de su diferencia; (b) el cuadrante de la suma. *(Aplicar)*
+- **Demostrar** una identidad con las fórmulas, (a) con un ángulo fijo; (b) con dos ángulos. *(Aplicar)*
+- **Juzgar** (a) si una igualdad sobre una suma de ángulos es una identidad; (b) si un resultado sobre una suma de ángulos puede ser correcto, y dónde está su error. *(Evaluar)*
+
+> **Dónde encaja:** La [L23](l23_concept_identidades_trig.qmd) enseñó a demostrar identidades, todas con un solo ángulo, $\theta$. Ahora los
+> ángulos son dos, y la pregunta es qué hacen el seno, el coseno y la tangente con su suma y con su diferencia.
+
+> **Práctica:** [Ejercicios resueltos](l24_exercises_adicion_sustraccion.qmd)
+
+> **En clase y después.** La clase recorre Por qué importa y las secciones de la 1 a la 5. Lo
+> marcado **Para leer después** amplía la lección. Los errores comunes, la pregunta frecuente y los
+> ejercicios son para repasar.
+
+## Por qué importa {#por-que-importa}
+
+**La canasta del camión.** El brazo de un camión tiene dos tramos, unidos por una articulación. El primero sube $30^\circ$ sobre la horizontal. El segundo mide 4&nbsp;m, gira $45^\circ$ hacia arriba desde la línea del primero, y lleva una canasta en la punta. ¿A qué altura sobre la articulación está la canasta?
+
+![El segundo tramo gira desde la línea del primero, no desde la horizontal.](assets/l24_canasta.svg){#fig-l24-canasta width="100%" fig-alt="El brazo de un camión, en dos tramos negros. El primero sube desde su pie, abajo a la izquierda, y forma 30 grados con una horizontal a trazos. Termina en la articulación. Desde ahí sigue, a trazos, la línea del primer tramo. El segundo tramo mide 4 metros y forma 45 grados con esa línea, hacia arriba. En su punta hay una canasta. Una flecha vertical, entre la horizontal de la articulación y la de la canasta, lleva un signo de interrogación."}
+
+El segundo tramo forma con la horizontal la suma de los dos ángulos. Es la hipotenusa de un triángulo rectángulo, y la altura es [el cateto opuesto](../u04_trig_angulos/l18_concept_trig_triangulo_rectangulo.qmd#c1-relaciones) a esa suma:
+
+$$
+4\operatorname{sen}\left(30^\circ + 45^\circ\right)
+$$
+
+Iván suma los dos senos, porque los conoce de memoria:
+
+$$
+4\left(\operatorname{sen} 30^\circ + \operatorname{sen} 45^\circ\right) = 2 + 2\sqrt{2}
+$$
+
+Son unos 4.828&nbsp;m. (Los resultados de la calculadora se redondean; aquí, a 4 cifras significativas.) Pero el tramo mide 4&nbsp;m: en ninguna posición puede subir la canasta más que eso. La cuenta de Iván no puede ser la altura.
+
+Entonces el seno de una suma no es la suma de los senos. ¿Qué es?
+
+## 1. Seno y coseno de una suma
+
+[]{#c1-seno}**Un tramo en dos piezas.** Toma un tramo de largo 1. Una línea sube con un ángulo $\alpha$, y el tramo gira $\beta$ más, desde esa línea. Para llegar a su punta no hace falta ir por él. Se puede ir en dos piezas: primero por la línea, y después en ángulo recto con ella.
+
+![Las dos piezas del tramo, y lo que sube cada una.](assets/l24_seno.svg){#fig-l24-seno width="100%" fig-alt="Una línea sube desde un punto y forma un ángulo alfa con la horizontal. Un tramo negro de largo 1 sale del mismo punto y forma un ángulo beta con la línea. Una pieza azul, coseno de beta, va por la línea. Una pieza roja, seno de beta, sale del final de la azul en ángulo recto y llega a la punta del tramo. La pieza roja forma un ángulo alfa con la vertical. A la derecha, dos flechas verticales una sobre otra: la azul, seno de alfa por coseno de beta, es lo que sube la pieza azul, y la roja, coseno de alfa por seno de beta, es lo que sube la pieza roja."}
+
+- Las piezas son los catetos de un triángulo rectángulo de hipotenusa 1. La azul, junto a $\beta$, mide $\cos \beta$. La roja, frente a $\beta$, mide $\operatorname{sen} \beta$.
+- La pieza azul forma $\alpha$ con la horizontal. Sube $\operatorname{sen} \alpha \cos \beta$: con ella como hipotenusa, lo que sube es el cateto frente a $\alpha$.
+- La pieza roja forma $\alpha$ con la vertical, porque está girada $90^\circ$ desde la línea, igual que la vertical lo está desde la horizontal. Sube $\cos \alpha \operatorname{sen} \beta$: con ella como hipotenusa, lo que sube es el cateto junto a $\alpha$.
+
+El tramo entero forma un ángulo $\alpha + \beta$ con la horizontal, así que la altura de su punta es $\operatorname{sen}\left(\alpha + \beta\right)$. Esa altura es lo que suben las dos piezas juntas:
+
+$$
+\operatorname{sen}\left(\alpha + \beta\right) = \operatorname{sen} \alpha \cos \beta + \cos \alpha \operatorname{sen} \beta
+$$
+
+Esta es **la fórmula del seno de una suma**. Tiene dos términos porque hay dos piezas, y cada término cruza un seno con un coseno. Es la primera de las **fórmulas de adición y sustracción**. Usarla para cambiar $\operatorname{sen}\left(\alpha + \beta\right)$ por los dos términos es *abrir* el seno de la suma.
+
+El dibujo tiene ángulos agudos, pero la fórmula vale para todo $\alpha$ y todo $\beta$, en grados o en radianes. La demostración está en [Para leer después](#leer-despues) y termina en el [Ejercicio 3 de la página de ejercicios](l24_exercises_adicion_sustraccion.qmd#ejercicio-3-avanzado).
+
+**La altura de la canasta.** El tramo mide 4&nbsp;m, no 1, y todo se multiplica por 4. Los valores exactos salen de *la tabla*: los de $30^\circ$, $45^\circ$ y $60^\circ$, los de los ejes, y los de los ángulos que tienen uno de esos tres como ángulo de referencia.
+
+$$
+\begin{aligned}
+4\operatorname{sen} 75^\circ &= 4\operatorname{sen}\left(30^\circ + 45^\circ\right) && \text{dos ángulos de la tabla} \\[6pt]
+&= 4\left(\operatorname{sen} 30^\circ \cos 45^\circ + \cos 30^\circ \operatorname{sen} 45^\circ\right) && \text{seno de una suma} \\[6pt]
+&= 4\left(\frac{1}{2} \cdot \frac{\sqrt{2}}{2} + \frac{\sqrt{3}}{2} \cdot \frac{\sqrt{2}}{2}\right) && \text{valores de la tabla} \\[6pt]
+&= \sqrt{2} + \sqrt{6} && \text{se multiplica}
+\end{aligned}
+$$
+
+La primera pieza sube $\sqrt{2} \approx 1.414$&nbsp;m, y la segunda, $\sqrt{6} \approx 2.449$&nbsp;m. La canasta está a unos 3.864&nbsp;m sobre la articulación, menos que los 4&nbsp;m del tramo. (La altura se redondea desde $\sqrt{2} + \sqrt{6}$, no desde las dos piezas ya redondeadas.)
+
+**Con ángulos que no son agudos.** Prueba con $180^\circ$ y $90^\circ$:
+
+$$
+\begin{aligned}
+\operatorname{sen}\left(180^\circ + 90^\circ\right) &= \operatorname{sen} 180^\circ \cos 90^\circ + \cos 180^\circ \operatorname{sen} 90^\circ && \text{seno de una suma} \\
+&= 0 \cdot 0 + \left(-1\right) \cdot 1 && \text{valores de la tabla} \\
+&= -1
+\end{aligned}
+$$
+
+Es el seno de $270^\circ$, como debe ser. La suma de los dos senos, en cambio, es 1.
+
+### El seno de una diferencia {#c1-resta}
+
+Restar $\beta$ es sumar $-\beta$, y la fórmula vale también para un ángulo negativo. Las [identidades par-impar](l23_concept_identidades_trig.qmd#c1-lista) dicen qué hace el signo: $\cos\left(-\beta\right) = \cos \beta$, y $\operatorname{sen}\left(-\beta\right) = -\operatorname{sen} \beta$. Por eso solo el segundo término cambia de signo.
+
+$$
+\begin{aligned}
+\operatorname{sen}\left(\alpha - \beta\right) &= \operatorname{sen}\left(\alpha + \left(-\beta\right)\right) && \text{restar es sumar } {-\beta} \\
+&= \operatorname{sen} \alpha \cos\left(-\beta\right) + \cos \alpha \operatorname{sen}\left(-\beta\right) && \text{seno de una suma} \\
+&= \operatorname{sen} \alpha \cos \beta - \cos \alpha \operatorname{sen} \beta && \text{par-impar}
+\end{aligned}
+$$
+
+**La fórmula del seno de una diferencia** es, entonces:
+
+$$
+\operatorname{sen}\left(\alpha - \beta\right) = \operatorname{sen} \alpha \cos \beta - \cos \alpha \operatorname{sen} \beta
+$$
+
+Compruébala con un valor que ya conoces, el seno de $30^\circ$:
+
+$$
+\begin{aligned}
+\operatorname{sen}\left(90^\circ - 60^\circ\right) &= \operatorname{sen} 90^\circ \cos 60^\circ - \cos 90^\circ \operatorname{sen} 60^\circ && \text{seno de una diferencia} \\[6pt]
+&= 1 \cdot \frac{1}{2} - 0 \cdot \frac{\sqrt{3}}{2} && \text{valores de la tabla} \\[6pt]
+&= \frac{1}{2}
+\end{aligned}
+$$
+
+### El coseno {#c1-coseno}
+
+El coseno de un ángulo es el seno de lo que le falta para $90^\circ$: es una [identidad de cofunción](l23_concept_identidades_trig.qmd#c1-cofuncion). Con ella, el coseno de una suma se escribe como el seno de una diferencia, y esa fórmula ya la tienes.
+
+$$
+\begin{aligned}
+\cos\left(\alpha + \beta\right) &= \operatorname{sen}\left(90^\circ - \left(\alpha + \beta\right)\right) && \text{cofunción} \\
+&= \operatorname{sen}\left(\left(90^\circ - \alpha\right) - \beta\right) && \text{se agrupa} \\
+&= \operatorname{sen}\left(90^\circ - \alpha\right) \cos \beta - \cos\left(90^\circ - \alpha\right) \operatorname{sen} \beta && \text{seno de una diferencia} \\
+&= \cos \alpha \cos \beta - \operatorname{sen} \alpha \operatorname{sen} \beta && \text{cofunción}
+\end{aligned}
+$$
+
+Para la diferencia, otra vez $-\beta$:
+
+$$
+\begin{aligned}
+\cos\left(\alpha - \beta\right) &= \cos\left(\alpha + \left(-\beta\right)\right) && \text{restar es sumar } {-\beta} \\
+&= \cos \alpha \cos\left(-\beta\right) - \operatorname{sen} \alpha \operatorname{sen}\left(-\beta\right) && \text{coseno de una suma} \\
+&= \cos \alpha \cos \beta + \operatorname{sen} \alpha \operatorname{sen} \beta && \text{par-impar}
+\end{aligned}
+$$
+
+Son **las fórmulas del coseno de una suma y del coseno de una diferencia**, y valen también para todo $\alpha$ y todo $\beta$:
+
+$$
+\begin{aligned}
+\cos\left(\alpha + \beta\right) &= \cos \alpha \cos \beta - \operatorname{sen} \alpha \operatorname{sen} \beta \\
+\cos\left(\alpha - \beta\right) &= \cos \alpha \cos \beta + \operatorname{sen} \alpha \operatorname{sen} \beta
+\end{aligned}
+$$
+
+::: {.callout-important title="Cómo distinguirlas"}
+- **Seno:** cada término cruza un seno con un coseno, y el signo del medio es el del ángulo.
+- **Coseno:** van los cosenos juntos y los senos juntos, y el signo del medio es el contrario al del ángulo.
+:::
+
+En el dibujo del tramo, el coseno es lo que se avanza en horizontal. El signo menos es de la pieza roja, que retrocede mientras sube.
+
+Una comprobación, con el coseno de $90^\circ$:
+
+$$
+\begin{aligned}
+\cos\left(60^\circ + 30^\circ\right) &= \cos 60^\circ \cos 30^\circ - \operatorname{sen} 60^\circ \operatorname{sen} 30^\circ && \text{coseno de una suma} \\[6pt]
+&= \frac{1}{2} \cdot \frac{\sqrt{3}}{2} - \frac{\sqrt{3}}{2} \cdot \frac{1}{2} && \text{valores de la tabla} \\[6pt]
+&= 0
+\end{aligned}
+$$
+
+Con un signo más en el medio no daría 0.
+
+## 2. Valores exactos
+
+[]{#c2-valor}**Un ángulo nuevo, con dos de la tabla.** Para hallar el valor exacto de un ángulo que no está en la tabla, escríbelo como suma o diferencia de dos que sí están, y usa la fórmula. Después comprueba el resultado con el cuadrante y con su tamaño.
+
+¿A qué ángulos se llega así? Cada ángulo de la tabla es múltiplo de $30^\circ$ o de $45^\circ$. Con sus sumas y sus diferencias se llega a los múltiplos de $15^\circ$, es decir, de $\frac{\pi}{12}$, y a ningún otro ángulo. La razón: $30^\circ$ y $45^\circ$ son múltiplos de $15^\circ$, así que toda suma y toda diferencia de ángulos de la tabla lo es también. Y se llega a todos: si a un múltiplo de $15^\circ$ que no está en la tabla se le resta $45^\circ$, queda un múltiplo de $30^\circ$.
+
+**(1) El coseno de $285^\circ$.** Sirve $240^\circ + 45^\circ$. Los valores de $240^\circ$ salen de su [ángulo de referencia](../u04_trig_angulos/l19_concept_funciones_trig_angulos.qmd#c2-evaluar), $60^\circ$. En el cuadrante III, el seno y el coseno son negativos.
+
+$$
+\begin{aligned}
+\cos 285^\circ &= \cos\left(240^\circ + 45^\circ\right) && \text{dos ángulos de la tabla} \\[6pt]
+&= \cos 240^\circ \cos 45^\circ - \operatorname{sen} 240^\circ \operatorname{sen} 45^\circ && \text{coseno de una suma} \\[6pt]
+&= \left(-\frac{1}{2}\right) \cdot \frac{\sqrt{2}}{2} - \left(-\frac{\sqrt{3}}{2}\right) \cdot \frac{\sqrt{2}}{2} && \text{valores de la tabla} \\[6pt]
+&= -\frac{\sqrt{2}}{4} + \frac{\sqrt{6}}{4} && \text{se multiplica} \\[6pt]
+&= \frac{\sqrt{6} - \sqrt{2}}{4} && \text{un solo denominador}
+\end{aligned}
+$$
+
+Son unos 0.2588. Es razonable: $285^\circ$ está en el cuadrante IV, donde el coseno es positivo, y cerca de $270^\circ$, donde es pequeño. Hay más de una manera de escribir el ángulo, por ejemplo $330^\circ - 45^\circ$, y el valor es el mismo.
+
+**(2) El seno de $\frac{17\pi}{12}$.** En radianes, escribe los dos ángulos en doceavos de $\pi$. Los de la tabla son los múltiplos de 2 doceavos, $\frac{\pi}{6}$, y los de 3 doceavos, $\frac{\pi}{4}$. Aquí $17 = 9 + 8$: nueve doceavos de $\pi$ son $\frac{3\pi}{4}$, y ocho son $\frac{2\pi}{3}$.
+
+$$
+\begin{aligned}
+\operatorname{sen} \frac{17\pi}{12} &= \operatorname{sen}\left(\frac{3\pi}{4} + \frac{2\pi}{3}\right) && \text{dos ángulos de la tabla} \\[6pt]
+&= \operatorname{sen} \frac{3\pi}{4} \cos \frac{2\pi}{3} + \cos \frac{3\pi}{4} \operatorname{sen} \frac{2\pi}{3} && \text{seno de una suma} \\[6pt]
+&= \frac{\sqrt{2}}{2} \cdot \left(-\frac{1}{2}\right) + \left(-\frac{\sqrt{2}}{2}\right) \cdot \frac{\sqrt{3}}{2} && \text{valores de la tabla} \\[6pt]
+&= -\frac{\sqrt{2}}{4} - \frac{\sqrt{6}}{4} && \text{se multiplica} \\[6pt]
+&= -\frac{\sqrt{2} + \sqrt{6}}{4} && \text{un solo denominador}
+\end{aligned}
+$$
+
+Son unos $-0.9659$. El ángulo está en el cuadrante III, y allí el seno es negativo.
+
+### La fórmula, de derecha a izquierda {#c2-al-reves}
+
+Hasta aquí, una función de una suma se abrió en dos términos. También se puede *leer la fórmula de derecha a izquierda*: una expresión con la forma del lado derecho de una fórmula es una sola función de la suma o de la diferencia.
+
+Escribe primero un término que no lleve signo menos. Después haz dos preguntas, en este orden.
+
+1. **¿Cada término cruza un seno con un coseno?** Entonces es un seno, y el signo del medio es el del ángulo. Si es un signo menos, el primer ángulo es el que tiene su seno en el término sin el menos.
+2. **¿Van los cosenos juntos y los senos juntos?** Entonces es un coseno. Si el producto de los cosenos es el positivo, el signo del ángulo es el contrario al del medio.
+
+Si los signos no son los de ningún lado derecho, saca primero un factor $-1$.
+
+**(1)** Cada término cruza un seno con un coseno. Es un seno, con el signo menos, y el primer ángulo es $50^\circ$:
+
+$$
+\begin{aligned}
+\operatorname{sen} 50^\circ \cos 20^\circ - \cos 50^\circ \operatorname{sen} 20^\circ &= \operatorname{sen}\left(50^\circ - 20^\circ\right) && \text{seno de una diferencia} \\[6pt]
+&= \operatorname{sen} 30^\circ \\[6pt]
+&= \frac{1}{2} && \text{valor de la tabla}
+\end{aligned}
+$$
+
+Ni $50^\circ$ ni $20^\circ$ están en la tabla, y no hace falta: basta con que esté su diferencia.
+
+**(2)** Los cosenos van juntos y los senos también. Es un coseno, y el signo más del medio dice que los ángulos se restan:
+
+$$
+\begin{aligned}
+\cos 200^\circ \cos 65^\circ + \operatorname{sen} 200^\circ \operatorname{sen} 65^\circ &= \cos\left(200^\circ - 65^\circ\right) && \text{coseno de una diferencia} \\[6pt]
+&= \cos 135^\circ \\[6pt]
+&= -\frac{\sqrt{2}}{2} && \text{valor de la tabla}
+\end{aligned}
+$$
+
+**(3)** Con una letra no sale un número, pero sí una sola función:
+
+$$
+\begin{aligned}
+\cos 5\theta \cos 2\theta - \operatorname{sen} 5\theta \operatorname{sen} 2\theta &= \cos\left(5\theta + 2\theta\right) && \text{coseno de una suma} \\
+&= \cos 7\theta
+\end{aligned}
+$$
+
+## 3. Tangente de una suma
+
+[]{#c3-tangente}**La tangente de una suma.** La tangente es el seno entre el coseno, y las dos fórmulas ya están. Falta escribir el cociente solo con tangentes. Para eso se divide arriba y abajo entre $\cos \alpha \cos \beta$, y quedan tangentes y un 1.
+
+$$
+\begin{aligned}
+\tan\left(\alpha + \beta\right) &= \frac{\operatorname{sen}\left(\alpha + \beta\right)}{\cos\left(\alpha + \beta\right)} && \text{cociente} \\[12pt]
+&= \frac{\operatorname{sen} \alpha \cos \beta + \cos \alpha \operatorname{sen} \beta}{\cos \alpha \cos \beta - \operatorname{sen} \alpha \operatorname{sen} \beta} && \text{seno y coseno de una suma} \\[18pt]
+&= \frac{\dfrac{\operatorname{sen} \alpha \cos \beta}{\cos \alpha \cos \beta} + \dfrac{\cos \alpha \operatorname{sen} \beta}{\cos \alpha \cos \beta}}{\dfrac{\cos \alpha \cos \beta}{\cos \alpha \cos \beta} - \dfrac{\operatorname{sen} \alpha \operatorname{sen} \beta}{\cos \alpha \cos \beta}} && \text{se divide entre } {\cos \alpha \cos \beta} \\[28pt]
+&= \frac{\tan \alpha + \tan \beta}{1 - \tan \alpha \tan \beta} && \text{se cancela; cociente}
+\end{aligned}
+$$
+
+Con $-\beta$ en lugar de $\beta$ sale la de la diferencia, porque $\tan\left(-\beta\right) = -\tan \beta$. Son **las fórmulas de la tangente de una suma y de una diferencia**, y valen si las tres tangentes están definidas:
+
+$$
+\begin{aligned}
+\tan\left(\alpha + \beta\right) &= \frac{\tan \alpha + \tan \beta}{1 - \tan \alpha \tan \beta} \\[6pt]
+\tan\left(\alpha - \beta\right) &= \frac{\tan \alpha - \tan \beta}{1 + \tan \alpha \tan \beta}
+\end{aligned}
+$$
+
+Arriba va el signo del ángulo; abajo, el contrario.
+
+**Un valor exacto.** En la cuenta aparece una raíz en el denominador. Se quita con el [conjugado](l23_concept_identidades_trig.qmd#c3-conjugado) del denominador, $3 + \sqrt{3}$.
+
+$$
+\begin{aligned}
+\tan\left(45^\circ + 30^\circ\right) &= \frac{\tan 45^\circ + \tan 30^\circ}{1 - \tan 45^\circ \tan 30^\circ} && \text{tangente de una suma} \\[12pt]
+&= \frac{1 + \frac{\sqrt{3}}{3}}{1 - \frac{\sqrt{3}}{3}} && \text{valores de la tabla} \\[12pt]
+&= \frac{3 + \sqrt{3}}{3 - \sqrt{3}} && \text{por 3, arriba y abajo} \\[12pt]
+&= \frac{\left(3 + \sqrt{3}\right)^2}{9 - 3} && \text{por el conjugado, arriba y abajo} \\[12pt]
+&= \frac{12 + 6\sqrt{3}}{6} && \text{se abre el cuadrado} \\[6pt]
+&= 2 + \sqrt{3} && \text{se divide entre 6}
+\end{aligned}
+$$
+
+Son unos 3.732.
+
+**De derecha a izquierda.** También estas fórmulas se leen al revés:
+
+$$
+\begin{aligned}
+\frac{\tan 80^\circ - \tan 35^\circ}{1 + \tan 80^\circ \tan 35^\circ} &= \tan\left(80^\circ - 35^\circ\right) && \text{tangente de una diferencia} \\[6pt]
+&= \tan 45^\circ \\
+&= 1 && \text{valor de la tabla}
+\end{aligned}
+$$
+
+### Cuando la fórmula no sirve {#c3-sin-tangente}
+
+Las tres tangentes tienen que estar definidas: la de $\alpha$, la de $\beta$ y la de la suma. Mira qué pasa cuando falta una.
+
+**(1) Falta la de la suma.** Si $\tan \alpha \tan \beta = 1$, el denominador es 0. No es un error de cuenta: dice que la tangente de la suma no está definida. Con $30^\circ$ y $60^\circ$:
+
+$$
+\begin{aligned}
+\tan 30^\circ \tan 60^\circ &= \frac{\sqrt{3}}{3} \cdot \sqrt{3} && \text{valores de la tabla} \\[6pt]
+&= 1
+\end{aligned}
+$$
+
+La suma es $90^\circ$, y $90^\circ$ no tiene tangente.
+
+**(2) Falta la de $\alpha$ o la de $\beta$.** Entonces la fórmula no dice nada, pero la suma puede tener tangente. Se halla con el seno entre el coseno. Así pasa con $90^\circ + \theta$, si $\operatorname{sen} \theta$ no es 0:
+
+$$
+\begin{aligned}
+\tan\left(90^\circ + \theta\right) &= \frac{\operatorname{sen}\left(90^\circ + \theta\right)}{\cos\left(90^\circ + \theta\right)} && \text{cociente} \\[12pt]
+&= \frac{\operatorname{sen} 90^\circ \cos \theta + \cos 90^\circ \operatorname{sen} \theta}{\cos 90^\circ \cos \theta - \operatorname{sen} 90^\circ \operatorname{sen} \theta} && \text{seno y coseno de una suma} \\[12pt]
+&= \frac{\cos \theta}{-\operatorname{sen} \theta} && \text{valores de la tabla} \\[6pt]
+&= -\cot \theta && \text{cociente}
+\end{aligned}
+$$
+
+## 4. Con un valor y el cuadrante de cada ángulo
+
+[]{#c4-dos-angulos}**Dos triángulos y una suma.** De $\alpha$ se sabe que $\operatorname{sen} \alpha = \frac{4}{5}$ y que está en el cuadrante II. De $\beta$, que $\cos \beta = \frac{15}{17}$ y que está en el cuadrante IV. ¿Cuánto valen el seno y el coseno de $\alpha + \beta$, y en qué cuadrante está la suma?
+
+No hacen falta los ángulos. Las fórmulas piden cuatro números, el seno y el coseno de cada ángulo, y ya hay dos.
+
+**Primero, lo que falta.** [Como en la L19](../u04_trig_angulos/l19_concept_funciones_trig_angulos.qmd#c3-de-una), un triángulo rectángulo da el valor sin su signo, y el cuadrante da el signo.
+
+- Para $\alpha$: un cateto de 4 y una hipotenusa de 5; el otro cateto es 3. En el cuadrante II el coseno es negativo: $\cos \alpha = -\frac{3}{5}$.
+
+- Para $\beta$: un cateto de 15 y una hipotenusa de 17; el otro cateto es 8. En el cuadrante IV el seno es negativo: $\operatorname{sen} \beta = -\frac{8}{17}$.
+
+**Después, la fórmula.** El seno de la suma:
+
+$$
+\begin{aligned}
+\operatorname{sen}\left(\alpha + \beta\right) &= \operatorname{sen} \alpha \cos \beta + \cos \alpha \operatorname{sen} \beta && \text{seno de una suma} \\[6pt]
+&= \frac{4}{5} \cdot \frac{15}{17} + \left(-\frac{3}{5}\right) \cdot \left(-\frac{8}{17}\right) && \text{los cuatro valores} \\[6pt]
+&= \frac{60}{85} + \frac{24}{85} && \text{se multiplica} \\[6pt]
+&= \frac{84}{85}
+\end{aligned}
+$$
+
+Y el coseno:
+
+$$
+\begin{aligned}
+\cos\left(\alpha + \beta\right) &= \cos \alpha \cos \beta - \operatorname{sen} \alpha \operatorname{sen} \beta && \text{coseno de una suma} \\[6pt]
+&= \left(-\frac{3}{5}\right) \cdot \frac{15}{17} - \frac{4}{5} \cdot \left(-\frac{8}{17}\right) && \text{los cuatro valores} \\[6pt]
+&= -\frac{45}{85} + \frac{32}{85} && \text{se multiplica} \\[6pt]
+&= -\frac{13}{85}
+\end{aligned}
+$$
+
+**El cuadrante de la suma.** Toma cada ángulo en la primera vuelta. Entonces $\alpha$ está entre $90^\circ$ y $180^\circ$, $\beta$ está entre $270^\circ$ y $360^\circ$, y la suma, entre $360^\circ$ y $540^\circ$. Eso deja abiertos el cuadrante I y el II. Los signos deciden: el seno de la suma es positivo y su coseno es negativo, así que $\alpha + \beta$ está en el cuadrante II.
+
+Si uno de los dos valores es 0, la suma no está en ningún cuadrante: cae en un eje. Por ejemplo, con $\alpha$ y $\beta$ en el cuadrante I, $\operatorname{sen} \alpha = \frac{3}{5}$ y $\cos \beta = \frac{3}{5}$, las fórmulas dan un seno de 1 y un coseno de 0. Con los dos ángulos en la primera vuelta, la suma es $90^\circ$.
+
+## 5. Demostrar con las fórmulas
+
+[]{#c5-fijo}**Con un ángulo fijo.** Una demostración va [de un lado al otro](l23_concept_identidades_trig.qmd#c3-un-lado), como en la L23. Ahora hay un paso más para probar: abrir la función de una suma o de una diferencia. Con $90^\circ$, $180^\circ$ o $270^\circ$ es cómodo. Su seno y su coseno son 0, 1 o $-1$, y uno de los dos términos desaparece.
+
+**(1) Una identidad conocida.** Es una de las de cofunción de la L23; aquí sale de una fórmula:
+
+$$
+\begin{aligned}
+\operatorname{sen}\left(90^\circ - \theta\right) &= \operatorname{sen} 90^\circ \cos \theta - \cos 90^\circ \operatorname{sen} \theta && \text{seno de una diferencia} \\
+&= 1 \cdot \cos \theta - 0 \cdot \operatorname{sen} \theta && \text{valores de la tabla} \\
+&= \cos \theta
+\end{aligned}
+$$
+
+**(2) Dos tangentes recíprocas.** Las tangentes de $45^\circ + \theta$ y de $45^\circ - \theta$ son recíprocas una de la otra, donde las dos están definidas. Eso quiere decir que su producto es 1:
+
+$$
+\begin{aligned}
+&\tan\left(45^\circ + \theta\right) \tan\left(45^\circ - \theta\right) \\[6pt]
+&= \frac{\tan 45^\circ + \tan \theta}{1 - \tan 45^\circ \tan \theta} \cdot \frac{\tan 45^\circ - \tan \theta}{1 + \tan 45^\circ \tan \theta} && \text{las dos tangentes} \\[12pt]
+&= \frac{1 + \tan \theta}{1 - \tan \theta} \cdot \frac{1 - \tan \theta}{1 + \tan \theta} && \text{valores de la tabla} \\[6pt]
+&= 1 && \text{se cancelan los factores}
+\end{aligned}
+$$
+
+La fórmula necesita $\tan \theta$, que no está definida en $90^\circ$ ni en $270^\circ$. En $90^\circ$ se ve directamente:
+
+$$
+\begin{aligned}
+\tan 135^\circ \tan\left(-45^\circ\right) &= \left(-1\right) \cdot \left(-1\right) && \text{valores de la tabla} \\
+&= 1
+\end{aligned}
+$$
+
+En $270^\circ$ las dos tangentes también valen $-1$.
+
+### Con dos ángulos {#c5-dos}
+
+Una identidad puede tener dos ángulos, $\alpha$ y $\beta$, y entonces se cumple para todo par en que sus dos lados están definidos. El plan:
+
+1. Abre cada función de una suma o de una diferencia.
+2. Busca un patrón de álgebra, como una diferencia de cuadrados.
+3. Usa una identidad pitagórica para dejar solo lo que tiene el otro lado.
+
+Demuestra que $\operatorname{sen}\left(\alpha + \beta\right) \operatorname{sen}\left(\alpha - \beta\right)$ es $\operatorname{sen}^2 \alpha - \operatorname{sen}^2 \beta$. Los dos factores, abiertos, solo se distinguen en el signo del medio: su producto es una diferencia de cuadrados. Y el otro lado solo tiene senos, así que cada coseno al cuadrado se escribe con su seno.
+
+$$
+\begin{aligned}
+&\operatorname{sen}\left(\alpha + \beta\right) \operatorname{sen}\left(\alpha - \beta\right) \\
+&= \left(\operatorname{sen} \alpha \cos \beta + \cos \alpha \operatorname{sen} \beta\right)\left(\operatorname{sen} \alpha \cos \beta - \cos \alpha \operatorname{sen} \beta\right) && \text{se abren} \\
+&= \operatorname{sen}^2 \alpha \cos^2 \beta - \cos^2 \alpha \operatorname{sen}^2 \beta && \text{diferencia de cuadrados} \\
+&= \left(1 - \operatorname{sen}^2 \beta\right)\operatorname{sen}^2 \alpha - \left(1 - \operatorname{sen}^2 \alpha\right)\operatorname{sen}^2 \beta && \text{pitagórica} \\
+&= \operatorname{sen}^2 \alpha - \operatorname{sen}^2 \beta && \text{se multiplica y se cancela}
+\end{aligned}
+$$
+
+En el último paso, el producto $\operatorname{sen}^2 \alpha \operatorname{sen}^2 \beta$ aparece dos veces, una con menos y otra con más, y se cancela.
+
+## Para leer después {#leer-despues}
+
+### La fórmula para todo ángulo
+
+El dibujo de la sección 1 tiene ángulos agudos. Esta demostración no usa ese dibujo, y sirve para dos ángulos cualesquiera. Empieza por el coseno de una diferencia.
+
+En la circunferencia unitaria, [el punto de un ángulo](../u04_trig_angulos/l19_concept_funciones_trig_angulos.qmd#c1-definicion) tiene su coseno y su seno por coordenadas. Sean $P\left(\cos \alpha, \operatorname{sen} \alpha\right)$ y $Q\left(\cos \beta, \operatorname{sen} \beta\right)$.
+
+![La misma cuerda, antes y después de girar.](assets/l24_distancia.svg){#fig-l24-distancia width="100%" fig-alt="Dos circunferencias unitarias, una al lado de la otra, con sus ejes. En la de la izquierda están los puntos P y Q, unidos por una cuerda, y el arco de Q a P se llama alfa menos beta. En la de la derecha está la misma cuerda después de girar: Q prima está en el eje x positivo, y el arco de Q prima a P prima también se llama alfa menos beta."}
+
+**La distancia de $P$ a $Q$.** Su cuadrado sale de la fórmula de la distancia, [como en la L22](../u04_trig_angulos/l22_concept_ley_cosenos.qmd#c1-ley):
+
+$$
+\begin{aligned}
+&\left(\cos \alpha - \cos \beta\right)^2 + \left(\operatorname{sen} \alpha - \operatorname{sen} \beta\right)^2 \\
+&= \cos^2 \alpha - 2\cos \alpha \cos \beta + \cos^2 \beta + \operatorname{sen}^2 \alpha - 2\operatorname{sen} \alpha \operatorname{sen} \beta + \operatorname{sen}^2 \beta && \text{los cuadrados} \\
+&= 2 - 2\left(\cos \alpha \cos \beta + \operatorname{sen} \alpha \operatorname{sen} \beta\right) && \text{pitagórica, dos veces}
+\end{aligned}
+$$
+
+**La misma distancia, después de girar.** Gira toda la circunferencia un ángulo $-\beta$. El punto $Q$ va al punto de $0^\circ$, que es $Q'\left(1, 0\right)$. El punto $P$ va al de $\alpha - \beta$, que es $P'\left(\cos\left(\alpha - \beta\right), \operatorname{sen}\left(\alpha - \beta\right)\right)$. Un giro no cambia las distancias. El cuadrado es ahora:
+
+$$
+\begin{aligned}
+&\left(\cos\left(\alpha - \beta\right) - 1\right)^2 + \operatorname{sen}^2\left(\alpha - \beta\right) \\
+&= \cos^2\left(\alpha - \beta\right) - 2\cos\left(\alpha - \beta\right) + 1 + \operatorname{sen}^2\left(\alpha - \beta\right) && \text{el cuadrado} \\
+&= 2 - 2\cos\left(\alpha - \beta\right) && \text{pitagórica}
+\end{aligned}
+$$
+
+**Los dos resultados son iguales.** A los dos se les quita el 2 y se dividen entre $-2$:
+
+$$
+\cos\left(\alpha - \beta\right) = \cos \alpha \cos \beta + \operatorname{sen} \alpha \operatorname{sen} \beta
+$$
+
+Es la fórmula del coseno de una diferencia, para todo $\alpha$ y todo $\beta$. Ningún paso pidió ángulos agudos.
+
+Las demás salen de esta. Con $-\beta$ en lugar de $\beta$ sale el coseno de una suma. De ahí se pasa al seno por cofunción, y eso es el [Ejercicio 3 de la página de ejercicios](l24_exercises_adicion_sustraccion.qmd#ejercicio-3-avanzado). La tangente sale como en la sección 3.
+
+**Una comprobación.** Con $\alpha = 150^\circ$ y $\beta = 30^\circ$, la diferencia es $120^\circ$. Los dos puntos tienen la misma altura, $\frac{1}{2}$, y sus cosenos son $-\frac{\sqrt{3}}{2}$ y $\frac{\sqrt{3}}{2}$. El cuadrado de la distancia es $\left(-\sqrt{3}\right)^2$, es decir, 3. Después de girar es $2 - 2\cos 120^\circ$, que también es 3.
+
+## Errores comunes {#errores-comunes}
+
+Cada uno se delata con un par de ángulos.
+
+1. **Repartir el coseno.** Es un error cambiar $\cos\left(\alpha + \beta\right)$ por $\cos \alpha + \cos \beta$. Lo que lo delata: con $\alpha = 60^\circ$ y $\beta = 30^\circ$, el primero vale 0, y lo segundo, $\frac{1 + \sqrt{3}}{2}$. El coseno tampoco se reparte en una suma. Lo correcto es $\cos\left(\alpha + \beta\right) = \cos \alpha \cos \beta - \operatorname{sen} \alpha \operatorname{sen} \beta$.
+
+2. **Copiar en el coseno el signo de la suma.** Es un error cambiar $\cos\left(\alpha + \beta\right)$ por $\cos \alpha \cos \beta + \operatorname{sen} \alpha \operatorname{sen} \beta$. Lo que lo delata: con $\alpha = 135^\circ$ y $\beta = 45^\circ$, el primero vale $-1$, y lo segundo, 0. Lo que se escribió es $\cos\left(\alpha - \beta\right)$. Lo correcto lleva el signo contrario: $\cos\left(\alpha + \beta\right) = \cos \alpha \cos \beta - \operatorname{sen} \alpha \operatorname{sen} \beta$.
+
+3. **No cruzar en el seno.** Es un error cambiar $\operatorname{sen}\left(\alpha + \beta\right)$ por $\operatorname{sen} \alpha \operatorname{sen} \beta + \cos \alpha \cos \beta$. Lo que lo delata: con $\alpha = 150^\circ$ y $\beta = 30^\circ$, el primero vale 0, y lo segundo, $-\frac{1}{2}$. También esto es $\cos\left(\alpha - \beta\right)$. Lo correcto es $\operatorname{sen}\left(\alpha + \beta\right) = \operatorname{sen} \alpha \cos \beta + \cos \alpha \operatorname{sen} \beta$.
+
+4. **Dejar la tangente sin denominador.** Es un error cambiar $\tan\left(\alpha + \beta\right)$ por $\tan \alpha + \tan \beta$. Lo que lo delata: con $\alpha = 150^\circ$ y $\beta = 60^\circ$, la primera vale $\frac{\sqrt{3}}{3}$, y la suma de las tangentes, $\frac{2\sqrt{3}}{3}$. Lo correcto, si las tres tangentes están definidas, es
+
+    $$
+    \tan\left(\alpha + \beta\right) = \frac{\tan \alpha + \tan \beta}{1 - \tan \alpha \tan \beta}
+    $$
+
+## Pregunta frecuente {#pregunta-frecuente}
+
+**¿Tengo que memorizar las seis?** No. Bastan dos, la del seno y la del coseno de una suma. Las diferencias salen con $-\beta$, y la tangente es el cociente.
+
+Para recordarlas: el seno cruza, y conserva el signo; el coseno no cruza, y lo cambia.
+
+Y si dudas, hay una comprobación de pocos segundos:
+
+1. Pon $\beta = 0^\circ$. Tiene que quedar la función de $\alpha$.
+2. Prueba con dos ángulos cuya suma conoces, como $60^\circ$ y $30^\circ$.
+
+No te quedes en el primer paso. Con $\beta = 0^\circ$ un signo equivocado en el medio no se ve, porque su término vale 0.
+
+## Ejercicios
+
+- En la [página de ejercicios](l24_exercises_adicion_sustraccion.qmd):
+    - [Las fórmulas](l24_exercises_adicion_sustraccion.qmd#sec-formulas) (Ejercicios 1 a 3): si el seno se reparte, lo que sube y lo que avanza un tramo, y una fórmula que da otra.
+    - [Valores exactos](l24_exercises_adicion_sustraccion.qmd#sec-valores) (Ejercicios 4 a 7): ángulos que no están en la tabla, en grados y en doceavos de $\pi$, y fórmulas de derecha a izquierda.
+    - [Tangente de una suma](l24_exercises_adicion_sustraccion.qmd#sec-tangente) (Ejercicios 8 y 9): tangentes exactas, y un tablón sobre una rampa.
+    - [Con un valor y el cuadrante de cada ángulo](l24_exercises_adicion_sustraccion.qmd#sec-cuadrante) (Ejercicios 10 a 12): el valor que falta, dónde cae la suma, y girar un punto.
+    - [Demostrar](l24_exercises_adicion_sustraccion.qmd#sec-demostrar) (Ejercicios 13 a 15): con un ángulo fijo y con dos ángulos.
+    - [Juicio](l24_exercises_adicion_sustraccion.qmd#sec-juicio) (Ejercicios 16 a 18): cuentas para revisar, tres cables, y ocho afirmaciones.
+    - [Casos especiales y errores comunes](l24_exercises_adicion_sustraccion.qmd#sec-casos).
+- **Ejercicios del texto:** sección 7.2, impares 1-41, 51 y 53.
+
+## Resumen
+
+| Idea | Fórmula o paso | Cuidado |
+|---|---|---|
+| seno | $\operatorname{sen}\left(\alpha \pm \beta\right) = \operatorname{sen} \alpha \cos \beta \pm \cos \alpha \operatorname{sen} \beta$ | el mismo signo que el ángulo |
+| coseno | $\cos\left(\alpha \pm \beta\right) = \cos \alpha \cos \beta \mp \operatorname{sen} \alpha \operatorname{sen} \beta$ | el signo contrario |
+| tangente | $\tan\left(\alpha \pm \beta\right) = \dfrac{\tan \alpha \pm \tan \beta}{1 \mp \tan \alpha \tan \beta}$ | las tres tangentes tienen que estar definidas |
+| valor exacto | el ángulo como suma o diferencia de dos de la tabla | solo múltiplos de $15^\circ$; comprueba el signo |
+| de derecha a izquierda | una expresión con la forma de un lado derecho es una sola función | mira los cruces antes que el signo |
+| un valor y el cuadrante | halla lo que falta, con su signo; después, la fórmula | el cuadrante de la suma lo dicen dos signos, si ninguno de los dos valores es 0 |
+| demostrar | abre la función de la suma y simplifica | si una tangente no está definida, seno entre coseno |
+
+En cada fila con signos dobles, lee todos los de arriba o todos los de abajo, nunca una mezcla.
+
+## Ideas clave
+
+- El seno no se reparte en una suma: $\operatorname{sen}\left(\alpha + \beta\right) = \operatorname{sen} \alpha \cos \beta + \cos \alpha \operatorname{sen} \beta$, y $\cos\left(\alpha + \beta\right) = \cos \alpha \cos \beta - \operatorname{sen} \alpha \operatorname{sen} \beta$. Para una diferencia, cambia el signo del medio. Con un ángulo fijo, como $90^\circ$, estas fórmulas demuestran identidades.
+
+- Para hallar un valor exacto, escribe el ángulo como suma o diferencia de dos de la tabla y usa la fórmula. Así se llega a los múltiplos de $15^\circ$. Comprueba el signo con el cuadrante.
+
+- Las fórmulas se leen también de derecha a izquierda: $\cos \alpha \cos \beta + \operatorname{sen} \alpha \operatorname{sen} \beta$ es $\cos\left(\alpha - \beta\right)$. Mira primero si cada término cruza un seno con un coseno, y después el signo.
+
+- $\tan\left(\alpha + \beta\right) = \frac{\tan \alpha + \tan \beta}{1 - \tan \alpha \tan \beta}$, si las tres tangentes están definidas. Si $\tan \alpha \tan \beta = 1$, la tangente de la suma no está definida.
+
+- Con un valor y el cuadrante de cada ángulo, halla el seno y el coseno que faltan, con su signo, antes de usar la fórmula. Los signos del seno y del coseno de la suma dicen en qué cuadrante está, si ninguno de los dos es 0.
+
+## Lecturas adicionales
+
+- **Texto del curso:** Stewart, Redlin y Watson, *Precálculo*, sexta edición, sección 7.2 (las fórmulas de adición y sustracción).
