@@ -1,0 +1,494 @@
+---
+title: "Modelado del movimiento armónico"
+unit: "C"
+lesson: 16
+type: concept
+tags: [movimiento armónico simple, movimiento armónico amortiguado, frecuencia, hertz, período, amplitud, constante de amortiguamiento, modelo]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Objetivos de aprendizaje
+
+Al terminar esta lección podrás:
+
+- **Explicar** (a) con un punto que da vueltas a una circunferencia, por qué su altura es $y = a\operatorname{sen} kt$, y qué tiene que ver una vuelta con el período y la frecuencia; (b) qué dicen de una situación la amplitud, el período, la frecuencia y la línea central. *(Comprender)*
+- **Hallar,** a partir de la ecuación de un movimiento armónico simple, (a) la amplitud, el período y la frecuencia, con sus unidades; (b) una posición, y los cinco puntos de un ciclo. *(Aplicar)*
+- **Escribir** el modelo de un movimiento armónico simple (a) a partir de su amplitud, su período o su frecuencia, y dónde empieza; (b) con una línea central y un desfase, a partir de sus extremos y de los momentos en que llega a ellos. *(Aplicar)*
+- **Calcular,** en un movimiento armónico amortiguado, (a) la amplitud y la posición en un momento, y escribir el modelo; (b) la constante a partir de dos amplitudes, y el momento en que la amplitud llega a una dada. *(Aplicar)*
+- **Juzgar** (a) afirmaciones sobre los dos movimientos; (b) si un modelo, o un valor sacado de él, sirve para una situación, y corregirlo. *(Evaluar)*
+
+> **Dónde encaja:** La [L15](l15_concept_funciones_trig_inversas.qmd) partió de la ecuación de una boya y halló en qué segundo llega a una altura.
+> Esta lección hace lo que va antes: escribir la ecuación de algo que va y viene, a partir de su descripción.
+
+> **Práctica:** [Ejercicios resueltos](l16_exercises_movimiento_armonico.qmd)
+
+> **En clase y después.** La clase recorre Por qué importa y las secciones de la 1 a la 4. Lo
+> marcado **Para leer después** amplía la lección. Los errores comunes, la pregunta frecuente y los
+> ejercicios son para repasar.
+
+## Por qué importa {#por-que-importa}
+
+Alguien se baja de una hamaca y la deja meciéndose. Su posición se mide en centímetros desde donde cuelga cuando está quieta, y es positiva hacia el patio. En $t = 0$ la hamaca está en su extremo, a 60 cm hacia el patio, y cada ir y volver tarda 2.5 segundos. A los 10 segundos cada ir y volver sigue tardando lo mismo, pero la hamaca ya solo llega a 45 cm.
+
+![La posición de la hamaca, en centímetros, contra el tiempo, en segundos.](assets/l16_hamaca.svg){#fig-l16-hamaca width="100%" fig-alt="Una curva roja en forma de onda. El eje horizontal mide el tiempo, de 0 a 30 segundos, y el vertical la posición, de menos 70 a 70 centímetros; la mitad positiva dice patio. La curva empieza en 60 y va y viene a los dos lados del eje. Las ondas tienen todas el mismo ancho, y cada una es un poco más baja que la anterior."}
+
+Dos preguntas:
+
+1. ¿Dónde está la hamaca en cada segundo?
+2. ¿Cuándo se mueve tan poco que nadie lo notaría, a menos de 1 cm hacia cada lado?
+
+Las curvas seno y coseno de la [L13](l13_concept_graficas_trig.qmd#por-que-importa) contestan la primera casi bien. La sección 2 escribe esa primera respuesta, y la [sección 4](#c4-constante) la corrige y contesta la segunda.
+
+## 1. Una vuelta, un ciclo
+
+[]{#c1-vuelta}**La altura de un punto que da vueltas.** Un punto da vueltas a una circunferencia de radio $a$ con centro en el origen. Va en sentido contrario a las manecillas del reloj, siempre igual de rápido, y en $t = 0$ está en el lugar más a la derecha. ¿A qué altura está en el tiempo $t$?
+
+En esta lección $t$ es el tiempo. Ya no es el número de un punto de la circunferencia, como en la L12. El número del punto terminal empieza en 0 y crece lo mismo en cada unidad de tiempo. Esa cantidad es $k$, así que en el tiempo $t$ el número es $kt$. El punto está entonces en [esta posición](l12_concept_funciones_trig_reales.qmd#c5-laguna) de la circunferencia de radio $a$:
+
+$$
+\left(a\cos kt, a\operatorname{sen} kt\right)
+$$
+
+Su altura es la segunda coordenada:
+
+$$
+y = a\operatorname{sen} kt
+$$
+
+El número $kt$ se cuenta en la circunferencia unitaria: crece $2\pi$ en cada vuelta, cualquiera que sea el radio $a$. Por eso $k$ es $2\pi$ entre el tiempo de una vuelta.
+
+**Un ejemplo.** La circunferencia tiene 2 m de radio, y cada vuelta tarda 12 segundos. Entonces
+
+$$
+k = \frac{2\pi}{12} = \frac{\pi}{6}
+$$
+
+y la altura es $y = 2\operatorname{sen} \frac{\pi}{6}t$, con $t$ en segundos y $y$ en metros:
+
+| $t$ (s) | 0 | 1 | 2 | 3 | 6 | 9 | 12 |
+|---|---|---|---|---|---|---|---|
+| $y$ (m) | 0 | 1 | $\sqrt{3}$ | 2 | 0 | $-2$ | 0 |
+
+![El punto en los segundos 0, 1, 2 y 3, a la izquierda, y su altura contra el tiempo durante una vuelta, a la derecha.](assets/l16_vuelta.svg){#fig-l16-vuelta width="100%" fig-alt="A la izquierda, una circunferencia gris de radio 2 con cuatro puntos negros en el primer cuarto de vuelta, marcados 0, 1, 2 y 3 segundos; el primero está a la derecha y el último, arriba. A la derecha, la altura contra el tiempo, en azul: sale del origen, llega a 2 en el segundo 3, pasa por 0 en el 6, baja a menos 2 en el 9 y vuelve a 0 en el 12. Rayas horizontales unen cada punto de la circunferencia con el de la curva que tiene la misma altura. Debajo, una flecha doble de 0 a 12 dice período."}
+
+Las rayas de la figura llevan cada altura de la circunferencia a la gráfica. En el primer segundo el punto sube 1&nbsp;m; en el tercero, de $\sqrt{3}$ a 2, menos de 0.3&nbsp;m. Mirado de lado, el punto solo sube y baja: rápido al pasar por el medio, y despacio cerca de los extremos.
+
+La primera coordenada, $a\cos kt$, va y viene de la misma manera, pero empieza en el extremo.
+
+### Movimiento armónico simple {#c1-definicion}
+
+Muchas cosas van y vienen alrededor de un lugar, su **posición de reposo**: un peso que cuelga de un resorte, una boya, el cono de una bocina. Como modelo de ese ir y venir se toma el del punto que da vueltas, visto de lado. Cuán bien sirve el modelo para cada cosa lo dice la física, no la matemática.
+
+::: {.callout-note title="Movimiento armónico simple"}
+
+Es el movimiento en que la posición $y$, medida desde la posición de reposo, cambia con el tiempo $t$ como la altura de un punto que da vueltas siempre igual de rápido:
+
+$$
+y = a\operatorname{sen} kt \quad \text{o} \quad y = a\cos kt, \qquad a \neq 0, \; k > 0
+$$
+
+También lo es si la curva tiene un desfase (sección 3).
+:::
+
+Un **ciclo** es un ir y volver completo: una vuelta del punto. Dos números describen el movimiento:
+
+- La **amplitud,** $|a|$, es cuánto se aleja de la posición de reposo, hacia cada lado.
+
+- El **período,** $\frac{2\pi}{k}$, es el tiempo que tarda un ciclo ([L13](l13_concept_graficas_trig.qmd#c2-periodo)).
+
+Ninguno depende del otro. Un movimiento más amplio, con la misma $k$, tarda lo mismo en cada ciclo: el punto de la circunferencia más grande recorre más, pero va más rápido.
+
+El punto del ejemplo, visto de lado, hace un movimiento armónico simple. Su amplitud es el radio, 2 m, y su período es el tiempo de una vuelta, 12 s. Dos ciclos son dos vueltas.
+
+### La frecuencia {#c1-frecuencia}
+
+El período dice cuánto tarda un ciclo. La **frecuencia** dice cuántos ciclos hay en una unidad de tiempo. Si un ciclo tarda un cuarto de segundo, en un segundo hay 4. Cada uno de los dos números es 1 entre el otro:
+
+$$
+\text{frecuencia} = \frac{1}{\text{período}} = \frac{k}{2\pi}
+$$
+
+Y al revés, $k$ sale de cualquiera de los dos:
+
+$$
+k = \frac{2\pi}{\text{período}} = 2\pi \cdot \text{frecuencia}
+$$
+
+La frecuencia lleva su unidad: ciclos por segundo, ciclos por minuto. Un ciclo por segundo es un **hertz** (Hz).
+
+::: {.callout-important title="La letra k no es la frecuencia"}
+
+$k$ es lo que crece el número del punto terminal en una unidad de tiempo: $2\pi$ por cada vuelta. La frecuencia cuenta las vueltas.
+:::
+
+Para contar ciclos, cuidado con la posición de reposo: en cada ciclo se pasa por ella dos veces, una de ida y otra de vuelta.
+
+**Tres frecuencias.**
+
+- **El punto que da vueltas** tarda 12 s en cada una. Su frecuencia es $\frac{1}{12}$ de vuelta por segundo. Un minuto tiene 60 segundos, y $60 \cdot \frac{1}{12} = 5$: da 5 vueltas por minuto.
+
+- **La boya de la [L15](l15_concept_funciones_trig_inversas.qmd#c4-otro)** sigue $y = 40\operatorname{sen} \frac{\pi}{3}t$, con $t$ en segundos y $y$ en centímetros. Su período es $2\pi \div \frac{\pi}{3} = 6$ s, y su frecuencia, $\frac{1}{6}$ de ciclo por segundo. Son $60 \cdot \frac{1}{6} = 10$ ciclos por minuto.
+
+- **El ruido de la [L13](l13_concept_graficas_trig.qmd#c4-suma)** sigue $y = 3\operatorname{sen} \frac{\pi}{4}t$, con $t$ en milisegundos. Su período es $2\pi \div \frac{\pi}{4} = 8$ ms, y su frecuencia, $\frac{1}{8}$ de ciclo por milisegundo. Un segundo tiene 1000 milisegundos, y $1000 \cdot \frac{1}{8} = 125$: la frecuencia es 125 Hz.
+
+## 2. Escribir el modelo
+
+[]{#c2-inicio}**¿Dónde está al empezar?** Como $\operatorname{sen} 0 = 0$ y $\cos 0 = 1$, en $t = 0$ la curva $y = a\operatorname{sen} kt$ está en la posición de reposo, y la curva $y = a\cos kt$ está en $a$, un extremo. El signo de $a$ decide lo demás: con seno, hacia qué lado va primero; con coseno, en qué extremo está.
+
+| Si en $t = 0$ | Función | Signo de $a$ |
+|---|---|---|
+| pasa por la posición de reposo hacia el lado positivo | $y = a\operatorname{sen} kt$ | $a > 0$ |
+| pasa por la posición de reposo hacia el lado negativo | $y = a\operatorname{sen} kt$ | $a < 0$ |
+| está en el extremo positivo | $y = a\cos kt$ | $a > 0$ |
+| está en el extremo negativo | $y = a\cos kt$ | $a < 0$ |
+
+Por ejemplo, con una amplitud de 5 cm y un período de 4 s, $k = \frac{2\pi}{4} = \frac{\pi}{2}$. Estos son los cuatro modelos, con $t$ en segundos y $y$ en centímetros. La última columna es la posición un cuarto de período después de empezar:
+
+| Modelo | Posición en $t = 0$ | Posición en $t = 1$ |
+|---|---|---|
+| $y = 5\operatorname{sen} \frac{\pi}{2}t$ | 0 | 5 |
+| $y = -5\operatorname{sen} \frac{\pi}{2}t$ | 0 | $-5$ |
+| $y = 5\cos \frac{\pi}{2}t$ | 5 | 0 |
+| $y = -5\cos \frac{\pi}{2}t$ | $-5$ | 0 |
+
+![Un ciclo de cada modelo. El punto negro es la posición en $t = 0$, y la flecha dice hacia dónde va después.](assets/l16_inicios.svg){#fig-l16-inicios .figura-alta width="100%" fig-alt="Cuatro paneles en dos filas, cada uno con un ciclo azul de 0 a 4 segundos y alturas de menos 5 a 5 centímetros. Arriba a la izquierda, 5 seno de pi medios de t: empieza en 0 y sube. Arriba a la derecha, menos 5 seno de pi medios de t: empieza en 0 y baja. Abajo a la izquierda, 5 coseno de pi medios de t: empieza en 5 y baja. Abajo a la derecha, menos 5 coseno de pi medios de t: empieza en menos 5 y sube. Un punto negro marca cada comienzo."}
+
+Las cuatro curvas tienen la misma forma. Los movimientos con seno y con coseno son el mismo, mirado desde otro momento.
+
+### De la descripción al modelo {#c2-modelo}
+
+Para escribir el modelo de un movimiento a partir de su descripción, se sigue este orden:
+
+1. **El centro y la amplitud.** La línea central, si no es $y = 0$ (sección 3), y cuánto se aleja hacia cada lado.
+2. **$k$,** del período o de la frecuencia, según el que se conozca.
+3. **El comienzo.** Seno o coseno, y el signo de $a$.
+4. **La comprobación.** La posición en $t = 0$, y en otro momento que se conozca.
+
+**La hamaca, como si no hubiera fricción.** La amplitud es 60 cm, y la posición se mide desde la de reposo. Cada ciclo tarda 2.5 s:
+
+$$
+k = \frac{2\pi}{2.5} = \frac{4\pi}{5}
+$$
+
+En $t = 0$ está en su extremo positivo, el del patio: coseno, con $a > 0$. El modelo, con $t$ en segundos y $y$ en centímetros, es
+
+$$
+y = 60\cos \frac{4\pi}{5}t
+$$
+
+Para comprobarlo se hallan los [cinco puntos](l13_concept_graficas_trig.qmd#c2-cinco) de un ciclo, a un cuarto de período uno de otro:
+
+| $t$ (s) | 0 | $\frac{5}{8}$ | $\frac{5}{4}$ | $\frac{15}{8}$ | $\frac{5}{2}$ |
+|---|---|---|---|---|---|
+| $y$ (cm) | 60 | 0 | $-60$ | 0 | 60 |
+
+Empieza en 60, y a medio período, $\frac{5}{4}$ s, está en el otro extremo, como tiene que ser. La frecuencia es $\frac{1}{2.5} = 0.4$ Hz, es decir, $60 \cdot 0.4 = 24$ ciclos por minuto.
+
+Este modelo dice que la hamaca llega a 60 cm para siempre. A los 10 segundos se equivoca, porque allí solo llega a [45 cm](#por-que-importa). La sección 4 lo arregla.
+
+**El cono de una bocina.** Empieza en reposo y va hacia afuera, que es el lado positivo. Se mueve 2 mm hacia cada lado, con una frecuencia de 50 Hz. Ahora $k$ sale de la frecuencia:
+
+$$
+k = 2\pi \cdot 50 = 100\pi
+$$
+
+Pasa por la posición de reposo hacia el lado positivo: seno, con $a > 0$. El modelo, con $t$ en segundos y $y$ en milímetros, es
+
+$$
+y = 2\operatorname{sen} 100\pi t
+$$
+
+El período es $\frac{1}{50} = 0.02$ s. Un cuarto de período después de empezar, en $t = 0.005$, el modelo da $2\operatorname{sen} \frac{\pi}{2} = 2$: el cono está en el extremo de afuera, como se esperaba.
+
+## 3. Otro centro, otro comienzo
+
+[]{#c3-centro}**Alrededor de otra altura.** Muchas veces la posición se mide desde otro lugar, como el piso. Entonces el movimiento no va y viene alrededor de 0, sino de la línea central $y = c$, que es su posición de reposo ([L13](l13_concept_graficas_trig.qmd#c3-leer)):
+
+- $c$ está a mitad de camino entre los dos extremos: es la mitad de su suma.
+- $|a|$ es la mitad de lo que los separa.
+
+$c$ no cambia ni el período ni la frecuencia: sube o baja toda la curva, sin estirarla.
+
+**Un caballito de carrusel.** Su asiento sube y baja entre 0.9 m y 1.5 m del piso, y cada ciclo tarda 10 s. En $t = 0$ está en lo más bajo.
+
+$$
+c = \frac{1.5 + 0.9}{2} = 1.2
+$$
+
+$$
+|a| = \frac{1.5 - 0.9}{2} = 0.3
+$$
+
+$$
+k = \frac{2\pi}{10} = \frac{\pi}{5}
+$$
+
+Empieza en el extremo de abajo: coseno, con $a < 0$. El modelo, con $t$ en segundos y $y$ en metros, es
+
+$$
+y = -0.3\cos \frac{\pi}{5}t + 1.2
+$$
+
+La comprobación: en $t = 0$ da $-0.3 + 1.2 = 0.9$, y medio período después, en $t = 5$, da $0.3 + 1.2 = 1.5$. Son las dos alturas dadas. La frecuencia es $\frac{1}{10} = 0.1$ de ciclo por segundo: 6 ciclos por minuto.
+
+### Cuando se conoce otro momento {#c3-desfase}
+
+A veces el momento que se conoce no es $t = 0$. Ese momento es el desfase, $b$:
+
+$$
+y = a\cos k(t - b) + c \quad \text{o} \quad y = a\operatorname{sen} k(t - b) + c
+$$
+
+- Con coseno y $a > 0$, $b$ es un momento en que está en lo más alto; con $a < 0$, en lo más bajo.
+- Con seno y $a > 0$, $b$ es un momento en que pasa por el centro, $y = c$, subiendo.
+
+Si se conoce un extremo, los otros momentos se hallan contando: de un extremo al siguiente pasa medio período, y de un extremo al próximo paso por el centro, un cuarto.
+
+Si dentro de la función dice $kt + d$, primero [se saca $k$ como factor](l13_concept_graficas_trig.qmd#c3-factorizar). La frecuencia se lee de $k$, como antes: ni $b$ ni $c$ la cambian.
+
+**Otro caballito del mismo carrusel** sube y baja entre las mismas alturas. Está en lo más alto en $t = 3$ y, por primera vez después de ese momento, en lo más bajo en $t = 8$. Los separan 5 segundos, que son medio período. El período es entonces $2 \cdot 5 = 10$ s, el mismo del primer caballito, y $k$ es también $\frac{\pi}{5}$. Con coseno, $a > 0$ y $b = 3$:
+
+$$
+y = 0.3\cos \frac{\pi}{5}(t - 3) + 1.2
+$$
+
+También se puede escribir con seno. Un cuarto de período, 2.5 s, antes de lo más alto, el caballito pasa por el centro subiendo: eso ocurre en $3 - 2.5 = 0.5$.
+
+$$
+y = 0.3\operatorname{sen} \frac{\pi}{5}(t - 0.5) + 1.2
+$$
+
+Las dos ecuaciones describen la misma curva. En $t = 0$ la altura es
+
+$$
+\begin{aligned}
+y &= 0.3\cos \frac{\pi}{5}(0 - 3) + 1.2 \\[6pt]
+&= 0.3\cos\left(-\frac{3\pi}{5}\right) + 1.2 \\[6pt]
+&\approx 1.107
+\end{aligned}
+$$
+
+metros. Al redondear hay que elegir cuántas cifras significativas se escriben; aquí, 4, en toda la página.
+
+![Los dos caballitos: el primero, en azul, y el segundo, en verde. Los puntos son los dos momentos que se dieron del segundo.](assets/l16_caballitos.svg){#fig-l16-caballitos width="100%" fig-alt="Altura en metros contra el tiempo, de 0 a 20 segundos. Dos ondas de la misma forma van entre 0.9 y 1.5, a los dos lados de una recta gris de rayas, y = 1.2. La azul, del primer caballito, empieza en lo más bajo. La verde, del segundo, llega a lo más alto en el segundo 3 y a lo más bajo en el segundo 8; esos dos puntos están marcados en negro."}
+
+Las dos curvas tienen la misma línea central, la misma amplitud y el mismo período. Solo cambia el momento: el segundo caballito llega a cada altura 2 segundos antes que el primero.
+
+## 4. Cuando el movimiento se apaga
+
+[]{#c4-amortiguado}**Una amplitud que baja.** La fricción le quita amplitud a la hamaca, y casi no cambia lo que tarda cada ciclo. Para describirlo, el número $a$ se reemplaza por una cantidad que decae, $ae^{-rt}$, como las de la [desintegración](../u01_exponenciales_logaritmos/l02_concept_exponencial_natural.qmd#c4-desintegracion). El resultado es una [curva de amplitud variable](l13_concept_graficas_trig.qmd#c4-amplitud).
+
+::: {.callout-note title="Movimiento armónico amortiguado"}
+
+Es un ir y venir alrededor de la posición de reposo, con una amplitud que decae:
+
+$$
+y = ae^{-rt}\operatorname{sen} kt \quad \text{o} \quad y = ae^{-rt}\cos kt, \qquad a \neq 0, \; k > 0, \; r > 0
+$$
+
+La **constante de amortiguamiento** es $r$. La amplitud en el tiempo $t$ es $|a|e^{-rt}$.
+:::
+
+Mientras mayor es $r$, antes se apaga el movimiento. La amplitud baja y se acerca a 0, pero nunca llega. La curva queda siempre entre $y = |a|e^{-rt}$ y $y = -|a|e^{-rt}$.
+
+**Un ejemplo.** En $y = 8e^{-(\ln 2)t}\cos \pi t$, con $t$ en segundos y $y$ en centímetros, $a = 8$, $r = \ln 2$ y $k = \pi$. Como $e^{\ln 2} = 2$, el factor $e^{-(\ln 2)t}$ es $2^{-t}$, y la ecuación es la misma que $y = 8 \cdot 2^{-t}\cos \pi t$. Cada segundo la amplitud queda en la mitad:
+
+| $t$ (s) | 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| amplitud (cm) | 8 | 4 | 2 | 1 | $\frac{1}{2}$ |
+| $y$ (cm) | 8 | $-4$ | 2 | $-1$ | $\frac{1}{2}$ |
+
+![La curva $y = 8 \cdot 2^{-t}\cos \pi t$, en rojo, entre sus dos curvas de rayas. En el recuadro, ampliada, la primera cresta después del comienzo.](assets/l16_amortiguado.svg){#fig-l16-amortiguado width="100%" fig-alt="Posición en centímetros contra el tiempo, de 0 a 5 segundos. Dos curvas azules de rayas salen de 8 y de menos 8 y se acercan al eje. La curva roja va y viene entre ellas y las toca en cinco puntos negros: 8 en el segundo 0, menos 4 en el 1, 2 en el 2, menos 1 en el 3 y un medio en el 4. Arriba a la derecha, un recuadro amplía la zona del segundo 2: la cresta de la curva roja está un poco a la izquierda y un poco más arriba del punto en que toca la curva de rayas."}
+
+Este movimiento no es una función periódica: ninguna cresta es tan alta como la anterior. Pero pasa por la posición de reposo cuando $\cos \pi t = 0$, en $t = \frac{1}{2}$, $\frac{3}{2}$, $\frac{5}{2}$, y así sucesivamente: cada medio ciclo, a pasos iguales. Por eso a $\frac{2\pi}{k}$ se le sigue llamando período. Aquí es $\frac{2\pi}{\pi} = 2$ s.
+
+**¿Y los extremos?** Con el coseno, en $t = 0$ la posición es $a$, sobre una de las dos curvas de rayas, pero el movimiento ya va hacia el reposo: su extremo fue un poco antes. Lo mismo se ve en el recuadro. La cresta está en $t \approx 1.931$, a una altura de 2.049 cm; la curva de rayas se toca un poco después, en $t = 2$, a 2 cm. La cresta se halló numéricamente, con una computadora, y se redondeó: en este curso no hay una manera exacta de hallarla.
+
+Si $r$ es pequeña al lado de $k$, esa diferencia no se nota. Por eso el coseno sirve de modelo para un movimiento que empieza en su extremo.
+
+Con el seno, $y = ae^{-rt}\operatorname{sen} kt$ empieza en la posición de reposo. Con los números del ejemplo, $y = 8 \cdot 2^{-t}\operatorname{sen} \pi t$: en $t = 0$ la amplitud es 8 cm y la posición es 0.
+
+### Cada ciclo, el mismo factor {#c4-ciclo}
+
+¿Cuánto cambia la posición de un ciclo al siguiente? Sea $f(t) = ae^{-rt}\cos kt$. Un período después del tiempo $t$ es $t + \frac{2\pi}{k}$:
+
+$$
+\begin{aligned}
+f\left(t + \frac{2\pi}{k}\right) &= ae^{-r(t + 2\pi/k)}\cos\left(kt + 2\pi\right) \\[6pt]
+&= e^{-r(2\pi/k)} \cdot ae^{-rt}\cos kt \\[6pt]
+&= e^{-r(2\pi/k)}f(t)
+\end{aligned}
+$$
+
+- En el primer paso se sustituye, y $k\left(t + \frac{2\pi}{k}\right) = kt + 2\pi$.
+
+- En el segundo, el coseno es el mismo una vuelta después, y el exponente se reparte en dos factores.
+
+- En el tercero, lo que queda a la derecha es $f(t)$.
+
+Con el seno, los pasos son los mismos. Así que un período después la posición es la de antes, multiplicada por $e^{-r(2\pi/k)}$. Ese número está entre 0 y 1, porque el exponente es negativo.
+
+En el ejemplo, $r = \ln 2$ y el período es 2 s. El factor es $e^{-(\ln 2) \cdot 2} = 2^{-2} = \frac{1}{4}$. Se ve en la tabla: cada posición es $\frac{1}{4}$ de la que hubo dos segundos antes, $2 = \frac{1}{4} \cdot 8$ y $-1 = \frac{1}{4} \cdot (-4)$.
+
+A la amplitud le pasa lo mismo, y no solo con un período: en tiempos iguales se multiplica siempre por el mismo número, como en la [vida media](../u01_exponenciales_logaritmos/l06_concept_modelado_exp_log.qmd#c3-vida-media). No pierde los mismos centímetros cada vez.
+
+### La hamaca: la respuesta {#c4-constante}
+
+Al [principio](#por-que-importa) se midieron dos amplitudes: 60 cm en $t = 0$ y 45 cm a los 10 segundos. Con eso se halla $r$. En 10&nbsp;segundos la hamaca completa ciclos enteros, porque $10 \div 2.5 = 4$; allí el coseno vale 1, y la posición es la amplitud.
+
+La amplitud en el tiempo $t$ es $60e^{-rt}$. En $t = 10$ es 45. Se divide entre la primera amplitud y se aplica $\ln$ a los dos lados, como en la [L05](../u01_exponenciales_logaritmos/l05_concept_ecuaciones_exp_log.qmd#c1-aislar):
+
+$$
+\begin{aligned}
+60e^{-10r} &= 45 \\[6pt]
+e^{-10r} &= \frac{45}{60} = \frac{3}{4} \\[6pt]
+-10r &= \ln \frac{3}{4} \\[6pt]
+r &= -\frac{\ln \frac{3}{4}}{10} \\[6pt]
+&\approx 0.02877
+\end{aligned}
+$$
+
+El signo es el correcto: $\ln \frac{3}{4}$ es negativo, porque $\frac{3}{4} < 1$, y $r$ queda positiva.
+
+Así sale siempre la constante de [dos mediciones](../u01_exponenciales_logaritmos/l06_concept_modelado_exp_log.qmd#c2-mediciones). Si en $p$ unidades de tiempo la amplitud queda multiplicada por $q$, con $0 < q < 1$:
+
+$$
+\begin{aligned}
+e^{-rp} &= q \\[6pt]
+-rp &= \ln q \\[6pt]
+r &= -\frac{\ln q}{p}
+\end{aligned}
+$$
+
+En las dos mediciones de la L06 era $r = \frac{\ln q}{p}$, sin el signo menos, porque el modelo era $n_0e^{rt}$. Aquí el exponente es $-rt$, y por eso la fórmula lleva el menos.
+
+**La primera respuesta.** Con $t$ en segundos y $y$ en centímetros, la posición de la hamaca es
+
+$$
+y = 60e^{-0.02877t}\cos \frac{4\pi}{5}t
+$$
+
+La $r$ redondeada es solo para escribir el modelo; los cálculos se hacen con la exacta. En este modelo el extremo sería apenas 0.004554 segundos antes de $t = 0$, y nadie notaría la diferencia. Cada ciclo multiplica la amplitud por $e^{-2.5r} \approx 0.9306$.
+
+**La segunda respuesta.** ¿Cuándo llega la amplitud a 1 cm? Es la misma ecuación, pero ahora se conoce $r$ y se despeja $t$:
+
+$$
+\begin{aligned}
+60e^{-rt} &= 1 \\[6pt]
+e^{-rt} &= \frac{1}{60} \\[6pt]
+-rt &= \ln \frac{1}{60} \\[6pt]
+t &= -\frac{\ln \frac{1}{60}}{r}
+\end{aligned}
+$$
+
+Con la $r$ exacta:
+
+$$
+t = \frac{10\ln \frac{1}{60}}{\ln \frac{3}{4}} \approx 142.3
+$$
+
+Son más de dos minutos, unos 57 ciclos. De ahí en adelante la hamaca se queda a menos de 1 cm de la posición de reposo; en el ciclo anterior, todavía no.
+
+El mismo camino sirve para cualquier otra amplitud positiva menor que la inicial: queda multiplicada por $q$ después de un tiempo $-\frac{\ln q}{r}$.
+
+![La hamaca sin fricción, en azul fino, y con fricción, en rojo, entre sus dos curvas de rayas. El punto es la medición de los 10 segundos.](assets/l16_dos_hamacas.svg){#fig-l16-dos-hamacas width="100%" fig-alt="Posición en centímetros contra el tiempo, de 0 a 20 segundos. Una curva azul fina va y viene siempre entre 60 y menos 60. Una curva roja empieza también en 60 y va y viene al mismo tiempo que la azul, pero cada vez llega a menos, entre dos curvas azules de rayas que se acercan al eje. Un punto negro marca la altura 45 en el segundo 10, sobre una cresta de la curva roja."}
+
+Las dos curvas pasan por la posición de reposo en los mismos momentos. La roja pasa por el punto medido; la azul, a los 10 segundos, sigue en 60.
+
+## Para leer después {#leer-despues}
+
+### ¿Y si empieza en otra parte?
+
+¿Y si en $t = 0$ la posición no es la de reposo ni un extremo? Entonces el número del punto que da vueltas no empieza en 0, sino en otro número, $d$, y la posición es
+
+$$
+y = a\operatorname{sen}\left(kt + d\right)
+$$
+
+En $t = 0$ la posición es $a\operatorname{sen} d$. Si se conoce, de ahí sale $d$. Pero en una vuelta hay dos puntos a esa altura, uno de subida y otro de bajada:
+
+- con $a > 0$, el [seno inverso](l15_concept_funciones_trig_inversas.qmd#c1-seno) da la $d$ del punto que sube;
+- la del punto que baja es [$\pi$ menos ese número](l15_concept_funciones_trig_inversas.qmd#c4-otro).
+
+**El punto de la sección 1,** en la circunferencia de 2 m, con $k = \frac{\pi}{6}$. Esta vez el reloj se pone a andar cuando la altura es 1 m. Entonces $2\operatorname{sen} d = 1$, es decir, $\operatorname{sen} d = \frac{1}{2}$:
+
+- Si el punto va subiendo, $d = \operatorname{sen}^{-1}\left(\frac{1}{2}\right) = \frac{\pi}{6}$.
+
+- Si va bajando, $d = \pi - \frac{\pi}{6} = \frac{5\pi}{6}$.
+
+Con $k$ como factor, $\frac{\pi}{6}t + \frac{\pi}{6} = \frac{\pi}{6}(t + 1)$ y $\frac{\pi}{6}t + \frac{5\pi}{6} = \frac{\pi}{6}(t + 5)$. Los modelos, con $t$ en segundos y $y$ en metros, son estos:
+
+| En $t = 0$ | Modelo | Altura en $t = 0$ | Altura en $t = 1$ |
+|---|---|---|---|
+| va subiendo | $y = 2\operatorname{sen} \frac{\pi}{6}(t + 1)$ | 1 | $\sqrt{3}$ |
+| va bajando | $y = 2\operatorname{sen} \frac{\pi}{6}(t + 5)$ | 1 | 0 |
+
+Es el movimiento de la sección 1, mirado desde 1 segundo después o desde 5 segundos después. La posición al empezar no decide entre los dos: hay que saber también hacia dónde va.
+
+## Errores comunes {#errores-comunes}
+
+- **Leer $k$ como la frecuencia.** En la hamaca, $k = \frac{4\pi}{5} \approx 2.513$, pero la frecuencia es 0.4 Hz. Hay que dividir $k$ entre $2\pi$.
+
+- **Calcular $k$ como $2\pi$ por el período.** En la hamaca daría $5\pi$, y lo correcto es $\frac{2\pi}{2.5} = \frac{4\pi}{5}$. Con $k = 5\pi$ cada ciclo tardaría $\frac{2\pi}{5\pi} = 0.4$ segundos: ese número es la frecuencia, no el período.
+
+- **Tomar como amplitud toda la distancia entre los extremos.** El caballito va de 0.9 m a 1.5 m. Esa distancia es 0.6 m, y la amplitud es la mitad, 0.3 m: se mide desde el centro.
+
+- **Quitarle a la amplitud siempre lo mismo.** "La hamaca pierde 15 cm cada 10 segundos" da 0 a los 40 segundos: estaría quieta. Pero cada 10 segundos la amplitud se multiplica por $\frac{3}{4}$, y a los 40 segundos es $60\left(\frac{3}{4}\right)^4 \approx 18.98$ cm.
+
+## Pregunta frecuente {#pregunta-frecuente}
+
+**¿Por qué otros libros escriben $\omega$?** Las letras cambian de un libro a otro; el movimiento, no. Muchos textos de física, y el texto de este curso, escriben $\omega$ (omega) para el número que multiplica a $t$. Estas son las equivalencias:
+
+| Qué es | En este curso | En el texto |
+|---|---|---|
+| lo que multiplica a $t$ | $k$ | $\omega$ |
+| en el movimiento simple, lo que multiplica al seno o al coseno (sin su signo, la amplitud) | $a$ | $a$ |
+| línea central | $c$ | $b$ |
+| desfase | $b$ | $c$ |
+| en el movimiento amortiguado, lo que multiplica a $e^{-rt}$ (sin su signo, la amplitud inicial) | $a$ | $k$ |
+| constante de amortiguamiento | $r$ | $c$ |
+
+La letra $k$ es aquí una cosa y en el texto otra, y lo mismo pasa con la $c$. Antes de usar una fórmula de otro libro, busca qué dice de cada letra. Las de este curso son las de la L13 y la L02.
+
+## Ejercicios
+
+- En la [página de ejercicios](l16_exercises_movimiento_armonico.qmd):
+    - [Leer un movimiento](l16_exercises_movimiento_armonico.qmd#sec-leer) (Ejercicios 1 a 3): amplitud, período y frecuencia, puntos que dan vueltas, y una cuna mecedora.
+    - [Escribir el modelo](l16_exercises_movimiento_armonico.qmd#sec-escribir) (Ejercicios 4 a 6): tres datos y un modelo, la aguja de una máquina de coser, y dos hamacas a la vez.
+    - [Otro centro, otro comienzo](l16_exercises_movimiento_armonico.qmd#sec-centro) (Ejercicios 7 y 8): un muelle flotante y un acondicionador de aire.
+    - [Movimiento amortiguado](l16_exercises_movimiento_armonico.qmd#sec-amortiguado) (Ejercicios 9 a 12): cuánto queda, un puente colgante, medio ciclo después, y la balanza del mercado.
+    - [Juicio](l16_exercises_movimiento_armonico.qmd#sec-juicio) (Ejercicios 13 y 14): si un modelo sirve, y ocho afirmaciones.
+    - [Casos especiales y errores comunes](l16_exercises_movimiento_armonico.qmd#sec-casos).
+- **Ejercicios del texto:** sección 5.6, impares 1-33. El texto usa otras letras: la tabla de la [pregunta frecuente](#pregunta-frecuente) dice cuáles.
+
+## Resumen
+
+La posición $y$ se mide desde la de reposo.
+
+| Si en $t = 0$ | Modelo simple | Modelo amortiguado |
+|---|---|---|
+| pasa por la posición de reposo | $y = a\operatorname{sen} kt$ | $y = ae^{-rt}\operatorname{sen} kt$ |
+| su posición es $a$ | $y = a\cos kt$: está en un extremo | $y = ae^{-rt}\cos kt$: está en una de las dos curvas, y ya va hacia el reposo |
+
+- **Período:** $\frac{2\pi}{k}$, en los dos modelos.
+
+- **Frecuencia:** 1 entre el período, $\frac{k}{2\pi}$. Al revés, $k = 2\pi \cdot \text{frecuencia}$.
+
+- **Amplitud:** $|a|$ en el simple; $|a|e^{-rt}$, en el tiempo $t$, en el amortiguado.
+
+- **Alrededor de $y = c$, con desfase $b$:** $y = a\cos k(t - b) + c$ o $y = a\operatorname{sen} k(t - b) + c$.
+
+- **Constante de amortiguamiento:** $r = -\frac{\ln q}{p}$, si en $p$ unidades de tiempo la amplitud queda multiplicada por $q$, con $0 < q < 1$.
+
+## Ideas clave
+
+- La frecuencia dice cuántos ciclos se completan por unidad de tiempo, y es 1 entre el período. En $y = a\operatorname{sen} kt$ y en $y = a\cos kt$, con $a \neq 0$ y $k > 0$, la amplitud es $|a|$, el período es $\frac{2\pi}{k}$ y la frecuencia es $\frac{k}{2\pi}$: $k$ no es la frecuencia, sino $2\pi$ veces la frecuencia. Un ciclo por segundo es un hertz.
+- Para escribir el modelo de un movimiento armónico simple hacen falta la amplitud, el período o la frecuencia, y el comienzo. Con $y$ medida desde la posición de reposo: si en $t = 0$ pasa por ella, es $y = a\operatorname{sen} kt$; si está en un extremo, es $y = a\cos kt$. El signo de $a$ dice hacia qué lado empieza, o en qué extremo está.
+- Si el movimiento ocurre alrededor de $y = c$, el modelo es $y = a\cos k(t - b) + c$ o $y = a\operatorname{sen} k(t - b) + c$. $c$ está a mitad de camino entre los dos extremos, $|a|$ es la mitad de lo que los separa, y de un extremo al siguiente pasa medio período. Con coseno, $b$ es un momento en que está en un extremo; con seno, uno en que pasa por $y = c$.
+- En un movimiento armónico amortiguado, $y = ae^{-rt}\cos kt$ o $y = ae^{-rt}\operatorname{sen} kt$, con $r > 0$, la amplitud en el tiempo $t$ es $|a|e^{-rt}$: se acerca a 0 y nunca llega. Todos los ciclos duran lo mismo, y cada uno multiplica la amplitud por el mismo número, menor que 1.
+- La constante de amortiguamiento sale de dos amplitudes: si en $p$ unidades de tiempo la amplitud queda multiplicada por $q$, con $0 < q < 1$, entonces $r = -\frac{\ln q}{p}$. Con $r$ se halla cuándo la amplitud llega a cualquier valor positivo menor que el inicial.
+
+## Lecturas adicionales
+
+- **Texto del curso:** Stewart, Redlin y Watson, *Precálculo*, sexta edición, sección 5.6 (modelado del movimiento armónico).

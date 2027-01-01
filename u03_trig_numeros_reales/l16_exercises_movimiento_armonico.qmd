@@ -1,0 +1,1778 @@
+---
+title: "Modelado del movimiento armónico: ejercicios"
+unit: "C"
+lesson: 16
+type: exercises
+tags: [movimiento armónico simple, frecuencia, período, amplitud, movimiento armónico amortiguado]
+difficulty: introductory
+---
+
+# Modelado del movimiento armónico: ejercicios
+
+> **Página de conceptos:** [Modelado del movimiento armónico](l16_concept_movimiento_armonico.qmd). Léela primero.
+
+En esta página, $t$ es el tiempo y $y$ es la posición. En los modelos $y = a\operatorname{sen} k(t - b) + c$ y $y = a\cos k(t - b) + c$ se
+toma $a \neq 0$ y $k > 0$, y en los amortiguados, $r > 0$. El lado positivo es hacia arriba, salvo donde el ejercicio diga otro. Las
+respuestas se dan exactas, salvo donde aparece $\approx$ o se dice que el valor es aproximado o redondeado. Un valor redondeado lleva
+varias cifras significativas: aquí, 4; el dinero se redondea al centavo. Una $r$ redondeada sirve solo para escribir el modelo: las cuentas siguen con la exacta. Usa la calculadora en modo de radianes. Intenta cada
+ejercicio antes de abrir la solución.
+
+## Leer un movimiento {#sec-leer}
+
+La [sección 1 de la página de conceptos](l16_concept_movimiento_armonico.qmd#c1-definicion) define el movimiento armónico simple, y
+también la [frecuencia](l16_concept_movimiento_armonico.qmd#c1-frecuencia), que es $\frac{k}{2\pi}$.
+
+#### Ejercicio 1 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Una pesa cuelga de un resorte, y su altura sobre la posición de reposo es $y = -6\operatorname{sen} \frac{5\pi}{2}t$, con $y$ en
+centímetros y $t$ en segundos. Halla la amplitud, el período y la frecuencia, con sus unidades. Di también dónde está la pesa en $t = 0$ y
+hacia dónde va.
+
+::: {.guiado}
+En decimales, la amplitud es [$6$]{.casilla} cm, el período es [$0.8$]{.casilla} s y la frecuencia es [$1.25$]{.casilla} Hz
+
+::: {.paso}
+En $t = 0$ la pesa está
+
+- en la posición de reposo, y sube
+
+  Así empieza el seno con $a > 0$. Aquí $a = -6$.
+
+- [en la posición de reposo, y baja]{.correcta}
+
+- en el punto más bajo, y sube
+
+  Así empieza el coseno con $a < 0$. Aquí la función es el seno, que en $t = 0$ vale 0.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** la amplitud es $6$ cm, el período es $\frac{4}{5}$ s y la frecuencia es $\frac{5}{4}$ Hz. En $t = 0$ la pesa está en la
+posición de reposo, y baja.
+
+**Amplitud.** Es $|{-6}| = 6$: la pesa se aleja hasta 6 cm de la posición de reposo, hacia arriba y hacia abajo.
+
+**Período.** Aquí $k = \frac{5\pi}{2}$:
+
+$$
+\begin{aligned}
+\frac{2\pi}{k} &= \frac{2\pi}{5\pi/2} \\[6pt]
+&= 2\pi \cdot \frac{2}{5\pi} \\[6pt]
+&= \frac{4}{5} \\[6pt]
+&= 0.8
+\end{aligned}
+$$
+
+Cada ciclo tarda 0.8 s.
+
+**Frecuencia.** Es el número de ciclos por segundo:
+
+$$
+\begin{aligned}
+\frac{k}{2\pi} &= \frac{5\pi/2}{2\pi} \\[6pt]
+&= \frac{5}{4} \\[6pt]
+&= 1.25
+\end{aligned}
+$$
+
+**El comienzo.** En $t = 0$ el seno vale 0, así que $y = 0$. Justo después el seno es positivo, y al multiplicarlo por $-6$ la posición es
+negativa: la pesa baja.
+
+**Comprobación.** El período por la frecuencia da 1:
+
+$$
+\begin{aligned}
+\frac{4}{5} \cdot \frac{5}{4} &= 1
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Dar $k$ como la frecuencia:
+
+$$
+\begin{aligned}
+\text{frecuencia} &= \frac{5\pi}{2} \approx 7.854 && \text{Incorrecto: ese número es } k \text{, no los ciclos por segundo}
+\end{aligned}
+$$
+
+En un ciclo, $kt$ aumenta $2\pi$. Para contar ciclos, $k$ se divide entre $2\pi$:
+
+$$
+\begin{aligned}
+\frac{5\pi/2}{2\pi} &= \frac{5}{4}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Una pesa cuelga de un resorte, y su altura sobre la posición de reposo es $y = 0.5\cos 12\pi t$, con $y$ en centímetros y $t$ en segundos.
+Halla la amplitud, el período y la frecuencia, con sus unidades. Di también dónde está la pesa en $t = 0$ y hacia dónde va.
+
+::: {.guiado}
+En decimales, la amplitud es [$0.5$]{.casilla} cm, el período es [$\frac{1}{6} \approx 0.1667$]{.casilla} s y la frecuencia es [$6$]{.casilla} Hz
+
+::: {.paso}
+En $t = 0$ la pesa está
+
+- [en el punto más alto, y baja]{.correcta}
+
+- en el punto más bajo, y sube
+
+  Así empieza el coseno con $a < 0$. Aquí $a = 0.5$.
+
+- en la posición de reposo, y sube
+
+  Así empieza el seno con $a > 0$. Aquí la función es el coseno, que en $t = 0$ vale 1.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** la amplitud es $0.5$ cm, el período es $\frac{1}{6}$ s y la frecuencia es $6$ Hz. En $t = 0$ la pesa está en el punto más alto,
+y baja.
+
+**Amplitud.** Es $|0.5| = 0.5$.
+
+**Período.** Aquí $k = 12\pi$:
+
+$$
+\begin{aligned}
+\frac{2\pi}{k} &= \frac{2\pi}{12\pi} \\[6pt]
+&= \frac{1}{6} \\[6pt]
+&\approx 0.1667
+\end{aligned}
+$$
+
+**Frecuencia.** Es el número de ciclos por segundo:
+
+$$
+\begin{aligned}
+\frac{k}{2\pi} &= \frac{12\pi}{2\pi} \\[6pt]
+&= 6
+\end{aligned}
+$$
+
+**El comienzo.** En $t = 0$ el coseno vale 1, así que $y = 0.5$: es el punto más alto. Desde allí la pesa solo puede bajar.
+
+**Comprobación.** El período por la frecuencia da 1:
+
+$$
+\begin{aligned}
+\frac{1}{6} \cdot 6 &= 1
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Una pesa cuelga de un resorte, y su altura sobre la posición de reposo es $y = -14\cos \frac{\pi}{9}t$, con $y$ en centímetros y $t$ en
+segundos. Halla la amplitud, el período y la frecuencia, con sus unidades. Di también dónde está la pesa en $t = 0$ y hacia dónde va.
+
+::: {.guiado}
+En decimales, la amplitud es [$14$]{.casilla} cm, el período es [$18$]{.casilla} s y la frecuencia es [$\frac{1}{18} \approx 0.05556$]{.casilla} Hz
+
+::: {.paso}
+En $t = 0$ la pesa está
+
+- en el punto más alto, y baja
+
+  Así empieza el coseno con $a > 0$. Aquí $a = -14$.
+
+- en la posición de reposo, y baja
+
+  Así empieza el seno con $a < 0$. Aquí la función es el coseno, que en $t = 0$ vale 1.
+
+- [en el punto más bajo, y sube]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** la amplitud es $14$ cm, el período es $18$ s y la frecuencia es $\frac{1}{18}$ Hz. En $t = 0$ la pesa está en el punto más
+bajo, y sube.
+
+**Amplitud.** Es $|{-14}| = 14$.
+
+**Período.** Aquí $k = \frac{\pi}{9}$:
+
+$$
+\begin{aligned}
+\frac{2\pi}{k} &= \frac{2\pi}{\pi/9} \\[6pt]
+&= 2\pi \cdot \frac{9}{\pi} \\[6pt]
+&= 18
+\end{aligned}
+$$
+
+**Frecuencia.** Es el número de ciclos por segundo:
+
+$$
+\begin{aligned}
+\frac{k}{2\pi} &= \frac{\pi/9}{2\pi} \\[6pt]
+&= \frac{1}{18} \\[6pt]
+&\approx 0.05556
+\end{aligned}
+$$
+
+**El comienzo.** En $t = 0$ el coseno vale 1, así que $y = -14$: es el punto más bajo. Desde allí la pesa solo puede subir.
+
+**Comprobación.** El período por la frecuencia da 1:
+
+$$
+\begin{aligned}
+18 \cdot \frac{1}{18} &= 1
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 2 (Intermedio)
+
+Un punto da vueltas a una circunferencia con centro en el origen. Gira en sentido contrario a las manecillas del reloj, siempre igual de rápido, y
+empieza en el punto más a la derecha. El radio es 4 metros y cada vuelta tarda 8 segundos.
+
+**(a)** Escribe su altura $y$, en metros, con $t$ en segundos, y explica por qué es un seno. Hállala en los segundos 1, 2 y 3.
+
+**(b)** ¿Cuántas vueltas da en un segundo? ¿Y en un minuto? ¿Cuántos ciclos completa su altura en esos tiempos?
+
+**(c)** Un segundo punto empieza a la vez y tarda lo mismo en cada vuelta, pero su circunferencia tiene radio 9&nbsp;metros. Un tercero tiene el
+radio del primero y va el doble de rápido. Los dos empiezan también en el punto más a la derecha y giran en sentido contrario a las
+manecillas del reloj. Escribe sus alturas. ¿Qué cambia en cada uno respecto al primero: la amplitud, el período o la frecuencia?
+
+**(d)** Escribe la primera coordenada del primer punto. ¿Es el mismo tipo de movimiento que el de su altura? ¿Qué es distinto en $t = 0$?
+
+::: {.solucion}
+**Respuesta:**
+
+- **(a)** $y = 4\operatorname{sen} \frac{\pi}{4}t$: es un seno porque la altura es la segunda coordenada del punto. En los segundos 1, 2 y 3
+  la altura es $2\sqrt{2}$, $4$ y $2\sqrt{2}$ metros.
+
+- **(b)** $\frac{1}{8}$ de vuelta en un segundo y $7.5$ vueltas en un minuto; su altura completa los mismos ciclos.
+
+- **(c)** El segundo: $y = 9\operatorname{sen} \frac{\pi}{4}t$, y solo cambia la amplitud. El tercero:
+  $y = 4\operatorname{sen} \frac{\pi}{2}t$; su período es la mitad, $4$ s, y su frecuencia es el doble, $\frac{1}{4}$ Hz.
+
+- **(d)** $x = 4\cos \frac{\pi}{4}t$: es el mismo tipo de movimiento, pero en $t = 0$ está en un extremo.
+
+**(a)** La amplitud es el radio, 4. En una vuelta, $kt$ aumenta $2\pi$, y eso ocurre en 8 s:
+
+$$
+\begin{aligned}
+k &= \frac{2\pi}{8} \\[6pt]
+&= \frac{\pi}{4}
+\end{aligned}
+$$
+
+El número del punto terminal empieza en 0, y en el tiempo $t$ es $\frac{\pi}{4}t$. En la circunferencia unitaria la altura de ese punto, su
+segunda coordenada, es $\operatorname{sen} \frac{\pi}{4}t$. Aquí el radio es 4, y la altura es 4 veces esa:
+$y = 4\operatorname{sen} \frac{\pi}{4}t$. Sus alturas en los tres segundos:
+
+$$
+\begin{aligned}
+4\operatorname{sen} \frac{\pi}{4} &= 4 \cdot \frac{\sqrt{2}}{2} \\[6pt]
+&= 2\sqrt{2}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+4\operatorname{sen}\left(\frac{\pi}{4} \cdot 2\right) &= 4\operatorname{sen} \frac{\pi}{2} \\[6pt]
+&= 4
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+4\operatorname{sen}\left(\frac{\pi}{4} \cdot 3\right) &= 4 \cdot \frac{\sqrt{2}}{2} \\[6pt]
+&= 2\sqrt{2}
+\end{aligned}
+$$
+
+**(b)** Si una vuelta tarda 8 s, en un segundo da $\frac{1}{8}$ de vuelta. En un minuto:
+
+$$
+\begin{aligned}
+60 \cdot \frac{1}{8} &= 7.5
+\end{aligned}
+$$
+
+La altura completa tantos ciclos como vueltas da el punto: en cada vuelta va a sus dos extremos y regresa una vez a donde empezó.
+
+**(c)** El segundo punto tarda lo mismo en cada vuelta, así que $k$ es la misma. Su radio es 9, y su altura es
+$y = 9\operatorname{sen} \frac{\pi}{4}t$. El período y la frecuencia no cambian. Un error común es cambiar $k$ porque cambió el radio. El
+enunciado da el mismo tiempo por vuelta, y eso fija $k$.
+
+El tercero va el doble de rápido en una circunferencia del mismo radio, así que tarda la mitad en cada vuelta, 4 s. Su frecuencia es
+$\frac{1}{4}$, el doble de $\frac{1}{8}$:
+
+$$
+\begin{aligned}
+k &= \frac{2\pi}{4} \\[6pt]
+&= \frac{\pi}{2}
+\end{aligned}
+$$
+
+Su amplitud es la del primero, 4, y su altura es $y = 4\operatorname{sen} \frac{\pi}{2}t$.
+
+**(d)** En la circunferencia unitaria, la primera coordenada del punto terminal de $\frac{\pi}{4}t$ es su coseno. Aquí el radio es 4:
+$x = 4\cos \frac{\pi}{4}t$. Es también un movimiento armónico simple, con la misma amplitud, el mismo período y la misma frecuencia. En
+$t = 0$ la altura es 0, la posición de reposo, y la primera coordenada es 4, su extremo.
+:::
+
+#### Ejercicio 3 (Intermedio)
+
+La gráfica da la posición de una cuna mecedora, en centímetros desde su posición de reposo. El lado positivo es el de la ventana, y $t$ está en
+segundos. El movimiento es armónico simple.
+
+![La posición de la cuna, en centímetros, contra el tiempo, en segundos.](assets/l16_exercises_ej3.svg){#fig-l16-ej3 width="100%" fig-alt="Una curva azul que baja y sube entre t = 0 y t = 6 segundos, con cinco puntos negros: (0, 0), (0.75, -8), (1.5, 0), (2.25, 8) y (3, 0)."}
+
+**(a)** Halla la amplitud, el período y la frecuencia, y di qué significa cada uno para la cuna. ¿Cuántas veces va y viene en un minuto?
+
+**(b)** Escribe un modelo.
+
+**(c)** ¿Dónde está en el segundo 2.5: de qué lado, y a qué distancia de la posición de reposo?
+
+::: {.solucion}
+**Respuesta:** (a) la amplitud es $8$ cm, el período es $3$ s y la frecuencia es $\frac{1}{3}$ Hz; va y viene $20$ veces en un
+minuto. (b) $y = -8\operatorname{sen} \frac{2\pi}{3}t$. (c) Del lado de la ventana, a $4\sqrt{3} \approx 6.928$ cm.
+
+**(a)** La curva llega hasta $8$ y hasta $-8$, así que la amplitud es 8: la cuna se aleja hasta 8 cm a cada lado. Empieza en la posición de
+reposo, pasa por los dos extremos y completa el primer ciclo en $t = 3$. El período es 3 s, lo que tarda un ir y volver. La frecuencia es 1
+entre el período, $\frac{1}{3}$: en cada segundo hace un tercio de un ir y volver. En un minuto:
+
+$$
+\begin{aligned}
+60 \cdot \frac{1}{3} &= 20
+\end{aligned}
+$$
+
+Un error común es leer el período entre dos cruces seguidos del eje, de $t = 0$ a $t = 1.5$. Eso es solo la mitad: en el segundo cruce la cuna
+va hacia el otro lado.
+
+**(b)** Empieza en la posición de reposo y va hacia el lado negativo. La función es el seno, con $a < 0$: $a = -8$. Del período sale $k$:
+
+$$
+\begin{aligned}
+k &= \frac{2\pi}{3}
+\end{aligned}
+$$
+
+Comprobación: en $t = 0.75$ da $-8\operatorname{sen} \frac{\pi}{2} = -8$, como en la gráfica. El modelo, en centímetros y segundos:
+
+$$
+\begin{aligned}
+y &= -8\operatorname{sen} \frac{2\pi}{3}t
+\end{aligned}
+$$
+
+**(c)** Se pone $t = 2.5$ en el modelo:
+
+$$
+\begin{aligned}
+-8\operatorname{sen}\left(\frac{2\pi}{3} \cdot 2.5\right) &= -8\operatorname{sen} \frac{5\pi}{3} \\[6pt]
+&= -8 \cdot \left(-\frac{\sqrt{3}}{2}\right) \\[6pt]
+&= 4\sqrt{3} \\
+&\approx 6.928
+\end{aligned}
+$$
+
+La posición es positiva: está del lado de la ventana.
+:::
+
+## Escribir el modelo {#sec-escribir}
+
+El orden es el de la [sección 2 de la página de conceptos](l16_concept_movimiento_armonico.qmd#c2-modelo): la amplitud, después $k$, después el
+comienzo ([seno o coseno, y el signo de $a$](l16_concept_movimiento_armonico.qmd#c2-inicio)), y al final una comprobación.
+
+#### Ejercicio 4 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Una pesa en un resorte está en movimiento armónico simple, con amplitud 12 cm y frecuencia 5 Hz. En $t = 0$ está en la posición de reposo, y
+sube. Escribe su modelo, con $y$ en centímetros y $t$ en segundos.
+
+::: {.guiado}
+En decimales, el período es [$0.2$]{.casilla} s y $k =$ [$10\pi \approx 31.42$]{.casilla}
+
+::: {.paso}
+El modelo es
+
+- [$y = 12\operatorname{sen} 10\pi t$]{.correcta}
+
+- $y = -12\operatorname{sen} 10\pi t$
+
+  Con $a < 0$ la pesa sale de la posición de reposo hacia abajo, y esta sube.
+
+- $y = 12\operatorname{sen} \frac{2\pi}{5}t$
+
+  Aquí $k$ es $2\pi$ por el período. Tiene que ser $2\pi$ entre el período, que es $2\pi$ por la frecuencia.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $y = 12\operatorname{sen} 10\pi t$
+
+**Amplitud.** Es 12 cm.
+
+**El período.** Es 1 entre la frecuencia:
+
+$$
+\begin{aligned}
+\frac{1}{5} &= 0.2
+\end{aligned}
+$$
+
+**El número $k$.** Es $2\pi$ por la frecuencia:
+
+$$
+\begin{aligned}
+k &= 2\pi \cdot 5 \\
+&= 10\pi \\
+&\approx 31.42
+\end{aligned}
+$$
+
+**El comienzo.** En $t = 0$ está en la posición de reposo: la función es el seno, que allí vale 0. Después sube, y por eso $a$ es positiva:
+$a = 12$.
+
+**Comprobación.** En $t = 0$ el modelo da 0. Un cuarto del período después, en $t = 0.05$, da $12\operatorname{sen} \frac{\pi}{2} = 12$: la
+pesa subió hasta su extremo.
+
+El modelo, con $y$ en centímetros y $t$ en segundos:
+
+$$
+\begin{aligned}
+y &= 12\operatorname{sen} 10\pi t
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Multiplicar $2\pi$ por el período, en vez de dividirlo:
+
+$$
+\begin{aligned}
+\frac{2\pi}{0.2} &= \frac{2\pi}{5} && \text{Incorrecto: con esa } k \text{ cada ciclo tarda } 5 \text{ s, no } 0.2 \text{ s}
+\end{aligned}
+$$
+
+Ese número sale de multiplicar: $2\pi \cdot 0.2 = \frac{2\pi}{5}$.
+
+Bien hecho:
+
+$$
+\begin{aligned}
+\frac{2\pi}{0.2} &= 10\pi
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Una pesa en un resorte está en movimiento armónico simple, con amplitud 0.8 m y período 5 s. En $t = 0$ está en el punto más bajo. Escribe su
+modelo, con $y$ en metros y $t$ en segundos.
+
+::: {.guiado}
+En decimales, la frecuencia es [$0.2$]{.casilla} Hz y $k =$ [$\frac{2\pi}{5} \approx 1.257$]{.casilla}
+
+::: {.paso}
+El modelo es
+
+- $y = 0.8\cos \frac{2\pi}{5}t$
+
+  Con $a > 0$ la pesa empieza en el punto más alto, y esta empieza en el más bajo.
+
+- $y = -0.8\cos 10\pi t$
+
+  Aquí $k$ es $2\pi$ por el período. Tiene que ser $2\pi$ entre el período, que es $2\pi$ por la frecuencia.
+
+- [$y = -0.8\cos \frac{2\pi}{5}t$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $y = -0.8\cos \frac{2\pi}{5}t$
+
+**Amplitud.** Es 0.8 m.
+
+**La frecuencia.** Es 1 entre el período:
+
+$$
+\begin{aligned}
+\frac{1}{5} &= 0.2
+\end{aligned}
+$$
+
+**El número $k$.** Es $2\pi$ entre el período:
+
+$$
+\begin{aligned}
+k &= \frac{2\pi}{5} \\[6pt]
+&\approx 1.257
+\end{aligned}
+$$
+
+**El comienzo.** En $t = 0$ está en un extremo: la función es el coseno, que allí vale 1. Es el extremo de abajo, y por eso $a$ es negativa:
+$a = -0.8$.
+
+**Comprobación.** En $t = 0$ el modelo da $-0.8$. Medio período después, en $t = 2.5$, da $-0.8\cos \pi = 0.8$: la pesa está en el otro
+extremo.
+
+El modelo, con $y$ en metros y $t$ en segundos:
+
+$$
+\begin{aligned}
+y &= -0.8\cos \frac{2\pi}{5}t
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Una pesa en un resorte está en movimiento armónico simple, con amplitud 3 mm y frecuencia 2.5 Hz. En $t = 0$ está en la posición de reposo, y
+baja. Escribe su modelo, con $y$ en milímetros y $t$ en segundos.
+
+::: {.guiado}
+En decimales, el período es [$0.4$]{.casilla} s y $k =$ [$5\pi \approx 15.71$]{.casilla}
+
+::: {.paso}
+El modelo es
+
+- $y = 3\operatorname{sen} 5\pi t$
+
+  Con $a > 0$ la pesa sale de la posición de reposo hacia arriba, y esta baja.
+
+- [$y = -3\operatorname{sen} 5\pi t$]{.correcta}
+
+- $y = -3\operatorname{sen} \frac{4\pi}{5}t$
+
+  Aquí $k$ es $2\pi$ por el período. Tiene que ser $2\pi$ entre el período, que es $2\pi$ por la frecuencia.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $y = -3\operatorname{sen} 5\pi t$
+
+**Amplitud.** Es 3 mm.
+
+**El período.** Es 1 entre la frecuencia:
+
+$$
+\begin{aligned}
+\frac{1}{2.5} &= 0.4
+\end{aligned}
+$$
+
+**El número $k$.** Es $2\pi$ por la frecuencia:
+
+$$
+\begin{aligned}
+k &= 2\pi \cdot 2.5 \\
+&= 5\pi \\
+&\approx 15.71
+\end{aligned}
+$$
+
+**El comienzo.** En $t = 0$ está en la posición de reposo: la función es el seno, que allí vale 0. Después baja, y por eso $a$ es negativa:
+$a = -3$.
+
+**Comprobación.** En $t = 0$ el modelo da 0. Un cuarto del período después, en $t = 0.1$, da $-3\operatorname{sen} \frac{\pi}{2} = -3$: la
+pesa bajó hasta su extremo.
+
+El modelo, con $y$ en milímetros y $t$ en segundos:
+
+$$
+\begin{aligned}
+y &= -3\operatorname{sen} 5\pi t
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 5 (Intermedio)
+
+La aguja de una máquina de coser sube y baja en movimiento armónico simple. De su punto más bajo al más alto hay 3 cm. La máquina da 900
+puntadas por minuto, y cada puntada es un ciclo de la aguja. En $t = 0$ la aguja está en el punto más alto.
+
+**(a)** Escribe su posición $y$, en centímetros desde el punto medio, con $t$ en segundos.
+
+**(b)** Da los cinco puntos del primer ciclo y dibújalo.
+
+**(c)** ¿Dónde está la aguja en el segundo 0.02? ¿Cuántas veces pasa por el punto medio en cada segundo?
+
+**(d)** La máquina baja a 600 puntadas por minuto, y $t$ se cuenta de nuevo desde un momento en que la aguja está en el punto más alto. ¿Qué
+cambia en el modelo?
+
+::: {.solucion}
+**Respuesta:** (a) $y = 1.5\cos 30\pi t$. (b) $(0, 1.5)$, $\left(\frac{1}{60}, 0\right)$, $\left(\frac{1}{30}, -1.5\right)$,
+$\left(\frac{1}{20}, 0\right)$ y $\left(\frac{1}{15}, 1.5\right)$. (c) Su posición es $-0.4635$ cm, aproximadamente, debajo del punto medio;
+pasa por él $30$ veces en cada segundo. (d) Solo cambia $k$, que ahora es $20\pi$.
+
+**(a)** La amplitud es la mitad de la distancia entre los extremos:
+
+$$
+\begin{aligned}
+\frac{3}{2} &= 1.5
+\end{aligned}
+$$
+
+Como $t$ está en segundos, $k$ sale de los ciclos por segundo. Las puntadas por minuto se dividen entre 60:
+
+$$
+\begin{aligned}
+\frac{900}{60} &= 15
+\end{aligned}
+$$
+
+La frecuencia es 15 Hz. Entonces:
+
+$$
+\begin{aligned}
+k &= 2\pi \cdot 15 \\
+&= 30\pi
+\end{aligned}
+$$
+
+Empieza en el extremo de arriba, así que la función es el coseno con $a > 0$: $a = 1.5$.
+
+Comprobación: en $t = 0$ el modelo da $1.5$, y medio período después, en $t = \frac{1}{30}$, da $1.5\cos \pi = -1.5$, el punto más bajo. El
+modelo, en centímetros y segundos:
+
+$$
+\begin{aligned}
+y &= 1.5\cos 30\pi t
+\end{aligned}
+$$
+
+**(b)** El período es $\frac{1}{15}$ s, y los cinco puntos están separados por un cuarto del período:
+
+$$
+\begin{aligned}
+\frac{1}{4} \cdot \frac{1}{15} &= \frac{1}{60}
+\end{aligned}
+$$
+
+| $t$ | $0$ | $\frac{1}{60}$ | $\frac{1}{30}$ | $\frac{1}{20}$ | $\frac{1}{15}$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| $y$ | $1.5$ | $0$ | $-1.5$ | $0$ | $1.5$ |
+
+![El primer ciclo de la aguja: $y = 1.5\cos 30\pi t$.](assets/l16_exercises_ej5.svg){#fig-l16-ej5 width="100%" fig-alt="Una curva azul desde t = 0 hasta t = 1/15 de segundo, con cinco puntos negros: (0, 1.5), (1/60, 0), (1/30, -1.5), (1/20, 0) y (1/15, 1.5)."}
+
+**(c)** Con la calculadora en modo de radianes:
+
+$$
+\begin{aligned}
+1.5\cos\left(30\pi \cdot 0.02\right) &= 1.5\cos\left(0.6\pi\right) \\
+&\approx -0.4635
+\end{aligned}
+$$
+
+La posición es negativa: la aguja está debajo del punto medio. En cada ciclo pasa por él dos veces, una al bajar y otra al subir:
+
+$$
+\begin{aligned}
+2 \cdot 15 &= 30
+\end{aligned}
+$$
+
+**(d)** Los extremos y el comienzo son los mismos: no cambian la amplitud, la función ni el signo. La frecuencia sí cambia:
+
+$$
+\begin{aligned}
+\frac{600}{60} &= 10
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+k &= 2\pi \cdot 10 \\
+&= 20\pi
+\end{aligned}
+$$
+
+Cada ciclo tarda ahora más, $\frac{1}{10} = 0.1$ s. El modelo es $y = 1.5\cos 20\pi t$.
+:::
+
+::: {.error-comun}
+En la parte (c), usar la calculadora en modo de grados:
+
+$$
+\begin{aligned}
+1.5\cos\left(0.6\pi\right) &\approx 1.499 && \text{Incorrecto: la calculadora está en modo de grados}
+\end{aligned}
+$$
+
+Ese número pone la aguja casi en el punto más alto, y en el segundo 0.02 ya pasó el punto medio y sigue bajando. Aquí $kt$ es un número real, y
+la calculadora va [en modo de radianes](l12_concept_funciones_trig_reales.qmd#c3-calculadora).
+:::
+
+#### Ejercicio 6 (Avanzado)
+
+Dos hamacas empiezan a la vez, cada una en su extremo del lado del patio. No se toma en cuenta la fricción. Sus períodos son 2.4 y 3 segundos.
+
+**(a)** Halla la frecuencia de cada una, y cuántos ciclos hace en un minuto.
+
+**(b)** ¿En qué segundo están las dos otra vez en ese extremo, por primera vez? ¿Cuántos ciclos ha hecho cada una?
+
+**(c)** Resta las frecuencias, y divide 1 entre el resultado. ¿Qué dice ese número?
+
+**(d)** En otra pareja los períodos son 2.4 y 4 segundos. Halla los dos números, el de (b) y el de (c). ¿Coinciden los dos en la primera pareja?
+¿Y en esta? Explica. En esta pareja, ¿dónde están las hamacas en el segundo de (c)?
+
+::: {.solucion title="Pista"}
+Para la parte (b): ¿en qué segundos ha hecho ciclos completos la primera? ¿Y la segunda?
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+- **(a)** $\frac{5}{12}$ y $\frac{1}{3}$ Hz; $25$ y $20$ ciclos en un minuto.
+
+- **(b)** En el segundo $12$; una ha hecho $5$ ciclos y la otra $4$.
+
+- **(c)** La resta es $\frac{1}{12}$ y el número es $12$: los segundos que tarda la más rápida en adelantarse un ciclo completo.
+
+- **(d)** El de (b) es $12$ y el de (c) es $6$. En la primera pareja coinciden; en esta, no. En el segundo 6 las dos están en el otro extremo.
+
+**(a)** La frecuencia es 1 entre el período, y en un minuto hay 60 segundos:
+
+$$
+\begin{aligned}
+\frac{1}{2.4} &= \frac{5}{12}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+60 \cdot \frac{5}{12} &= 25
+\end{aligned}
+$$
+
+La de la segunda es $\frac{1}{3}$:
+
+$$
+\begin{aligned}
+60 \cdot \frac{1}{3} &= 20
+\end{aligned}
+$$
+
+**(b)** Una hamaca está en el extremo del patio cuando ha hecho un número entero de ciclos. La primera, en los segundos 2.4, 4.8, 7.2, 9.6 y 12;
+la segunda, en los segundos 3, 6, 9 y 12. El primero que está en las dos listas es 12:
+
+$$
+\begin{aligned}
+\frac{12}{2.4} &= 5
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{12}{3} &= 4
+\end{aligned}
+$$
+
+Un error común es multiplicar los períodos: $2.4 \cdot 3 = 7.2$. En ese segundo la primera ha hecho 3 ciclos, pero la segunda ha hecho 2.4, y no
+está en su extremo.
+
+**(c)** La resta de las frecuencias es lo que la primera se adelanta en cada segundo, en ciclos:
+
+$$
+\begin{aligned}
+\frac{5}{12} - \frac{1}{3} &= \frac{1}{12}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{1}{1/12} &= 12
+\end{aligned}
+$$
+
+En cada segundo la más rápida se adelanta $\frac{1}{12}$ de ciclo, así que tarda 12 segundos en adelantarse un ciclo completo. Entonces las dos
+van juntas otra vez: en la misma parte de su ciclo.
+
+**(d)** Para (b), la primera hace ciclos completos en los segundos 2.4, 4.8, 7.2, 9.6 y 12, y la segunda en 4, 8 y 12: el número es otra vez 12.
+Para (c):
+
+$$
+\begin{aligned}
+\frac{5}{12} - \frac{1}{4} &= \frac{1}{6}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{1}{1/6} &= 6
+\end{aligned}
+$$
+
+El número de (c) dice cuándo la más rápida se ha adelantado un ciclo completo. En ese segundo van juntas, pero el número no dice en qué lugar. En
+la primera pareja, cada una ha hecho entonces ciclos completos (5 y 4), y están en el extremo del patio: por eso coincide con (b). En esta
+pareja, los ciclos de cada una en el segundo 6 son:
+
+$$
+\begin{aligned}
+\frac{6}{2.4} &= 2.5
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{6}{4} &= 1.5
+\end{aligned}
+$$
+
+A las dos les sobra medio ciclo: están juntas, en el extremo opuesto al patio.
+:::
+
+## Otro centro, otro comienzo {#sec-centro}
+
+Aquí la posición de reposo es $y = c$, como en la [sección 3 de la página de conceptos](l16_concept_movimiento_armonico.qmd#c3-centro). Cuando el
+extremo que se conoce no está en $t = 0$, [entra el desfase](l16_concept_movimiento_armonico.qmd#c3-desfase).
+
+#### Ejercicio 7 (Intermedio)
+
+Un muelle flotante sube y baja con las olas en movimiento armónico simple. Su altura menor sobre el fondo es 4.2 m, la mayor es 5 m, y cada ciclo
+tarda 6 segundos. En $t = 0$ está en su altura mayor.
+
+**(a)** Escribe su altura $y$ sobre el fondo, en metros, con $t$ en segundos. ¿Qué dice la línea central sobre el muelle?
+
+**(b)** ¿Cuál es su frecuencia? ¿Cuántas olas pasan en un minuto, si cada ola es un ciclo del muelle?
+
+**(c)** Halla su altura en el segundo 4.
+
+**(d)** Más tarde las olas son otras: el muelle va entre las mismas dos alturas, pero cada ciclo tarda 4 segundos, y $t$ se cuenta de nuevo desde
+un momento en que el muelle está en su altura mayor. ¿Qué números del modelo cambian, y cuáles no? ¿Cuántas olas pasan ahora en un minuto?
+
+::: {.solucion}
+**Respuesta:**
+
+- **(a)** $y = 0.4\cos \frac{\pi}{3}t + 4.6$; la línea central, $y = 4.6$, es la altura del muelle con el agua en calma.
+
+- **(b)** $\frac{1}{6}$ Hz; $10$ olas en un minuto.
+
+- **(c)** $4.4$ m.
+
+- **(d)** Solo cambia $k$, que ahora es $\frac{\pi}{2}$; la amplitud y $c$ no cambian. Pasan $15$ olas en un minuto.
+
+**(a)** La línea central está a la mitad entre las dos alturas, y la amplitud es la mitad de lo que las separa:
+
+$$
+\begin{aligned}
+\frac{5 + 4.2}{2} &= 4.6
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{5 - 4.2}{2} &= 0.4
+\end{aligned}
+$$
+
+Del período sale $k$:
+
+$$
+\begin{aligned}
+k &= \frac{2\pi}{6} \\[6pt]
+&= \frac{\pi}{3}
+\end{aligned}
+$$
+
+Empieza en el extremo de arriba: coseno con $a > 0$. El modelo es $y = 0.4\cos \frac{\pi}{3}t + 4.6$. En $t = 0$ da $0.4 + 4.6 = 5$, la altura
+mayor. En $t = 3$, medio período después, da $-0.4 + 4.6 = 4.2$, la altura menor.
+
+Hay dos errores comunes con la amplitud. Uno es tomar lo que separa las dos alturas, que es el doble. El otro es tomar la altura mayor, 5, que se
+mide desde el fondo y no desde la línea central.
+
+**(b)** La frecuencia es 1 entre el período, $\frac{1}{6}$ Hz. En un minuto:
+
+$$
+\begin{aligned}
+60 \cdot \frac{1}{6} &= 10
+\end{aligned}
+$$
+
+**(c)** Se pone $t = 4$ en el modelo:
+
+$$
+\begin{aligned}
+0.4\cos\left(\frac{\pi}{3} \cdot 4\right) + 4.6 &= 0.4 \cdot \left(-\frac{1}{2}\right) + 4.6 \\[6pt]
+&= 4.4
+\end{aligned}
+$$
+
+Está debajo de la línea central, y sube: su altura menor fue en $t = 3$, y la próxima mayor es en $t = 6$.
+
+**(d)** Las dos alturas son las mismas, así que $c$ y la amplitud no cambian. Empieza otra vez en el extremo de arriba, y la función y el signo son
+los mismos. Solo cambia $k$:
+
+$$
+\begin{aligned}
+k &= \frac{2\pi}{4} \\[6pt]
+&= \frac{\pi}{2}
+\end{aligned}
+$$
+
+En un minuto:
+
+$$
+\begin{aligned}
+\frac{60}{4} &= 15
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 8 (Intermedio)
+
+La temperatura de una habitación sube y baja mientras el acondicionador de aire se detiene y arranca, y un movimiento armónico simple le sirve de
+modelo. La temperatura menor es 22 grados Celsius y la mayor es 26&nbsp;grados Celsius. En el minuto 5 está en la mayor, y el primer mínimo después de
+ese momento es en el minuto&nbsp;17.
+
+**(a)** Escribe la temperatura $y$, en grados Celsius, con un coseno y $a > 0$; $t$ está en minutos. ¿Cuántos ciclos hay en una hora?
+
+**(b)** Escríbela con un seno y $a > 0$.
+
+**(c)** ¿En qué minutos de la primera media hora, desde $t = 0$ hasta $t = 30$, está en 25 grados Celsius?
+
+::: {.solucion}
+**Respuesta:**
+
+- **(a)** $y = 2\cos \frac{\pi}{12}(t - 5) + 24$; hay $2.5$ ciclos en una hora.
+
+- **(b)** $y = 2\operatorname{sen} \frac{\pi}{12}(t + 1) + 24$.
+
+- **(c)** En los minutos 1, 9 y 25.
+
+**(a)** La línea central y la amplitud, en grados Celsius:
+
+$$
+\begin{aligned}
+\frac{26 + 22}{2} &= 24
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{26 - 22}{2} &= 2
+\end{aligned}
+$$
+
+Del máximo al mínimo que le sigue hay medio período: $17 - 5 = 12$ minutos. El período es el doble, 24&nbsp;minutos. Un error común es tomar esos
+12 minutos por el período. Entonces:
+
+$$
+\begin{aligned}
+k &= \frac{2\pi}{24} \\[6pt]
+&= \frac{\pi}{12}
+\end{aligned}
+$$
+
+El coseno con $a > 0$ empieza su ciclo en un máximo, y hay uno en el minuto 5: $b = 5$. El modelo es $y = 2\cos \frac{\pi}{12}(t - 5) + 24$.
+Comprobación, en grados Celsius: en el minuto 5 da $2\cos 0 + 24 = 26$, y en el minuto 17, $2\cos \pi + 24 = 22$.
+
+La frecuencia es $\frac{1}{24}$ de ciclo por minuto, y en una hora:
+
+$$
+\begin{aligned}
+60 \cdot \frac{1}{24} &= 2.5
+\end{aligned}
+$$
+
+**(b)** El seno con $a > 0$ empieza su ciclo en la línea central, al subir. Eso ocurre un cuarto del período antes de un máximo, y un cuarto de
+24 minutos son 6 minutos:
+
+$$
+\begin{aligned}
+5 - 6 &= -1
+\end{aligned}
+$$
+
+Con $b = -1$, el modelo da la misma función que el de (a):
+
+$$
+\begin{aligned}
+y &= 2\operatorname{sen} \frac{\pi}{12}(t + 1) + 24
+\end{aligned}
+$$
+
+En (a) y en (b), otra $b$ que esté a un número entero de períodos de esta da la misma función, y también es correcta: por ejemplo, $b = 29$
+en (a) o $b = 23$ en (b).
+
+**(c)** Se busca $t$ con $y = 25$ grados Celsius:
+
+$$
+\begin{aligned}
+2\cos \frac{\pi}{12}(t - 5) + 24 &= 25 \\[6pt]
+2\cos \frac{\pi}{12}(t - 5) &= 1 \\[6pt]
+\cos \frac{\pi}{12}(t - 5) &= \frac{1}{2}
+\end{aligned}
+$$
+
+El [coseno inverso](l15_concept_funciones_trig_inversas.qmd#c2-coseno) da un número con ese coseno:
+
+$$
+\begin{aligned}
+\cos^{-1} \frac{1}{2} &= \frac{\pi}{3}
+\end{aligned}
+$$
+
+De él sale un minuto:
+
+$$
+\begin{aligned}
+\frac{\pi}{12}(t - 5) &= \frac{\pi}{3} \\[6pt]
+t - 5 &= 4 \\
+t &= 9
+\end{aligned}
+$$
+
+El [opuesto](l15_concept_funciones_trig_inversas.qmd#c4-otro), $-\frac{\pi}{3}$, tiene el mismo coseno, y de él sale otro:
+
+$$
+\begin{aligned}
+\frac{\pi}{12}(t - 5) &= -\frac{\pi}{3} \\[6pt]
+t - 5 &= -4 \\
+t &= 1
+\end{aligned}
+$$
+
+Un período después, todo se repite. El minuto 1 se repite en $1 + 24 = 25$, que cae en la primera media hora. El minuto 9 se repite en
+$9 + 24 = 33$, que ya no cae. Un período antes, los dos darían un tiempo negativo. Un error común es dar solo el minuto 9, el del coseno inverso.
+
+![La temperatura en la primera media hora. El eje vertical empieza en 21 grados Celsius.](assets/l16_exercises_ej8.svg){#fig-l16-ej8 width="100%" fig-alt="Una curva azul entre los minutos 0 y 30, con su máximo de 26 grados Celsius en el minuto 5 y su mínimo de 22 grados Celsius en el minuto 17. Una recta gris discontinua marca la línea central, 24 grados Celsius. Una recta anaranjada discontinua, a 25 grados Celsius, corta la curva en tres puntos negros, en los minutos 1, 9 y 25."}
+:::
+
+## Movimiento amortiguado {#sec-amortiguado}
+
+En un [movimiento armónico amortiguado](l16_concept_movimiento_armonico.qmd#c4-amortiguado), $y = ae^{-rt}\cos kt$ o
+$y = ae^{-rt}\operatorname{sen} kt$, la amplitud en el tiempo $t$ es $|a|e^{-rt}$. La
+[sección 4 de la página de conceptos](l16_concept_movimiento_armonico.qmd#c4-constante) halla la constante de amortiguamiento desde dos
+amplitudes.
+
+#### Ejercicio 9 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Un movimiento amortiguado tiene el modelo $y = 20e^{-0.2t}\cos 4\pi t$, con $y$ en centímetros y $t$ en segundos. Halla la amplitud inicial, el
+período, la amplitud en $t = 1.25$ y la posición en $t = 1.25$.
+
+::: {.guiado}
+En decimales, la amplitud inicial es [$20$]{.casilla} cm, el período es [$0.5$]{.casilla} s y la amplitud en $t = 1.25$ es [$20e^{-0.25} \approx 15.58$]{.casilla} cm
+
+::: {.paso}
+La posición en $t = 1.25$ es, redondeada,
+
+- $15.58$ cm
+
+  Esa es la amplitud. Falta el coseno, que en ese momento es $-1$.
+
+- $-20$ cm
+
+  Esa sería la posición del movimiento simple. Falta el factor $e^{-0.2t}$.
+
+- [$-15.58$ cm]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** la amplitud inicial es $20$ cm, el período es $0.5$ s, la amplitud en $t = 1.25$ es $20e^{-0.25} \approx 15.58$ cm y la posición
+es $-20e^{-0.25} \approx -15.58$ cm.
+
+**Amplitud inicial.** En $t = 0$ el factor es $e^{0} = 1$, y queda $|20| = 20$.
+
+**Período.** Aquí $k = 4\pi$:
+
+$$
+\begin{aligned}
+\frac{2\pi}{k} &= \frac{2\pi}{4\pi} \\[6pt]
+&= 0.5
+\end{aligned}
+$$
+
+**Amplitud en $t = 1.25$.**
+
+$$
+\begin{aligned}
+20e^{-0.2 \cdot 1.25} &= 20e^{-0.25} \\
+&\approx 15.58
+\end{aligned}
+$$
+
+**Posición en $t = 1.25$.** Dentro del coseno queda $4\pi \cdot 1.25 = 5\pi$, y $\cos 5\pi = -1$:
+
+$$
+\begin{aligned}
+y &= 20e^{-0.2 \cdot 1.25}\cos\left(4\pi \cdot 1.25\right) \\
+&= -20e^{-0.25} \\
+&\approx -15.58
+\end{aligned}
+$$
+
+Como $a$ es positiva y el coseno es $-1$, la posición es el opuesto de la amplitud: el punto está en la curva de abajo.
+
+![El movimiento $y = 20e^{-0.2t}\cos 4\pi t$ entre sus dos curvas.](assets/l16_exercises_ej9.svg){#fig-l16-ej9 width="100%" fig-alt="Una curva roja que va y viene entre dos curvas azules discontinuas, que empiezan en 20 y en -20 centímetros y se acercan al eje del tiempo. Un punto negro, (1.25, -15.58), está en la curva azul de abajo."}
+:::
+
+::: {.error-comun}
+Dar la amplitud como la posición:
+
+$$
+\begin{aligned}
+20e^{-0.25}\cos 5\pi &= 20e^{-0.25} && \text{Incorrecto: } {\cos 5\pi} \text{ es } {-1} \text{, no } 1
+\end{aligned}
+$$
+
+La amplitud dice hasta dónde puede llegar en ese momento. La posición dice dónde está, y lleva el signo del coseno:
+
+$$
+\begin{aligned}
+20e^{-0.25}\cos 5\pi &= -20e^{-0.25} \\
+&\approx -15.58
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Un movimiento amortiguado tiene el modelo $y = 9e^{-0.5t}\operatorname{sen} \pi t$, con $y$ en centímetros y $t$ en segundos. Halla la amplitud
+inicial, el período, la amplitud en $t = 2.5$ y la posición en $t = 2.5$.
+
+::: {.guiado}
+En decimales, la amplitud inicial es [$9$]{.casilla} cm, el período es [$2$]{.casilla} s y la amplitud en $t = 2.5$ es [$9e^{-1.25} \approx 2.579$]{.casilla} cm
+
+::: {.paso}
+La posición en $t = 2.5$ es, redondeada,
+
+- [$2.579$ cm]{.correcta}
+
+- $-2.579$ cm
+
+  El seno en ese momento es $1$, no $-1$: dentro queda $2.5\pi$.
+
+- $9$ cm
+
+  Esa sería la posición del movimiento simple. Falta el factor $e^{-0.5t}$.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** la amplitud inicial es $9$&nbsp;cm, el período es $2$&nbsp;s, la amplitud en $t = 2.5$ es $9e^{-1.25} \approx 2.579$&nbsp;cm y
+la posición es la misma, $9e^{-1.25} \approx 2.579$&nbsp;cm.
+
+**Amplitud inicial.** En $t = 0$ el factor es $e^{0} = 1$, y queda $|9| = 9$.
+
+**Período.** Aquí $k = \pi$:
+
+$$
+\begin{aligned}
+\frac{2\pi}{k} &= \frac{2\pi}{\pi} \\[6pt]
+&= 2
+\end{aligned}
+$$
+
+**Amplitud en $t = 2.5$.**
+
+$$
+\begin{aligned}
+9e^{-0.5 \cdot 2.5} &= 9e^{-1.25} \\
+&\approx 2.579
+\end{aligned}
+$$
+
+**Posición en $t = 2.5$.** Dentro del seno queda $2.5\pi$, y $\operatorname{sen} 2.5\pi = 1$:
+
+$$
+\begin{aligned}
+y &= 9e^{-0.5 \cdot 2.5}\operatorname{sen}\left(\pi \cdot 2.5\right) \\
+&= 9e^{-1.25} \\
+&\approx 2.579
+\end{aligned}
+$$
+
+Como $a$ es positiva y el seno es $1$, la posición es la amplitud: el punto está en la curva de arriba.
+
+![El movimiento $y = 9e^{-0.5t}\operatorname{sen} \pi t$ entre sus dos curvas.](assets/l16_exercises_ej9_v2.svg){#fig-l16-ej9-v2 width="100%" fig-alt="Una curva roja que empieza en 0 y va y viene entre dos curvas azules discontinuas, que empiezan en 9 y en -9 centímetros y se acercan al eje del tiempo. Un punto negro, (2.5, 2.579), está en la curva azul de arriba."}
+:::
+::::
+
+:::: {.variante}
+Un movimiento amortiguado tiene el modelo $y = -15e^{-0.1t}\cos \frac{\pi}{3}t$, con $y$ en centímetros y $t$ en segundos. Halla la amplitud
+inicial, el período, la amplitud en $t = 3$ y la posición en $t = 3$.
+
+::: {.guiado}
+En decimales, la amplitud inicial es [$15$]{.casilla} cm, el período es [$6$]{.casilla} s y la amplitud en $t = 3$ es [$15e^{-0.3} \approx 11.11$]{.casilla} cm
+
+::: {.paso}
+La posición en $t = 3$ es, redondeada,
+
+- $-11.11$ cm
+
+  El coseno en ese momento es $-1$, y también $a$ es negativa: el producto es positivo.
+
+- [$11.11$ cm]{.correcta}
+
+- $15$ cm
+
+  Esa sería la posición del movimiento simple. Falta el factor $e^{-0.1t}$.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** la amplitud inicial es $15$&nbsp;cm, el período es $6$&nbsp;s, la amplitud en $t = 3$ es $15e^{-0.3} \approx 11.11$&nbsp;cm y
+la posición es la misma, $15e^{-0.3} \approx 11.11$&nbsp;cm.
+
+**Amplitud inicial.** En $t = 0$ el factor es $e^{0} = 1$, y queda $|{-15}| = 15$.
+
+**Período.** Aquí $k = \frac{\pi}{3}$:
+
+$$
+\begin{aligned}
+\frac{2\pi}{k} &= \frac{2\pi}{\pi/3} \\[6pt]
+&= 6
+\end{aligned}
+$$
+
+**Amplitud en $t = 3$.**
+
+$$
+\begin{aligned}
+15e^{-0.1 \cdot 3} &= 15e^{-0.3} \\
+&\approx 11.11
+\end{aligned}
+$$
+
+**Posición en $t = 3$.** Dentro del coseno queda $\pi$, y $\cos \pi = -1$:
+
+$$
+\begin{aligned}
+y &= -15e^{-0.1 \cdot 3}\cos\left(\frac{\pi}{3} \cdot 3\right) \\[6pt]
+&= 15e^{-0.3} \\
+&\approx 11.11
+\end{aligned}
+$$
+
+Aquí $a$ es negativa y el coseno es $-1$, así que la posición es la amplitud: el punto está en la curva de arriba.
+
+![El movimiento $y = -15e^{-0.1t}\cos \frac{\pi}{3}t$ entre sus dos curvas.](assets/l16_exercises_ej9_v3.svg){#fig-l16-ej9-v3 width="100%" fig-alt="Una curva roja que empieza en -15 y va y viene entre dos curvas azules discontinuas, que empiezan en 15 y en -15 centímetros y se acercan al eje del tiempo. Un punto negro, (3, 11.11), está en la curva azul de arriba."}
+:::
+::::
+:::::
+
+#### Ejercicio 10 (Intermedio)
+
+Alguien salta sobre un puente colgante, y después el puente sube y baja en movimiento amortiguado. Su amplitud inicial es 5 cm, y 8 segundos
+después es 2 cm. Su frecuencia es 1.5 Hz.
+
+**(a)** Halla la constante de amortiguamiento.
+
+**(b)** Escribe el modelo, con $y$ en centímetros y $t$ en segundos, si en $t = 0$ el puente pasa por la posición de reposo, hacia abajo.
+
+**(c)** Sin usar $r$, ¿cuál es la amplitud en el segundo 16?
+
+**(d)** ¿Desde qué segundo es la amplitud menor que 0.1 cm, un milímetro?
+
+::: {.solucion title="Pista"}
+Para la parte (d): divide entre la amplitud inicial antes de tomar $\ln$.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $r = -\frac{\ln(2/5)}{8} \approx 0.1145$. (b) $y = -5e^{-0.1145t}\operatorname{sen} 3\pi t$. (c) $0.8$ cm. (d) Desde el
+segundo $34.16$, aproximadamente.
+
+**(a)** La amplitud en el tiempo $t$ es $5e^{-rt}$, y en $t = 8$ es 2:
+
+$$
+\begin{aligned}
+5e^{-8r} &= 2 \\
+e^{-8r} &= \frac{2}{5} && \text{la amplitud de después entre la primera} \\[6pt]
+-8r &= \ln \frac{2}{5} && {\ln}\text{ de los dos lados} \\[6pt]
+r &= -\frac{\ln(2/5)}{8} \\[6pt]
+r &\approx 0.1145
+\end{aligned}
+$$
+
+La constante es positiva, como tiene que ser: $\ln \frac{2}{5}$ es negativo, y el signo menos lo cambia. Un error común es olvidar la división
+entre 8: $-\ln \frac{2}{5}$ es $8r$, no $r$.
+
+**(b)** De la frecuencia sale $k$:
+
+$$
+\begin{aligned}
+k &= 2\pi \cdot 1.5 \\
+&= 3\pi
+\end{aligned}
+$$
+
+Empieza en la posición de reposo, hacia abajo: seno, con $a < 0$. La amplitud inicial es 5, así que $a = -5$.
+
+Comprobación: en $t = 0$ el modelo da 0, y justo después el seno es positivo, así que $y$ es negativa: el puente baja. El modelo, en
+centímetros y segundos:
+
+$$
+\begin{aligned}
+y &= -5e^{-0.1145t}\operatorname{sen} 3\pi t
+\end{aligned}
+$$
+
+**(c)** En 8 segundos la amplitud se multiplica por $\frac{2}{5}$. El segundo 16 es el doble de ese tiempo, así que se multiplica dos veces:
+
+$$
+\begin{aligned}
+5 \cdot \left(\frac{2}{5}\right)^{2} &= 5 \cdot \frac{4}{25} \\[6pt]
+&= 0.8
+\end{aligned}
+$$
+
+**(d)** Se busca el segundo en que la amplitud es 0.1. Como la amplitud siempre baja, después de él es menor:
+
+$$
+\begin{aligned}
+5e^{-rt} &= 0.1 \\
+e^{-rt} &= \frac{1}{50} \\[6pt]
+-rt &= \ln \frac{1}{50} \\[6pt]
+t &= -\frac{\ln(1/50)}{r}
+\end{aligned}
+$$
+
+Con la $r$ exacta de (a):
+
+$$
+\begin{aligned}
+\frac{8\ln(1/50)}{\ln(2/5)} &\approx 34.16
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En la parte (c), restar otra vez los 3 cm que la amplitud perdió en los primeros 8 segundos:
+
+$$
+\begin{aligned}
+\text{amplitud} &= 2 - 3 = -1 && \text{Incorrecto: no quedaría nada, y la amplitud nunca es negativa}
+\end{aligned}
+$$
+
+La amplitud no pierde lo mismo en cada tramo de 8 segundos. En cada uno se multiplica por lo mismo, $\frac{2}{5}$:
+
+$$
+\begin{aligned}
+2 \cdot \frac{2}{5} &= 0.8
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 11 (Avanzado)
+
+Sea $f(t) = ae^{-rt}\cos kt$ un movimiento amortiguado.
+
+**(a)** Demuestra que medio período después la posición es la de antes multiplicada por $-e^{-r(\pi/k)}$.
+
+**(b)** Un letrero colgante se mueve así cuando el viento acaba de parar. En $t = 0$ está 40 cm a la derecha de su posición de reposo, y medio
+ciclo después está 36 cm a la izquierda. La derecha es el lado positivo. ¿Por qué número se multiplica la posición en cada medio ciclo? Da las
+primeras cuatro posiciones, una cada medio ciclo, desde $t = 0$. ¿Qué tipo de sucesión es?
+
+**(c)** Ese medio ciclo tarda 1.6 segundos. Halla la constante de amortiguamiento, el período y el factor de un ciclo completo.
+
+::: {.solucion}
+**Respuesta:** (a) La demostración está abajo, con la razón de cada paso. (b) Por $-0.9$; las posiciones son $40$, $-36$, $32.4$ y $-29.16$ centímetros, una sucesión geométrica. (c) $r = -\frac{\ln 0.9}{1.6} \approx 0.06585$; el período es $3.2$ s y
+el factor de un ciclo es $0.81$.
+
+**(a)** El período es $\frac{2\pi}{k}$, así que medio período es $\frac{\pi}{k}$. Se pone $t + \frac{\pi}{k}$ en lugar de $t$:
+
+$$
+\begin{aligned}
+f\left(t + \frac{\pi}{k}\right) &= ae^{-r(t + \pi/k)}\cos\left(k\left(t + \frac{\pi}{k}\right)\right) \\[6pt]
+&= ae^{-r(t + \pi/k)}\cos\left(kt + \pi\right) && k \cdot \tfrac{\pi}{k} = \pi
+\end{aligned}
+$$
+
+Media vuelta después, el coseno es el opuesto:
+
+$$
+\begin{aligned}
+f\left(t + \frac{\pi}{k}\right) &= -ae^{-r(t + \pi/k)}\cos kt \\[6pt]
+&= -ae^{-rt}e^{-r(\pi/k)}\cos kt && \text{ley de exponentes} \\[6pt]
+&= -e^{-r(\pi/k)} \cdot ae^{-rt}\cos kt
+\end{aligned}
+$$
+
+Lo que queda a la derecha del número es $f(t)$. El número no depende de $t$: es el mismo desde cualquier momento. El signo menos sale del coseno.
+Después de un período completo, como en la [sección 4 de la página de conceptos](l16_concept_movimiento_armonico.qmd#c4-ciclo), el coseno es el
+mismo y no hay signo.
+
+**(b)** La posición pasa de $40$ a $-36$:
+
+$$
+\begin{aligned}
+\frac{-36}{40} &= -0.9
+\end{aligned}
+$$
+
+Por la parte (a), en cada medio ciclo se multiplica por ese mismo número:
+
+$$
+\begin{aligned}
+-0.9 \cdot (-36) &= 32.4
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+-0.9 \cdot 32.4 &= -29.16
+\end{aligned}
+$$
+
+Las posiciones son $40$, $-36$, $32.4$ y $-29.16$: una
+[sucesión geométrica](../u02_sucesiones_series/l09_concept_sucesiones_geometricas.qmd#c1-definicion) con razón común $-0.9$. En esa lección la
+razón común se escribe $r$; aquí $r$ es la constante de amortiguamiento. Un error común es usar $0.9$, sin el signo: todas las posiciones
+quedarían a la derecha.
+
+**(c)** Por la parte (a), ese número es $-e^{-r(\pi/k)}$. Medio período es $\frac{\pi}{k} = 1.6$, así que $e^{-1.6r}$ es 0.9:
+
+$$
+\begin{aligned}
+e^{-1.6r} &= 0.9 \\
+-1.6r &= \ln 0.9 \\
+r &= -\frac{\ln 0.9}{1.6} \\[6pt]
+r &\approx 0.06585
+\end{aligned}
+$$
+
+El período es $2 \cdot 1.6 = 3.2$ s. En un ciclo completo hay dos medios ciclos, y el factor es el cuadrado:
+
+$$
+\begin{aligned}
+\left(-0.9\right)^{2} &= 0.81
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 12 (Avanzado)
+
+Cuando se echa fruta en la balanza del mercado, la aguja va y viene antes de detenerse. La lectura $y$, en kilogramos, $t$ segundos después tiene el
+modelo $y = -1.5e^{-0.8t}\cos 2\pi t + 1.5$.
+
+**(a)** ¿Qué lee la balanza en $t = 0$? ¿A qué lectura se acerca, y por qué es ese el peso de la fruta? ¿Cuál es su frecuencia?
+
+**(b)** El vendedor lee la balanza en el segundo 0.5, y cobra 3.00 dólares por cada kilogramo. ¿Es un precio justo?
+
+**(c)** ¿Desde qué segundo es seguro que la lectura está a no más de 0.01 kg del peso?
+
+**(d)** Con 3 kg de fruta y las mismas $r$ y $k$, el vendedor dice: "el doble de fruta, el doble de espera". ¿Tiene razón?
+
+**(e)** Otra balanza tiene $r = 1.6$ y frecuencia 3 Hz. Con la primera fruta, ¿cuál de las dos balanzas se puede leer antes? ¿Cuál de sus dos
+números lo decide?
+
+::: {.solucion title="Pista"}
+Para la parte (c): lo más lejos del peso que puede estar la lectura es la amplitud.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) Lee $0$ kg y se acerca a $1.5$ kg; la frecuencia es $1$ Hz. (b) No: lee unos $2.505$ kg y cobra unos $7.52$ dólares, y lo justo son
+$4.50$ dólares. (c) Desde $t \approx 6.263$ s. (d) No: desde $t \approx 7.130$ s; son solo unos $0.8664$ s más. (e) La otra, desde
+$t \approx 3.132$ s, en la mitad del tiempo; lo decide $r$.
+
+**(a)** En $t = 0$:
+
+$$
+\begin{aligned}
+-1.5e^{0}\cos 0 + 1.5 &= 0
+\end{aligned}
+$$
+
+La amplitud, $1.5e^{-0.8t}$, se acerca a 0 cuando $t$ crece, y queda $c = 1.5$. Esa es la lectura cuando la aguja deja de moverse, y es el peso de
+la fruta. La frecuencia:
+
+$$
+\begin{aligned}
+\frac{k}{2\pi} &= \frac{2\pi}{2\pi} \\[6pt]
+&= 1
+\end{aligned}
+$$
+
+**(b)** En $t = 0.5$ el coseno es $\cos \pi = -1$:
+
+$$
+\begin{aligned}
+-1.5e^{-0.8 \cdot 0.5}\cos\left(2\pi \cdot 0.5\right) + 1.5 &= 1.5e^{-0.4} + 1.5 \\
+&\approx 2.505
+\end{aligned}
+$$
+
+Cobra 3.00 dólares por cada kilogramo de esa lectura:
+
+$$
+\begin{aligned}
+3\left(1.5e^{-0.4} + 1.5\right) &\approx 7.52
+\end{aligned}
+$$
+
+El precio de 1.5 kg es otro:
+
+$$
+\begin{aligned}
+3 \cdot 1.5 &= 4.50
+\end{aligned}
+$$
+
+No es justo. Medio ciclo después de empezar, la aguja está muy por encima del peso.
+
+![La lectura de la balanza, entre dos curvas que se acercan al peso.](assets/l16_exercises_ej12.svg){#fig-l16-ej12 width="100%" fig-alt="Una curva roja que empieza en 0 y va y viene alrededor de una recta gris discontinua, y = 1.5 kilogramos. Dos curvas azules discontinuas la encierran: empiezan en 0 y en 3 y se acercan a esa recta. Un punto negro, (0.5, 2.505), está en la curva azul de arriba. Al final la curva roja casi no se separa de la recta."}
+
+**(c)** La distancia de la lectura a 1.5 nunca pasa de la amplitud, y la amplitud siempre baja. Se busca cuándo es 0.01:
+
+$$
+\begin{aligned}
+1.5e^{-0.8t} &= 0.01 \\
+e^{-0.8t} &= \frac{1}{150} \\[6pt]
+-0.8t &= \ln \frac{1}{150} \\[6pt]
+t &= -\frac{\ln(1/150)}{0.8} \\[6pt]
+t &\approx 6.263
+\end{aligned}
+$$
+
+**(d)** Con 3 kg la aguja también empieza en 0, y se acerca a 3. Por eso $c = 3$, la amplitud inicial es 3, y el modelo es
+$y = -3e^{-0.8t}\cos 2\pi t + 3$. Se busca cuándo la amplitud es 0.01:
+
+$$
+\begin{aligned}
+3e^{-0.8t} &= 0.01 \\
+e^{-0.8t} &= \frac{1}{300} \\[6pt]
+t &= -\frac{\ln(1/300)}{0.8} \\[6pt]
+t &\approx 7.130
+\end{aligned}
+$$
+
+No tiene razón. La amplitud inicial es el doble, y basta esperar a que baje a la mitad; desde ahí, la amplitud baja como con la primera fruta. Lo
+que tarda en bajar a la mitad es $\frac{\ln 2}{r}$:
+
+$$
+\begin{aligned}
+\frac{\ln 2}{0.8} &\approx 0.8664
+\end{aligned}
+$$
+
+El error es pensar que la amplitud pierde lo mismo en cada segundo. En realidad, en cada segundo se multiplica por el mismo número.
+
+**(e)** En la otra balanza la amplitud es $1.5e^{-1.6t}$:
+
+$$
+\begin{aligned}
+1.5e^{-1.6t} &= 0.01 \\
+e^{-1.6t} &= \frac{1}{150} \\[6pt]
+t &= -\frac{\ln(1/150)}{1.6} \\[6pt]
+t &\approx 3.132
+\end{aligned}
+$$
+
+La $r$ es el doble, y el tiempo se divide entre 2. La frecuencia no aparece en la ecuación, porque la amplitud no depende de ella. Lo que decide es
+$r$.
+:::
+
+## Juicio {#sec-juicio}
+
+#### Ejercicio 13 (Avanzado)
+
+Cada descripción viene con un modelo que alguien propone, con $y$ en centímetros y $t$ en segundos. ¿Sirve el modelo? Si no, di qué falla y
+corrígelo.
+
+**(1)** Una pesa se aleja 2 cm a cada lado, va y viene 3 veces en cada segundo, y en $t = 0$ sube por la posición de reposo. Modelo:
+$y = 2\operatorname{sen} 3t$.
+
+**(2)** La punta de un limpiaparabrisas recorre 70 cm de un extremo al otro (en línea recta, para simplificar) y empieza en el extremo positivo.
+Cada ir y volver tarda 1.5&nbsp;s. Modelo: $y = 70\cos \frac{4\pi}{3}t$.
+
+**(3)** Un columpio se aleja 90 cm, y en $t = 0$ pasa por el centro hacia el lado negativo. Cada ir y volver tarda 2.8&nbsp;s. Modelo:
+$y = -90\cos \frac{5\pi}{7}t$.
+
+**(4)** El viento movió una antena: en $t = 0$ está 12 cm hacia el lado positivo, va y viene una vez en cada segundo, y cada 4 s su amplitud baja a
+la mitad. Modelo: $y = 12e^{-(\ln 2)t/4}\cos 2\pi t$.
+
+::: {.solucion}
+**Respuesta:** (1) No: es $y = 2\operatorname{sen} 6\pi t$. (2) No: es $y = 35\cos \frac{4\pi}{3}t$. (3) No: es
+$y = -90\operatorname{sen} \frac{5\pi}{7}t$. (4) Sí.
+
+**(1) No sirve.** La amplitud y el comienzo están bien, pero 3 es la frecuencia, no $k$. El modelo propuesto hace menos de medio ciclo por segundo:
+
+$$
+\begin{aligned}
+\frac{3}{2\pi} &\approx 0.4775
+\end{aligned}
+$$
+
+Con 3 ciclos por segundo:
+
+$$
+\begin{aligned}
+k &= 2\pi \cdot 3 \\
+&= 6\pi
+\end{aligned}
+$$
+
+El modelo es $y = 2\operatorname{sen} 6\pi t$.
+
+**(2) No sirve.** El comienzo y el período están bien: $\frac{2\pi}{1.5} = \frac{4\pi}{3}$. Falla la amplitud. De un extremo al otro hay dos
+amplitudes:
+
+$$
+\begin{aligned}
+\frac{70}{2} &= 35
+\end{aligned}
+$$
+
+El modelo es $y = 35\cos \frac{4\pi}{3}t$.
+
+**(3) No sirve.** La amplitud y el período están bien: $\frac{2\pi}{2.8} = \frac{5\pi}{7}$. Falla el comienzo. En $t = 0$ el modelo da $-90$, un
+extremo, y el columpio está en el centro. Desde el centro se empieza con el seno, y hacia el lado negativo, con $a < 0$. El modelo es
+$y = -90\operatorname{sen} \frac{5\pi}{7}t$.
+
+**(4) Sirve.** El exponente parece extraño, pero el factor es una potencia de 2, porque $e^{\ln 2} = 2$:
+
+$$
+\begin{aligned}
+e^{-(\ln 2)t/4} &= 2^{-t/4}
+\end{aligned}
+$$
+
+Cada 4 s ese factor baja a la mitad. En los segundos 0, 4 y 8 el coseno es 1, y el modelo da 12, 6 y 3. La frecuencia es
+$\frac{2\pi}{2\pi} = 1$: una vez en cada segundo.
+:::
+
+#### Ejercicio 14 (Intermedio)
+
+¿Verdadero o falso? Da la razón. En todas, $t$ está en segundos.
+
+**(1)** $y = \operatorname{sen} 10t$ completa 10 ciclos en cada segundo.
+
+**(2)** Si el período se duplica, la frecuencia baja a la mitad.
+
+**(3)** $y = 5\cos 2\pi t$ y $y = 5\cos 2\pi t + 3$ tienen la misma frecuencia.
+
+**(4)** Si en un movimiento armónico simple se cruza la posición de reposo 10 veces en cada segundo, su frecuencia es 10 Hz.
+
+**(5)** De dos movimientos con la misma $k$, el de mayor amplitud tarda más en cada ciclo.
+
+**(6)** En $y = 12e^{-0.3t}\cos 6\pi t$, cada ciclo tarda más que el anterior.
+
+**(7)** En ese mismo movimiento hay un momento en que la amplitud es 0.
+
+**(8)** La frecuencia de $y = 3\operatorname{sen}(4\pi t + \pi)$ es 2 Hz.
+
+::: {.solucion}
+**Respuesta:** (1) Falso. (2) Verdadero. (3) Verdadero. (4) Falso. (5) Falso. (6) Falso. (7) Falso. (8) Verdadero.
+
+**(1) Falso.** El 10 es $k$. La frecuencia es $\frac{10}{2\pi} \approx 1.592$ Hz. Para completar 10 ciclos en cada segundo hace falta
+$k = 2\pi \cdot 10 = 20\pi$.
+
+**(2) Verdadero.** La frecuencia es 1 entre el período. Si se divide entre el doble, da la mitad.
+
+**(3) Verdadero.** En las dos $k = 2\pi$, y la frecuencia es $\frac{k}{2\pi} = 1$ Hz. Sumar 3 sube la línea central y no cambia el tiempo de cada
+ciclo.
+
+**(4) Falso.** En cada ciclo se cruza la posición de reposo dos veces, una hacia cada lado. Diez cruces son 5&nbsp;ciclos: la frecuencia es 5 Hz.
+
+**(5) Falso.** El período es $\frac{2\pi}{k}$, y ahí no aparece $a$. Con la misma $k$, los dos tardan lo mismo. El de mayor amplitud llega más
+lejos en ese mismo tiempo.
+
+**(6) Falso.** Todos los ciclos tardan lo mismo, $\frac{2\pi}{6\pi} = \frac{1}{3}$ s. Lo que baja es la amplitud.
+
+**(7) Falso.** La amplitud es $12e^{-0.3t}$, y $e^{-0.3t} > 0$ siempre. En $t = 20$ es $12e^{-6} \approx 0.02975$: es pequeña y nadie vería el
+movimiento, pero no es 0.
+
+**(8) Verdadero.** Se lee de $4\pi$, que es $k$: $\frac{4\pi}{2\pi} = 2$ Hz. El $\pi$ que se suma solo mueve el comienzo.
+:::
+
+## Casos especiales y errores comunes {#sec-casos}
+
+::: {.error-comun}
+**Creer que un movimiento simple es un amortiguado con una $r$ pequeña.**
+
+$$
+\begin{aligned}
+ae^{-rt}\cos kt &= a\cos kt && \text{Incorrecto: con } r > 0 \text{ el movimiento se apaga}
+\end{aligned}
+$$
+
+Con una $r$ pequeña la amplitud baja despacio, pero baja, y se acerca a 0. El simple es el caso especial $r = 0$, donde el factor es
+$e^{0} = 1$ en todo momento:
+
+$$
+\begin{aligned}
+ae^{0}\cos kt &= a\cos kt
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Perder el signo de la constante.** La amplitud inicial es 10 cm, y 4 segundos después es 6 cm:
+
+$$
+\begin{aligned}
+-4r &= \ln \frac{3}{5} \\[6pt]
+r &= \frac{\ln(3/5)}{4} && \text{Incorrecto: falta el signo menos de } {-4r}
+\end{aligned}
+$$
+
+Así saldría $r \approx -0.1277$. Con esa $r$ la amplitud a los 4 segundos sería $10 \cdot \frac{5}{3} \approx 16.67$ cm: crece, y tenía que bajar a 6. Bien hecho, $r$ es positiva:
+
+$$
+\begin{aligned}
+10e^{-4r} &= 6 \\
+-4r &= \ln \frac{3}{5} \\[6pt]
+r &= -\frac{\ln(3/5)}{4} \\[6pt]
+r &\approx 0.1277
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Usar los ciclos por minuto con $t$ en segundos.** Un movimiento hace 90 ciclos por minuto:
+
+$$
+\begin{aligned}
+2\pi \cdot \frac{90}{60} &= 180\pi && \text{Incorrecto: se usó } 90 \text{ sin dividir, como si fueran ciclos por segundo}
+\end{aligned}
+$$
+
+Ese número sale de $2\pi \cdot 90 = 180\pi$. Primero se pasa a ciclos por segundo:
+
+$$
+\begin{aligned}
+\frac{90}{60} &= 1.5
+\end{aligned}
+$$
+
+Con ese número se halla $k$:
+
+$$
+\begin{aligned}
+k &= 2\pi \cdot 1.5 \\
+&= 3\pi
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Tomar una posición 0 por una amplitud 0.** En $y = 8e^{-(\ln 2)t}\cos \pi t$, con $y$ en centímetros y $t$ en segundos, la posición en $t = 0.5$
+es 0, porque $\cos \frac{\pi}{2} = 0$:
+
+$$
+\begin{aligned}
+8e^{-(\ln 2) \cdot 0.5} &= 0 && \text{Incorrecto: la posición es } 0 \text{, pero la amplitud no}
+\end{aligned}
+$$
+
+La amplitud, en centímetros, no lleva el coseno:
+
+$$
+\begin{aligned}
+8e^{-(\ln 2) \cdot 0.5} &= 8 \cdot 2^{-0.5} \\
+&\approx 5.657
+\end{aligned}
+$$
+
+El movimiento no se ha detenido: pasa por la posición de reposo y sigue.
+:::

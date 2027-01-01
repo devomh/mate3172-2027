@@ -48,7 +48,7 @@ website:
         href: u02_sucesiones_series/l10_concept_teorema_binomio.qmd
       - text: <span class="nav-lnum">L10 · </span>Ejercicios
         href: u02_sucesiones_series/l10_exercises_teorema_binomio.qmd
-    - section: Unidad III — Funciones trigonométricas de números reales (L11–L15)
+    - section: Unidad III — Funciones trigonométricas de números reales (L11–L16)
       contents:
       - text: L11 · La circunferencia unitaria
         href: u03_trig_numeros_reales/l11_concept_circulo_unitario.qmd
@@ -70,3 +70,7 @@ website:
         href: u03_trig_numeros_reales/l15_concept_funciones_trig_inversas.qmd
       - text: <span class="nav-lnum">L15 · </span>Ejercicios
         href: u03_trig_numeros_reales/l15_exercises_funciones_trig_inversas.qmd
+      - text: L16 · Movimiento armónico
+        href: u03_trig_numeros_reales/l16_concept_movimiento_armonico.qmd
+      - text: <span class="nav-lnum">L16 · </span>Ejercicios
+        href: u03_trig_numeros_reales/l16_exercises_movimiento_armonico.qmd
