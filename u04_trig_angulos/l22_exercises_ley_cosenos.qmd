@@ -1,0 +1,1951 @@
+---
+title: "Ley de cosenos: ejercicios"
+unit: "D"
+lesson: 22
+type: exercises
+tags: [ley de cosenos, resolver un triángulo, rumbos, fórmula de Herón, área de un triángulo]
+difficulty: introductory
+---
+
+# Ley de cosenos: ejercicios
+
+> **Página de conceptos:** [Ley de cosenos](l22_concept_ley_cosenos.qmd). Léela primero.
+
+En un triángulo $ABC$, el lado $a$ está frente al ángulo $A$, $b$ frente a $B$ y $c$ frente a $C$. El ángulo $C$ es recto solo donde se dice.
+
+Un resultado se da exacto si se pide sin calculadora. Con la calculadora, en modo de grados, se da con varias cifras significativas: aquí, 4.
+Un lado o un ángulo que ya se halló entra en la cuenta siguiente como se escribió, con sus 4 cifras. En la L21 se seguía con el valor completo de la
+calculadora; aquí las respuestas salen iguales de las dos maneras. Una suma o una resta de grados conserva las centésimas.
+Intenta cada ejercicio antes de abrir la solución.
+
+## La ley de cosenos {#sec-ley}
+
+Practica aquí la [sección 1 de la página de conceptos](l22_concept_ley_cosenos.qmd#c1-ley). El Ejercicio 2 necesita también la
+[sección 2 de la página de conceptos](l22_concept_ley_cosenos.qmd#c2-lll).
+
+#### Ejercicio 1 (Básico)
+
+En un triángulo $ABC$, $a = 4$&nbsp;cm y $b = 6$&nbsp;cm. Sin calculadora:
+
+**(a)** Halla $c$ si $C$ mide $60^\circ$, $90^\circ$ y $120^\circ$. Di en cada caso qué hace el último término de la ley: ¿suma, resta o nada?
+
+**(b)** Sin hallar el ángulo, di si $C$ es agudo u obtuso cuando $c$ mide 8&nbsp;cm y cuando mide 7&nbsp;cm.
+
+**(c)** El ángulo $C$ va de cerca de $0^\circ$ a cerca de $180^\circ$. ¿Entre qué dos longitudes está $c$?
+
+::: {.solucion}
+**Respuesta:**
+
+- **(a)** Con $60^\circ$, $c = 2\sqrt{7}$&nbsp;cm, y el término resta. Con $90^\circ$, $c = 2\sqrt{13}$&nbsp;cm, y no hace nada. Con $120^\circ$,
+  $c = 2\sqrt{19}$&nbsp;cm, y suma.
+- **(b)** Con 8&nbsp;cm, obtuso. Con 7&nbsp;cm, agudo.
+- **(c)** Entre 2 y 10&nbsp;cm, sin llegar a ninguno de los dos.
+
+**(a)** Con $C = 60^\circ$:
+
+$$
+\begin{aligned}
+c &= \sqrt{4^2 + 6^2 - 2 \cdot 4 \cdot 6\cos 60^\circ} && \text{ley de cosenos} \\
+&= \sqrt{52 - 48 \cdot \frac{1}{2}} && \cos 60^\circ = \frac{1}{2} \\
+&= \sqrt{52 - 24} \\
+&= \sqrt{28} \\
+&= 2\sqrt{7}
+\end{aligned}
+$$
+
+Con $C = 90^\circ$ el coseno es 0, y queda el teorema de Pitágoras:
+
+$$
+\begin{aligned}
+c &= \sqrt{52 - 48 \cdot 0} \\
+&= \sqrt{52} \\
+&= 2\sqrt{13}
+\end{aligned}
+$$
+
+Con $C = 120^\circ$ el coseno es negativo, y restar un número negativo es sumar:
+
+$$
+\begin{aligned}
+c &= \sqrt{52 - 48\left(-\frac{1}{2}\right)} \\
+&= \sqrt{52 + 24} \\
+&= \sqrt{76} \\
+&= 2\sqrt{19}
+\end{aligned}
+$$
+
+**(b)** Con el ángulo recto, $c^2 = 52$. Se compara el cuadrado de $c$ con ese número. Con 8&nbsp;cm, $64 > 52$: el ángulo es obtuso. Con 7&nbsp;cm,
+$49 < 52$: es agudo.
+
+**(c)** Cerca de $0^\circ$ los dos lados casi se superponen, y $c$ está cerca de $6 - 4 = 2$. Cerca de $180^\circ$ uno casi es la continuación del
+otro, y $c$ está cerca de $4 + 6 = 10$. Los extremos no cuentan: ahí los dos lados están en una misma recta, y no hay triángulo.
+:::
+
+::: {.error-comun}
+Restar también con $120^\circ$:
+
+$$
+\begin{aligned}
+c^2 &= 52 - 24 && \text{Incorrecto: } \cos 120^\circ \text{ es } {-\frac{1}{2}} \text{, no } \frac{1}{2}
+\end{aligned}
+$$
+
+Con el signo del coseno:
+
+$$
+\begin{aligned}
+c^2 &= 52 - 48\left(-\frac{1}{2}\right) \\
+&= 76
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 2 (Intermedio)
+
+Cada parte, de la (a) a la (e), da tres longitudes en centímetros. Di si son los lados de un triángulo y, si lo son, si su ángulo más grande es
+agudo, recto u obtuso. No halles ningún ángulo.
+
+**(a)** 9, 10 y 13
+
+**(b)** 7, 11 y 14
+
+**(c)** 12, 35 y 37
+
+**(d)** 5, 9 y 15
+
+**(e)** 3, 8 y 11
+
+**(f)** En un triángulo $ABC$, $a = 10$&nbsp;cm y $b = 24$&nbsp;cm. ¿Para qué longitudes de $c$ es obtuso el ángulo $C$? ¿Para cuáles es agudo?
+
+::: {.solucion title="Pista"}
+Primero, la longitud más larga contra las otras dos juntas.
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+- **(a)** Agudo. **(b)** Obtuso. **(c)** Recto. **(d)** No hay triángulo. **(e)** No hay triángulo.
+- **(f)** Obtuso si $c$ está entre 26 y 34&nbsp;cm; agudo si está entre 14 y 26&nbsp;cm. Ninguno de los extremos cuenta.
+
+Hay triángulo si la longitud más larga es menor que la suma de las otras dos. Si lo hay, el ángulo más grande está frente al lado más largo, y su
+clase sale de comparar los cuadrados.
+
+**(a)** $9 + 10 = 19$, más que 13: hay triángulo. Los cuadrados: $9^2 + 10^2 = 181$ y $13^2 = 169$. Como $181 > 169$, el ángulo más grande es agudo.
+
+**(b)** $7 + 11 = 18$, más que 14: hay triángulo. $7^2 + 11^2 = 170$ y $14^2 = 196$. Como $170 < 196$, es obtuso.
+
+**(c)** $12 + 35 = 47$, más que 37: hay triángulo. $12^2 + 35^2 = 1369$ y $37^2 = 1369$. Como $1369 = 1369$, es recto.
+
+**(d)** $5 + 9 < 15$: los dos lados cortos no llegan a cerrar el triángulo.
+
+**(e)** $3 + 8 = 11$: los dos cortos quedan acostados sobre el largo. No hay triángulo.
+
+**(f)** Con $C$ recto:
+
+$$
+\begin{aligned}
+c &= \sqrt{10^2 + 24^2} \\
+&= \sqrt{676} \\
+&= 26
+\end{aligned}
+$$
+
+El ángulo es obtuso si $c$ pasa de 26, y agudo si no llega. Además tiene que haber triángulo. Si $c$ es el lado más largo, $c < 10 + 24 = 34$. Si el
+más largo es el de 24&nbsp;cm, $24 < 10 + c$, es decir, $c > 14$.
+:::
+
+::: {.error-comun}
+En (d), comparar solo los cuadrados, $5^2 + 9^2 = 106$ y $15^2 = 225$, y contestar con ellos:
+
+$$
+\begin{aligned}
+\text{el ángulo más grande} &= \text{obtuso} && \text{Incorrecto: no hay triángulo}
+\end{aligned}
+$$
+
+Primero van las longitudes:
+
+$$
+\begin{aligned}
+5 + 9 &< 15 && \text{los lados cortos no cierran}
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 3 (Avanzado)
+
+Pon el vértice $C$ de un triángulo $ABC$ en el origen y el vértice $B$ en $(a, 0)$, con $A$ arriba del eje $x$.
+
+**(a)** ¿Cuáles son las coordenadas de $A$? Demuestra que $c^2 = a^2 + b^2 - 2ab\cos C$.
+
+**(b)** ¿Dónde está $A$ si $C$ es recto? ¿Y si es obtuso? ¿Cambia algún paso de la demostración?
+
+**(c)** Si $a = b$, demuestra que $c^2 = 2a^2(1 - \cos C)$. Escribe $c$ con $a$ para $C = 60^\circ$, $90^\circ$ y $120^\circ$.
+
+**(d)** ¿Qué daría la fórmula para $c$ con $C = 0^\circ$ y con $C = 180^\circ$? ¿Qué dice eso del lado $c$ de un triángulo?
+
+::: {.solucion title="Pista"}
+En (a), $A$ está en el lado terminal del ángulo $C$, a la distancia $b$ del origen.
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+- **(a)** $A$ es $(b\cos C, b\operatorname{sen} C)$; la demostración está abajo.
+- **(b)** Si $C$ es recto, en el eje $y$. Si es obtuso, en el cuadrante II. No cambia ningún paso.
+- **(c)** En orden, $c = a$, $c = a\sqrt{2}$ y $c = a\sqrt{3}$.
+- **(d)** Daría $c^2 = (a - b)^2$ y $c^2 = (a + b)^2$. En un triángulo, $c$ está entre $|a - b|$ y $a + b$, sin los extremos.
+
+![El vértice $C$ en el origen: a la izquierda, $C$ agudo; a la derecha, $C$ obtuso.](assets/l22_exercises_ej3.svg){#fig-l22-ej3 width="100%" fig-alt="Dos triángulos ABC, cada uno con sus ejes x e y. En los dos, C está en el origen, B está en el eje x, en el punto (a, 0), y A tiene las coordenadas b coseno de C, b seno de C. El lado a, de C a B, es rojo; el lado b, de C a A, es azul; el lado c, de A a B, es negro. A la izquierda C es agudo y A está en el cuadrante I. A la derecha C es obtuso y A está en el cuadrante II."}
+
+**(a)** El ángulo $C$ está en posición normal: su lado inicial pasa por $B$, y su lado terminal, por $A$. El punto $A$ está a la distancia $b$ del
+origen. Por la [definición del seno y del coseno](l19_concept_funciones_trig_angulos.qmd#c1-definicion), sus coordenadas son
+$(b\cos C, b\operatorname{sen} C)$.
+
+El lado $c$ es la distancia de $A$ a $B$:
+
+$$
+\begin{aligned}
+c^2 &= (b\cos C - a)^2 + (b\operatorname{sen} C - 0)^2 && \text{distancia entre dos puntos} \\
+&= b^2\cos^2 C - 2ab\cos C + a^2 + b^2\operatorname{sen}^2 C && \text{el cuadrado del binomio} \\
+&= a^2 + b^2\left(\cos^2 C + \operatorname{sen}^2 C\right) - 2ab\cos C && \text{factor común } b^2 \\
+&= a^2 + b^2 - 2ab\cos C && \operatorname{sen}^2 C + \cos^2 C = 1
+\end{aligned}
+$$
+
+La [sección 1 de la página de conceptos](l22_concept_ley_cosenos.qmd#c1-ley) lo hace desde el vértice $A$; aquí, desde $C$.
+
+**(b)** Si $C$ es recto, $\cos C = 0$ y $A$ es $(0, b)$, en el eje $y$. Si $C$ es obtuso, $\cos C$ es negativo, y $A$ está en el cuadrante II, con la
+primera coordenada negativa. No cambia ningún paso: las coordenadas llevan su signo, y la distancia entre dos puntos sirve en cualquier cuadrante.
+
+**(c)** Se pone $a$ en lugar de $b$:
+
+$$
+\begin{aligned}
+c^2 &= a^2 + a^2 - 2a \cdot a\cos C && \text{por (a), con } b = a \\
+&= 2a^2 - 2a^2\cos C \\
+&= 2a^2(1 - \cos C) && \text{factor común } 2a^2
+\end{aligned}
+$$
+
+Con $C = 60^\circ$, $c^2 = 2a^2 \cdot \frac{1}{2} = a^2$. Con $90^\circ$, $c^2 = 2a^2 \cdot 1 = 2a^2$. Con $120^\circ$,
+$c^2 = 2a^2 \cdot \frac{3}{2} = 3a^2$. Como $a$ y $c$ son positivos, $c$ es $a$, $a\sqrt{2}$ y $a\sqrt{3}$.
+
+**(d)** Con $C = 0^\circ$ el coseno es 1:
+
+$$
+\begin{aligned}
+a^2 + b^2 - 2ab \cdot 1 &= (a - b)^2
+\end{aligned}
+$$
+
+Con $C = 180^\circ$ el coseno es $-1$:
+
+$$
+\begin{aligned}
+a^2 + b^2 - 2ab \cdot (-1) &= (a + b)^2
+\end{aligned}
+$$
+
+Cuando $C$ va de $0^\circ$ a $180^\circ$, su coseno baja todo el tiempo, de 1 a $-1$, y por eso $c^2$ sube todo el tiempo, de $(a - b)^2$ a
+$(a + b)^2$. El ángulo de un triángulo no llega a ninguno de los dos extremos: $c$ es mayor que $|a - b|$ y menor que $a + b$.
+:::
+
+::: {.error-comun}
+En (b), con $C$ obtuso, dar a $A$ una primera coordenada positiva:
+
+$$
+\begin{aligned}
+A &= (-b\cos C, b\operatorname{sen} C) && \text{Incorrecto: } A \text{ quedaría en el cuadrante I}
+\end{aligned}
+$$
+
+El coseno de un ángulo obtuso ya es negativo. Sin cambiarle el signo:
+
+$$
+\begin{aligned}
+A &= (b\cos C, b\operatorname{sen} C) && \text{en el cuadrante II}
+\end{aligned}
+$$
+:::
+
+## Resolver el triángulo {#sec-resolver}
+
+Practica aquí la [sección 2 de la página de conceptos](l22_concept_ley_cosenos.qmd#c2-lll).
+
+Los casos se nombran con las letras de ángulo y lado; aquí la A es de "ángulo", no del vértice $A$:
+
+- **LAL** (lado, ángulo, lado): dos lados y el ángulo entre ellos;
+- **LLL** (lado, lado, lado): los tres lados;
+- **ALA** (ángulo, lado, ángulo): dos ángulos y el lado entre ellos;
+- **LAA** (lado, ángulo, ángulo): dos ángulos y un lado opuesto a uno de ellos;
+- **LLA** (lado, lado, ángulo): dos lados y el ángulo opuesto a uno de ellos.
+
+#### Ejercicio 4 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+En el triángulo $ABC$, $A = 52^\circ$, $b = 9$&nbsp;cm y $c = 14$&nbsp;cm. Halla el lado que falta.
+
+![Un triángulo, dos de sus lados y el ángulo entre ellos.](assets/l22_exercises_ej4.svg){#fig-l22-ej4 width="100%" fig-alt="Un triángulo ABC, en negro, con A abajo a la izquierda, B abajo a la derecha y C arriba. El ángulo A mide 52 grados. El lado entre A y C mide 9 centímetros y el lado entre A y B, 14 centímetros. El lado entre B y C tiene un signo de pregunta."}
+
+::: {.guiado}
+El lado que falta mide, en centímetros, [$\sqrt{9^2 + 14^2 - 2 \cdot 9 \cdot 14\cos 52^\circ} \approx 11.04$]{.casilla}
+
+::: {.paso}
+Con letras, el cuadrado de ese lado es
+
+- $b^2 + c^2 + 2bc\cos A$
+
+  El término se resta. Con el signo +, un ángulo agudo daría un lado más largo que uno recto.
+
+- [$b^2 + c^2 - 2bc\cos A$]{.correcta}
+
+- $b^2 + c^2 - 2bc\cos B$
+
+  El ángulo $B$ está frente a $b$. El que está entre $b$ y $c$ es $A$.
+:::
+
+::: {.paso}
+$2bc\cos A$, que es lo que se resta, con su signo: [$2 \cdot 9\cdot 14\cos 52^\circ \approx 155.1$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $a \approx 11.04$&nbsp;cm.
+
+El ángulo dado, $A$, está entre los lados $b$ y $c$. El lado que falta es $a$, su opuesto, y $a^2 = b^2 + c^2 - 2bc\cos A$. Lo que se resta:
+
+$$
+\begin{aligned}
+2 \cdot 9 \cdot 14\cos 52^\circ &\approx 155.1
+\end{aligned}
+$$
+
+El ángulo es agudo, y el producto es positivo: resta. El lado, con la cuenta entera en la calculadora:
+
+$$
+\begin{aligned}
+a &= \sqrt{9^2 + 14^2 - 2 \cdot 9 \cdot 14\cos 52^\circ} \approx 11.04
+\end{aligned}
+$$
+
+El cuadrado no se redondea: se pasa directo a la raíz.
+:::
+
+::: {.error-comun}
+Sumar el último término, con $A$ agudo:
+
+$$
+\begin{aligned}
+a &= \sqrt{9^2 + 14^2 + 2 \cdot 9 \cdot 14\cos 52^\circ} && \text{Incorrecto: el término se resta}
+\end{aligned}
+$$
+
+Así saldrían unos 20.79&nbsp;cm. Con un ángulo recto el lado mediría
+
+$$
+\begin{aligned}
+\sqrt{9^2 + 14^2} &\approx 16.64
+\end{aligned}
+$$
+
+Con uno agudo tiene que ser más corto que eso, no más largo:
+
+$$
+\begin{aligned}
+a &= \sqrt{9^2 + 14^2 - 2 \cdot 9 \cdot 14\cos 52^\circ} \approx 11.04
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+En el triángulo $ABC$, $B = 128^\circ$, $a = 7.5$&nbsp;cm y $c = 11$&nbsp;cm. Halla el lado que falta.
+
+![Un triángulo, dos de sus lados y el ángulo entre ellos.](assets/l22_exercises_ej4_v2.svg){#fig-l22-ej4-v2 width="100%" fig-alt="Un triángulo ABC, en negro, con A arriba a la izquierda, C arriba a la derecha y B abajo. El ángulo B mide 128 grados. El lado entre B y C mide 7.5 centímetros y el lado entre A y B, 11 centímetros. El lado entre A y C tiene un signo de pregunta."}
+
+::: {.guiado}
+El lado que falta mide, en centímetros, [$\sqrt{7.5^2 + 11^2 - 2 \cdot 7.5 \cdot 11\cos 128^\circ} \approx 16.70$]{.casilla}
+
+::: {.paso}
+Con letras, el cuadrado de ese lado es
+
+- [$a^2 + c^2 - 2ac\cos B$]{.correcta}
+
+- $a^2 + c^2 + 2ac\cos B$
+
+  El término se resta. Con el signo +, un ángulo obtuso daría un lado más corto que uno recto.
+
+- $a^2 + c^2 - 2ac\cos A$
+
+  El ángulo $A$ está frente a $a$. El que está entre $a$ y $c$ es $B$.
+:::
+
+::: {.paso}
+$2ac\cos B$, que es lo que se resta, con su signo: [$2 \cdot 7.5\cdot 11\cos 128^\circ \approx -101.6$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $b \approx 16.70$&nbsp;cm.
+
+El ángulo dado, $B$, está entre los lados $a$ y $c$. El lado que falta es $b$, su opuesto, y $b^2 = a^2 + c^2 - 2ac\cos B$. Lo que se resta:
+
+$$
+\begin{aligned}
+2 \cdot 7.5 \cdot 11\cos 128^\circ &\approx -101.6
+\end{aligned}
+$$
+
+El ángulo es obtuso, y el producto es negativo: al restarlo, suma. El lado:
+
+$$
+\begin{aligned}
+b &= \sqrt{7.5^2 + 11^2 - 2 \cdot 7.5 \cdot 11\cos 128^\circ} \approx 16.70
+\end{aligned}
+$$
+
+La comprobación: el lado opuesto al ángulo obtuso es el más largo de los tres.
+:::
+::::
+
+:::: {.variante}
+En el triángulo $ABC$, $C = 79^\circ$, $a = 30$&nbsp;cm y $b = 17$&nbsp;cm. Halla el lado que falta.
+
+![Un triángulo, dos de sus lados y el ángulo entre ellos.](assets/l22_exercises_ej4_v3.svg){#fig-l22-ej4-v3 width="100%" fig-alt="Un triángulo ABC, en negro, con B abajo a la izquierda, C a la derecha y A arriba. El ángulo C mide 79 grados. El lado entre B y C mide 30 centímetros y el lado entre A y C, 17 centímetros. El lado entre A y B tiene un signo de pregunta."}
+
+::: {.guiado}
+El lado que falta mide, en centímetros, [$\sqrt{30^2 + 17^2 - 2 \cdot 30 \cdot 17\cos 79^\circ} \approx 31.53$]{.casilla}
+
+::: {.paso}
+Con letras, el cuadrado de ese lado es
+
+- $a^2 + b^2 + 2ab\cos C$
+
+  El término se resta. Con el signo +, un ángulo agudo daría un lado más largo que uno recto.
+
+- $a^2 + b^2 - 2ab\cos A$
+
+  El ángulo $A$ está frente a $a$. El que está entre $a$ y $b$ es $C$.
+
+- [$a^2 + b^2 - 2ab\cos C$]{.correcta}
+:::
+
+::: {.paso}
+$2ab\cos C$, que es lo que se resta, con su signo: [$2 \cdot 30\cdot 17\cos 79^\circ \approx 194.6$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $c \approx 31.53$&nbsp;cm.
+
+El ángulo dado, $C$, está entre los lados $a$ y $b$. El lado que falta es $c$, su opuesto, y $c^2 = a^2 + b^2 - 2ab\cos C$. Lo que se resta:
+
+$$
+\begin{aligned}
+2 \cdot 30 \cdot 17\cos 79^\circ &\approx 194.6
+\end{aligned}
+$$
+
+El ángulo es agudo, y el producto es positivo: resta. El lado:
+
+$$
+\begin{aligned}
+c &= \sqrt{30^2 + 17^2 - 2 \cdot 30 \cdot 17\cos 79^\circ} \approx 31.53
+\end{aligned}
+$$
+
+La comprobación: con un ángulo recto el lado mediría $\sqrt{30^2 + 17^2}$, y este es más corto.
+:::
+::::
+:::::
+
+#### Ejercicio 5 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Los lados de un triángulo $ABC$ miden $a = 8$&nbsp;cm, $b = 11$&nbsp;cm y $c = 15$&nbsp;cm. Halla el ángulo más grande.
+
+::: {.guiado}
+El ángulo más grande mide [$\cos^{-1}\left(-\frac{5}{22}\right) \approx 103.1^\circ$]{.casilla}
+
+::: {.paso}
+El coseno de ese ángulo es [$-\frac{5}{22} \approx -0.2273$]{.casilla}
+:::
+
+::: {.paso}
+Con ese coseno, el ángulo es
+
+- agudo
+
+  El coseno de un ángulo agudo es positivo.
+
+- recto
+
+  El coseno de $90^\circ$ es 0.
+
+- [obtuso]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** el ángulo más grande es $C \approx 103.1^\circ$.
+
+El lado más largo es $c$, de 15&nbsp;cm, menos que $8 + 11 = 19$: hay triángulo. El ángulo más grande está frente a ese lado: es $C$. Su coseno, con el cuadrado del lado opuesto restado:
+
+$$
+\begin{aligned}
+\cos C &= \frac{8^2 + 11^2 - 15^2}{2 \cdot 8 \cdot 11} \\[12pt]
+&= \frac{-40}{176} \\[12pt]
+&= -\frac{5}{22} \approx -0.2273
+\end{aligned}
+$$
+
+Es negativo: el ángulo es obtuso.
+
+$$
+\begin{aligned}
+C &= \cos^{-1}\left(-\frac{5}{22}\right) \approx 103.1^\circ
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Dejar fuera el signo menos del coseno:
+
+$$
+\begin{aligned}
+\frac{8^2 + 11^2 - 15^2}{2 \cdot 8 \cdot 11} &= \frac{5}{22} && \text{Incorrecto: el numerador es negativo}
+\end{aligned}
+$$
+
+Así $C$ saldría agudo. Los cuadrados dicen que es obtuso: $15^2 = 225$ y $8^2 + 11^2 = 185$, con $225 > 185$. Con el signo:
+
+$$
+\begin{aligned}
+\frac{8^2 + 11^2 - 15^2}{2 \cdot 8 \cdot 11} &= -\frac{5}{22}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Los lados de un triángulo $ABC$ miden $a = 13$&nbsp;cm, $b = 9$&nbsp;cm y $c = 10$&nbsp;cm. Halla el ángulo más grande.
+
+::: {.guiado}
+El ángulo más grande mide [$\cos^{-1}\left(\frac{1}{15}\right) \approx 86.18^\circ$]{.casilla}
+
+::: {.paso}
+El coseno de ese ángulo es [$\frac{1}{15} \approx 0.06667$]{.casilla}
+:::
+
+::: {.paso}
+Con ese coseno, el ángulo es
+
+- [agudo]{.correcta}
+
+- recto
+
+  El coseno de $90^\circ$ es 0.
+
+- obtuso
+
+  El coseno de un ángulo obtuso es negativo.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** el ángulo más grande es $A \approx 86.18^\circ$.
+
+El lado más largo es $a$, de 13&nbsp;cm, menos que $9 + 10 = 19$: hay triángulo. El ángulo más grande está frente a ese lado: es $A$. Su coseno, con el cuadrado del lado opuesto restado:
+
+$$
+\begin{aligned}
+\cos A &= \frac{9^2 + 10^2 - 13^2}{2 \cdot 9 \cdot 10} \\[12pt]
+&= \frac{12}{180} \\[12pt]
+&= \frac{1}{15} \approx 0.06667
+\end{aligned}
+$$
+
+Es positivo: el ángulo es agudo. Como es el más grande, los tres son agudos.
+
+$$
+\begin{aligned}
+A &= \cos^{-1}\left(\frac{1}{15}\right) \approx 86.18^\circ
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Los lados de un triángulo $ABC$ miden $a = 20$&nbsp;cm, $b = 29$&nbsp;cm y $c = 21$&nbsp;cm. Halla el ángulo más grande.
+
+::: {.guiado}
+El ángulo más grande mide [$90^\circ$]{.casilla}
+
+::: {.paso}
+El coseno de ese ángulo es [$0$]{.casilla}
+:::
+
+::: {.paso}
+Con ese coseno, el ángulo es
+
+- obtuso
+
+  El coseno de un ángulo obtuso es negativo.
+
+- [recto]{.correcta}
+
+- agudo
+
+  El coseno de un ángulo agudo es positivo.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** el ángulo más grande es $B = 90^\circ$.
+
+El lado más largo es $b$, de 29&nbsp;cm, menos que $20 + 21 = 41$: hay triángulo. El ángulo más grande está frente a ese lado: es $B$. Su coseno, con el cuadrado del lado opuesto restado:
+
+$$
+\begin{aligned}
+\cos B &= \frac{20^2 + 21^2 - 29^2}{2 \cdot 20 \cdot 21} \\[12pt]
+&= \frac{0}{840} \\[6pt]
+&= 0
+\end{aligned}
+$$
+
+Es 0: el ángulo es recto.
+
+$$
+\begin{aligned}
+B &= \cos^{-1}\left(0\right) = 90^\circ
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 6 (Intermedio)
+
+Resuelve el triángulo $ABC$, si lo hay.
+
+**(a)** $A = 43^\circ$, $b = 12$&nbsp;cm y $c = 21$&nbsp;cm
+
+**(b)** $a = 14$&nbsp;cm, $b = 17$&nbsp;cm y $c = 25$&nbsp;cm
+
+**(c)** $a = 6$&nbsp;cm, $b = 13$&nbsp;cm y $c = 20$&nbsp;cm
+
+**(d)** Sin calculadora: $A = 30^\circ$, $b = 4$&nbsp;cm y $c = 4\sqrt{3}$&nbsp;cm
+
+::: {.solucion title="Pista"}
+En (a), después del tercer lado: ¿cuál de los dos ángulos que faltan puede ser obtuso?
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+- **(a)** $a \approx 14.71$&nbsp;cm, $C \approx 103.2^\circ$ y $B \approx 33.80^\circ$.
+- **(b)** $C \approx 107.1^\circ$, $A \approx 32.36^\circ$ y $B \approx 40.54^\circ$.
+- **(c)** No hay triángulo.
+- **(d)** $a = 4$&nbsp;cm, $B = 30^\circ$ y $C = 120^\circ$.
+
+**(a)** Dos lados y el ángulo entre ellos. El tercer lado:
+
+$$
+\begin{aligned}
+a &= \sqrt{12^2 + 21^2 - 2 \cdot 12 \cdot 21\cos 43^\circ} \approx 14.71
+\end{aligned}
+$$
+
+De los dos ángulos que faltan, $C$ es el que puede ser obtuso: está frente al más largo de los dos lados dados. Se halla por su coseno:
+
+$$
+\begin{aligned}
+\cos C &= \frac{14.71^2 + 12^2 - 21^2}{2 \cdot 14.71 \cdot 12} \approx -0.2283 \\[12pt]
+C &= \cos^{-1}\left(-0.2283\right) \approx 103.2^\circ
+\end{aligned}
+$$
+
+El ángulo $B$ sale de la suma:
+
+$$
+\begin{aligned}
+180^\circ - 43^\circ - 103.2^\circ &= 33.80^\circ
+\end{aligned}
+$$
+
+La comprobación: el lado más largo, $c$, está frente al ángulo más grande, $C$.
+
+**(b)** Los tres lados. El más largo mide 25&nbsp;cm, menos que $14 + 17 = 31$: hay triángulo. Primero, el ángulo más grande, que es $C$:
+
+$$
+\begin{aligned}
+\cos C &= \frac{14^2 + 17^2 - 25^2}{2 \cdot 14 \cdot 17} \\[12pt]
+&= \frac{-140}{476} \\[12pt]
+&= -\frac{5}{17} \\[12pt]
+C &= \cos^{-1}\left(-\frac{5}{17}\right) \approx 107.1^\circ
+\end{aligned}
+$$
+
+Después, $A$:
+
+$$
+\begin{aligned}
+A &= \cos^{-1}\left(\frac{17^2 + 25^2 - 14^2}{2 \cdot 17 \cdot 25}\right) \approx 32.36^\circ
+\end{aligned}
+$$
+
+Y $B$, con la suma:
+
+$$
+\begin{aligned}
+180^\circ - 107.1^\circ - 32.36^\circ &= 40.54^\circ
+\end{aligned}
+$$
+
+**(c)** $6 + 13 = 19$, menos que 20: los dos lados cortos no cierran el triángulo. El coseno lo dice también:
+
+$$
+\begin{aligned}
+\cos C &= \frac{6^2 + 13^2 - 20^2}{2 \cdot 6 \cdot 13} \\[12pt]
+&= \frac{-195}{156} \\[12pt]
+&= -\frac{5}{4}
+\end{aligned}
+$$
+
+Ningún ángulo tiene un coseno menor que $-1$.
+
+**(d)** El tercer lado:
+
+$$
+\begin{aligned}
+a^2 &= 4^2 + \left(4\sqrt{3}\right)^2 - 2 \cdot 4 \cdot 4\sqrt{3}\cos 30^\circ \\
+&= 16 + 48 - 32\sqrt{3} \cdot \frac{\sqrt{3}}{2} \\
+&= 64 - 48 \\
+&= 16
+\end{aligned}
+$$
+
+Así, $a = 4$&nbsp;cm. Como $a = b$, los ángulos opuestos a esos lados son iguales: $B = A = 30^\circ$. Queda
+
+$$
+\begin{aligned}
+C &= 180^\circ - 30^\circ - 30^\circ \\
+&= 120^\circ
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (a), hallar $C$ con la ley de senos y la tecla del seno inverso:
+
+$$
+\begin{aligned}
+C &= \operatorname{sen}^{-1}\left(\frac{21\operatorname{sen} 43^\circ}{\sqrt{12^2 + 21^2 - 2 \cdot 12 \cdot 21\cos 43^\circ}}\right) && \text{Incorrecto: } C \text{ es obtuso}
+\end{aligned}
+$$
+
+Así saldrían unos $76.80^\circ$, con el lado $a$ sin redondear. La tecla nunca da un ángulo obtuso, y $C$, frente al más largo de los dos lados dados, puede serlo. El coseno sí los distingue:
+
+$$
+\begin{aligned}
+C &= \cos^{-1}\left(-0.2283\right) \approx 103.2^\circ
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 7 (Intermedio)
+
+De un triángulo $ABC$ se conocen los datos de cada parte. Di qué caso es, con qué ley se empieza y qué se halla primero. No lo resuelvas.
+
+**(a)** $A = 64^\circ$, $b = 10$&nbsp;cm y $c = 13$&nbsp;cm
+
+**(b)** $a = 9$&nbsp;cm, $b = 7$&nbsp;cm y $c = 12$&nbsp;cm
+
+**(c)** $B = 51^\circ$, $C = 72^\circ$ y $a = 20$&nbsp;cm
+
+**(d)** $A = 47^\circ$, $a = 15$&nbsp;cm y $c = 18$&nbsp;cm
+
+**(e)** $A = 40^\circ$, $B = 60^\circ$ y $C = 80^\circ$
+
+**(f)** $C = 118^\circ$, $a = 6$&nbsp;cm y $c = 14$&nbsp;cm
+
+Después contesta: ¿qué dos partes tienen el mismo caso y distinto número de triángulos? ¿Cuántos tiene cada una?
+
+::: {.solucion}
+**Respuesta:**
+
+| Parte | Caso | Ley | Lo primero |
+|:-----:|:-----|:----|:-----------|
+| (a) | LAL | cosenos | el lado $a$ |
+| (b) | LLL | cosenos | el ángulo $C$, el más grande, por su coseno |
+| (c) | ALA | senos | el ángulo $A$, con la suma, y después un lado |
+| (d) | LLA | senos | $\operatorname{sen} C$ |
+| (e) | tres ángulos | ninguna | nada |
+| (f) | LLA | senos | $\operatorname{sen} A$ |
+
+Las dos partes son la (d), con dos triángulos, y la (f), con uno.
+
+**(a)** El ángulo $A$ está entre los lados $b$ y $c$. La ley de cosenos da el lado opuesto.
+
+**(b)** Con los tres lados, la ley de cosenos da un ángulo. Se empieza por el más grande, frente al lado de 12&nbsp;cm.
+
+**(c)** La suma da el tercer ángulo, que es opuesto al lado conocido:
+
+$$
+\begin{aligned}
+A &= 180^\circ - 51^\circ - 72^\circ \\
+&= 57^\circ
+\end{aligned}
+$$
+
+Con esa pareja, $a$ y $A$, la ley de senos da cualquiera de los otros dos lados.
+
+**(d)** Se conoce la pareja $a$ y $A$. La ley de senos da $\operatorname{sen} C$. El ángulo $A$ es agudo, y el lado $a$, de 15&nbsp;cm, está entre la
+altura, $18\operatorname{sen} 47^\circ \approx 13.16$&nbsp;cm, y el lado $c$, de 18&nbsp;cm: hay **dos** triángulos.
+
+**(e)** Tres ángulos dan la forma, no el tamaño: hay triángulos de todos los tamaños con esos ángulos.
+
+**(f)** Se conoce la pareja $c$ y $C$. La ley de senos da $\operatorname{sen} A$. El ángulo dado es obtuso, y su lado opuesto, de 14&nbsp;cm, es más largo
+que el otro, de 6&nbsp;cm: hay **uno**.
+:::
+
+::: {.error-comun}
+En (d), empezar con la ley de cosenos, como si $A$ estuviera entre $a$ y $c$:
+
+$$
+\begin{aligned}
+b^2 &= 15^2 + 18^2 - 2 \cdot 15 \cdot 18\cos 47^\circ && \text{Incorrecto: } A \text{ no está entre } a \text{ y } c
+\end{aligned}
+$$
+
+El ángulo $A$ está frente a $a$. Con la ley de senos, $\frac{\operatorname{sen} C}{18} = \frac{\operatorname{sen} 47^\circ}{15}$.
+:::
+
+#### Ejercicio 8 (Avanzado)
+
+En un triángulo $ABC$, $A = 60^\circ$ y $b = 15$&nbsp;cm. Sin calculadora, para cada longitud de $a$ escribe la ley de cosenos con $\cos A$, resuélvela
+para $c$ y di cuántos triángulos hay.
+
+**(a)** $a = 13$&nbsp;cm
+
+**(b)** $a = 21$&nbsp;cm
+
+**(c)** $a = 12$&nbsp;cm
+
+**(d)** $a = 15$&nbsp;cm
+
+**(e)** ¿Con qué longitud $a$ tiene la ecuación una sola solución, que cuenta dos veces? ¿Qué es esa longitud en el dibujo?
+
+::: {.solucion title="Pista"}
+En (a), $\cos 60^\circ = \frac{1}{2}$. Deja un 0 en un lado de la ecuación.
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+- **(a)** $c^2 - 15c + 56 = 0$, con soluciones 7 y 8: dos triángulos.
+- **(b)** $c^2 - 15c - 216 = 0$, con soluciones 24 y $-9$: un triángulo.
+- **(c)** $c^2 - 15c + 81 = 0$, sin solución: ningún triángulo.
+- **(d)** $c^2 - 15c = 0$, con soluciones 0 y 15: un triángulo.
+- **(e)** $a = \frac{15\sqrt{3}}{2}$&nbsp;cm, que es $b\operatorname{sen} A$: la altura desde $C$.
+
+**(a)** El lado que se busca, $c$, es uno de los dos que forman el ángulo $A$:
+
+$$
+\begin{aligned}
+13^2 &= 15^2 + c^2 - 2 \cdot 15c\cos 60^\circ && \text{ley de cosenos} \\
+169 &= 225 + c^2 - 15c && \cos 60^\circ = \frac{1}{2} \\
+c^2 - 15c + 56 &= 0 \\
+(c - 7)(c - 8) &= 0 \\
+c = 7 \quad &\text{o} \quad c = 8
+\end{aligned}
+$$
+
+Las dos soluciones son positivas: hay dos triángulos.
+
+**(b)** Con 21 en lugar de 13:
+
+$$
+\begin{aligned}
+441 &= 225 + c^2 - 15c \\
+c^2 - 15c - 216 &= 0 \\
+(c - 24)(c + 9) &= 0 \\
+c = 24 \quad &\text{o} \quad c = -9
+\end{aligned}
+$$
+
+Una longitud no es negativa. Queda $c = 24$&nbsp;cm: un triángulo.
+
+**(c)** Con 12:
+
+$$
+\begin{aligned}
+144 &= 225 + c^2 - 15c \\
+c^2 - 15c + 81 &= 0
+\end{aligned}
+$$
+
+En la fórmula cuadrática, dentro de la raíz queda un número negativo:
+
+$$
+\begin{aligned}
+(-15)^2 - 4 \cdot 81 &= -99
+\end{aligned}
+$$
+
+Ninguna longitud $c$ cumple la ecuación: no hay triángulo.
+
+**(d)** Con 15:
+
+$$
+\begin{aligned}
+225 &= 225 + c^2 - 15c \\
+c^2 - 15c &= 0 \\
+c(c - 15) &= 0 \\
+c = 0 \quad &\text{o} \quad c = 15
+\end{aligned}
+$$
+
+Un lado no mide 0. Queda $c = 15$&nbsp;cm: un triángulo, con los tres lados iguales.
+
+**(e)** Con una longitud $a$ cualquiera, la ecuación es $c^2 - 15c + 225 - a^2 = 0$. Una solución cuenta dos veces cuando lo que queda dentro de la raíz
+es 0:
+
+$$
+\begin{aligned}
+15^2 - 4\left(225 - a^2\right) &= 0 \\
+4a^2 &= 675 \\
+a^2 &= \frac{675}{4}
+\end{aligned}
+$$
+
+Como $a$ es positivo:
+
+$$
+\begin{aligned}
+a &= \sqrt{\frac{675}{4}} \\[12pt]
+&= \frac{15\sqrt{3}}{2}
+\end{aligned}
+$$
+
+Es igual a $15\operatorname{sen} 60^\circ$, es decir, $b\operatorname{sen} A$: la altura desde $C$ hasta la recta de $A$ y $B$. Es la misma altura que
+decide el [caso ambiguo](l21_concept_ley_senos.qmd#c3-cuantos). Con un lado $a$ más corto no hay triángulo.
+:::
+
+::: {.error-comun}
+En (b), contestar que hay dos triángulos porque la ecuación tiene dos soluciones:
+
+$$
+\begin{aligned}
+\text{número de triángulos} &= 2 && \text{Incorrecto: } {-9} \text{ no es una longitud}
+\end{aligned}
+$$
+
+Solo las soluciones positivas son lados. Queda una:
+
+$$
+\begin{aligned}
+c &= 24
+\end{aligned}
+$$
+:::
+
+## Rumbos {#sec-rumbos}
+
+Practica aquí la [sección 3 de la página de conceptos](l22_concept_ley_cosenos.qmd#c3-rumbo). En los rumbos, O es *oeste*.
+
+#### Ejercicio 9 (Básico)
+
+Cuatro barcos salen de un mismo puerto. Sus rumbos, en orden, son N&nbsp;$22^\circ$&nbsp;E, S&nbsp;$38^\circ$&nbsp;E, S&nbsp;$67^\circ$&nbsp;O y N&nbsp;$54^\circ$&nbsp;O.
+
+**(a)** Dibuja las cuatro direcciones, con el norte arriba.
+
+**(b)** ¿Cuál es el rumbo de regreso de cada barco?
+
+**(c)** ¿Qué ángulo hay entre la primera dirección y la segunda? ¿Entre la segunda y la tercera? ¿Entre la tercera y la cuarta? ¿Entre la cuarta y la
+primera?
+
+**(d)** Pon el eje $x$ hacia el este. ¿Qué ángulo en posición normal, de la primera vuelta, tiene la dirección del primer barco? ¿Y la del cuarto?
+
+**(e)** Otro barco va en la dirección del ángulo de $200^\circ$ en posición normal. ¿Cuál es su rumbo?
+
+::: {.solucion}
+**Respuesta:**
+
+- **(a)** El dibujo está abajo.
+- **(b)** En orden: S&nbsp;$22^\circ$&nbsp;O, N&nbsp;$38^\circ$&nbsp;O, N&nbsp;$67^\circ$&nbsp;E y S&nbsp;$54^\circ$&nbsp;E.
+- **(c)** En orden: $120^\circ$, $105^\circ$, $59^\circ$ y $76^\circ$.
+- **(d)** El primero, $68^\circ$. El cuarto, $144^\circ$.
+- **(e)** S&nbsp;$70^\circ$&nbsp;O.
+
+**(a)** Cada ángulo se mide desde el norte o desde el sur:
+
+![Los cuatro rumbos, desde el puerto.](assets/l22_exercises_ej9.svg){#fig-l22-ej9 width="100%" fig-alt="Cuatro flechas que salen de un punto, sobre una línea norte-sur con la N arriba. Una va hacia arriba y a la derecha, a 22 grados del norte: N 22 grados E. Otra, hacia abajo y a la derecha, a 38 grados del sur: S 38 grados E. Otra, hacia abajo y a la izquierda, a 67 grados del sur: S 67 grados O. Y otra, hacia arriba y a la izquierda, a 54 grados del norte: N 54 grados O."}
+
+**(b)** El ángulo se queda, y las dos letras cambian a las contrarias: N por S, y E por O.
+
+**(c)** La primera dirección y la segunda están las dos al este. De norte a sur hay $180^\circ$:
+
+$$
+\begin{aligned}
+180^\circ - 22^\circ - 38^\circ &= 120^\circ
+\end{aligned}
+$$
+
+La segunda y la tercera están a los dos lados del sur, y sus ángulos se suman:
+
+$$
+\begin{aligned}
+38^\circ + 67^\circ &= 105^\circ
+\end{aligned}
+$$
+
+La tercera y la cuarta están las dos al oeste:
+
+$$
+\begin{aligned}
+180^\circ - 67^\circ - 54^\circ &= 59^\circ
+\end{aligned}
+$$
+
+La cuarta y la primera están a los dos lados del norte:
+
+$$
+\begin{aligned}
+54^\circ + 22^\circ &= 76^\circ
+\end{aligned}
+$$
+
+La comprobación: los cuatro completan una vuelta.
+
+$$
+\begin{aligned}
+120^\circ + 105^\circ + 59^\circ + 76^\circ &= 360^\circ
+\end{aligned}
+$$
+
+**(d)** El norte está a $90^\circ$ del eje $x$. El primer barco se aparta del norte hacia el este, y a $90^\circ$ se le resta su ángulo. El cuarto se
+aparta hacia el oeste, y se suma:
+
+$$
+\begin{aligned}
+90^\circ - 22^\circ &= 68^\circ \\
+90^\circ + 54^\circ &= 144^\circ
+\end{aligned}
+$$
+
+**(e)** El ángulo de $200^\circ$ está en el cuadrante III, entre el oeste, a $180^\circ$, y el sur, a $270^\circ$. Desde el sur hacia el oeste hay
+
+$$
+\begin{aligned}
+270^\circ - 200^\circ &= 70^\circ
+\end{aligned}
+$$
+
+El rumbo es S&nbsp;$70^\circ$&nbsp;O.
+:::
+
+::: {.error-comun}
+En (d), dar como ángulo $\theta$ del primer barco el de su rumbo:
+
+$$
+\begin{aligned}
+\theta &= 22^\circ && \text{Incorrecto: los } 22^\circ \text{ se miden desde el norte}
+\end{aligned}
+$$
+
+Un [ángulo en posición normal](l17_concept_medida_angular.qmd#c2-normal) se mide desde el eje $x$, que aquí va hacia el este:
+
+$$
+\begin{aligned}
+\theta &= 90^\circ - 22^\circ \\
+&= 68^\circ
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 10 (Intermedio)
+
+Un dron sale de un punto $A$ y vuela en línea recta 3.2&nbsp;km, con rumbo N&nbsp;$74^\circ$&nbsp;O, hasta $B$. Ahí cambia de rumbo y vuela 2.6&nbsp;km, con rumbo
+S&nbsp;$12^\circ$&nbsp;O, hasta $C$. Su batería dura 10&nbsp;km en total.
+
+![Los dos tramos del dron, con el norte arriba.](assets/l22_exercises_ej10.svg){#fig-l22-ej10 width="100%" fig-alt="Dos flechas. La primera va de A a B, hacia la izquierda y un poco hacia arriba; mide 3.2 kilómetros y forma 74 grados con el norte en A. La segunda va de B a C, hacia abajo y un poco a la izquierda; mide 2.6 kilómetros y forma 12 grados con el sur en B. En A y en B hay una línea norte-sur, con la N arriba."}
+
+**(a)** ¿Cuánto mide el ángulo del triángulo $ABC$ en $B$?
+
+**(b)** ¿A qué distancia de $A$ está $C$?
+
+**(c)** ¿Con qué rumbo regresa el dron en línea recta a $A$?
+
+**(d)** ¿Alcanza la batería si regresa en línea recta? ¿Y si regresa por donde fue?
+
+::: {.solucion title="Pista"}
+En (c), primero el rumbo de $A$ a $C$ y después el contrario.
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+- **(a)** $B = 86^\circ$.
+- **(b)** A unos 3.980&nbsp;km.
+- **(c)** Con rumbo N&nbsp;$65.33^\circ$&nbsp;E.
+- **(d)** En línea recta alcanza. Por donde fue, no.
+
+**(a)** Desde $B$, el rumbo de regreso a $A$ es S&nbsp;$74^\circ$&nbsp;E, y el nuevo es S&nbsp;$12^\circ$&nbsp;O. Están a los dos lados del sur:
+
+$$
+\begin{aligned}
+B &= 74^\circ + 12^\circ \\
+&= 86^\circ
+\end{aligned}
+$$
+
+**(b)** Los tramos son $c = 3.2$ y $a = 2.6$, con $B$ entre ellos:
+
+$$
+\begin{aligned}
+b &= \sqrt{3.2^2 + 2.6^2 - 2 \cdot 3.2 \cdot 2.6\cos 86^\circ} \approx 3.980
+\end{aligned}
+$$
+
+**(c)** El ángulo del triángulo en $A$:
+
+$$
+\begin{aligned}
+\cos A &= \frac{3.2^2 + 3.980^2 - 2.6^2}{2 \cdot 3.2 \cdot 3.980} \approx 0.7585 \\[12pt]
+A &= \cos^{-1}\left(0.7585\right) \approx 40.67^\circ
+\end{aligned}
+$$
+
+El punto $C$ queda al sur de la recta de $A$ y $B$. Por eso, visto desde $A$, está más lejos del norte que $B$:
+
+$$
+\begin{aligned}
+74^\circ + 40.67^\circ &= 114.67^\circ
+\end{aligned}
+$$
+
+Pasa de $90^\circ$, y el rumbo se mide desde el sur:
+
+$$
+\begin{aligned}
+180^\circ - 114.67^\circ &= 65.33^\circ
+\end{aligned}
+$$
+
+De $A$ a $C$ el rumbo es S&nbsp;$65.33^\circ$&nbsp;O. El de regreso es el contrario, N&nbsp;$65.33^\circ$&nbsp;E.
+
+**(d)** La ida son los dos tramos, $3.2 + 2.6 = 5.8$&nbsp;km. En línea recta, el viaje entero es
+
+$$
+\begin{aligned}
+5.8 + 3.980 &= 9.780
+\end{aligned}
+$$
+
+Son menos de 10&nbsp;km. Por donde fue, el viaje es dos veces la ida:
+
+$$
+\begin{aligned}
+2 \cdot 5.8 &= 11.6
+\end{aligned}
+$$
+
+Son más de 10&nbsp;km.
+:::
+
+::: {.error-comun}
+En (c), contestar con el rumbo de $A$ a $C$:
+
+$$
+\begin{aligned}
+\text{rumbo de regreso} &= \text{S } 65.33^\circ \text{ O} && \text{Incorrecto: el dron va de } C \text{ a } A
+\end{aligned}
+$$
+
+El ángulo se queda y las dos letras cambian: N&nbsp;$65.33^\circ$&nbsp;E.
+:::
+
+#### Ejercicio 11 (Intermedio)
+
+Un barco va en línea recta de $P$ a $Q$: 6&nbsp;km, con rumbo N&nbsp;$80^\circ$&nbsp;E. Desde $P$ ve un faro $F$ con rumbo N&nbsp;$48^\circ$&nbsp;E. Desde $Q$ lo ve con rumbo
+N&nbsp;$31^\circ$&nbsp;O.
+
+![El barco va de $P$ a $Q$; el faro está en $F$.](assets/l22_exercises_ej11.svg){#fig-l22-ej11 width="100%" fig-alt="Un triángulo PQF. Una flecha va de P a Q, hacia la derecha y un poco hacia arriba; mide 6 kilómetros y forma 80 grados con el norte en P. El faro F está arriba. La línea de P a F forma 48 grados con el norte en P, hacia la derecha. La línea de Q a F forma 31 grados con el norte en Q, hacia la izquierda. En P y en Q hay una línea norte-sur, con la N arriba."}
+
+**(a)** Halla los tres ángulos del triángulo $PQF$.
+
+**(b)** ¿Con qué ley se empieza? ¿Por qué?
+
+**(c)** ¿A qué distancia está el faro de $P$? ¿Y de $Q$?
+
+**(d)** En el camino de $P$ a $Q$, ¿cuál fue la menor distancia del barco al faro?
+
+::: {.solucion title="Pista"}
+En (a), en $Q$, mira hacia atrás, a $P$, y hacia adelante, a $F$.
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+- **(a)** En $P$, $32^\circ$; en $Q$, $69^\circ$; en $F$, $79^\circ$.
+- **(b)** Con la de senos: se conocen dos ángulos y el lado entre ellos (ALA).
+- **(c)** De $P$, unos 5.706&nbsp;km. De $Q$, unos 3.239&nbsp;km.
+- **(d)** Unos 3.024&nbsp;km.
+
+**(a)** Desde $P$, las dos direcciones se apartan del norte hacia el este:
+
+$$
+\begin{aligned}
+80^\circ - 48^\circ &= 32^\circ
+\end{aligned}
+$$
+
+Desde $Q$, el rumbo de regreso a $P$ es S&nbsp;$80^\circ$&nbsp;O, y el del faro es N&nbsp;$31^\circ$&nbsp;O. Los dos van hacia el oeste:
+
+$$
+\begin{aligned}
+180^\circ - 80^\circ - 31^\circ &= 69^\circ
+\end{aligned}
+$$
+
+El tercero, con la suma:
+
+$$
+\begin{aligned}
+180^\circ - 32^\circ - 69^\circ &= 79^\circ
+\end{aligned}
+$$
+
+**(b)** El único lado que se conoce es el de $P$ a $Q$, y su ángulo opuesto, el de $F$, ya se halló. La ley de senos tiene así su pareja. En la ley de
+cosenos faltarían dos lados.
+
+**(c)** La distancia de $P$ al faro es opuesta al ángulo de $Q$:
+
+$$
+\begin{aligned}
+\frac{6\operatorname{sen} 69^\circ}{\operatorname{sen} 79^\circ} &\approx 5.706
+\end{aligned}
+$$
+
+La de $Q$ al faro es opuesta al ángulo de $P$:
+
+$$
+\begin{aligned}
+\frac{6\operatorname{sen} 32^\circ}{\operatorname{sen} 79^\circ} &\approx 3.239
+\end{aligned}
+$$
+
+**(d)** Es la altura desde $F$, el cateto opuesto al ángulo de $P$ en un triángulo rectángulo cuya hipotenusa es la distancia de $P$ al faro:
+
+$$
+\begin{aligned}
+5.706\operatorname{sen} 32^\circ &\approx 3.024
+\end{aligned}
+$$
+
+El pie de esa altura está entre $P$ y $Q$, porque los ángulos de $P$ y de $Q$ son agudos: el barco pasó por ahí.
+:::
+
+::: {.error-comun}
+En (a), sumar los dos ángulos en $Q$:
+
+$$
+\begin{aligned}
+Q &= 80^\circ + 31^\circ && \text{Incorrecto: uno se mide desde el sur y el otro desde el norte}
+\end{aligned}
+$$
+
+Del sur al norte hay $180^\circ$, y a eso se le quita la suma:
+
+$$
+\begin{aligned}
+Q &= 180^\circ - 80^\circ - 31^\circ \\
+&= 69^\circ
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 12 (Avanzado)
+
+Un barco se averió. Está en $C$, a 18&nbsp;km de una base $A$, con rumbo N&nbsp;$64^\circ$&nbsp;E desde la base. En la base hay una lancha, que va a 35&nbsp;km/h. Una
+patrulla está en $B$, a 14&nbsp;km de la base, con rumbo S&nbsp;$48^\circ$&nbsp;E desde la base, y va a 38&nbsp;km/h.
+
+![La base, el barco averiado y la patrulla.](assets/l22_exercises_ej12.svg){#fig-l22-ej12 width="100%" fig-alt="La base A, sobre una línea norte-sur con la N arriba. Una línea de 18 kilómetros va de A hacia arriba y a la derecha, a 64 grados del norte, hasta C, el barco averiado. Otra, de 14 kilómetros, va de A hacia abajo y a la derecha, a 48 grados del sur, hasta B, la patrulla."}
+
+**(a)** ¿A qué distancia del barco averiado está la patrulla?
+
+**(b)** Cada una iría en línea recta, a su velocidad. ¿Cuál debe ir, si lo que cuenta es llegar primero?
+
+**(c)** ¿Con qué rumbo iría la patrulla?
+
+**(d)** ¿Con qué velocidades de la patrulla cambia la respuesta de (b)?
+
+**(e)** Alguien dice: "el que está más cerca llega primero". ¿Basta esa razón para decidir? Explica.
+
+::: {.solucion title="Pista"}
+En (c), en la patrulla, gira desde el rumbo de la base hacia el este.
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+- **(a)** A unos 18.20&nbsp;km.
+- **(b)** La patrulla: tarda unos 28.74 minutos, y la lancha, unos 30.86.
+- **(c)** Con rumbo N&nbsp;$18.50^\circ$&nbsp;E.
+- **(d)** Con menos de unos 35.39&nbsp;km/h, la lancha llega primero. Con esa velocidad, las dos llegan a la vez.
+- **(e)** No basta: el tiempo depende también de la velocidad.
+
+**(a)** En la base, las dos direcciones van hacia el este:
+
+$$
+\begin{aligned}
+A &= 180^\circ - 64^\circ - 48^\circ \\
+&= 68^\circ \\
+a &= \sqrt{18^2 + 14^2 - 2 \cdot 18 \cdot 14\cos 68^\circ} \approx 18.20
+\end{aligned}
+$$
+
+**(b)** El tiempo es la distancia entre la velocidad. En minutos, el de la lancha y el de la patrulla:
+
+$$
+\begin{aligned}
+\frac{18}{35} \cdot 60 &\approx 30.86 \\[12pt]
+\frac{18.20}{38} \cdot 60 &\approx 28.74
+\end{aligned}
+$$
+
+La patrulla llega primero.
+
+**(c)** Desde la patrulla, el rumbo de la base es N&nbsp;$48^\circ$&nbsp;O. El ángulo del triángulo en $B$:
+
+$$
+\begin{aligned}
+\cos B &= \frac{18.20^2 + 14^2 - 18^2}{2 \cdot 18.20 \cdot 14} \approx 0.3988 \\[12pt]
+B &= \cos^{-1}\left(0.3988\right) \approx 66.50^\circ
+\end{aligned}
+$$
+
+Se gira desde la dirección de la base hacia el este. Los primeros $48^\circ$ llegan al norte, y el resto pasa de él:
+
+$$
+\begin{aligned}
+66.50^\circ - 48^\circ &= 18.50^\circ
+\end{aligned}
+$$
+
+**(d)** Sea $v$ la velocidad de la patrulla con la que las dos tardan lo mismo:
+
+$$
+\begin{aligned}
+\frac{18.20}{v} &= \frac{18}{35} \\[12pt]
+v &= \frac{18.20 \cdot 35}{18} \approx 35.39
+\end{aligned}
+$$
+
+Con una velocidad menor la patrulla tarda más, y llega primero la lancha.
+
+**(e)** El tiempo depende de la distancia y de la velocidad. Aquí la lancha está más cerca, a 18&nbsp;km contra unos 18.20, y llega segunda. La razón
+bastaría si las dos fueran a la misma velocidad.
+:::
+
+::: {.error-comun}
+En (b), comparar las distancias, 18&nbsp;km contra unos 18.20&nbsp;km:
+
+$$
+\begin{aligned}
+\text{la primera en llegar} &= \text{la lancha} && \text{Incorrecto: compara distancias, no tiempos}
+\end{aligned}
+$$
+
+Lo que se compara es lo que tarda cada una, en minutos:
+
+$$
+\begin{aligned}
+28.74 &< 30.86 && \text{la patrulla tarda menos}
+\end{aligned}
+$$
+:::
+
+## El área y otras medidas {#sec-area}
+
+Practica aquí la [sección 4 de la página de conceptos](l22_concept_ley_cosenos.qmd#c4-heron). Los Ejercicios 14 y 15 necesitan la
+[sección 2 de la página de conceptos](l22_concept_ley_cosenos.qmd#c2-lll). Aquí $s$ es el semiperímetro de un triángulo, no un arco.
+
+#### Ejercicio 13 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Un solar plano tiene la forma de un triángulo, con lados de 13, 14 y 15&nbsp;m. Halla su área, sin calculadora.
+
+::: {.guiado}
+El área mide, en metros cuadrados, [$84$]{.casilla}
+
+::: {.paso}
+El semiperímetro $s$ mide, en metros, [$21$]{.casilla}
+:::
+
+::: {.paso}
+El producto que va dentro de la raíz es
+
+- [$21 \cdot 8 \cdot 7 \cdot 6$]{.correcta}
+
+- $8 \cdot 7 \cdot 6$
+
+  Falta el factor $s$. Los tres factores son las diferencias de $s$ con cada lado.
+
+- $42 \cdot 29 \cdot 28 \cdot 27$
+
+  Aquí está el perímetro, 42, en lugar de su mitad.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** el área es de 84&nbsp;m$^2$.
+
+El semiperímetro:
+
+$$
+\begin{aligned}
+s &= \frac{13 + 14 + 15}{2} \\[6pt]
+&= 21
+\end{aligned}
+$$
+
+Sus diferencias con los lados: $21 - 13 = 8$, $21 - 14 = 7$ y $21 - 15 = 6$. La raíz de la fórmula de Herón, en metros cuadrados:
+
+$$
+\begin{aligned}
+\sqrt{21 \cdot 8 \cdot 7 \cdot 6} &= \sqrt{7056} \\
+&= 84
+\end{aligned}
+$$
+
+Sin calculadora, los factores se agrupan en parejas iguales: $21 \cdot 8 \cdot 7 \cdot 6 = 7^2 \cdot 3^2 \cdot 4^2$, y la raíz es $7 \cdot 3 \cdot 4$.
+:::
+
+::: {.error-comun}
+Dejar fuera el factor $s$:
+
+$$
+\begin{aligned}
+\sqrt{21 \cdot 8 \cdot 7 \cdot 6} &= \sqrt{8 \cdot 7 \cdot 6} && \text{Incorrecto: falta el factor } s
+\end{aligned}
+$$
+
+Así saldrían unos 18.33. Se ve en las unidades: tres longitudes multiplicadas dentro de la raíz no dan metros cuadrados; cuatro, sí.
+
+$$
+\begin{aligned}
+\sqrt{21 \cdot 8 \cdot 7 \cdot 6} &= 84
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Un solar plano tiene la forma de un triángulo, con lados de 7, 15 y 20&nbsp;m. Halla su área, sin calculadora.
+
+::: {.guiado}
+El área mide, en metros cuadrados, [$42$]{.casilla}
+
+::: {.paso}
+El semiperímetro $s$ mide, en metros, [$21$]{.casilla}
+:::
+
+::: {.paso}
+El producto que va dentro de la raíz es
+
+- $14 \cdot 6 \cdot 1$
+
+  Falta el factor $s$. Los tres factores son las diferencias de $s$ con cada lado.
+
+- $42 \cdot 35 \cdot 27 \cdot 22$
+
+  Aquí está el perímetro, 42, en lugar de su mitad.
+
+- [$21 \cdot 14 \cdot 6 \cdot 1$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** el área es de 42&nbsp;m$^2$.
+
+El semiperímetro:
+
+$$
+\begin{aligned}
+s &= \frac{7 + 15 + 20}{2} \\[6pt]
+&= 21
+\end{aligned}
+$$
+
+Sus diferencias con los lados: $21 - 7 = 14$, $21 - 15 = 6$ y $21 - 20 = 1$. La raíz de la fórmula de Herón, en metros cuadrados:
+
+$$
+\begin{aligned}
+\sqrt{21 \cdot 14 \cdot 6 \cdot 1} &= \sqrt{1764} \\
+&= 42
+\end{aligned}
+$$
+
+Sin calculadora, los factores se agrupan en parejas iguales: $21 \cdot 14 \cdot 6 \cdot 1 = 7^2 \cdot 3^2 \cdot 2^2$, y la raíz es $7 \cdot 3 \cdot 2$.
+:::
+::::
+
+:::: {.variante}
+Un solar plano tiene la forma de un triángulo, con lados de 11, 13 y 20&nbsp;m. Halla su área, sin calculadora.
+
+::: {.guiado}
+El área mide, en metros cuadrados, [$66$]{.casilla}
+
+::: {.paso}
+El semiperímetro $s$ mide, en metros, [$22$]{.casilla}
+:::
+
+::: {.paso}
+El producto que va dentro de la raíz es
+
+- $11 \cdot 9 \cdot 2$
+
+  Falta el factor $s$. Los tres factores son las diferencias de $s$ con cada lado.
+
+- [$22 \cdot 11 \cdot 9 \cdot 2$]{.correcta}
+
+- $44 \cdot 33 \cdot 31 \cdot 24$
+
+  Aquí está el perímetro, 44, en lugar de su mitad.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** el área es de 66&nbsp;m$^2$.
+
+El semiperímetro:
+
+$$
+\begin{aligned}
+s &= \frac{11 + 13 + 20}{2} \\[6pt]
+&= 22
+\end{aligned}
+$$
+
+Sus diferencias con los lados: $22 - 11 = 11$, $22 - 13 = 9$ y $22 - 20 = 2$. La raíz de la fórmula de Herón, en metros cuadrados:
+
+$$
+\begin{aligned}
+\sqrt{22 \cdot 11 \cdot 9 \cdot 2} &= \sqrt{4356} \\
+&= 66
+\end{aligned}
+$$
+
+Sin calculadora, los factores se agrupan en parejas iguales: $22 \cdot 11 \cdot 9 \cdot 2 = 11^2 \cdot 3^2 \cdot 2^2$, y la raíz es $11 \cdot 3 \cdot 2$.
+:::
+::::
+:::::
+
+#### Ejercicio 14 (Intermedio)
+
+Una losa $ABCD$ debería ser un rectángulo. Con una cinta se mide $AB = 6$&nbsp;m, $BC = 8$&nbsp;m y la diagonal $AC = 10.12$&nbsp;m. Los lados $CD$ y $DA$ miden lo
+mismo que $AB$ y $BC$. En una esquina se acepta un error de hasta $1^\circ$.
+
+![La losa y su diagonal.](assets/l22_exercises_ej14.svg){#fig-l22-ej14 width="100%" fig-alt="Una losa de cuatro lados, ABCD, con A arriba a la izquierda, B abajo a la izquierda, C abajo a la derecha y D arriba a la derecha. El lado AB mide 6 metros; el lado BC, 8 metros, y la diagonal AC, 10.12 metros."}
+
+**(a)** ¿Cuánto mide el ángulo de la esquina $B$? ¿Se acepta?
+
+**(b)** ¿Cuánto mediría la diagonal con la esquina recta?
+
+**(c)** ¿Entre qué longitudes de la diagonal se acepta la esquina?
+
+**(d)** Halla el área de la losa como está, con los tres lados de cada mitad, y compárala con la del rectángulo. ¿Sirve el área para saber si la
+esquina está bien?
+
+::: {.solucion title="Pista"}
+En (c), la ley de cosenos con $89^\circ$ y con $91^\circ$.
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+- **(a)** Unos $91.44^\circ$, es decir, $1.44^\circ$ de más: no se acepta.
+- **(b)** 10&nbsp;m.
+- **(c)** Entre unos 9.916 y unos 10.08&nbsp;m.
+- **(d)** Unos 47.98&nbsp;m$^2$, contra 48&nbsp;m$^2$ del rectángulo. El área casi no sirve.
+
+**(a)** La diagonal está frente a $B$:
+
+$$
+\begin{aligned}
+\cos B &= \frac{6^2 + 8^2 - 10.12^2}{2 \cdot 6 \cdot 8} \approx -0.02515 \\[12pt]
+B &= \cos^{-1}\left(-0.02515\right) \approx 91.44^\circ
+\end{aligned}
+$$
+
+El error es de
+
+$$
+\begin{aligned}
+91.44^\circ - 90^\circ &= 1.44^\circ
+\end{aligned}
+$$
+
+Pasa de $1^\circ$: la esquina no se acepta.
+
+**(b)** Con el ángulo recto queda el teorema de Pitágoras:
+
+$$
+\begin{aligned}
+\sqrt{6^2 + 8^2} &= 10
+\end{aligned}
+$$
+
+**(c)** La esquina se acepta de $89^\circ$ a $91^\circ$. Con los mismos dos lados, a un ángulo mayor le toca una diagonal más larga. Por eso basta con los
+dos extremos:
+
+$$
+\begin{aligned}
+\sqrt{6^2 + 8^2 - 2 \cdot 6 \cdot 8\cos 89^\circ} &\approx 9.916
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\sqrt{6^2 + 8^2 - 2 \cdot 6 \cdot 8\cos 91^\circ} &\approx 10.08
+\end{aligned}
+$$
+
+Los 10.12&nbsp;m de la diagonal quedan fuera, como en (a).
+
+**(d)** La diagonal parte la losa en dos triángulos con los mismos tres lados. El semiperímetro de cada uno:
+
+$$
+\begin{aligned}
+s &= \frac{6 + 8 + 10.12}{2} \\[6pt]
+&= 12.06
+\end{aligned}
+$$
+
+Las diferencias con los lados son 6.06, 4.06 y 1.94. El área de la losa, en metros cuadrados, es dos veces la de una mitad:
+
+$$
+\begin{aligned}
+2\sqrt{12.06 \cdot 6.06 \cdot 4.06 \cdot 1.94} &\approx 47.98
+\end{aligned}
+$$
+
+La del rectángulo es $6 \cdot 8 = 48$. Son casi iguales, con una esquina que no se acepta. El área también es $6 \cdot 8\operatorname{sen} B$, y cerca de
+$90^\circ$ el seno cambia muy poco.
+:::
+
+::: {.error-comun}
+En (a), mirar solo la diagonal, 10.12&nbsp;m contra los 10&nbsp;m de una esquina recta:
+
+$$
+\begin{aligned}
+\text{la esquina} &= \text{aceptada} && \text{Incorrecto: la condición es sobre el ángulo}
+\end{aligned}
+$$
+
+El error que se acepta es de hasta $1^\circ$:
+
+$$
+\begin{aligned}
+91.44^\circ - 90^\circ &= 1.44^\circ && \text{más de } 1^\circ
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 15 (Avanzado)
+
+En un reloj, la aguja de las horas mide 8&nbsp;cm y la de los minutos, 12&nbsp;cm.
+
+![El reloj a las 2:00.](assets/l22_exercises_ej15.svg){#fig-l22-ej15 width="100%" fig-alt="Un reloj a las 2:00. La aguja de los minutos apunta al 12 y mide 12 centímetros. La aguja de las horas apunta al 2 y mide 8 centímetros. Una línea de trazos une las dos puntas y tiene un signo de pregunta."}
+
+**(a)** Sin calculadora, ¿a qué distancia están las puntas a las 2:00? ¿Y a las 3:00?
+
+**(b)** ¿Cuáles son la menor y la mayor distancia entre las puntas? ¿Cuándo ocurren? Dilo con el ángulo entre las agujas.
+
+**(c)** ¿Qué ángulo hay entre las agujas cuando las puntas están a 16&nbsp;cm?
+
+**(d)** A las 12:00 las agujas están juntas. ¿Cuántos grados le gana la aguja de los minutos a la de las horas en un minuto? ¿En qué momentos, antes de
+que las agujas vuelvan a estar juntas, están las puntas a 16&nbsp;cm? Da los minutos después de las 12:00, a la décima.
+
+**(e)** ¿Durante cuántos minutos, a la décima, están a más de 16&nbsp;cm?
+
+::: {.solucion title="Pista"}
+En (d), cuando la aguja de los minutos ha ganado más de $180^\circ$, el ángulo entre las agujas es lo que falta para $360^\circ$.
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+- **(a)** A las 2:00, $4\sqrt{7}$&nbsp;cm. A las 3:00, $4\sqrt{13}$&nbsp;cm.
+- **(b)** 4&nbsp;cm, con las agujas juntas, y 20&nbsp;cm, con las agujas opuestas.
+- **(c)** Unos $104.5^\circ$.
+- **(d)** Le gana $5.5^\circ$ por minuto. A unos 19.0 y a unos 46.5 minutos después de las 12:00.
+- **(e)** Durante unos 27.5 minutos.
+
+**(a)** De un número del reloj al siguiente hay $30^\circ$. A las 2:00 el ángulo entre las agujas es de $60^\circ$:
+
+$$
+\begin{aligned}
+\sqrt{8^2 + 12^2 - 2 \cdot 8 \cdot 12\cos 60^\circ} &= \sqrt{208 - 96} \\
+&= \sqrt{112} \\
+&= 4\sqrt{7}
+\end{aligned}
+$$
+
+A las 3:00 es de $90^\circ$:
+
+$$
+\begin{aligned}
+\sqrt{8^2 + 12^2} &= \sqrt{208} \\
+&= 4\sqrt{13}
+\end{aligned}
+$$
+
+**(b)** La distancia crece con el ángulo entre las agujas. Con las agujas juntas, a $0^\circ$, es $12 - 8 = 4$. Con las agujas opuestas, a $180^\circ$, es
+$12 + 8 = 20$. En esos dos momentos no hay triángulo, pero sí distancia.
+
+**(c)** Sea $\theta$ el ángulo entre las agujas:
+
+$$
+\begin{aligned}
+\cos\theta &= \frac{8^2 + 12^2 - 16^2}{2 \cdot 8 \cdot 12} \\[12pt]
+&= \frac{-48}{192} \\[12pt]
+&= -\frac{1}{4} \\[12pt]
+\theta &= \cos^{-1}\left(-\frac{1}{4}\right) \approx 104.5^\circ
+\end{aligned}
+$$
+
+**(d)** La aguja de los minutos da una vuelta en 60 minutos: gira $6^\circ$ por minuto. La de las horas recorre $30^\circ$ en 60 minutos: gira
+$0.5^\circ$ por minuto. La [velocidad angular](l17_concept_medida_angular.qmd#c4-velocidades) de la L17 también es un giro por unidad de tiempo, pero en
+radianes; aquí se cuenta en grados. Lo que la aguja de los minutos le gana a la de las horas en un minuto es la diferencia entre esos dos giros:
+
+$$
+\begin{aligned}
+6 - 0.5 &= 5.5
+\end{aligned}
+$$
+
+Las puntas están a 16&nbsp;cm cuando el ángulo entre las agujas es el de (c). La primera vez, lo ganado es $104.5^\circ$:
+
+$$
+\begin{aligned}
+\frac{104.5}{5.5} &\approx 19.0
+\end{aligned}
+$$
+
+La segunda vez, lo ganado pasa de $180^\circ$, y lo que falta para la vuelta entera es $104.5^\circ$:
+
+$$
+\begin{aligned}
+\frac{360 - 104.5}{5.5} &\approx 46.5
+\end{aligned}
+$$
+
+**(e)** De un momento al otro, el ángulo entre las agujas es mayor que el de (c), y las puntas están más lejos:
+
+$$
+\begin{aligned}
+46.5 - 19.0 &= 27.5
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (d), dar solo el primer momento, $t$ minutos después de las 12:00:
+
+$$
+\begin{aligned}
+\text{único momento: } t &\approx 19.0 && \text{Incorrecto: hay otro momento}
+\end{aligned}
+$$
+
+Después de estar opuestas, las agujas se acercan otra vez, y las puntas vuelven a estar a 16&nbsp;cm:
+
+$$
+\begin{aligned}
+t \approx 19.0 \quad &\text{o} \quad t \approx 46.5
+\end{aligned}
+$$
+:::
+
+## Juicio {#sec-juicio}
+
+Este ejercicio usa las cuatro secciones de la [página de conceptos](l22_concept_ley_cosenos.qmd).
+
+#### Ejercicio 16 (Intermedio)
+
+Di si cada afirmación es verdadera o falsa, y por qué. Las letras son las de un triángulo $ABC$.
+
+**(1)** Si el ángulo $C$ es agudo, entonces $c^2 < a^2 + b^2$.
+
+**(2)** Con dos lados de cualquier longitud y cualquier ángulo entre ellos, mayor que $0^\circ$ y menor que $180^\circ$, hay exactamente un triángulo.
+
+**(3)** Tres longitudes positivas cualesquiera son los lados de un triángulo.
+
+**(4)** Si los tres lados se duplican, los tres ángulos se duplican.
+
+**(5)** Si $c^2 < a^2 + b^2$, los tres ángulos son agudos.
+
+**(6)** Si los tres lados se duplican, el área se multiplica por 4.
+
+**(7)** Con los mismos lados $a$ y $b$, si $C$ pasa de $60^\circ$ a $120^\circ$, el lado $c$ se duplica.
+
+**(8)** El rumbo de regreso de S&nbsp;$35^\circ$&nbsp;O es N&nbsp;$55^\circ$&nbsp;E.
+
+::: {.solucion}
+**Respuesta:** son verdaderas la (1), la (2) y la (6). Son falsas la (3), la (4), la (5), la (7) y la (8).
+
+**(1)** Verdadera. El coseno de un ángulo agudo es positivo. En $c^2 = a^2 + b^2 - 2ab\cos C$, el último término resta.
+
+**(2)** Verdadera. Se dibujan los dos lados con ese ángulo, y el tercero une los extremos. La ley de cosenos da una sola longitud para él, y con los
+tres lados los ángulos ya están decididos.
+
+**(3)** Falsa. Por ejemplo, 1, 2 y 5&nbsp;cm: $1 + 2 = 3$, menos que 5. Son los lados de un triángulo si la más larga es menor que la suma de las otras dos.
+
+**(4)** Falsa. Los ángulos no cambian. Con los lados dobles, el coseno de $C$ es
+
+$$
+\begin{aligned}
+\frac{(2a)^2 + (2b)^2 - (2c)^2}{2(2a)(2b)} &= \frac{4\left(a^2 + b^2 - c^2\right)}{4 \cdot 2ab} \\[12pt]
+&= \frac{a^2 + b^2 - c^2}{2ab} && \text{el 4 se cancela}
+\end{aligned}
+$$
+
+Es el mismo coseno, y por eso el mismo ángulo. Lo mismo pasa con $A$ y con $B$.
+
+**(5)** Falsa. La condición solo dice que $C$ es agudo. Por ejemplo, $a = 9$, $b = 6$ y $c = 5$&nbsp;cm. Para $C$: $5^2 = 25$ y $9^2 + 6^2 = 117$, con
+$25 < 117$, y $C$ es agudo. Para $A$: $9^2 = 81$ y $6^2 + 5^2 = 61$, con $81 > 61$, y $A$ es obtuso. Los tres ángulos son agudos si la desigualdad se cumple
+con el lado más largo a la izquierda.
+
+**(6)** Verdadera. En la fórmula de Herón, los cuatro factores $s$, $s - a$, $s - b$ y $s - c$ se duplican. Dentro de la raíz el producto queda multiplicado
+por 16, y la raíz, por 4.
+
+**(7)** Falsa. Con $a = b = 1$:
+
+$$
+\begin{aligned}
+\sqrt{1^2 + 1^2 - 2 \cdot 1 \cdot 1\cos 60^\circ} &= 1 \\[6pt]
+\sqrt{1^2 + 1^2 - 2 \cdot 1 \cdot 1\cos 120^\circ} &= \sqrt{3}
+\end{aligned}
+$$
+
+El lado $c$ crece, pero aquí pasa de 1 a $\sqrt{3}$, que es menos que 2.
+
+**(8)** Falsa. Es N&nbsp;$35^\circ$&nbsp;E: el ángulo se queda, y las dos letras cambian a las contrarias.
+:::
+
+::: {.error-comun}
+En (5), con los lados del ejemplo, comparar solo $5^2 = 25$ con $9^2 + 6^2 = 117$:
+
+$$
+\begin{aligned}
+\text{los tres ángulos} &= \text{agudos} && \text{Incorrecto: así solo se decide } C
+\end{aligned}
+$$
+
+El lado que decide es el más largo, el de 9&nbsp;cm:
+
+$$
+\begin{aligned}
+9^2 &> 6^2 + 5^2 && A \text{ es obtuso}
+\end{aligned}
+$$
+:::
+
+## Casos especiales y errores comunes {#sec-casos}
+
+La [página de conceptos](l22_concept_ley_cosenos.qmd#errores-comunes) tiene otros cuatro errores.
+
+::: {.error-comun}
+**El orden de las operaciones.** En un triángulo, $a = 7$&nbsp;cm, $b = 10$&nbsp;cm y $C = 40^\circ$. Restar primero y multiplicar por el coseno al final:
+
+$$
+\begin{aligned}
+c^2 &= \left(7^2 + 10^2 - 2 \cdot 7 \cdot 10\right)\cos 40^\circ && \text{Incorrecto: el coseno solo multiplica a } 2ab
+\end{aligned}
+$$
+
+Así $c^2$ saldría de unos 6.894 y $c$, de unos 2.626&nbsp;cm, menos que la diferencia de los otros dos lados, $10 - 7 = 3$&nbsp;cm: con esos lados el triángulo no cierra. La
+multiplicación va antes que la resta:
+
+$$
+\begin{aligned}
+c &= \sqrt{7^2 + 10^2 - 2 \cdot 7 \cdot 10\cos 40^\circ} \approx 6.462
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**El signo del coseno, perdido.** En un triángulo, $a = 10$&nbsp;cm, $b = 6$&nbsp;cm y $C = 115^\circ$. El coseno de $C$ es negativo. Si se pierde su signo, el
+último término cambia de sentido:
+
+$$
+\begin{aligned}
+c &= \sqrt{10^2 + 6^2 + 2 \cdot 10 \cdot 6\cos 115^\circ} && \text{Incorrecto: el término tiene que sumar}
+\end{aligned}
+$$
+
+Así saldrían unos 9.235&nbsp;cm. El lado opuesto a un ángulo obtuso es el más largo del triángulo, y 9.235&nbsp;cm es menos que 10&nbsp;cm. Con el signo:
+
+$$
+\begin{aligned}
+c &= \sqrt{10^2 + 6^2 - 2 \cdot 10 \cdot 6\cos 115^\circ} \approx 13.66
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Un rumbo medido desde el este.** Un tramo de 10&nbsp;km tiene rumbo N&nbsp;$20^\circ$&nbsp;E. Sean $x$ los kilómetros hacia el este y $y$ los kilómetros hacia el norte. Poner
+los $20^\circ$ desde el este:
+
+$$
+\begin{aligned}
+x &= 10\cos 20^\circ \approx 9.397 && \text{Incorrecto: los } 20^\circ \text{ se miden desde el norte} \\
+y &= 10\operatorname{sen} 20^\circ \approx 3.420 && \text{Incorrecto: por lo mismo}
+\end{aligned}
+$$
+
+A $20^\circ$ del norte, el tramo va más hacia el norte que hacia el este. Los dos números se intercambian:
+
+$$
+\begin{aligned}
+x &= 10\operatorname{sen} 20^\circ \approx 3.420 \\
+y &= 10\cos 20^\circ \approx 9.397
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**El perímetro en lugar de $s$.** Los lados de un triángulo miden 12, 17 y 25&nbsp;m. En la fórmula de Herón, poner el perímetro, 54&nbsp;m:
+
+$$
+\begin{aligned}
+s &= 12 + 17 + 25 && \text{Incorrecto: } s \text{ es la mitad del perímetro}
+\end{aligned}
+$$
+
+El área saldría de $\sqrt{54 \cdot 42 \cdot 37 \cdot 29} \approx 1560$&nbsp;m$^2$. Se ve que no puede ser: dos lados de 12 y 17&nbsp;m nunca encierran más que la mitad de su producto, $\frac{1}{2} \cdot 12 \cdot 17 = 102$&nbsp;m$^2$. Con la mitad del
+perímetro:
+
+$$
+\begin{aligned}
+s &= \frac{12 + 17 + 25}{2} \\[6pt]
+&= 27
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\sqrt{27 \cdot 15 \cdot 10 \cdot 2} &= \sqrt{8100} \\
+&= 90
+\end{aligned}
+$$
+
+El área es de 90&nbsp;m$^2$.
+:::

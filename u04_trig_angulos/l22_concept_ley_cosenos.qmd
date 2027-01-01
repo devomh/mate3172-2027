@@ -1,0 +1,575 @@
+---
+title: "Ley de cosenos"
+unit: "D"
+lesson: 22
+type: concept
+tags: [ley de cosenos, teorema de Pitágoras, resolver un triángulo, rumbo, fórmula de Herón, semiperímetro]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Objetivos de aprendizaje
+
+Al terminar esta lección podrás:
+
+- **Explicar** (a) por qué la ley de cosenos vale en todo triángulo, con la distancia entre dos puntos; (b) qué hace su último término: con un ángulo recto queda Pitágoras, y su signo va con el ángulo agudo o con el obtuso. *(Comprender)*
+- **Resolver** un triángulo (a) con dos lados y el ángulo entre ellos; (b) con sus tres lados. *(Aplicar)*
+- **Decidir** (a) con qué ley se empieza un triángulo, según sus datos; (b) si tres longitudes forman un triángulo, y de qué clase es su ángulo más grande. *(Analizar)*
+- **Hallar,** con rumbos, (a) el ángulo entre dos direcciones y el rumbo de regreso; (b) la distancia y el rumbo desde el comienzo hasta el final de un viaje de dos tramos. *(Aplicar)*
+- **Hallar** el área de un triángulo con sus tres lados. *(Aplicar)*
+- **Juzgar** (a) afirmaciones sobre triángulos, la ley de cosenos, rumbos y áreas; (b) en una situación, qué opción o qué medida cumple una condición. *(Evaluar)*
+
+> **Dónde encaja:** La [L21](l21_concept_ley_senos.qmd) resolvió triángulos con la ley de senos, y dejó dos casos sin resolver:
+> dos lados con el ángulo entre ellos, y los tres lados. Esta lección los resuelve.
+
+> **Práctica:** [Ejercicios resueltos](l22_exercises_ley_cosenos.qmd)
+
+> **En clase y después.** La clase recorre Por qué importa y las secciones de la 1 a la 4. Lo
+> marcado **Para leer después** amplía la lección. Los errores comunes, la pregunta frecuente y los
+> ejercicios son para repasar.
+
+## Por qué importa {#por-que-importa}
+
+**La tirolesa.** Dos plataformas, $A$ y $B$, una a cada lado de un barranco, van a sostener el cable de una tirolesa. Desde un punto $C$ del camino se miden tres datos: 90&nbsp;m hasta $A$, 60&nbsp;m hasta $B$, y $118^\circ$ entre las dos líneas.
+
+- ¿Cuánto mide el cable, en línea recta? (El cable real cuelga un poco y necesita más.)
+- ¿Con qué ángulo sale de $A$, medido desde la línea hacia $C$?
+
+**El toldo.** Un toldo tiene forma de triángulo. La cinta da sus bordes: 5&nbsp;m, 6&nbsp;m y 9&nbsp;m. ¿Cuánto miden sus ángulos? ¿Cuánta tela tiene?
+
+![Los datos de la tirolesa y los del toldo.](assets/l22_tirolesa.svg){#fig-l22-tirolesa width="100%" fig-alt="Dos triángulos negros. En el de la izquierda, la tirolesa, los puntos A y B están abajo y el punto C arriba. De C a A hay 90 metros, de C a B hay 60 metros, y el ángulo en C es de 118 grados. El lado de A a B lleva un signo de interrogación. En el de la derecha, el toldo, los tres lados miden 5, 6 y 9 metros, y el de 9 metros está abajo."}
+
+En la tirolesa se conocen dos lados y el ángulo entre ellos. En el toldo, los tres lados. Son los dos casos que [la tabla de la L21](l21_concept_ley_senos.qmd#c1-casos) dejó abiertos: entre los datos no hay un lado con su ángulo opuesto.
+
+La tirolesa se responde en las secciones [1](#c1-lado) y [2](#c2-lal). El toldo, en las secciones [2](#c2-lll) y [4](#c4-heron).
+
+## 1. Dos lados y el ángulo entre ellos
+
+[]{#c1-ley}**Un lado es una distancia entre dos puntos.** Si se conocen dos lados y el ángulo entre ellos, el tercer lado ya no puede cambiar. Para hallarlo, pon el triángulo sobre unos ejes y mide ese lado como una distancia.
+
+Como en la L21, cada lado lleva la letra minúscula de su vértice opuesto, y cada ángulo, el nombre de su vértice. Pon $A$ en el origen y $B$ en $(c, 0)$. El vértice $C$ está a la distancia $b$ de $A$, en el lado terminal del ángulo $A$. Por [la definición de la L19](l19_concept_funciones_trig_angulos.qmd#c1-definicion), sus coordenadas son $(b\cos A, b\operatorname{sen} A)$. Esto vale también si $A$ es recto u obtuso.
+
+![El triángulo sobre los ejes, con $A$ agudo y con $A$ obtuso.](assets/l22_ley.svg){#fig-l22-ley width="100%" fig-alt="Dos planos con ejes x y y, y en cada uno un triángulo con A en el origen, B en el punto (c, 0) y C arriba, en el punto (b cos A, b sen A). El lado a es rojo, el lado b es azul y el lado c es negro, sobre el eje x. Una línea de rayas baja desde C en ángulo recto hasta el eje x. En el plano de la izquierda A es agudo y C queda a la derecha del eje y. En el de la derecha A es obtuso y C queda a la izquierda del eje y."}
+
+En los dos dibujos, $a$ es la distancia entre $B$ y $C$. Si $A$ es obtuso, $\cos A$ es negativo, y por eso $C$ queda a la izquierda del eje $y$.
+
+La distancia entre $(x_1, y_1)$ y $(x_2, y_2)$ es la raíz cuadrada de $(x_2 - x_1)^2 + (y_2 - y_1)^2$. El cuadrado de la distancia entre $B$ y $C$ es, entonces,
+
+$$
+\begin{aligned}
+a^2 &= (b\cos A - c)^2 + (b\operatorname{sen} A)^2 \\
+&= b^2\cos^2 A - 2bc\cos A + c^2 + b^2\operatorname{sen}^2 A \\
+&= b^2(\cos^2 A + \operatorname{sen}^2 A) + c^2 - 2bc\cos A \\
+&= b^2 + c^2 - 2bc\cos A
+\end{aligned}
+$$
+
+1. La primera fila es la fórmula de la distancia.
+2. En la segunda se abren los dos cuadrados.
+3. En la tercera, $b^2$ es factor común de los términos con $\cos^2 A$ y $\operatorname{sen}^2 A$.
+4. En la última, $\cos^2 A + \operatorname{sen}^2 A = 1$, [la primera identidad pitagórica](../u03_trig_numeros_reales/l12_concept_funciones_trig_reales.qmd#c4-pitagoras).
+
+Ningún paso pidió que $A$ fuera agudo. Y el nombre de un vértice se escoge: si llamas $A$ a otro de los tres, la cuenta es la misma. Por eso la igualdad vale en los tres vértices.
+
+::: {.callout-note title="Ley de cosenos"}
+En todo triángulo $ABC$, el cuadrado de un lado es la suma de los cuadrados de los otros dos, menos el doble de su producto por el coseno del ángulo entre ellos:
+
+$$
+\begin{aligned}
+a^2 &= b^2 + c^2 - 2bc\cos A \\
+b^2 &= a^2 + c^2 - 2ac\cos B \\
+c^2 &= a^2 + b^2 - 2ab\cos C
+\end{aligned}
+$$
+:::
+
+No hace falta memorizar tres fórmulas. En cada una, el ángulo es el que está **entre los dos lados que se suman**, y es el opuesto al lado que está solo.
+
+### Pitágoras, con un término más {#c1-pitagoras}
+
+La ley empieza como el teorema de Pitágoras, $a^2 + b^2$, y le añade una corrección: $-2ab\cos C$. El signo del coseno decide lo que hace la corrección.
+
+- Si $C$ es **recto,** $\cos C = 0$. No se corrige nada, y queda $c^2 = a^2 + b^2$. El teorema de Pitágoras es el caso del ángulo recto.
+- Si $C$ es **agudo,** $\cos C$ es positivo. El término resta, y $c^2 < a^2 + b^2$.
+- Si $C$ es **obtuso,** $\cos C$ es negativo. El término suma, y $c^2 > a^2 + b^2$.
+
+**Una bisagra.** Sus dos brazos miden $a = 8$ y $b = 5$&nbsp;cm. El ángulo $C$ es su apertura, y $c$ es la distancia entre las puntas.
+
+![La misma bisagra con tres aperturas, a una sola escala.](assets/l22_bisagra.svg){#fig-l22-bisagra width="100%" fig-alt="Tres dibujos de una bisagra con el vértice C. El brazo a, rojo, es horizontal. El brazo b, azul, es más corto y se abre 60 grados en el primer dibujo, 90 en el segundo y 120 en el tercero. Una línea negra de rayas, c, une las dos puntas, y es más larga en cada dibujo que en el anterior."}
+
+Abierta $60^\circ$, como $\cos 60^\circ = \frac{1}{2}$,
+
+$$
+\begin{aligned}
+c^2 &= 8^2 + 5^2 - 2 \cdot 8 \cdot 5 \cdot \frac{1}{2} \\
+&= 89 - 40 \\
+&= 49
+\end{aligned}
+$$
+
+y $c = 7$&nbsp;cm. Con las otras dos aperturas solo cambia el término del coseno. Se usa $\cos 90^\circ = 0$ y $\cos 120^\circ = -\frac{1}{2}$:
+
+| Apertura $C$ | $-2ab\cos C$ | $c^2$ | $c$, en cm |
+|---|---|---|---|
+| $60^\circ$ | $-40$ | $49$ | $7$ |
+| $90^\circ$ | $0$ | $89$ | $\sqrt{89} \approx 9.434$ |
+| $120^\circ$ | $40$ | $129$ | $\sqrt{129} \approx 11.36$ |
+
+Los resultados de la calculadora se redondean; aquí, a 4 cifras significativas.
+
+Los brazos no cambian, y $c$ crece con la apertura. Pasa siempre: cuando $C$ crece de $0^\circ$ a $180^\circ$, [su coseno baja todo el tiempo](l20_concept_inversas_triangulo_rectangulo.qmd#c2-coseno). Entonces se resta cada vez menos, y después se suma cada vez más.
+
+**Y al revés.** Como $c$ crece con $C$, comparar los cuadrados dice de qué clase es $C$, sin hallarlo:
+
+- si $c^2 < a^2 + b^2$, $C$ es agudo;
+- si $c^2 = a^2 + b^2$, $C$ es recto;
+- si $c^2 > a^2 + b^2$, $C$ es obtuso.
+
+### El tercer lado {#c1-lado}
+
+El caso de dos lados y el ángulo entre ellos se llama **LAL** (lado, ángulo, lado). En ese nombre la A es "ángulo", no el vértice $A$. La ley da de una vez el lado que falta:
+
+$$
+c = \sqrt{a^2 + b^2 - 2ab\cos C}
+$$
+
+Con dos lados y un ángulo entre ellos, mayor que $0^\circ$ y menor que $180^\circ$, hay un solo triángulo. No hay nada que escoger.
+
+**El cable de la tirolesa.** El ángulo que se midió está en $C$. Los lados que lo forman son $b = 90$&nbsp;m, de $C$ a $A$, y $a = 60$&nbsp;m, de $C$ a $B$. El cable es $c$:
+
+$$
+c = \sqrt{90^2 + 60^2 - 2 \cdot 90 \cdot 60\cos 118^\circ} \approx 129.5
+$$
+
+El cable mide unos 129.5&nbsp;m en línea recta. Es la primera respuesta. Tiene sentido: el ángulo es obtuso, así que el cable es más largo que con un ángulo recto. Y es el lado más largo del triángulo, porque está frente al ángulo más grande.
+
+::: {.callout-tip title="En la calculadora"}
+- Usa el modo de grados.
+- El producto $2ab\cos C$ se hace completo antes de restarlo. Aquí el coseno es negativo, así que al restar el producto el resultado aumenta.
+- La raíz va al final, sobre todo el resultado.
+:::
+
+## 2. Resolver el triángulo
+
+[]{#c2-lll}**Con los tres lados.** Este caso se llama **LLL** (lado, lado, lado). La misma ley sirve, pero ahora lo que falta es el ángulo. Se despeja su coseno:
+
+$$
+\begin{aligned}
+c^2 &= a^2 + b^2 - 2ab\cos C \\
+2ab\cos C &= a^2 + b^2 - c^2 \\
+\cos C &= \frac{a^2 + b^2 - c^2}{2ab}
+\end{aligned}
+$$
+
+Se resta el cuadrado del lado **opuesto** al ángulo que buscas. Los otros dos lados, los que forman el ángulo, van también en el denominador.
+
+Con el coseno basta. Entre $0^\circ$ y $180^\circ$, sin los extremos, [un coseno tiene un solo ángulo](l20_concept_inversas_triangulo_rectangulo.qmd#c2-coseno), y la tecla $\cos^{-1}$ lo da. Aquí no hay caso ambiguo.
+
+**Empieza por el ángulo más grande,** el opuesto al lado más largo. Un triángulo no puede tener dos ángulos de $90^\circ$ o más, porque los tres suman $180^\circ$. Así que los otros dos son agudos. Para un ángulo que ya se sabe agudo serviría también la ley de senos, porque la tecla $\operatorname{sen}^{-1}$ da el agudo; aquí los tres se hallan con su coseno.
+
+**(1) El toldo.** Sus lados son $a = 5$, $b = 6$ y $c = 9$&nbsp;m.
+
+![El toldo, a escala.](assets/l22_toldo.svg){#fig-l22-toldo width="100%" fig-alt="Un triángulo con A abajo a la izquierda, B abajo a la derecha y C arriba. El lado a, rojo, mide 5 metros. El lado b, azul, mide 6 metros. El lado c, negro, mide 9 metros y está abajo. Cada ángulo lleva un arco."}
+
+El lado más largo es $c$, así que el ángulo más grande es $C$:
+
+$$
+\begin{aligned}
+\cos C &= \frac{5^2 + 6^2 - 9^2}{2 \cdot 5 \cdot 6} = \frac{-20}{60} = -\frac{1}{3} \\[12pt]
+C &= \cos^{-1}\left(-\frac{1}{3}\right) \approx 109.5^\circ
+\end{aligned}
+$$
+
+El coseno salió negativo: $C$ es obtuso. De la misma manera, $A$ es opuesto al 5 y $B$ es opuesto al 6:
+
+$$
+\begin{aligned}
+\cos A &= \frac{6^2 + 9^2 - 5^2}{2 \cdot 6 \cdot 9} = \frac{92}{108} = \frac{23}{27} \\[12pt]
+A &= \cos^{-1}\left(\frac{23}{27}\right) \approx 31.59^\circ \\[12pt]
+\cos B &= \frac{5^2 + 9^2 - 6^2}{2 \cdot 5 \cdot 9} = \frac{70}{90} = \frac{7}{9} \\[12pt]
+B &= \cos^{-1}\left(\frac{7}{9}\right) \approx 38.94^\circ
+\end{aligned}
+$$
+
+Una comprobación es sumar los tres, ya redondeados. Una suma o una resta de grados conserva las centésimas de sus términos:
+
+$$
+109.5^\circ + 31.59^\circ + 38.94^\circ = 180.03^\circ
+$$
+
+Son $180^\circ$, salvo por el redondeo. El tercer ángulo también se puede hallar con la suma, sin otro coseno. Pero entonces la suma ya no comprueba nada.
+
+**¿Y si no hay triángulo?** No siempre tres longitudes cierran. Sea $c$ la más larga. Para que haya un ángulo $C$, su coseno tiene que estar entre $-1$ y 1, sin los extremos. Ese coseno es $\frac{a^2 + b^2 - c^2}{2ab}$, y cada una de las dos desigualdades se multiplica por $2ab$, que es positivo:
+
+- El coseno es mayor que $-1$ exactamente si $a^2 + b^2 - c^2 > -2ab$, es decir, si $a^2 + 2ab + b^2 > c^2$. Eso es $(a + b)^2 > c^2$ y, como las longitudes son positivas, equivale a $a + b > c$.
+- El coseno es menor que 1 exactamente si $a^2 + b^2 - c^2 < 2ab$, es decir, si $c^2 > (a - b)^2$. Eso se cumple siempre aquí: $c$ es la más larga, y la diferencia entre $a$ y $b$ es menor que la mayor de las dos.
+
+Si $a + b > c$, entonces el ángulo $C$ existe. Y al ponerlo entre $a$ y $b$, el tercer lado mide $c$: hay triángulo.
+
+::: {.callout-important title="¿Forman un triángulo?"}
+Tres longitudes forman un triángulo si la más larga es menor que la suma de las otras dos. Si no lo es, no lo forman, y el coseno del ángulo opuesto a ella saldría $-1$ o menos.
+:::
+
+**(2) Longitudes que no cierran:** 4, 6 y 11&nbsp;cm. Las dos cortas suman 10&nbsp;cm y no alcanzan los 11. Si no lo notas, lo dice el coseno que necesitaría el ángulo más grande:
+
+$$
+\frac{4^2 + 6^2 - 11^2}{2 \cdot 4 \cdot 6} = \frac{-69}{48} = -\frac{23}{16}
+$$
+
+Es menor que $-1$, y ningún ángulo tiene ese coseno.
+
+**Los pasos con los tres lados:**
+
+1. Comprueba que el lado más largo es menor que la suma de los otros dos.
+2. Halla el ángulo más grande, con su coseno.
+3. Halla un segundo ángulo.
+4. Halla el tercero: es lo que falta para $180^\circ$.
+
+### Los otros dos ángulos {#c2-lal}
+
+En LAL, la sección 1 halló el tercer lado. Falta un segundo ángulo, y hay dos maneras de hallarlo.
+
+- **Con su coseno** no hay duda posible: ya se conocen los tres lados, y un coseno da un solo ángulo.
+- **Con su seno,** por la ley de senos, hay que tener cuidado. La tecla $\operatorname{sen}^{-1}$ [no da nunca un ángulo obtuso](l20_concept_inversas_triangulo_rectangulo.qmd#c2-seno). El seno es seguro solo para un ángulo que ya se sabe agudo.
+
+Siempre hay uno así: **el opuesto al más corto de los dos lados dados.** El ángulo opuesto al otro lado dado [es más grande](l21_concept_ley_senos.qmd#leer-despues), o igual si los dos lados son iguales. Si el primero fuera de $90^\circ$ o más, los dos lo serían, y eso no puede pasar en un triángulo.
+
+**(1) La tirolesa.** Ya se tiene $c \approx 129.5$&nbsp;m. En esta lección, un lado hallado pasa a la cuenta siguiente con sus 4 cifras. Con el valor completo de la calculadora, como en la L21, salen los mismos ángulos. El ángulo $A$ está entre $b = 90$ y $c$, y es opuesto a $a = 60$:
+
+$$
+\begin{aligned}
+\cos A &= \frac{90^2 + 129.5^2 - 60^2}{2 \cdot 90 \cdot 129.5} \approx 0.9125 \\[12pt]
+A &= \cos^{-1}\left(0.9125\right) \approx 24.15^\circ \\
+B &= 180^\circ - 118^\circ - 24.15^\circ = 37.85^\circ
+\end{aligned}
+$$
+
+El cable sale de $A$ con un ángulo de unos $24.15^\circ$ desde la línea hacia $C$. Es la segunda respuesta. En $B$ el ángulo es de unos $37.85^\circ$.
+
+Aquí el seno también sirve, porque $A$ es opuesto al 60, el más corto de los dos lados dados:
+
+$$
+A = \operatorname{sen}^{-1}\left(\frac{60\operatorname{sen} 118^\circ}{129.5}\right) \approx 24.15^\circ
+$$
+
+**(2) Un triángulo donde el seno engaña.** $C = 60^\circ$, $a = 8$ y $b = 3$&nbsp;cm.
+
+![El triángulo de (2), a escala.](assets/l22_obtuso.svg){#fig-l22-obtuso width="100%" fig-alt="Un triángulo con A abajo a la izquierda, B abajo a la derecha y C arriba, un poco a la izquierda de A. El lado a, rojo, mide 8 centímetros. El lado b, azul, mide 3 centímetros. El lado c es negro y está abajo. El ángulo en C es de 60 grados."}
+
+El tercer lado sale exacto:
+
+$$
+c = \sqrt{8^2 + 3^2 - 2 \cdot 8 \cdot 3\cos 60^\circ} = \sqrt{49} = 7
+$$
+
+El lado mide 7&nbsp;cm. Ahora los ángulos, con el coseno:
+
+$$
+\begin{aligned}
+\cos A &= \frac{3^2 + 7^2 - 8^2}{2 \cdot 3 \cdot 7} = \frac{-6}{42} = -\frac{1}{7} \\[12pt]
+A &= \cos^{-1}\left(-\frac{1}{7}\right) \approx 98.21^\circ \\[12pt]
+B &= 180^\circ - 60^\circ - 98.21^\circ = 21.79^\circ
+\end{aligned}
+$$
+
+El ángulo $A$ es obtuso. ¿Qué pasa si se busca con el seno? La ley de senos da
+
+$$
+\operatorname{sen} A = \frac{8\operatorname{sen} 60^\circ}{7} = \frac{4\sqrt{3}}{7} \approx 0.9897
+$$
+
+y la tecla responde unos $81.79^\circ$. Es el otro ángulo con ese mismo seno, el agudo. El seno no ve que $A$ es obtuso. El coseno sí, porque sale negativo.
+
+Aquí $A$ es opuesto al 8, el más largo de los dos lados dados. Con el seno se podía buscar $B$, opuesto al 3.
+
+**Los pasos con dos lados y el ángulo entre ellos:**
+
+1. Haz un dibujo con los datos.
+2. Halla el tercer lado, con la ley de cosenos.
+3. Halla un segundo ángulo: con su coseno, o con su seno si es el opuesto al más corto de los dos lados dados.
+4. Halla el tercero: es lo que falta para $180^\circ$.
+
+En los dos casos, LAL y LLL, hay una comprobación rápida: el lado más largo tiene que estar frente al ángulo más grande.
+
+### ¿Con qué ley se empieza? {#c2-cual}
+
+Ya se puede completar [la tabla de la L21](l21_concept_ley_senos.qmd#c1-casos). Sus otros tres casos son ALA (ángulo, lado, ángulo), LAA (lado, ángulo, ángulo) y LLA (lado, lado, ángulo).
+
+| Los datos | La ley con que se empieza | Lo primero que sale |
+|---|---|---|
+| ALA: dos ángulos y el lado entre ellos | senos | el tercer ángulo, por la suma |
+| LAA: dos ángulos y otro lado | senos | el lado opuesto al otro ángulo dado |
+| LLA: dos lados y el ángulo opuesto a uno de ellos | senos | el seno de un segundo ángulo: ninguno, uno o dos triángulos |
+| LAL: dos lados y el ángulo entre ellos | cosenos | el tercer lado: un triángulo |
+| LLL: los tres lados | cosenos | el ángulo más grande: un triángulo, o ninguno |
+
+La pregunta que decide es una: **¿hay un lado con su ángulo opuesto, o hay dos ángulos y un lado?** Si la respuesta es sí, empieza con la ley de senos. Si no, y los datos son LAL o LLL, empieza con la de cosenos.
+
+Con tres ángulos y ningún lado no sirve ninguna de las dos: los ángulos no deciden el tamaño.
+
+Esto es para empezar. Cuando ya se conocen los tres lados y un ángulo, o dos lados y los tres ángulos, sirve cualquiera de las dos leyes. El cuidado es el de siempre: el seno, solo para un ángulo que se sabe agudo.
+
+## 3. Rumbos
+
+[]{#c3-rumbo}**Qué dice un rumbo.** En un mapa, una dirección se puede dar desde la línea norte-sur. Mira hacia el norte y gira $35^\circ$ hacia el este: esa dirección es el rumbo N&nbsp;$35^\circ$&nbsp;E.
+
+::: {.callout-note title="Rumbo"}
+Un **rumbo** es una dirección dada por el ángulo agudo que forma con la línea norte-sur. La primera letra dice desde dónde se mide, el norte (N) o el sur (S). La última dice hacia dónde, el este (E) o el oeste (O).
+:::
+
+No es [un ángulo en posición normal](l17_concept_medida_angular.qmd#c2-normal): ese se mide desde el lado positivo del eje $x$, que aquí apunta al este. Las cuatro direcciones de los ejes se dicen con palabras: derecho al norte, derecho al este.
+
+![Cuatro rumbos desde un mismo punto.](assets/l22_rumbos.svg){#fig-l22-rumbos width="100%" fig-alt="Una línea gris vertical va de S, abajo, a N, arriba. Otra, horizontal, va de O, a la izquierda, a E, a la derecha. Del punto donde se cruzan salen cuatro flechas negras. N 35 grados E apunta arriba a la derecha, con su arco desde el norte. S 65 grados E apunta abajo a la derecha, con su arco desde el sur. S 25 grados O apunta abajo a la izquierda, con su arco desde el sur. N 50 grados O apunta arriba a la izquierda, con su arco desde el norte."}
+
+**El ángulo entre dos rumbos** que salen de un mismo punto se ve en el dibujo. Cada rumbo se mide desde el norte o desde el sur, y de norte a sur hay $180^\circ$.
+
+- La misma primera letra y la misma última: se restan.
+- La misma primera letra y distinta última: se suman.
+- Distinta primera letra y la misma última: $180^\circ$ menos la suma.
+- Las dos letras distintas: $180^\circ$ menos la diferencia, el mayor menos el menor.
+
+**El rumbo de regreso.** Las líneas norte-sur de dos puntos se dibujan paralelas. Visto desde el otro extremo de un tramo, el camino de vuelta forma el mismo ángulo con su propia línea, pero al otro lado. **El ángulo es el mismo y las dos letras cambian:** N por S, y E por O.
+
+La tabla toma los cuatro rumbos del dibujo, cada uno con el siguiente, y el último con el primero:
+
+| Rumbo | Ángulo con el siguiente | Rumbo de regreso |
+|---|---|---|
+| N&nbsp;$35^\circ$&nbsp;E | ${180^\circ - (35^\circ + 65^\circ) = 80^\circ}$ | S&nbsp;$35^\circ$&nbsp;O |
+| S&nbsp;$65^\circ$&nbsp;E | ${65^\circ + 25^\circ = 90^\circ}$ | N&nbsp;$65^\circ$&nbsp;O |
+| S&nbsp;$25^\circ$&nbsp;O | ${180^\circ - (25^\circ + 50^\circ) = 105^\circ}$ | N&nbsp;$25^\circ$&nbsp;E |
+| N&nbsp;$50^\circ$&nbsp;O | ${50^\circ + 35^\circ = 85^\circ}$ | S&nbsp;$50^\circ$&nbsp;E |
+
+Los cuatro ángulos dan la vuelta completa:
+
+$$
+80^\circ + 90^\circ + 105^\circ + 85^\circ = 360^\circ
+$$
+
+Dos rumbos que no son vecinos en el dibujo sirven para la última regla. N&nbsp;$35^\circ$&nbsp;E y S&nbsp;$25^\circ$&nbsp;O tienen las dos letras distintas: $180^\circ - (35^\circ - 25^\circ) = 170^\circ$. Es lo mismo que suman los dos primeros ángulos de la tabla, $80^\circ + 90^\circ$.
+
+### Un viaje de dos tramos {#c3-viaje}
+
+Un bote sale de un puerto $A$ y navega 12&nbsp;km con rumbo S&nbsp;$65^\circ$&nbsp;E. En $B$ cambia de rumbo y navega 9&nbsp;km con rumbo N&nbsp;$20^\circ$&nbsp;E. Se detiene en $C$. ¿A qué distancia está del puerto? ¿Con qué rumbo se iría derecho hasta allí?
+
+![El viaje del bote, con las líneas norte-sur en el puerto y en el punto donde cambia el rumbo.](assets/l22_viaje.svg){#fig-l22-viaje width="100%" fig-alt="Una flecha negra, c, de 12 kilómetros, sale del puerto A hacia abajo a la derecha y llega a B. Forma 65 grados con el sur. Una flecha roja, a, de 9 kilómetros, sale de B hacia arriba a la derecha y llega a C. Forma 20 grados con el norte. Una línea azul de rayas, b, une A con C. Por A y por B pasa una línea gris vertical con una N arriba, y un arco marca el ángulo del triángulo en B."}
+
+Los dos tramos son dos lados del triángulo: $c = 12$&nbsp;km y $a = 9$&nbsp;km. El ángulo entre ellos es $B$. Es el caso LAL, y la ley da la distancia al puerto:
+
+$$
+b^2 = a^2 + c^2 - 2ac\cos B
+$$
+
+**El ángulo en $B$ no se lee en los dos rumbos tal como vienen.** El rumbo S&nbsp;$65^\circ$&nbsp;E se mide en $A$. Ponte en $B$: hacia atrás está $A$, y hacia delante está $C$.
+
+::: {.callout-important title="El ángulo donde cambia el rumbo"}
+Está entre el rumbo de **regreso** al comienzo y el rumbo **nuevo.**
+:::
+
+Desde $B$, el regreso al puerto es N&nbsp;$65^\circ$&nbsp;O, y el rumbo nuevo es N&nbsp;$20^\circ$&nbsp;E. Tienen la misma primera letra y distinta última, así que se suman:
+
+$$
+\begin{aligned}
+B &= 65^\circ + 20^\circ = 85^\circ \\
+b &= \sqrt{9^2 + 12^2 - 2 \cdot 9 \cdot 12\cos 85^\circ} \approx 14.36
+\end{aligned}
+$$
+
+El bote está a unos 14.36&nbsp;km del puerto.
+
+**El rumbo directo** se busca en $A$. Primero, el ángulo del triángulo:
+
+$$
+\begin{aligned}
+\cos A &= \frac{12^2 + 14.36^2 - 9^2}{2 \cdot 12 \cdot 14.36} \approx 0.7811 \\[12pt]
+A &= \cos^{-1}\left(0.7811\right) \approx 38.64^\circ
+\end{aligned}
+$$
+
+El primer tramo forma $65^\circ$ con el sur. La línea hacia $C$ está girada desde ese tramo el ángulo $A$, hacia el norte. Desde el sur son
+
+$$
+65^\circ + 38.64^\circ = 103.64^\circ
+$$
+
+Es más de $90^\circ$, así que el rumbo se da desde el norte:
+
+$$
+180^\circ - 103.64^\circ = 76.36^\circ
+$$
+
+El rumbo directo es N&nbsp;$76.36^\circ$&nbsp;E. Para volver derecho al puerto, el bote toma el rumbo S&nbsp;$76.36^\circ$&nbsp;O.
+
+**Una comprobación con coordenadas.** Pon el puerto en el origen, con $x$ hacia el este y $y$ hacia el norte. El ángulo de un rumbo se mide desde la línea norte-sur, no desde el eje $x$. En el triángulo rectángulo cuya hipotenusa es el tramo, lo que se avanza hacia el este o el oeste es el cateto opuesto a ese ángulo, y lo que se avanza hacia el norte o el sur, el adyacente. Por eso, en cada tramo, la distancia por el seno del ángulo del rumbo es lo que se avanza hacia el este. Por el coseno, es lo que se avanza hacia el norte o hacia el sur. El primer tramo va hacia el sur, y por eso su término se resta en $y$:
+
+$$
+\begin{aligned}
+x &= 12\operatorname{sen} 65^\circ + 9\operatorname{sen} 20^\circ \approx 13.95 \\
+y &= -12\cos 65^\circ + 9\cos 20^\circ \approx 3.386
+\end{aligned}
+$$
+
+El bote está unos 13.95&nbsp;km al este y unos 3.386&nbsp;km al norte del puerto. La distancia es la misma:
+
+$$
+\sqrt{13.95^2 + 3.386^2} \approx 14.36
+$$
+
+**Dos tramos sobre una recta.** Si el rumbo nuevo es el mismo de antes, o el de regreso, los dos tramos quedan sobre una sola recta y no hay triángulo. La distancia es entonces una suma o una resta.
+
+## 4. El área con los tres lados
+
+[]{#c4-heron}**La fórmula de Herón.** La L19 halló [el área con dos lados y el ángulo entre ellos](l19_concept_funciones_trig_angulos.qmd#c4-area). Los tres lados fijan ese ángulo, así que también fijan el área. Hay una fórmula que la da directamente, sin hallar el ángulo.
+
+Primero se halla la mitad del perímetro, el **semiperímetro** $s$. (Aquí $s$ no es la longitud de un arco.) A $s$ se le resta cada lado. Después se multiplican $s$ y las tres diferencias, y se saca la raíz cuadrada.
+
+::: {.callout-note title="Fórmula de Herón"}
+El área de un triángulo de lados $a$, $b$ y $c$ es
+
+$$
+\sqrt{s(s - a)(s - b)(s - c)}
+$$
+
+donde $s = \dfrac{a + b + c}{2}$ es el semiperímetro.
+:::
+
+En un triángulo las tres diferencias son positivas, porque cada lado es más corto que los otros dos juntos. De dónde sale la fórmula está en [Para leer después](#leer-despues).
+
+**(1) Un triángulo rectángulo,** de 8, 15 y 17&nbsp;cm. Su área se puede hallar de otra manera, y eso comprueba la fórmula.
+
+$$
+s = \frac{8 + 15 + 17}{2} = 20
+$$
+
+$$
+\sqrt{20(20 - 8)(20 - 15)(20 - 17)} = \sqrt{20 \cdot 12 \cdot 5 \cdot 3} = \sqrt{3600} = 60
+$$
+
+El área es de 60 centímetros cuadrados. Es lo mismo que la mitad de 8 por 15, los dos catetos.
+
+**(2) La tela del toldo,** de 5, 6 y 9&nbsp;m.
+
+$$
+s = \frac{5 + 6 + 9}{2} = 10
+$$
+
+$$
+\sqrt{10(10 - 5)(10 - 6)(10 - 9)} = \sqrt{10 \cdot 5 \cdot 4 \cdot 1} = \sqrt{200} = 10\sqrt{2} \approx 14.14
+$$
+
+El toldo tiene unos 14.14 metros cuadrados de tela, y no hizo falta ningún ángulo.
+
+La fórmula de la L19 da lo mismo. En la sección 2 salió $\cos C = -\frac{1}{3}$. El seno de un ángulo de un triángulo es positivo:
+
+$$
+\operatorname{sen} C = \sqrt{1 - \left(-\frac{1}{3}\right)^2} = \sqrt{\frac{8}{9}} = \frac{2\sqrt{2}}{3}
+$$
+
+$$
+\frac{1}{2} \cdot 5 \cdot 6 \cdot \frac{2\sqrt{2}}{3} = 10\sqrt{2}
+$$
+
+**¿Alcanza esta tela?** Hay un pedazo de tela rectangular, de 3 por 5&nbsp;m. Tiene 15 metros cuadrados, más que el toldo. ¿Sale el toldo de él en una sola pieza?
+
+No. Dentro de un rectángulo, ningún segmento de recta es más largo que la diagonal, que aquí es
+
+$$
+\sqrt{3^2 + 5^2} = \sqrt{34} \approx 5.831
+$$
+
+La diagonal mide unos 5.831&nbsp;m, y un borde del toldo mide 9&nbsp;m. El área dice cuánta tela hay, no si la forma cabe.
+
+## Para leer después {#leer-despues}
+
+### ¿De dónde sale la fórmula de Herón?
+
+La idea es empezar con el área de la L19, $\frac{1}{2}ab\operatorname{sen} C$, y cambiar el ángulo por los tres lados. Para eso ayuda el cuadrado del área: el cuadrado del seno se cambia por el del coseno, y el coseno está en la ley de cosenos.
+
+**Primero, el seno se cambia por el coseno.** El cuadrado del área se multiplica por 16, para no cargar fracciones:
+
+$$
+\begin{aligned}
+16\left(\frac{1}{2}ab\operatorname{sen} C\right)^2 &= 4a^2b^2\operatorname{sen}^2 C \\
+&= 4a^2b^2(1 - \cos^2 C) \\
+&= 4a^2b^2 - (2ab\cos C)^2
+\end{aligned}
+$$
+
+La segunda fila usa la primera identidad pitagórica.
+
+**Después, el coseno se cambia por los lados.** La ley de cosenos dice que $2ab\cos C = a^2 + b^2 - c^2$. Lo que queda es una diferencia de cuadrados:
+
+$$
+\begin{aligned}
+4a^2b^2 - (a^2 + b^2 - c^2)^2 &= (2ab + a^2 + b^2 - c^2)(2ab - a^2 - b^2 + c^2) \\
+&= \left((a + b)^2 - c^2\right)\left(c^2 - (a - b)^2\right) \\
+&= (a + b + c)(a + b - c)(c + a - b)(c - a + b)
+\end{aligned}
+$$
+
+En la segunda fila, cada factor es otra diferencia de cuadrados. La tercera fila los factoriza.
+
+**Por último, entra $s$.** Como $a + b + c = 2s$, cada uno de los otros factores es $2s$ menos el doble de un lado:
+
+- $a + b - c = 2s - 2c = 2(s - c)$
+- $c + a - b = 2s - 2b = 2(s - b)$
+- $c - a + b = 2s - 2a = 2(s - a)$
+
+El producto de los cuatro es $16s(s - a)(s - b)(s - c)$, y es 16 veces el cuadrado del área. El 16 se va de los dos lados: el cuadrado del área es $s(s - a)(s - b)(s - c)$.
+
+En un triángulo esos cuatro factores son positivos, y el área también. Por eso el área es la raíz cuadrada de ese producto. El coseno ya no está: la ley de cosenos lo cambió por los lados.
+
+## Errores comunes {#errores-comunes}
+
+1. **Usar Pitágoras sin un ángulo recto.** En la tirolesa, es un error hallar el cable con $\sqrt{90^2 + 60^2}$, unos 108.2&nbsp;m. Lo correcto es unos 129.5&nbsp;m. Lo que lo delata: el ángulo es de $118^\circ$, y con un ángulo obtuso el lado opuesto es más largo que con uno recto.
+
+2. **Restar el cuadrado de otro lado.** En el toldo, para hallar $C$, es un error restar el cuadrado del 5 y no el del 9. El coseno sale $\frac{23}{27}$, y el ángulo, de unos $31.59^\circ$. Lo correcto es unos $109.5^\circ$. Lo que salió es $A$, el ángulo opuesto al lado que se restó. Lo que lo delata: $C$ está frente al lado más largo y tiene que ser el ángulo más grande.
+
+3. **Buscar el ángulo más grande con la tecla del seno inverso.** En el triángulo con $C = 60^\circ$, $a = 8$ y $b = 3$&nbsp;cm, la tecla da $A$ de unos $81.79^\circ$, y para $B$ quedarían unos $38.21^\circ$. Lo correcto es $A$ de unos $98.21^\circ$ y $B$ de unos $21.79^\circ$. Lo que lo delata: con esos ángulos $b$ mediría 5&nbsp;cm, y mide 3&nbsp;cm. El triángulo que da la tecla es otro, el de [la bisagra abierta $60^\circ$](#c1-pitagoras).
+
+4. **Restar los dos rumbos para hallar el ángulo donde cambia el rumbo.** En el viaje del bote, es un error poner en $B$ un ángulo de $65^\circ - 20^\circ = 45^\circ$. La distancia al puerto sale de unos 8.501&nbsp;km. Lo correcto es $85^\circ$ y unos 14.36&nbsp;km. Lo que lo delata es el dibujo: desde $B$, el primer rumbo se mira hacia atrás, y el regreso es N&nbsp;$65^\circ$&nbsp;O.
+
+## Pregunta frecuente {#pregunta-frecuente}
+
+**¿Por qué no usar siempre la ley de cosenos?** Porque con dos ángulos y un lado no puede empezar. En cada una de sus tres igualdades están los tres lados, y solo se conoce uno: quedan dos incógnitas en cada una. Hallar el tercer ángulo, con la suma, no cambia eso. La ley de senos toma los lados de uno en uno, cada uno con su ángulo, y por eso [resuelve ese caso](l21_concept_ley_senos.qmd#c2-ala).
+
+Con dos lados y el ángulo opuesto a uno de ellos, la ley de cosenos sí sirve. El lado que falta es la incógnita de una ecuación cuadrática, y sus soluciones positivas son los triángulos. Es otra manera de ver [el caso ambiguo de la L21](l21_concept_ley_senos.qmd#c3-dos). Lo trabaja el [Ejercicio 8 de la página de ejercicios](l22_exercises_ley_cosenos.qmd#ejercicio-8-avanzado).
+
+## Ejercicios
+
+- En la [página de ejercicios](l22_exercises_ley_cosenos.qmd):
+    - [La ley de cosenos](l22_exercises_ley_cosenos.qmd#sec-ley) (Ejercicios 1 a 3): tres aperturas, la clase del ángulo más grande, y la demostración desde otro vértice.
+    - [Resolver el triángulo](l22_exercises_ley_cosenos.qmd#sec-resolver) (Ejercicios 4 a 8): el tercer lado, el ángulo más grande, el triángulo completo, con qué ley se empieza, y el caso ambiguo con la ley de cosenos.
+    - [Rumbos](l22_exercises_ley_cosenos.qmd#sec-rumbos) (Ejercicios 9 a 12): cuatro rumbos, un dron y su batería, un faro visto desde dos puntos, y quién llega primero.
+    - [El área y otras medidas](l22_exercises_ley_cosenos.qmd#sec-area) (Ejercicios 13 a 15): el área de un terreno, una esquina a escuadra, y las agujas de un reloj.
+    - [Juicio](l22_exercises_ley_cosenos.qmd#sec-juicio) (Ejercicio 16): ocho afirmaciones.
+    - [Casos especiales y errores comunes](l22_exercises_ley_cosenos.qmd#sec-casos).
+- **Ejercicios del texto:** sección 6.6, impares 1-51.
+
+## Resumen
+
+| Idea | Fórmula | Cuidado |
+|---|---|---|
+| ley de cosenos | $c^2 = a^2 + b^2 - 2ab\cos C$ | el ángulo está entre los dos lados que se suman |
+| clase de ángulo | $c^2$ contra $a^2 + b^2$ | menor: $C$ agudo; igual: recto; mayor: obtuso |
+| un ángulo con los tres lados | $\cos C = \dfrac{a^2 + b^2 - c^2}{2ab}$ | primero, el ángulo más grande |
+| ¿hay triángulo? | $c < a + b$, con $c$ el más largo | si no, el coseno sale $-1$ o menos |
+| con qué se empieza | LAL, LLL: cosenos; ALA, LAA, LLA: senos | después, con senos, solo un ángulo que se sabe agudo |
+| rumbo de regreso | N&nbsp;$35^\circ$&nbsp;E y S&nbsp;$35^\circ$&nbsp;O | el mismo ángulo, las dos letras contrarias |
+| viaje de dos tramos | $b^2 = a^2 + c^2 - 2ac\cos B$ | $B$, entre el rumbo de regreso y el nuevo |
+| fórmula de Herón | $\sqrt{s(s - a)(s - b)(s - c)}$ | $s$ es la mitad del perímetro |
+
+## Ideas clave
+
+- Ley de cosenos: en todo triángulo $ABC$, $c^2 = a^2 + b^2 - 2ab\cos C$, y lo mismo con los otros dos ángulos. Con dos lados y el ángulo entre ellos da el tercer lado. Si el ángulo es recto, es el teorema de Pitágoras. Si es obtuso, su coseno es negativo, el último término suma y el lado opuesto es más largo que con un ángulo recto.
+
+- Con los tres lados, $\cos C = \frac{a^2 + b^2 - c^2}{2ab}$: se resta el cuadrado del lado opuesto al ángulo que buscas. Un coseno positivo da un ángulo agudo, y uno negativo, un ángulo obtuso. Empieza por el ángulo más grande, el opuesto al lado más largo. Si ese lado es menor que la suma de los otros dos, hay un triángulo; si no, no hay ninguno.
+
+- Con dos ángulos y un lado, o con dos lados y el ángulo opuesto a uno de ellos, empieza con la ley de senos. Con dos lados y el ángulo entre ellos, o con los tres lados, empieza con la ley de cosenos.
+
+- En un viaje de dos tramos, el ángulo del triángulo en el punto donde cambia el rumbo está entre el rumbo de regreso y el rumbo nuevo. El rumbo de regreso tiene el mismo ángulo y las dos letras contrarias. Con los dos tramos y ese ángulo, la ley de cosenos da la distancia al comienzo.
+
+- Fórmula de Herón: el área de un triángulo de lados $a$, $b$ y $c$ es $\sqrt{s(s - a)(s - b)(s - c)}$, donde $s = \frac{a + b + c}{2}$ es la mitad del perímetro. No hace falta ningún ángulo.
+
+## Lecturas adicionales
+
+- **Texto del curso:** Stewart, Redlin y Watson, *Precálculo*, sexta edición, sección 6.6 (la ley de cosenos).
