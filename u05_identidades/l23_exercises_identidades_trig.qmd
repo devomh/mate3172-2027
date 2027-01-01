@@ -1,0 +1,1819 @@
+---
+title: "Identidades trigonométricas: ejercicios"
+unit: "E"
+lesson: 23
+type: exercises
+tags: [identidad trigonométrica, identidades de cofunción, simplificar, demostrar una identidad, contraejemplo, sustitución trigonométrica]
+difficulty: introductory
+---
+
+# Identidades trigonométricas: ejercicios
+
+> **Página de conceptos:** [Identidades trigonométricas](l23_concept_identidades_trig.qmd). Léela primero.
+
+Las identidades pitagóricas se citan por su número, como en la L12: la primera es $\operatorname{sen}^2 \theta + \cos^2 \theta = 1$; la segunda,
+$\tan^2 \theta + 1 = \sec^2 \theta$; la tercera, $1 + \cot^2 \theta = \csc^2 \theta$. Las demás están en la
+[lista de la sección 1 de la página de conceptos](l23_concept_identidades_trig.qmd#c1-lista).
+
+Una identidad vale igual si $\theta$ se mide en grados o en radianes. Aquí se trabaja en grados, con su signo, menos en la sustitución
+trigonométrica y en el Ejercicio 15, que van en radianes. Un resultado con la calculadora se da con varias cifras significativas: aquí, 4.
+Intenta cada ejercicio antes de abrir la solución.
+
+## Las identidades fundamentales {#sec-fundamentales}
+
+Practica aquí la [sección 1 de la página de conceptos](l23_concept_identidades_trig.qmd#c1-lista). El Ejercicio 3 pide también una demostración:
+mira antes la [sección 3 de la página de conceptos](l23_concept_identidades_trig.qmd#c3-un-lado).
+
+#### Ejercicio 1 (Básico)
+
+**(a)** Escribe cada valor con su cofunción: $\operatorname{sen} 72^\circ$, $\tan 18^\circ$ y $\sec 50^\circ$.
+
+**(b)** El ángulo $\theta$ está en el cuadrante IV y su coseno es $0.28$. ¿Cuánto vale $\operatorname{sen}\left(90^\circ - \theta\right)$?
+
+**(c)** Con valores exactos, ¿cuánto valen $\cos\left(90^\circ - \theta\right)$ y $\operatorname{sen} \theta$ en $\theta = 120^\circ$? ¿Y
+$\tan\left(90^\circ - \theta\right)$ y $\cot \theta$ en $\theta = 210^\circ$? ¿Coinciden los dos de cada par? ¿Importa el cuadrante de $\theta$? ¿Por qué?
+
+::: {.solucion}
+**Respuesta:** (a) $\cos 18^\circ$, $\cot 72^\circ$ y $\csc 40^\circ$. (b) $0.28$. (c) Los dos del primer par valen $\frac{\sqrt{3}}{2}$ y los dos del
+segundo, $\sqrt{3}$. Coinciden, y el cuadrante no importa.
+
+**(a)** El ángulo de la cofunción es $90^\circ$ menos el dado:
+
+$$
+\begin{aligned}
+\operatorname{sen} 72^\circ &= \cos\left(90^\circ - 72^\circ\right) \\
+&= \cos 18^\circ
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\tan 18^\circ &= \cot\left(90^\circ - 18^\circ\right) \\
+&= \cot 72^\circ
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\sec 50^\circ &= \csc\left(90^\circ - 50^\circ\right) \\
+&= \csc 40^\circ
+\end{aligned}
+$$
+
+**(b)** El seno de $90^\circ - \theta$ es el coseno de $\theta$, el mismo número con su signo:
+
+$$
+\begin{aligned}
+\operatorname{sen}\left(90^\circ - \theta\right) &= \cos \theta && \text{cofunción} \\
+&= 0.28
+\end{aligned}
+$$
+
+**(c)** En $\theta = 120^\circ$, el coseno:
+
+$$
+\begin{aligned}
+\cos\left(90^\circ - 120^\circ\right) &= \cos\left(-30^\circ\right) \\
+&= \cos 30^\circ && \text{el coseno es par} \\
+&= \frac{\sqrt{3}}{2}
+\end{aligned}
+$$
+
+Y el seno, con el ángulo de referencia, $60^\circ$, en el cuadrante II:
+
+$$
+\begin{aligned}
+\operatorname{sen} 120^\circ &= \operatorname{sen} 60^\circ \\
+&= \frac{\sqrt{3}}{2}
+\end{aligned}
+$$
+
+En $\theta = 210^\circ$, la tangente. El ángulo $-120^\circ$ está en el cuadrante III, donde la tangente es positiva:
+
+$$
+\begin{aligned}
+\tan\left(90^\circ - 210^\circ\right) &= \tan\left(-120^\circ\right) \\
+&= \tan 60^\circ && \text{ángulo de referencia, } 60^\circ \\
+&= \sqrt{3}
+\end{aligned}
+$$
+
+Y la cotangente, también en el cuadrante III:
+
+$$
+\begin{aligned}
+\cot 210^\circ &= \cot 30^\circ && \text{ángulo de referencia, } 30^\circ \\
+&= \sqrt{3}
+\end{aligned}
+$$
+
+El cuadrante no importa: la reflexión en la recta $y = x$ intercambia las coordenadas de cualquier punto de la circunferencia unitaria, no solo las de
+uno del cuadrante I. Es lo que se ve en la [sección 1 de la página de conceptos](l23_concept_identidades_trig.qmd#c1-cofuncion).
+:::
+
+::: {.error-comun}
+Cambiar el signo en (b), porque en el cuadrante IV el seno es negativo:
+
+$$
+\begin{aligned}
+\operatorname{sen}\left(90^\circ - \theta\right) &= -0.28 && \text{Incorrecto: el ángulo no es } \theta
+\end{aligned}
+$$
+
+El negativo es $\operatorname{sen} \theta$. Aquí el ángulo es otro, $90^\circ - \theta$, y su seno es $\cos \theta = 0.28$.
+:::
+
+#### Ejercicio 2 (Intermedio)
+
+Aquí tienes tres igualdades:
+
+**(a)** $\operatorname{sen} \theta \cot \theta = \cos \theta$
+
+**(b)** $\dfrac{\sec^2 \theta - 1}{\tan^2 \theta} = 1$
+
+**(c)** $\dfrac{\cos^2 \theta}{1 + \operatorname{sen} \theta} = 1 - \operatorname{sen} \theta$
+
+Para cada una: ¿en qué ángulos desde $0^\circ$ hasta $360^\circ$, sin incluir $360^\circ$, no está definido el lado izquierdo? ¿Cuánto vale el lado derecho en
+el primero de ellos?
+
+**(d)** Alguien dice: "(a) no es una identidad, porque hay ángulos en que un lado está definido y el otro no". ¿Tiene razón?
+
+::: {.solucion}
+**Respuesta:** (a) $0^\circ$ y $180^\circ$; en $0^\circ$ el lado derecho vale $1$. (b) $0^\circ$, $90^\circ$, $180^\circ$ y $270^\circ$; en $0^\circ$ vale
+$1$. (c) $270^\circ$; ahí vale $2$. (d) No.
+
+**(a)** La cotangente es $\frac{\cos \theta}{\operatorname{sen} \theta}$: no está definida donde el seno es $0$, en $0^\circ$ y $180^\circ$. El lado derecho
+sí está definido ahí, y $\cos 0^\circ = 1$.
+
+**(b)** Hay dos razones distintas:
+
+- en $90^\circ$ y $270^\circ$, la tangente y la secante no están definidas;
+- en $0^\circ$ y $180^\circ$, la tangente vale $0$, y está en un denominador.
+
+El lado derecho es el número $1$, en $0^\circ$ y en los demás.
+
+**(c)** El denominador es $0$ donde $\operatorname{sen} \theta = -1$, en $270^\circ$. Ahí el lado derecho vale
+
+$$
+\begin{aligned}
+1 - \operatorname{sen} 270^\circ &= 1 - (-1) \\
+&= 2
+\end{aligned}
+$$
+
+**(d)** No tiene razón. Un contraejemplo es un ángulo en que los dos lados están definidos y son distintos. En $0^\circ$ y en $180^\circ$ falta un lado: ahí la
+igualdad no dice nada. Y donde los dos están definidos, son iguales:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta \cot \theta &= \frac{\cos \theta}{\operatorname{sen} \theta} \cdot \operatorname{sen} \theta && \text{cociente} \\[6pt]
+&= \cos \theta && \text{se cancela } {\operatorname{sen} \theta}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Dar en (b) solo los ángulos en que la tangente vale $0$.
+
+Incorrecto: se pregunta dónde no está definida la fracción, y un denominador que vale $0$ no es la única razón. En $90^\circ$ y en $270^\circ$ la tangente misma no está definida,
+y la fracción tampoco. Revisa cada función de la expresión, y después cada denominador.
+:::
+
+#### Ejercicio 3 (Avanzado)
+
+La figura muestra, en la circunferencia unitaria, el lado terminal de un ángulo $\theta$ y el de $90^\circ + \theta$.
+
+![Un ángulo y el que tiene un cuarto de vuelta más.](assets/l23_exercises_ej3.svg){#fig-l23-ej3 width="100%" fig-alt="La circunferencia unitaria, en negro, con los ejes x e y. Desde el centro salen dos lados terminales, cada uno hasta un punto de la circunferencia. El primero está en el cuadrante I, y un arco desde el eje x positivo marca su ángulo, theta. El segundo está en el cuadrante II, y otro arco, también desde el eje x positivo, marca el ángulo 90 grados más theta. Los puntos no llevan coordenadas."}
+
+**(a)** Con $90^\circ + \theta = 90^\circ - \left(-\theta\right)$, demuestra estas dos identidades:
+
+$$
+\begin{aligned}
+\operatorname{sen}\left(90^\circ + \theta\right) &= \cos \theta \\
+\cos\left(90^\circ + \theta\right) &= -{\operatorname{sen} \theta}
+\end{aligned}
+$$
+
+**(b)** ¿Y $\tan\left(90^\circ + \theta\right)$? Escríbela con una función de $\theta$.
+
+**(c)** Sin calculadora, halla la suma de los cuadrados de los senos de $10^\circ$, $20^\circ$, $30^\circ$, $40^\circ$, $50^\circ$, $60^\circ$, $70^\circ$ y
+$80^\circ$.
+
+::: {.solucion title="Pista"}
+En (c), junta el primer ángulo con el último.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) Las dos son identidades, por la cofunción y la paridad. (b) $\tan\left(90^\circ + \theta\right) = -{\cot \theta}$. (c) La suma es $4$.
+
+**(a)** Las identidades de cofunción sirven para todo ángulo; aquí el ángulo es $-\theta$.
+
+$$
+\begin{aligned}
+\operatorname{sen}\left(90^\circ + \theta\right) &= \operatorname{sen}\left(90^\circ - \left(-\theta\right)\right) \\
+&= \cos\left(-\theta\right) && \text{cofunción} \\
+&= \cos \theta && \text{el coseno es par}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\cos\left(90^\circ + \theta\right) &= \cos\left(90^\circ - \left(-\theta\right)\right) \\
+&= \operatorname{sen}\left(-\theta\right) && \text{cofunción} \\
+&= -{\operatorname{sen} \theta} && \text{el seno es impar}
+\end{aligned}
+$$
+
+**(b)** La tangente es el cociente de las dos:
+
+$$
+\begin{aligned}
+\tan\left(90^\circ + \theta\right) &= \frac{\operatorname{sen}\left(90^\circ + \theta\right)}{\cos\left(90^\circ + \theta\right)} && \text{cociente} \\[12pt]
+&= \frac{\cos \theta}{-{\operatorname{sen} \theta}} && \text{por (a)} \\[6pt]
+&= -{\cot \theta} && \text{cociente}
+\end{aligned}
+$$
+
+**(c)** Cada seno de la segunda mitad es el coseno de un ángulo de la primera: $\operatorname{sen} 80^\circ = \cos 10^\circ$, $\operatorname{sen} 70^\circ = \cos 20^\circ$,
+$\operatorname{sen} 60^\circ = \cos 30^\circ$ y $\operatorname{sen} 50^\circ = \cos 40^\circ$. El primer par suma
+
+$$
+\begin{aligned}
+\operatorname{sen}^2 10^\circ + \operatorname{sen}^2 80^\circ &= \operatorname{sen}^2 10^\circ + \cos^2 10^\circ && \text{cofunción} \\
+&= 1 && \text{primera identidad pitagórica}
+\end{aligned}
+$$
+
+Lo mismo pasa con los otros tres pares. Son cuatro pares, y cada uno suma $1$: el total es $4$.
+
+$$
+\begin{aligned}
+1 + 1 + 1 + 1 &= 4
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Olvidar el signo del coseno en (a):
+
+$$
+\begin{aligned}
+\cos\left(90^\circ + \theta\right) &= \operatorname{sen} \theta && \text{Incorrecto: falta el signo menos}
+\end{aligned}
+$$
+
+Mira la figura: con $\theta$ agudo, $90^\circ + \theta$ está en el cuadrante II, donde el coseno es negativo, y $\operatorname{sen} \theta$ es positivo. Lo correcto es
+$\cos\left(90^\circ + \theta\right) = -{\operatorname{sen} \theta}$.
+:::
+
+## Simplificar {#sec-simplificar}
+
+Practica aquí la [sección 2 de la página de conceptos](l23_concept_identidades_trig.qmd#c2-seno-coseno): escribir todo con senos y cosenos, sumar
+fracciones y factorizar. El Ejercicio 7 usa también la [sección 3 de la página de conceptos](l23_concept_identidades_trig.qmd#c3-probar).
+
+#### Ejercicio 4 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Simplifica $\csc^2 \theta \tan \theta \cos^2 \theta$. Comprueba tu resultado con la calculadora, en modo de grados, en $\theta = 50^\circ$.
+
+::: {.guiado}
+En $\theta = 50^\circ$, la expresión dada vale [$\csc^2 50^\circ \tan 50^\circ \cos^2 50^\circ \approx 0.8391$]{.casilla}
+
+::: {.paso}
+Con senos y cosenos, la expresión es
+
+- [$\frac{1}{\operatorname{sen}^2 \theta} \cdot \frac{\operatorname{sen} \theta}{\cos \theta} \cdot \cos^2 \theta$]{.correcta}
+
+- $\frac{1}{\cos^2 \theta} \cdot \frac{\operatorname{sen} \theta}{\cos \theta} \cdot \cos^2 \theta$
+
+  La cosecante es el recíproco del seno. El del coseno es la secante.
+
+- $\frac{1}{\operatorname{sen}^2 \theta} \cdot \frac{\cos \theta}{\operatorname{sen} \theta} \cdot \cos^2 \theta$
+
+  La tangente es el seno entre el coseno. Al revés es la cotangente.
+:::
+
+::: {.paso}
+Simplificada, es
+
+- $\tan \theta$
+
+  Sale si se toma $\csc \theta$ por el recíproco del coseno.
+
+- [$\cot \theta$]{.correcta}
+
+- $\cot^3 \theta$
+
+  Sale si se escribe la tangente al revés, el coseno entre el seno.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\cot \theta$
+
+En $\theta = 50^\circ$, la expresión dada vale
+
+$$
+\begin{aligned}
+\csc^2 50^\circ \tan 50^\circ \cos^2 50^\circ &\approx 0.8391
+\end{aligned}
+$$
+
+y el resultado, $\cot 50^\circ \approx 0.8391$, lo mismo. Los pasos:
+
+$$
+\begin{aligned}
+\csc^2 \theta \tan \theta \cos^2 \theta &= \frac{1}{\operatorname{sen}^2 \theta} \cdot \frac{\operatorname{sen} \theta}{\cos \theta} \cdot \cos^2 \theta && \text{recíproca y cociente} \\[12pt]
+&= \frac{\operatorname{sen} \theta \cos^2 \theta}{\operatorname{sen}^2 \theta \cos \theta} && \text{una sola fracción} \\[12pt]
+&= \frac{\cos \theta}{\operatorname{sen} \theta} && \text{se cancela } {\operatorname{sen} \theta \cos \theta} \\[6pt]
+&= \cot \theta && \text{cociente}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Tomar la cosecante por el recíproco del coseno:
+
+$$
+\begin{aligned}
+\csc \theta &= \frac{1}{\cos \theta} && \text{Incorrecto: ese es } {\sec \theta}
+\end{aligned}
+$$
+
+Con ese paso el resultado sería $\tan \theta$. La comprobación lo descubre: $\tan 50^\circ$ es mayor que $1$, y la expresión dada vale unos $0.8391$. Lo correcto es
+$\csc \theta = \frac{1}{\operatorname{sen} \theta}$.
+:::
+::::
+
+:::: {.variante}
+Simplifica $\sec^2 \theta \cot \theta \operatorname{sen}^2 \theta$. Comprueba tu resultado con la calculadora, en modo de grados, en $\theta = 35^\circ$.
+
+::: {.guiado}
+En $\theta = 35^\circ$, la expresión dada vale [$\sec^2 35^\circ \cot 35^\circ \operatorname{sen}^2 35^\circ \approx 0.7002$]{.casilla}
+
+::: {.paso}
+Con senos y cosenos, la expresión es
+
+- $\frac{1}{\operatorname{sen}^2 \theta} \cdot \frac{\cos \theta}{\operatorname{sen} \theta} \cdot \operatorname{sen}^2 \theta$
+
+  La secante es el recíproco del coseno. El del seno es la cosecante.
+
+- [$\frac{1}{\cos^2 \theta} \cdot \frac{\cos \theta}{\operatorname{sen} \theta} \cdot \operatorname{sen}^2 \theta$]{.correcta}
+
+- $\frac{1}{\cos^2 \theta} \cdot \frac{\operatorname{sen} \theta}{\cos \theta} \cdot \operatorname{sen}^2 \theta$
+
+  La cotangente es el coseno entre el seno. Al revés es la tangente.
+:::
+
+::: {.paso}
+Simplificada, es
+
+- $\cot \theta$
+
+  Sale si se toma $\sec \theta$ por el recíproco del seno.
+
+- $\tan^3 \theta$
+
+  Sale si se escribe la cotangente al revés, el seno entre el coseno.
+
+- [$\tan \theta$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\tan \theta$
+
+En $\theta = 35^\circ$, la expresión dada vale
+
+$$
+\begin{aligned}
+\sec^2 35^\circ \cot 35^\circ \operatorname{sen}^2 35^\circ &\approx 0.7002
+\end{aligned}
+$$
+
+y el resultado, $\tan 35^\circ \approx 0.7002$, lo mismo. Los pasos:
+
+$$
+\begin{aligned}
+\sec^2 \theta \cot \theta \operatorname{sen}^2 \theta &= \frac{1}{\cos^2 \theta} \cdot \frac{\cos \theta}{\operatorname{sen} \theta} \cdot \operatorname{sen}^2 \theta && \text{recíproca y cociente} \\[12pt]
+&= \frac{\cos \theta \operatorname{sen}^2 \theta}{\cos^2 \theta \operatorname{sen} \theta} && \text{una sola fracción} \\[12pt]
+&= \frac{\operatorname{sen} \theta}{\cos \theta} && \text{se cancela } {\operatorname{sen} \theta \cos \theta} \\[6pt]
+&= \tan \theta && \text{cociente}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Simplifica $\cot^2 \theta \sec^2 \theta \operatorname{sen} \theta$. Comprueba tu resultado con la calculadora, en modo de grados, en $\theta = 65^\circ$.
+
+::: {.guiado}
+En $\theta = 65^\circ$, la expresión dada vale [$\cot^2 65^\circ \sec^2 65^\circ \operatorname{sen} 65^\circ \approx 1.103$]{.casilla}
+
+::: {.paso}
+Con senos y cosenos, la expresión es
+
+- $\frac{\cos^2 \theta}{\operatorname{sen}^2 \theta} \cdot \frac{1}{\operatorname{sen}^2 \theta} \cdot \operatorname{sen} \theta$
+
+  La secante es el recíproco del coseno. El del seno es la cosecante.
+
+- $\frac{\operatorname{sen}^2 \theta}{\cos^2 \theta} \cdot \frac{1}{\cos^2 \theta} \cdot \operatorname{sen} \theta$
+
+  La cotangente es el coseno entre el seno. Al revés es la tangente.
+
+- [$\frac{\cos^2 \theta}{\operatorname{sen}^2 \theta} \cdot \frac{1}{\cos^2 \theta} \cdot \operatorname{sen} \theta$]{.correcta}
+:::
+
+::: {.paso}
+Simplificada, es
+
+- [$\csc \theta$]{.correcta}
+
+- $\frac{\cos^2 \theta}{\operatorname{sen}^3 \theta}$
+
+  Sale si se toma $\sec \theta$ por el recíproco del seno.
+
+- $\frac{\operatorname{sen}^3 \theta}{\cos^4 \theta}$
+
+  Sale si se escribe la cotangente al revés, el seno entre el coseno.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\csc \theta$
+
+En $\theta = 65^\circ$, la expresión dada vale
+
+$$
+\begin{aligned}
+\cot^2 65^\circ \sec^2 65^\circ \operatorname{sen} 65^\circ &\approx 1.103
+\end{aligned}
+$$
+
+y el resultado, $\csc 65^\circ \approx 1.103$, lo mismo. Los pasos:
+
+$$
+\begin{aligned}
+\cot^2 \theta \sec^2 \theta \operatorname{sen} \theta &= \frac{\cos^2 \theta}{\operatorname{sen}^2 \theta} \cdot \frac{1}{\cos^2 \theta} \cdot \operatorname{sen} \theta && \text{cociente y recíproca} \\[12pt]
+&= \frac{\cos^2 \theta \operatorname{sen} \theta}{\operatorname{sen}^2 \theta \cos^2 \theta} && \text{una sola fracción} \\[12pt]
+&= \frac{1}{\operatorname{sen} \theta} && \text{se cancela } {\operatorname{sen} \theta \cos^2 \theta} \\[6pt]
+&= \csc \theta && \text{recíproca}
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 5 (Intermedio)
+
+Simplifica cada expresión.
+
+**(a)** $\dfrac{1}{1 + \cos \theta} + \dfrac{1}{1 - \cos \theta}$
+
+**(b)** $\dfrac{1}{\sec \theta - 1} - \dfrac{1}{\sec \theta + 1}$
+
+**(c)** $\dfrac{\tan \theta + \operatorname{sen} \theta}{1 + \sec \theta}$
+
+::: {.solucion title="Pista"}
+En (c), escribe lo de arriba como una sola fracción, y lo de abajo también. Después, divídelas.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $2\csc^2 \theta$. (b) $2\cot^2 \theta$. (c) $\operatorname{sen} \theta$.
+
+**(a)** El denominador común es el producto de los dos:
+
+$$
+\begin{aligned}
+\frac{1}{1 + \cos \theta} + \frac{1}{1 - \cos \theta} &= \frac{\left(1 - \cos \theta\right) + \left(1 + \cos \theta\right)}{\left(1 + \cos \theta\right)\left(1 - \cos \theta\right)} && \text{denominador común} \\[12pt]
+&= \frac{2}{\left(1 + \cos \theta\right)\left(1 - \cos \theta\right)} && \text{se suma arriba} \\[12pt]
+&= \frac{2}{1 - \cos^2 \theta} && \text{diferencia de cuadrados} \\[12pt]
+&= \frac{2}{\operatorname{sen}^2 \theta} && \text{primera identidad pitagórica} \\[6pt]
+&= 2\csc^2 \theta && \text{recíproca}
+\end{aligned}
+$$
+
+**(b)** Al restar, el signo menos va a todo el numerador de la segunda fracción:
+
+$$
+\begin{aligned}
+\frac{1}{\sec \theta - 1} - \frac{1}{\sec \theta + 1} &= \frac{\left(\sec \theta + 1\right) - \left(\sec \theta - 1\right)}{\left(\sec \theta - 1\right)\left(\sec \theta + 1\right)} && \text{denominador común} \\[12pt]
+&= \frac{2}{\sec^2 \theta - 1} && \text{diferencia de cuadrados} \\[12pt]
+&= \frac{2}{\tan^2 \theta} && \text{segunda identidad pitagórica} \\[6pt]
+&= 2\cot^2 \theta && \text{recíproca}
+\end{aligned}
+$$
+
+**(c)** Arriba y abajo el denominador común es $\cos \theta$:
+
+$$
+\begin{aligned}
+\frac{\tan \theta + \operatorname{sen} \theta}{1 + \sec \theta} &= \frac{\dfrac{\operatorname{sen} \theta}{\cos \theta\text{\mathstrut}} + \operatorname{sen} \theta}{1 + \dfrac{1}{\cos \theta}} && \text{senos y cosenos} \\[26pt]
+&= \frac{\dfrac{\operatorname{sen} \theta + \operatorname{sen} \theta \cos \theta}{\cos \theta\text{\mathstrut}}}{\dfrac{\cos \theta + 1}{\cos \theta}} && \text{denominador común} \\[26pt]
+&= \frac{\operatorname{sen} \theta + \operatorname{sen} \theta \cos \theta}{\cos \theta + 1} && \text{se cancela } {\cos \theta} \\[12pt]
+&= \frac{\left(1 + \cos \theta\right)\operatorname{sen} \theta}{1 + \cos \theta} && \text{factor común} \\[6pt]
+&= \operatorname{sen} \theta && \text{se cancela } 1 + \cos \theta
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Sumar los denominadores en (a):
+
+$$
+\begin{aligned}
+\frac{1}{1 + \cos \theta} + \frac{1}{1 - \cos \theta} &= \frac{1 + 1}{\left(1 + \cos \theta\right) + \left(1 - \cos \theta\right)} && \text{Incorrecto: no hay denominador común}
+\end{aligned}
+$$
+
+En $\theta = 60^\circ$ la expresión vale $\frac{8}{3}$, y de ahí saldría $1$. Lo correcto es llevar las dos fracciones al mismo denominador y sumar solo los numeradores.
+:::
+
+#### Ejercicio 6 (Intermedio)
+
+Simplifica cada expresión.
+
+**(a)** $\sec^2 \theta - \sec^2 \theta \operatorname{sen}^2 \theta$
+
+**(b)** $\dfrac{1 - \cos^4 \theta}{\operatorname{sen}^2 \theta}$
+
+**(c)** $1 + 2\tan^2 \theta + \tan^4 \theta$
+
+::: {.solucion title="Pista"}
+En (b), una cuarta potencia es el cuadrado de un cuadrado.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $1$. (b) $1 + \cos^2 \theta$. (c) $\sec^4 \theta$.
+
+**(a)** $\sec^2 \theta$ está en los dos términos:
+
+$$
+\begin{aligned}
+\sec^2 \theta - \sec^2 \theta \operatorname{sen}^2 \theta &= \left(1 - \operatorname{sen}^2 \theta\right)\sec^2 \theta && \text{factor común} \\
+&= \cos^2 \theta \sec^2 \theta && \text{primera identidad pitagórica} \\
+&= 1 && \text{recíproca}
+\end{aligned}
+$$
+
+**(b)** $1 - \cos^4 \theta$ es una diferencia de cuadrados, la de $1$ y $\cos^2 \theta$:
+
+$$
+\begin{aligned}
+\frac{1 - \cos^4 \theta}{\operatorname{sen}^2 \theta} &= \frac{\left(1 - \cos^2 \theta\right)\left(1 + \cos^2 \theta\right)}{\operatorname{sen}^2 \theta} && \text{diferencia de cuadrados} \\[12pt]
+&= \frac{\left(1 + \cos^2 \theta\right)\operatorname{sen}^2 \theta}{\operatorname{sen}^2 \theta} && \text{primera identidad pitagórica} \\[6pt]
+&= 1 + \cos^2 \theta && \text{se cancela } {\operatorname{sen}^2 \theta}
+\end{aligned}
+$$
+
+**(c)** Es un trinomio cuadrado perfecto, con $1$ y $\tan^2 \theta$:
+
+$$
+\begin{aligned}
+1 + 2\tan^2 \theta + \tan^4 \theta &= \left(1 + \tan^2 \theta\right)^2 && \text{cuadrado de una suma} \\
+&= \left(\sec^2 \theta\right)^2 && \text{segunda identidad pitagórica} \\
+&= \sec^4 \theta
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Dejar (c) como está, porque "ahí no hay nada que cancelar".
+
+Incorrecto: sí se puede simplificar. La expresión $1 + 2\tan^2 \theta + \tan^4 \theta$ es el cuadrado de $1 + \tan^2 \theta$, y esa suma es $\sec^2 \theta$. Antes de dar por simplificada una suma, busca un
+factor común, una diferencia de cuadrados o un cuadrado perfecto.
+:::
+
+#### Ejercicio 7 (Avanzado)
+
+Se busca un número $k$ con el que la expresión
+
+$$
+\operatorname{sen}^6 \theta + \cos^6 \theta + k\operatorname{sen}^2 \theta \cos^2 \theta
+$$
+
+valga lo mismo en todos los ángulos.
+
+**(a)** Por lo que vale en $0^\circ$ y en $45^\circ$, ¿cuál es el único $k$ posible?
+
+**(b)** Con ese $k$, ¿vale lo mismo en todos los ángulos? Justifica.
+
+**(c)** ¿Cuáles son el valor mayor y el valor menor de $\operatorname{sen}^6 \theta + \cos^6 \theta$?
+
+::: {.solucion title="Pista"}
+En (b), usa $A^3 + B^3 = (A + B)(A^2 - AB + B^2)$, con $A = \operatorname{sen}^2 \theta$ y $B = \cos^2 \theta$. En (c), llama $p$ y $q$ a esos dos
+cuadrados: como $p + q = 1$, escribe $pq$ solo con $p$ y completa el cuadrado.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $k = 3$. (b) Sí: vale $1$ en todos. (c) El mayor es $1$ y el menor, $\frac{1}{4}$.
+
+**(a)** En $0^\circ$ el seno es $0$ y el coseno es $1$: la expresión vale $1$, con cualquier $k$. En $45^\circ$, los cuadrados del seno y del coseno son
+$\frac{1}{2}$, y la expresión vale
+
+$$
+\begin{aligned}
+\left(\frac{1}{2}\right)^3 + \left(\frac{1}{2}\right)^3 + k \cdot \frac{1}{2} \cdot \frac{1}{2} &= \frac{1}{4} + \frac{k}{4}
+\end{aligned}
+$$
+
+Los dos valores tienen que ser iguales:
+
+$$
+\begin{aligned}
+\frac{1}{4} + \frac{k}{4} &= 1 \\[6pt]
+1 + k &= 4 \\
+k &= 3
+\end{aligned}
+$$
+
+**(b)** La suma de las sextas potencias es una suma de cubos, los de $\operatorname{sen}^2 \theta$ y $\cos^2 \theta$:
+
+$$
+\begin{aligned}
+&\operatorname{sen}^6 \theta + \cos^6 \theta \\
+&=\left(\operatorname{sen}^2 \theta + \cos^2 \theta\right)\left(\operatorname{sen}^4 \theta - \operatorname{sen}^2 \theta \cos^2 \theta + \cos^4 \theta\right) && \text{suma de cubos}
+\end{aligned}
+$$
+
+El primer factor vale $1$:
+
+$$
+\begin{aligned}
+\operatorname{sen}^6 \theta + \cos^6 \theta &= \operatorname{sen}^4 \theta - \operatorname{sen}^2 \theta \cos^2 \theta + \cos^4 \theta && \text{primera identidad pitagórica} \\
+&= \left(\operatorname{sen}^2 \theta + \cos^2 \theta\right)^2 - 3\operatorname{sen}^2 \theta \cos^2 \theta && \text{se completa el cuadrado} \\
+&= 1 - 3\operatorname{sen}^2 \theta \cos^2 \theta && \text{primera identidad pitagórica}
+\end{aligned}
+$$
+
+Con $k = 3$, lo que se suma es justo lo que falta para llegar a $1$:
+
+$$
+\begin{aligned}
+\operatorname{sen}^6 \theta + \cos^6 \theta + 3\operatorname{sen}^2 \theta \cos^2 \theta &= 1 - 3\operatorname{sen}^2 \theta \cos^2 \theta + 3\operatorname{sen}^2 \theta \cos^2 \theta \\
+&= 1
+\end{aligned}
+$$
+
+Los dos ángulos de (a) hallan $k$; no demuestran que sirve. Eso lo demuestra la cadena, que vale para todo $\theta$.
+
+**(c)** Por (b), la suma es $1 - 3\operatorname{sen}^2 \theta \cos^2 \theta$: es mayor cuanto menor es el producto de los cuadrados. Si $p$ y $q$ son dos números que suman
+$1$, entonces $q = 1 - p$ y $pq = p - p^2$. Al completar el cuadrado queda
+
+$$
+pq = \frac{1}{4} - \left(p - \frac{1}{2}\right)^2
+$$
+
+Con $p = \operatorname{sen}^2 \theta$ y $q = \cos^2 \theta$, el producto es como mucho $\frac{1}{4}$, y llega ahí cuando los dos cuadrados son $\frac{1}{2}$, por ejemplo en
+$45^\circ$. Como mínimo es $0$, porque un cuadrado no es negativo, y llega ahí en $0^\circ$. El valor menor de la suma y el mayor son, entonces,
+
+$$
+\begin{aligned}
+1 - 3 \cdot \frac{1}{4} &= \frac{1}{4}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+1 - 3 \cdot 0 &= 1
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Terminar en (a): "con $k = 3$ vale $1$ en los dos ángulos, así que vale $1$ en todos".
+
+Incorrecto: dos ángulos dicen cuál es el único $k$ que puede servir, no que sirva. Para todos los ángulos hace falta la cadena de (b).
+:::
+
+## Demostrar o desmentir {#sec-demostrar}
+
+Practica aquí la [sección 3 de la página de conceptos](l23_concept_identidades_trig.qmd#c3-probar). Demostrar una identidad se llama también *verificarla*. Una
+demostración empieza en un lado y llega al otro, o lleva cada lado, por su cuenta, a la misma expresión.
+
+#### Ejercicio 8 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Demuestra la identidad, y compruébala con la calculadora, en modo de grados, en $\theta = 32^\circ$:
+
+$$
+\frac{\operatorname{sen} \theta + \tan \theta}{1 + \cos \theta} = \tan \theta
+$$
+
+::: {.guiado}
+En $\theta = 32^\circ$, los dos lados valen [$\tan 32^\circ \approx 0.6249$]{.casilla}
+
+::: {.paso}
+Se empieza por el lado izquierdo, el más complicado. Su numerador, como una sola fracción, es
+
+- $\frac{2\operatorname{sen} \theta}{\cos \theta}$
+
+  Se sumaron los numeradores sin llevar $\operatorname{sen} \theta$ al denominador $\cos \theta$.
+
+- [$\frac{\operatorname{sen} \theta \cos \theta + \operatorname{sen} \theta}{\cos \theta}$]{.correcta}
+
+- $\frac{2\operatorname{sen} \theta}{1 + \cos \theta}$
+
+  Se sumaron los numeradores, y también los denominadores.
+:::
+
+::: {.paso}
+El factor que se cancela con el denominador es
+
+- [$1 + \cos \theta$]{.correcta}
+
+- $\operatorname{sen} \theta$
+
+  Es un factor de arriba, pero no del denominador, $1 + \cos \theta$.
+
+- $\tan \theta$
+
+  Es lo que queda después de cancelar.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** Es una identidad: el lado izquierdo es igual a $\tan \theta$.
+
+En $\theta = 32^\circ$, el lado derecho y el izquierdo valen
+
+$$
+\begin{aligned}
+\tan 32^\circ &\approx 0.6249 \\[6pt]
+\frac{\operatorname{sen} 32^\circ + \tan 32^\circ}{1 + \cos 32^\circ} &\approx 0.6249
+\end{aligned}
+$$
+
+La demostración, del lado izquierdo al derecho:
+
+$$
+\begin{aligned}
+\frac{\operatorname{sen} \theta + \tan \theta}{1 + \cos \theta} &= \frac{\operatorname{sen} \theta + \dfrac{\operatorname{sen} \theta}{\cos \theta\text{\mathstrut}}}{1 + \cos \theta} && \text{cociente} \\[12pt]
+&= \frac{\dfrac{\operatorname{sen} \theta \cos \theta + \operatorname{sen} \theta}{\cos \theta\text{\mathstrut}}}{1 + \cos \theta} && \text{denominador común} \\[12pt]
+&= \frac{\dfrac{\left(1 + \cos \theta\right)\operatorname{sen} \theta}{\cos \theta\text{\mathstrut}}}{1 + \cos \theta} && \text{factor común} \\[12pt]
+&= \frac{\operatorname{sen} \theta}{\cos \theta} && \text{se cancela } 1 + \cos \theta \\[6pt]
+&= \tan \theta && \text{cociente}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Cancelar el $\cos \theta$ del denominador pequeño con el de $1 + \cos \theta$.
+
+Incorrecto: en $1 + \cos \theta$, $\cos \theta$ es un sumando, no un factor. Lo que se cancela es $1 + \cos \theta$ entero, que es factor del numerador y del denominador de la
+fracción grande.
+:::
+::::
+
+:::: {.variante}
+Demuestra la identidad, y compruébala con la calculadora, en modo de grados, en $\theta = 65^\circ$:
+
+$$
+\cot \theta = \frac{\cos \theta + \cot \theta}{1 + \operatorname{sen} \theta}
+$$
+
+::: {.guiado}
+En $\theta = 65^\circ$, los dos lados valen [$\cot 65^\circ \approx 0.4663$]{.casilla}
+
+::: {.paso}
+Se empieza por el lado derecho, el más complicado. Su numerador, como una sola fracción, es
+
+- $\frac{2\cos \theta}{\operatorname{sen} \theta}$
+
+  Se sumaron los numeradores sin llevar $\cos \theta$ al denominador $\operatorname{sen} \theta$.
+
+- $\frac{2\cos \theta}{1 + \operatorname{sen} \theta}$
+
+  Se sumaron los numeradores, y también los denominadores.
+
+- [$\frac{\operatorname{sen} \theta \cos \theta + \cos \theta}{\operatorname{sen} \theta}$]{.correcta}
+:::
+
+::: {.paso}
+El factor que se cancela con el denominador es
+
+- $\cos \theta$
+
+  Es un factor de arriba, pero no del denominador, $1 + \operatorname{sen} \theta$.
+
+- [$1 + \operatorname{sen} \theta$]{.correcta}
+
+- $\cot \theta$
+
+  Es lo que queda después de cancelar.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** Es una identidad: el lado derecho es igual a $\cot \theta$.
+
+En $\theta = 65^\circ$, el lado izquierdo y el derecho valen
+
+$$
+\begin{aligned}
+\cot 65^\circ &\approx 0.4663 \\[6pt]
+\frac{\cos 65^\circ + \cot 65^\circ}{1 + \operatorname{sen} 65^\circ} &\approx 0.4663
+\end{aligned}
+$$
+
+La demostración, del lado derecho al izquierdo:
+
+$$
+\begin{aligned}
+\frac{\cos \theta + \cot \theta}{1 + \operatorname{sen} \theta} &= \frac{\cos \theta + \dfrac{\cos \theta}{\operatorname{sen} \theta\text{\mathstrut}}}{1 + \operatorname{sen} \theta} && \text{cociente} \\[12pt]
+&= \frac{\dfrac{\operatorname{sen} \theta \cos \theta + \cos \theta}{\operatorname{sen} \theta\text{\mathstrut}}}{1 + \operatorname{sen} \theta} && \text{denominador común} \\[12pt]
+&= \frac{\dfrac{\left(1 + \operatorname{sen} \theta\right)\cos \theta}{\operatorname{sen} \theta\text{\mathstrut}}}{1 + \operatorname{sen} \theta} && \text{factor común} \\[12pt]
+&= \frac{\cos \theta}{\operatorname{sen} \theta} && \text{se cancela } 1 + \operatorname{sen} \theta \\[6pt]
+&= \cot \theta && \text{cociente}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Demuestra la identidad, y compruébala con la calculadora, en modo de grados, en $\theta = 50^\circ$:
+
+$$
+\frac{\cot \theta + \csc \theta}{1 + \cos \theta} = \csc \theta
+$$
+
+::: {.guiado}
+En $\theta = 50^\circ$, los dos lados valen [$\csc 50^\circ \approx 1.305$]{.casilla}
+
+::: {.paso}
+Se empieza por el lado izquierdo, el más complicado. Su numerador, como una sola fracción, es
+
+- [$\frac{\cos \theta + 1}{\operatorname{sen} \theta}$]{.correcta}
+
+- $\frac{\cos \theta + 1}{2\operatorname{sen} \theta}$
+
+  Se sumaron también los denominadores. Son iguales: el común es $\operatorname{sen} \theta$.
+
+- $\frac{\cos \theta}{\operatorname{sen}^2 \theta}$
+
+  Ese es el producto de las dos fracciones, no su suma.
+:::
+
+::: {.paso}
+El factor que se cancela con el denominador es
+
+- $\operatorname{sen} \theta$
+
+  Divide al numerador, pero no es un factor del denominador, $1 + \cos \theta$.
+
+- $\csc \theta$
+
+  Es lo que queda después de cancelar.
+
+- [$1 + \cos \theta$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** Es una identidad: el lado izquierdo es igual a $\csc \theta$.
+
+En $\theta = 50^\circ$, el lado derecho y el izquierdo valen
+
+$$
+\begin{aligned}
+\csc 50^\circ &\approx 1.305 \\[6pt]
+\frac{\cot 50^\circ + \csc 50^\circ}{1 + \cos 50^\circ} &\approx 1.305
+\end{aligned}
+$$
+
+La demostración, del lado izquierdo al derecho:
+
+$$
+\begin{aligned}
+\frac{\cot \theta + \csc \theta}{1 + \cos \theta} &= \frac{\dfrac{\cos \theta}{\operatorname{sen} \theta\text{\mathstrut}} + \dfrac{1}{\operatorname{sen} \theta\text{\mathstrut}}}{1 + \cos \theta} && \text{cociente y recíproca} \\[12pt]
+&= \frac{\dfrac{\cos \theta + 1}{\operatorname{sen} \theta\text{\mathstrut}}}{1 + \cos \theta} && \text{mismo denominador} \\[12pt]
+&= \frac{\dfrac{1 + \cos \theta}{\operatorname{sen} \theta\text{\mathstrut}}}{1 + \cos \theta} && \text{el factor, entero} \\[12pt]
+&= \frac{1}{\operatorname{sen} \theta} && \text{se cancela } 1 + \cos \theta \\[6pt]
+&= \csc \theta && \text{recíproca}
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 9 (Intermedio)
+
+Demuestra cada identidad. Empieza por el lado izquierdo y multiplica arriba y abajo por un conjugado.
+
+**(a)** $\dfrac{\tan \theta}{\sec \theta - 1} = \csc \theta + \cot \theta$
+
+**(b)** $\dfrac{1}{\csc \theta + 1} = \sec \theta \tan \theta - \tan^2 \theta$
+
+**(c)** En (a), ¿en qué ángulo de la primera vuelta vale $0$ el factor por el que multiplicaste? ¿Pierde la demostración ese ángulo?
+
+::: {.solucion title="Pista"}
+En (b), al final, escribe $\csc \theta \tan^2 \theta$ con senos y cosenos.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) y (b) son identidades: las demuestran las cadenas de abajo. (c) En $180^\circ$, donde el lado izquierdo vale $0$; la demostración no pierde
+nada, porque ahí el lado derecho no está definido.
+
+**(a)** El conjugado de $\sec \theta - 1$ es $\sec \theta + 1$:
+
+$$
+\begin{aligned}
+\frac{\tan \theta}{\sec \theta - 1} &= \frac{\tan \theta}{\sec \theta - 1} \cdot \frac{\sec \theta + 1}{\sec \theta + 1} && \text{conjugado} \\[12pt]
+&= \frac{\left(\sec \theta + 1\right)\tan \theta}{\sec^2 \theta - 1} && \text{diferencia de cuadrados} \\[12pt]
+&= \frac{\left(\sec \theta + 1\right)\tan \theta}{\tan^2 \theta} && \text{segunda identidad pitagórica} \\[12pt]
+&= \frac{\sec \theta + 1}{\tan \theta} && \text{se cancela } {\tan \theta} \\[12pt]
+&= \frac{\sec \theta}{\tan \theta} + \frac{1}{\tan \theta} && \text{se separa la suma} \\[6pt]
+&= \csc \theta + \cot \theta && \text{senos y cosenos; recíproca}
+\end{aligned}
+$$
+
+El primer sumando del último paso, con senos y cosenos:
+
+$$
+\begin{aligned}
+\frac{\sec \theta}{\tan \theta} &= \frac{1}{\cos \theta} \cdot \frac{\cos \theta}{\operatorname{sen} \theta} \\[12pt]
+&= \frac{1}{\operatorname{sen} \theta} \\[6pt]
+&= \csc \theta
+\end{aligned}
+$$
+
+**(b)** El conjugado de $\csc \theta + 1$ es $\csc \theta - 1$:
+
+$$
+\begin{aligned}
+\frac{1}{\csc \theta + 1} &= \frac{1}{\csc \theta + 1} \cdot \frac{\csc \theta - 1}{\csc \theta - 1} && \text{conjugado} \\[12pt]
+&= \frac{\csc \theta - 1}{\csc^2 \theta - 1} && \text{diferencia de cuadrados} \\[12pt]
+&= \frac{\csc \theta - 1}{\cot^2 \theta} && \text{tercera identidad pitagórica} \\[6pt]
+&= \left(\csc \theta - 1\right)\tan^2 \theta && \text{recíproca} \\
+&= \csc \theta \tan^2 \theta - \tan^2 \theta && \text{se distribuye} \\
+&= \sec \theta \tan \theta - \tan^2 \theta && \text{senos y cosenos}
+\end{aligned}
+$$
+
+El último paso, por separado:
+
+$$
+\begin{aligned}
+\csc \theta \tan^2 \theta &= \frac{1}{\operatorname{sen} \theta} \cdot \frac{\operatorname{sen}^2 \theta}{\cos^2 \theta} \\[12pt]
+&= \frac{\operatorname{sen} \theta}{\cos^2 \theta} \\[12pt]
+&= \frac{1}{\cos \theta} \cdot \frac{\operatorname{sen} \theta}{\cos \theta} \\[6pt]
+&= \sec \theta \tan \theta
+\end{aligned}
+$$
+
+**(c)** El factor $\sec \theta + 1$ vale $0$ donde $\cos \theta = -1$, en $180^\circ$. Ahí el lado izquierdo está definido, y vale
+
+$$
+\begin{aligned}
+\frac{\tan 180^\circ}{\sec 180^\circ - 1} &= \frac{0}{-1 - 1} \\[6pt]
+&= 0
+\end{aligned}
+$$
+
+El derecho no está definido: $\operatorname{sen} 180^\circ = 0$, y la cosecante y la cotangente lo tienen en el denominador. La identidad no dice nada en $180^\circ$, así que no
+hay nada que demostrar ahí.
+:::
+
+::: {.error-comun}
+Multiplicar solo el denominador por el conjugado, en (a):
+
+$$
+\begin{aligned}
+\frac{\tan \theta}{\sec \theta - 1} &= \frac{\tan \theta}{\left(\sec \theta - 1\right)\left(\sec \theta + 1\right)} && \text{Incorrecto: la fracción es otra}
+\end{aligned}
+$$
+
+Una fracción no cambia si se multiplica por $1$, y aquí ese $1$ es $\frac{\sec \theta + 1}{\sec \theta + 1}$: el conjugado va arriba y abajo.
+:::
+
+#### Ejercicio 10 (Intermedio)
+
+Demuestra cada identidad: trabaja con cada lado por su cuenta, hasta que los dos lleguen a la misma expresión.
+
+**(a)** $\left(\sec \theta + 1\right)\left(\sec \theta - 1\right) = \dfrac{\operatorname{sen}^2 \theta}{1 - \operatorname{sen}^2 \theta}$
+
+**(b)** $\sec^4 \theta - \sec^2 \theta = \tan^4 \theta + \tan^2 \theta$
+
+**(c)** Escribe una demostración de (b) que vaya del lado izquierdo al derecho en una sola cadena.
+
+::: {.solucion}
+**Respuesta:** (a) Es una identidad: los dos lados llegan a $\tan^2 \theta$. (b) Es una identidad: los dos llegan a $\tan^2 \theta \sec^2 \theta$. (c) La cadena del lado
+izquierdo y, después, la del derecho leída al revés.
+
+**(a)** El lado izquierdo:
+
+$$
+\begin{aligned}
+\left(\sec \theta + 1\right)\left(\sec \theta - 1\right) &= \sec^2 \theta - 1 && \text{diferencia de cuadrados} \\
+&= \tan^2 \theta && \text{segunda identidad pitagórica}
+\end{aligned}
+$$
+
+El lado derecho:
+
+$$
+\begin{aligned}
+\frac{\operatorname{sen}^2 \theta}{1 - \operatorname{sen}^2 \theta} &= \frac{\operatorname{sen}^2 \theta}{\cos^2 \theta} && \text{primera identidad pitagórica} \\[6pt]
+&= \tan^2 \theta && \text{cociente}
+\end{aligned}
+$$
+
+**(b)** El lado izquierdo:
+
+$$
+\begin{aligned}
+\sec^4 \theta - \sec^2 \theta &= \left(\sec^2 \theta - 1\right)\sec^2 \theta && \text{factor común} \\
+&= \tan^2 \theta \sec^2 \theta && \text{segunda identidad pitagórica}
+\end{aligned}
+$$
+
+El lado derecho:
+
+$$
+\begin{aligned}
+\tan^4 \theta + \tan^2 \theta &= \left(\tan^2 \theta + 1\right)\tan^2 \theta && \text{factor común} \\
+&= \sec^2 \theta \tan^2 \theta && \text{segunda identidad pitagórica}
+\end{aligned}
+$$
+
+Es el mismo producto, con los factores en otro orden.
+
+**(c)** Cada igualdad se puede leer en los dos sentidos. Por eso dos cadenas que se encuentran son una sola demostración, de lado a lado:
+
+$$
+\begin{aligned}
+\sec^4 \theta - \sec^2 \theta &= \left(\sec^2 \theta - 1\right)\sec^2 \theta && \text{factor común} \\
+&= \tan^2 \theta \sec^2 \theta && \text{segunda identidad pitagórica} \\
+&= \left(\tan^2 \theta + 1\right)\tan^2 \theta && \text{segunda identidad pitagórica} \\
+&= \tan^4 \theta + \tan^2 \theta && \text{se distribuye}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Empezar (b) dividiendo los dos lados entre $\tan^2 \theta$.
+
+Incorrecto: dividir los dos lados de la igualdad es tomarla por cierta antes de demostrarla. Trabaja con cada lado por su cuenta, sin pasar nada de uno al otro.
+:::
+
+#### Ejercicio 11 (Intermedio)
+
+Tres personas dicen que han demostrado una identidad. Para cada una: ¿está bien la demostración? ¿Es la igualdad una identidad? Si la demostración falla y la igualdad es una
+identidad, demuéstrala.
+
+**(a)** La igualdad es $\operatorname{sen} \theta - \cos \theta = \sqrt{1 - 2\operatorname{sen} \theta \cos \theta}$.
+
+"Elevo los dos lados al cuadrado. A la izquierda sale $1 - 2\operatorname{sen} \theta \cos \theta$, y a la derecha, lo mismo. Demostrado".
+
+**(b)** La igualdad es $\left(\operatorname{sen} \theta + \cos \theta\right)^2 + \left(\operatorname{sen} \theta - \cos \theta\right)^2 = 2\sec^2 \theta - 2\tan^2 \theta$.
+
+"El lado izquierdo, solo:
+
+$$
+\begin{aligned}
+\left(\operatorname{sen} \theta + \cos \theta\right)^2 + \left(\operatorname{sen} \theta - \cos \theta\right)^2 &= 1 + 2\operatorname{sen} \theta \cos \theta + 1 - 2\operatorname{sen} \theta \cos \theta \\
+&= 2
+\end{aligned}
+$$
+
+El lado derecho, solo:
+
+$$
+\begin{aligned}
+2\sec^2 \theta - 2\tan^2 \theta &= 2\left(\sec^2 \theta - \tan^2 \theta\right) \\
+&= 2
+\end{aligned}
+$$
+
+Cada lado llega a lo mismo. Demostrado".
+
+**(c)** La igualdad es $\dfrac{\sec^2 \theta - \tan^2 \theta}{\sec \theta - \tan \theta} = \sec \theta + \tan \theta$.
+
+"Divido término a término, y menos entre menos es más:
+
+$$
+\begin{aligned}
+\frac{\sec^2 \theta - \tan^2 \theta}{\sec \theta - \tan \theta} &= \frac{\sec^2 \theta}{\sec \theta} + \frac{\tan^2 \theta}{\tan \theta} \\[6pt]
+&= \sec \theta + \tan \theta
+\end{aligned}
+$$
+
+Demostrado".
+
+::: {.solucion}
+**Respuesta:** (a) La demostración está mal y la igualdad no es una identidad. (b) La demostración está bien y la igualdad es una identidad. (c) La demostración está mal, pero la
+igualdad es una identidad.
+
+**(a)** Que los cuadrados sean iguales no basta: dos números opuestos tienen el mismo cuadrado. Un contraejemplo es $\theta = 0^\circ$. El lado izquierdo:
+
+$$
+\begin{aligned}
+\operatorname{sen} 0^\circ - \cos 0^\circ &= 0 - 1 \\
+&= -1
+\end{aligned}
+$$
+
+El lado derecho:
+
+$$
+\begin{aligned}
+\sqrt{1 - 2\operatorname{sen} 0^\circ \cos 0^\circ} &= \sqrt{1} \\
+&= 1
+\end{aligned}
+$$
+
+**(b)** Nada pasa de un lado al otro: cada lado se trabaja solo, con igualdades, y llega a $2$. Dos expresiones iguales a una tercera son iguales entre sí. La identidad vale donde
+el lado derecho está definido, es decir, donde $\cos \theta$ no es $0$.
+
+**(c)** Un cociente de diferencias no se divide término a término. Con números:
+
+$$
+\begin{aligned}
+\frac{9 - 1}{2 - 1} &= \frac{8}{1} \\[6pt]
+&= 8
+\end{aligned}
+$$
+
+El paso de la persona daría otra cosa:
+
+$$
+\begin{aligned}
+\frac{9}{2} + \frac{1}{1} &= 5.5
+\end{aligned}
+$$
+
+Una demostración correcta factoriza el numerador:
+
+$$
+\begin{aligned}
+\frac{\sec^2 \theta - \tan^2 \theta}{\sec \theta - \tan \theta} &= \frac{\left(\sec \theta - \tan \theta\right)\left(\sec \theta + \tan \theta\right)}{\sec \theta - \tan \theta} && \text{diferencia de cuadrados} \\[6pt]
+&= \sec \theta + \tan \theta && \text{se cancela } {\sec \theta - \tan \theta}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Aceptar la demostración de (c) porque su final es cierto.
+
+Incorrecto: una demostración es tan buena como cada uno de sus pasos. Ese mismo paso, con los números de arriba, da $5.5$ donde el cociente es $8$.
+:::
+
+#### Ejercicio 12 (Avanzado)
+
+Decide si cada igualdad es una identidad. Si lo es, demuéstrala; si no lo es, da un contraejemplo.
+
+**(a)** $\operatorname{sen}^3 \theta + \cos^3 \theta = \operatorname{sen} \theta + \cos \theta$
+
+**(b)** $\sec^2 \theta + \csc^2 \theta = \sec^2 \theta \csc^2 \theta$
+
+**(c)** $\sqrt{1 + \tan^2 \theta} = \sec \theta$
+
+**(d)** $\dfrac{1 + \tan \theta}{1 + \cot \theta} = \tan \theta$
+
+**(e)** $\tan\left(90^\circ - \theta\right) \tan \theta = 1$
+
+**(f)** Una de las que no son identidades se cumple en todo un intervalo de ángulos. ¿Cuál, y en qué intervalo?
+
+::: {.solucion title="Pista"}
+Prueba con un ángulo antes de empezar a demostrar.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) No. (b) Sí. (c) No. (d) Sí. (e) Sí. (f) La de (c), por ejemplo para $-90^\circ < \theta < 90^\circ$.
+
+**(a)** Contraejemplo: $\theta = 45^\circ$. El lado izquierdo:
+
+$$
+\begin{aligned}
+\operatorname{sen}^3 45^\circ + \cos^3 45^\circ &= \left(\frac{\sqrt{2}}{2}\right)^3 + \left(\frac{\sqrt{2}}{2}\right)^3 \\[12pt]
+&= \frac{\sqrt{2}}{4} + \frac{\sqrt{2}}{4} \\[12pt]
+&= \frac{\sqrt{2}}{2}
+\end{aligned}
+$$
+
+El lado derecho:
+
+$$
+\begin{aligned}
+\operatorname{sen} 45^\circ + \cos 45^\circ &= \frac{\sqrt{2}}{2} + \frac{\sqrt{2}}{2} \\[6pt]
+&= \sqrt{2}
+\end{aligned}
+$$
+
+La igualdad sí se cumple en $0^\circ$ y en $90^\circ$, pero eso no la hace una identidad.
+
+**(b)** Una suma que es igual a un producto:
+
+$$
+\begin{aligned}
+\sec^2 \theta + \csc^2 \theta &= \frac{1}{\cos^2 \theta} + \frac{1}{\operatorname{sen}^2 \theta} && \text{recíprocas} \\[12pt]
+&= \frac{\operatorname{sen}^2 \theta + \cos^2 \theta}{\operatorname{sen}^2 \theta \cos^2 \theta} && \text{denominador común} \\[12pt]
+&= \frac{1}{\operatorname{sen}^2 \theta \cos^2 \theta} && \text{primera identidad pitagórica} \\[6pt]
+&= \sec^2 \theta \csc^2 \theta && \text{recíprocas}
+\end{aligned}
+$$
+
+**(c)** Contraejemplo: $\theta = 180^\circ$. El lado izquierdo es una raíz, que no es negativa:
+
+$$
+\begin{aligned}
+\sqrt{1 + \tan^2 180^\circ} &= \sqrt{1 + 0} \\
+&= 1
+\end{aligned}
+$$
+
+El derecho es $\sec 180^\circ = -1$.
+
+**(d)** Con senos y cosenos:
+
+$$
+\begin{aligned}
+\frac{1 + \tan \theta}{1 + \cot \theta} &= \frac{1 + \dfrac{\operatorname{sen} \theta}{\cos \theta\text{\mathstrut}}}{1 + \dfrac{\cos \theta}{\operatorname{sen} \theta}} && \text{cocientes} \\[26pt]
+&= \frac{\dfrac{\cos \theta + \operatorname{sen} \theta}{\cos \theta\text{\mathstrut}}}{\dfrac{\operatorname{sen} \theta + \cos \theta}{\operatorname{sen} \theta}} && \text{denominador común} \\[26pt]
+&= \frac{\operatorname{sen} \theta}{\cos \theta} && \text{se cancela } {\operatorname{sen} \theta + \cos \theta} \\[6pt]
+&= \tan \theta && \text{cociente}
+\end{aligned}
+$$
+
+**(e)** Con una identidad de cofunción:
+
+$$
+\begin{aligned}
+\tan\left(90^\circ - \theta\right) \tan \theta &= \cot \theta \tan \theta && \text{cofunción} \\
+&= 1 && \text{recíproca}
+\end{aligned}
+$$
+
+**(f)** Por la segunda identidad pitagórica, el lado izquierdo de (c) es $\sqrt{\sec^2 \theta} = \left|\sec \theta\right|$. Es igual a $\sec \theta$ donde la secante es positiva, y
+la secante tiene el signo del coseno: por ejemplo, para $-90^\circ < \theta < 90^\circ$.
+:::
+
+::: {.error-comun}
+Probar (a) solo en $0^\circ$ y en $90^\circ$, y decir que es una identidad.
+
+Incorrecto: en esos ángulos el seno y el coseno valen $0$ o $1$, y el cubo de esos números es el número mismo. Prueba con un ángulo menos especial, como $45^\circ$.
+
+Descartar (b) porque "una suma no puede ser un producto".
+
+Incorrecto: la forma de los dos lados no decide. Prueba con un ángulo y, si los dos lados coinciden, intenta demostrarla.
+:::
+
+## Sustitución trigonométrica {#sec-sustitucion}
+
+Practica aquí la [sección 4 de la página de conceptos](l23_concept_identidades_trig.qmd#c4-sustitucion). Los ángulos van en radianes: pon la calculadora en ese modo.
+
+#### Ejercicio 13 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+En $\sqrt{49 - x^2}$, sustituye $x = 7\operatorname{sen} \theta$, con $-\frac{\pi}{2} \leq \theta \leq \frac{\pi}{2}$, y simplifica. Comprueba tu resultado en
+$\theta = \frac{\pi}{3}$.
+
+::: {.guiado}
+En $\theta = \frac{\pi}{3}$, $x$ vale [$7\operatorname{sen} \frac{\pi}{3} \approx 6.062$]{.casilla} y la raíz vale [$3.5$]{.casilla}
+
+::: {.paso}
+Después de la sustitución y de la identidad, la raíz es
+
+- $\sqrt{49\left(1 - \operatorname{sen} \theta\right)}$
+
+  Al elevar $x$ al cuadrado, también el seno queda al cuadrado.
+
+- $7 - 7\operatorname{sen} \theta$
+
+  La raíz de una diferencia no es la diferencia de las raíces.
+
+- [$\sqrt{49\cos^2 \theta}$]{.correcta}
+:::
+
+::: {.paso}
+Simplificada, es
+
+- $-7\cos \theta$
+
+  En $\frac{\pi}{3}$ el coseno es positivo y esto sería negativo. Una raíz no lo es.
+
+- [$7\cos \theta$]{.correcta}
+
+- $7 - 7\operatorname{sen} \theta$
+
+  Sale de sacar la raíz término a término.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $7\cos \theta$
+
+En $\theta = \frac{\pi}{3}$:
+
+$$
+\begin{aligned}
+x &= 7\operatorname{sen} \frac{\pi}{3} \\[6pt]
+&\approx 6.062
+\end{aligned}
+$$
+
+El seno de $\frac{\pi}{3}$ es $\frac{\sqrt{3}}{2}$, así que $x^2 = 49 \cdot \frac{3}{4} = 36.75$, y la raíz vale
+
+$$
+\begin{aligned}
+\sqrt{49 - 36.75} &= \sqrt{12.25} \\
+&= 3.5
+\end{aligned}
+$$
+
+El resultado da lo mismo: $7\cos \frac{\pi}{3} = 3.5$. Los pasos:
+
+$$
+\begin{aligned}
+\sqrt{49 - 49\operatorname{sen}^2 \theta} &= \sqrt{49\left(1 - \operatorname{sen}^2 \theta\right)} && \text{factor común} \\
+&= \sqrt{49\cos^2 \theta} && \text{primera identidad pitagórica}
+\end{aligned}
+$$
+
+Esa raíz es $7\left|\cos \theta\right|$. Para $-\frac{\pi}{2} \leq \theta \leq \frac{\pi}{2}$ el coseno es positivo o $0$, y el valor absoluto no hace falta:
+
+$$
+\sqrt{49 - x^2} = 7\cos \theta
+$$
+:::
+
+::: {.error-comun}
+Sacar la raíz término a término:
+
+$$
+\begin{aligned}
+\sqrt{49 - 49\operatorname{sen}^2 \theta} &= 7 - 7\operatorname{sen} \theta && \text{Incorrecto: la raíz no se reparte en una resta}
+\end{aligned}
+$$
+
+En $\theta = \frac{\pi}{3}$ daría unos $0.9378$, y la raíz vale $3.5$. Lo correcto es usar antes la identidad, para que bajo la raíz quede un solo cuadrado.
+:::
+::::
+
+:::: {.variante}
+En $\sqrt{36 + x^2}$, sustituye $x = 6\tan \theta$, con $-\frac{\pi}{2} < \theta < \frac{\pi}{2}$, y simplifica. Comprueba tu resultado en $\theta = \frac{\pi}{3}$.
+
+::: {.guiado}
+En $\theta = \frac{\pi}{3}$, $x$ vale [$6\tan \frac{\pi}{3} \approx 10.39$]{.casilla} y la raíz vale [$12$]{.casilla}
+
+::: {.paso}
+Después de la sustitución y de la identidad, la raíz es
+
+- [$\sqrt{36\sec^2 \theta}$]{.correcta}
+
+- $\sqrt{36\left(1 + \tan \theta\right)^2}$
+
+  Una suma de cuadrados no es el cuadrado de la suma.
+
+- $\sqrt{36\cot^2 \theta}$
+
+  La segunda identidad pitagórica da la secante, no la cotangente.
+:::
+
+::: {.paso}
+Simplificada, es
+
+- $6 + 6\tan \theta$
+
+  Sale de sacar la raíz término a término.
+
+- $-6\sec \theta$
+
+  En $\frac{\pi}{3}$ la secante es positiva y esto sería negativo. Una raíz no lo es.
+
+- [$6\sec \theta$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $6\sec \theta$
+
+En $\theta = \frac{\pi}{3}$:
+
+$$
+\begin{aligned}
+x &= 6\tan \frac{\pi}{3} \\[6pt]
+&\approx 10.39
+\end{aligned}
+$$
+
+La tangente de $\frac{\pi}{3}$ es $\sqrt{3}$, así que $x^2 = 36 \cdot 3 = 108$, y la raíz vale
+
+$$
+\begin{aligned}
+\sqrt{36 + 108} &= \sqrt{144} \\
+&= 12
+\end{aligned}
+$$
+
+El resultado da lo mismo: $6\sec \frac{\pi}{3} = 12$. Los pasos:
+
+$$
+\begin{aligned}
+\sqrt{36 + 36\tan^2 \theta} &= \sqrt{36\left(1 + \tan^2 \theta\right)} && \text{factor común} \\
+&= \sqrt{36\sec^2 \theta} && \text{segunda identidad pitagórica}
+\end{aligned}
+$$
+
+Esa raíz es $6\left|\sec \theta\right|$. Para $-\frac{\pi}{2} < \theta < \frac{\pi}{2}$ la secante es positiva, y el valor absoluto no hace falta:
+
+$$
+\sqrt{36 + x^2} = 6\sec \theta
+$$
+:::
+::::
+
+:::: {.variante}
+En $\sqrt{100 - x^2}$, sustituye $x = 10\cos \theta$, con $0 \leq \theta \leq \pi$, y simplifica. Comprueba tu resultado en $\theta = \frac{\pi}{3}$.
+
+::: {.guiado}
+En $\theta = \frac{\pi}{3}$, $x$ vale [$5$]{.casilla} y la raíz vale [$\sqrt{100 - 5^2} \approx 8.660$]{.casilla}
+
+::: {.paso}
+Después de la sustitución y de la identidad, la raíz es
+
+- $\sqrt{100\left(1 - \cos \theta\right)}$
+
+  Al elevar $x$ al cuadrado, también el coseno queda al cuadrado.
+
+- [$\sqrt{100\operatorname{sen}^2 \theta}$]{.correcta}
+
+- $\sqrt{100\left(1 - \cos \theta\right)^2}$
+
+  Una diferencia de cuadrados no es el cuadrado de la diferencia.
+:::
+
+::: {.paso}
+Simplificada, es
+
+- [$10\operatorname{sen} \theta$]{.correcta}
+
+- $-10\operatorname{sen} \theta$
+
+  En $\frac{\pi}{3}$ el seno es positivo y esto sería negativo. Una raíz no lo es.
+
+- $10 - 10\cos \theta$
+
+  Sale de sacar la raíz término a término.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $10\operatorname{sen} \theta$
+
+En $\theta = \frac{\pi}{3}$:
+
+$$
+\begin{aligned}
+x &= 10\cos \frac{\pi}{3} \\[6pt]
+&= 5
+\end{aligned}
+$$
+
+La raíz vale
+
+$$
+\begin{aligned}
+\sqrt{100 - 5^2} &= \sqrt{75} \\
+&\approx 8.660
+\end{aligned}
+$$
+
+El resultado da lo mismo: $10\operatorname{sen} \frac{\pi}{3} \approx 8.660$. Los pasos:
+
+$$
+\begin{aligned}
+\sqrt{100 - 100\cos^2 \theta} &= \sqrt{100\left(1 - \cos^2 \theta\right)} && \text{factor común} \\
+&= \sqrt{100\operatorname{sen}^2 \theta} && \text{primera identidad pitagórica}
+\end{aligned}
+$$
+
+Esa raíz es $10\left|\operatorname{sen} \theta\right|$. Para $0 \leq \theta \leq \pi$ el seno es positivo o $0$, y el valor absoluto no hace falta:
+
+$$
+\sqrt{100 - x^2} = 10\operatorname{sen} \theta
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 14 (Avanzado)
+
+En cálculo, una sustitución como estas quita raíces y sumas de un denominador. Sustituye y simplifica:
+
+**(a)** $\dfrac{x^2}{\sqrt{x^2 - 9}}$, con $x = 3\sec \theta$ y $0 < \theta < \frac{\pi}{2}$. ¿Y si $\frac{\pi}{2} < \theta < \pi$?
+
+**(b)** $\dfrac{1}{\left(4 + x^2\right)^2}$, con $x = 2\tan \theta$ y $-\frac{\pi}{2} < \theta < \frac{\pi}{2}$.
+
+**(c)** El camino de vuelta: ahora $x = 8\operatorname{sen} \theta$, con $-\frac{\pi}{2} < \theta < \frac{\pi}{2}$. Escribe $\operatorname{sen} \theta$, $\cos \theta$ y
+$\tan \theta$ con $x$. ¿Por qué el coseno no lleva $\pm$?
+
+::: {.solucion title="Pista"}
+En (a), $\sec^2 \theta - 1$ es un cuadrado. En (c), dibuja un triángulo rectángulo de hipotenusa $8$.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $3\sec \theta \csc \theta$; en el segundo intervalo, $-3\sec \theta \csc \theta$. (b) $\frac{\cos^4 \theta}{16}$. (c) $\operatorname{sen} \theta = \frac{x}{8}$, $\cos \theta = \frac{\sqrt{64 - x^2}}{8}$ y
+$\tan \theta = \frac{x}{\sqrt{64 - x^2}}$; en ese intervalo el coseno es positivo.
+
+**(a)** Con $x = 3\sec \theta$, $x^2 = 9\sec^2 \theta$:
+
+$$
+\begin{aligned}
+\frac{9\sec^2 \theta}{\sqrt{9\sec^2 \theta - 9}} &= \frac{9\sec^2 \theta}{\sqrt{9\tan^2 \theta}} && \text{segunda identidad pitagórica}
+\end{aligned}
+$$
+
+Para $0 < \theta < \frac{\pi}{2}$ la tangente es positiva, y la raíz es $3\tan \theta$. Queda
+
+$$
+\begin{aligned}
+\frac{9\sec^2 \theta}{3\tan \theta} &= \frac{3\sec^2 \theta}{\tan \theta} \\[12pt]
+&= \frac{3}{\cos^2 \theta} \cdot \frac{\cos \theta}{\operatorname{sen} \theta} && \text{senos y cosenos} \\[12pt]
+&= \frac{3}{\cos \theta \operatorname{sen} \theta} && \text{se cancela } {\cos \theta} \\[6pt]
+&= 3\sec \theta \csc \theta && \text{recíprocas}
+\end{aligned}
+$$
+
+Para $\frac{\pi}{2} < \theta < \pi$ la tangente es negativa, y la raíz es $-3\tan \theta$. Lo demás queda igual, y el resultado es
+
+$$
+\frac{9\sec^2 \theta}{-3\tan \theta} = -3\sec \theta \csc \theta
+$$
+
+Es un número positivo, como la expresión dada: ahí la secante es negativa y la cosecante, positiva.
+
+**(b)** Con $x = 2\tan \theta$, $x^2 = 4\tan^2 \theta$:
+
+$$
+\begin{aligned}
+\frac{1}{\left(4 + 4\tan^2 \theta\right)^2} &= \frac{1}{\left(4\sec^2 \theta\right)^2} && \text{segunda identidad pitagórica} \\[12pt]
+&= \frac{1}{16\sec^4 \theta} && \text{el 4, también al cuadrado} \\[12pt]
+&= \frac{\cos^4 \theta}{16} && \text{recíproca}
+\end{aligned}
+$$
+
+Aquí no hay raíz, así que no hace falta el intervalo para decidir un signo.
+
+**(c)** De $x = 8\operatorname{sen} \theta$ sale $\operatorname{sen} \theta = \frac{x}{8}$. El cuadrado del coseno es, por la primera identidad pitagórica,
+
+$$
+\begin{aligned}
+1 - \left(\frac{x}{8}\right)^2 &= \frac{64 - x^2}{64}
+\end{aligned}
+$$
+
+El coseno es una de las dos raíces de ese número, la positiva o la negativa. Para $-\frac{\pi}{2} < \theta < \frac{\pi}{2}$ el coseno es positivo, y por eso no lleva $\pm$:
+
+$$
+\cos \theta = \frac{\sqrt{64 - x^2}}{8}
+$$
+
+La tangente es el cociente:
+
+$$
+\begin{aligned}
+\frac{\dfrac{x}{8}}{\dfrac{\sqrt{64 - x^2}}{8}} &= \frac{x}{\sqrt{64 - x^2}}
+\end{aligned}
+$$
+
+Con $\theta$ agudo, es lo que se lee en un triángulo rectángulo de hipotenusa $8$ y cateto opuesto $x$, como en la
+[sección 3 de la página de conceptos de la L20](../u04_trig_angulos/l20_concept_inversas_triangulo_rectangulo.qmd#c3-equis).
+:::
+
+::: {.error-comun}
+Dejar el $4$ fuera del cuadrado, en (b):
+
+$$
+\begin{aligned}
+\left(4\sec^2 \theta\right)^2 &= 4\sec^4 \theta && \text{Incorrecto: el 4 también es un factor}
+\end{aligned}
+$$
+
+El cuadrado de un producto es el producto de los cuadrados: $\left(4\sec^2 \theta\right)^2 = 16\sec^4 \theta$.
+:::
+
+## Juicio {#sec-juicio}
+
+Aquí decides si una afirmación es cierta y por qué. El Ejercicio 15 necesita una calculadora y la
+[sección 3 de la página de conceptos](l23_concept_identidades_trig.qmd#c3-un-lado).
+
+#### Ejercicio 15 (Avanzado)
+
+La Tierra no es plana: si caminas una distancia $s$ desde un punto, terminas más abajo que el plano horizontal que toca el suelo en ese punto. Con una esfera de radio
+$R = 6371$&nbsp;km y el ángulo $\theta = \frac{s}{R}$, en radianes, el descenso es $R\left(1 - \cos \theta\right)$.
+
+![El descenso al caminar una distancia $s$.](assets/l23_exercises_ej15.svg){#fig-l23-ej15 width="100%" fig-alt="Un arco de círculo, en negro, con su centro abajo. Una recta horizontal toca el arco en su punto más alto. Del centro salen dos radios, marcados R: uno vertical, hasta el punto más alto, y otro hacia la derecha, hasta otro punto del arco. El ángulo entre ellos es theta y el arco entre los dos puntos es s. Un segmento vertical va desde el segundo punto hasta la recta horizontal, con un signo de pregunta. La figura no está a escala."}
+
+**(a)** Demuestra que $1 - \cos \theta = \dfrac{\operatorname{sen}^2 \theta}{1 + \cos \theta}$. ¿En qué ángulo de la primera vuelta está definido un solo lado?
+
+**(b)** Una calculadora guarda 10 cifras significativas de cada resultado. Haz la cuenta como ella, aunque la tuya guarde más: redondea $\theta$ y $\cos \theta$ a 10 cifras antes
+de restar. Para $s = 100$&nbsp;m, ¿qué descenso da, en milímetros, con $1 - \cos \theta$?
+
+**(c)** ¿Y con el cociente de (a), también en milímetros?
+
+**(d)** Alguien dice: "salen distintos, así que no es una identidad". ¿Tiene razón? ¿En qué resultado confías, y por qué?
+
+**(e)** Repite (b) y (c) para $s = 10$&nbsp;km, ahora en metros. ¿Importa aquí qué fórmula usas?
+
+::: {.solucion title="Pista"}
+En (b), $s$ en kilómetros es $0.1$, y el descenso sale en kilómetros: pásalo a milímetros al final.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) Es una identidad; en $\pi$ ($180^\circ$) solo está definido el lado izquierdo, $1 - \cos \theta$. (b) Unos $0.6371$&nbsp;mm. (c) Unos $0.7848$&nbsp;mm. (d) No tiene razón; el bueno es el
+del cociente. (e) Unos $7.848$&nbsp;m con las dos: no importa.
+
+**(a)** Del lado derecho, el más complicado, al izquierdo:
+
+$$
+\begin{aligned}
+\frac{\operatorname{sen}^2 \theta}{1 + \cos \theta} &= \frac{1 - \cos^2 \theta}{1 + \cos \theta} && \text{primera identidad pitagórica} \\[12pt]
+&= \frac{\left(1 - \cos \theta\right)\left(1 + \cos \theta\right)}{1 + \cos \theta} && \text{diferencia de cuadrados} \\[6pt]
+&= 1 - \cos \theta && \text{se cancela } 1 + \cos \theta
+\end{aligned}
+$$
+
+En $\pi$ (en grados, $180^\circ$) el denominador es $0$ y el cociente no está definido. El lado izquierdo sí: vale $1 - (-1) = 2$.
+
+**(b)** Con $s$ en kilómetros, $s = 0.1$. Con 10 cifras, el ángulo es $\theta = \frac{0.1}{6371} \approx 1.569612306 \times 10^{-5}$, y su coseno, $0.9999999999$. La resta:
+
+$$
+\begin{aligned}
+1 - 0.9999999999 &= 10^{-10}
+\end{aligned}
+$$
+
+Un kilómetro tiene $10^6$ milímetros. El descenso, en milímetros:
+
+$$
+\begin{aligned}
+6371 \cdot 10^6 \cdot 10^{-10} &= 0.6371
+\end{aligned}
+$$
+
+**(c)** Con 10 cifras, $\operatorname{sen} \theta$ es también $1.569612306 \times 10^{-5}$: con un ángulo tan pequeño, el seno y el ángulo tienen las mismas 10 cifras. El denominador,
+$1 + \cos \theta$, es $2$ con esas cifras. El descenso, en milímetros:
+
+$$
+\begin{aligned}
+6371 \cdot 10^6 \cdot \frac{\left(1.569612306 \cdot 10^{-5}\right)^2}{2} &\approx 0.7848
+\end{aligned}
+$$
+
+**(d)** No tiene razón. La demostración de (a) vale para todo ángulo en que los dos lados están definidos, y este es uno. Lo que falla es el redondeo. El coseno está tan cerca de
+$1$ que, al restar, los nueves se borran: de las 10 cifras queda una, la de $10^{-10}$. Al resultado de (b) le falta un $18.82\%$.
+
+Confía en el cociente: no resta nada, y su seno tiene las 10 cifras. Con 4 cifras, el descenso verdadero es $0.7848$&nbsp;mm.
+
+**(e)** Ahora $\theta = \frac{10}{6371}$, cien veces mayor, y su coseno, con 10 cifras, es $0.9999987682$. El radio, en metros, es $6371 \cdot 10^3$. Con la resta:
+
+$$
+\begin{aligned}
+6371 \cdot 10^3 \cdot \left(1 - 0.9999987682\right) &\approx 7.848
+\end{aligned}
+$$
+
+Con el cociente salen también unos $7.848$&nbsp;m. Aquí no importa: la resta conserva cinco cifras, y las dos fórmulas coinciden en las 4 que se dan.
+:::
+
+::: {.error-comun}
+Hallar el coseno con la calculadora en modo de grados.
+
+Incorrecto: el modo tiene que ser el de radianes, porque $\theta = \frac{s}{R}$ está en radianes. En modo de grados, el ángulo de (b) sería tan pequeño que el coseno, con 10 cifras, saldría $1$, y el descenso, $0$.
+:::
+
+#### Ejercicio 16 (Intermedio)
+
+¿Verdadero o falso? Da la razón.
+
+**(1)** Si una igualdad se cumple en cien ángulos distintos, es una identidad.
+
+**(2)** Un ángulo en que los dos lados están definidos y son distintos basta para que una igualdad no sea una identidad.
+
+**(3)** Como $\operatorname{sen}^2 \theta + \cos^2 \theta = 1$, también $\operatorname{sen} \theta + \cos \theta = 1$ para todo $\theta$.
+
+**(4)** $\tan \theta \cot \theta = 1$ es una identidad, aunque en $90^\circ$ su lado izquierdo no está definido.
+
+**(5)** Si al elevar al cuadrado los dos lados de una igualdad sale una identidad, la igualdad es una identidad.
+
+**(6)** $\operatorname{sen}^2 25^\circ + \operatorname{sen}^2 65^\circ = 1$.
+
+**(7)** $\sqrt{\cos^2 \theta} = \cos \theta$ para todo $\theta$.
+
+**(8)** $\sec \theta \cos \theta$ vale $1$ en todo ángulo.
+
+::: {.solucion}
+**Respuesta:** (1) F. (2) V. (3) F. (4) V. (5) F. (6) V. (7) F. (8) F.
+
+**(1)** Falso. $\operatorname{sen} \theta = 0$ se cumple en todos los múltiplos de $180^\circ$, que son más de cien, y no es una identidad: en $90^\circ$ el seno vale $1$.
+
+**(2)** Verdadero. Una identidad se cumple en todo ángulo en que sus dos lados están definidos. Si falla en uno de ellos, ya no lo es: ese ángulo es un contraejemplo.
+
+**(3)** Falso. En $45^\circ$ la suma es
+
+$$
+\begin{aligned}
+\operatorname{sen} 45^\circ + \cos 45^\circ &= \frac{\sqrt{2}}{2} + \frac{\sqrt{2}}{2} \\[6pt]
+&= \sqrt{2}
+\end{aligned}
+$$
+
+Lo que suma $1$ son los cuadrados.
+
+**(4)** Verdadero. Se cumple en todo ángulo en que los dos lados están definidos. En $90^\circ$ la tangente no está definida, y ahí la identidad no dice nada.
+
+**(5)** Falso. Los cuadrados de $\operatorname{sen} \theta$ y de $\left|\operatorname{sen} \theta\right|$ son iguales en todo ángulo, pero
+$\operatorname{sen} \theta = \left|\operatorname{sen} \theta\right|$ no es una identidad: en $270^\circ$ el lado izquierdo vale $-1$ y el derecho, $1$.
+
+**(6)** Verdadero. $65^\circ = 90^\circ - 25^\circ$, así que $\operatorname{sen} 65^\circ = \cos 25^\circ$, y la suma es la de la primera identidad pitagórica:
+
+$$
+\begin{aligned}
+\operatorname{sen}^2 25^\circ + \operatorname{sen}^2 65^\circ &= \operatorname{sen}^2 25^\circ + \cos^2 25^\circ && \text{cofunción} \\
+&= 1
+\end{aligned}
+$$
+
+**(7)** Falso. En $180^\circ$ la raíz vale $1$ y el coseno, $-1$. Lo que se cumple para todo $\theta$ es $\sqrt{\cos^2 \theta} = \left|\cos \theta\right|$.
+
+**(8)** Falso. En $90^\circ$ la secante no está definida, y el producto tampoco. Vale $1$ en todo ángulo en que $\cos \theta$ no es $0$.
+:::
+
+::: {.error-comun}
+Simplificar (8) primero, y olvidar dónde estaba definida la expresión original.
+
+Incorrecto: el resultado, $1$, está definido en todo ángulo, pero $\sec \theta \cos \theta$ no. Mira dónde está definida una expresión antes de simplificarla.
+:::
+
+## Casos especiales y errores comunes {#sec-casos}
+
+Cada error viene con un ángulo que lo delata. Cuando dudes de un paso, prueba los dos lados con un ángulo así.
+
+::: {.error-comun}
+**El signo menos delante de una fracción, dado solo al primer término:**
+
+$$
+\begin{aligned}
+\sec \theta - \frac{1 - \operatorname{sen} \theta}{\cos \theta} &= \frac{1 - 1 - \operatorname{sen} \theta}{\cos \theta} && \text{Incorrecto: el signo va a todo el numerador}
+\end{aligned}
+$$
+
+De ahí saldría $-{\tan \theta}$. En $45^\circ$ la expresión vale $1$, y $-{\tan 45^\circ} = -1$. Lo correcto es poner el numerador entre paréntesis:
+
+$$
+\begin{aligned}
+\sec \theta - \frac{1 - \operatorname{sen} \theta}{\cos \theta} &= \frac{1 - \left(1 - \operatorname{sen} \theta\right)}{\cos \theta} && \text{denominador común} \\[12pt]
+&= \frac{\operatorname{sen} \theta}{\cos \theta} && \text{se quita el paréntesis} \\[6pt]
+&= \tan \theta && \text{cociente}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**El signo de la segunda identidad pitagórica:**
+
+$$
+\begin{aligned}
+\sec^2 \theta + \tan^2 \theta &= 1 && \text{Incorrecto: es una resta}
+\end{aligned}
+$$
+
+En $45^\circ$ el lado izquierdo vale $3$, no $1$. De $\tan^2 \theta + 1 = \sec^2 \theta$ sale que lo que vale $1$ es $\sec^2 \theta - \tan^2 \theta$.
+:::
+
+::: {.error-comun}
+**El signo menos de $-\theta$, sacado de un cuadrado:**
+
+$$
+\begin{aligned}
+\operatorname{sen}^2\left(-\theta\right) &= -{\operatorname{sen}^2 \theta} && \text{Incorrecto: el signo también se eleva al cuadrado}
+\end{aligned}
+$$
+
+En $30^\circ$ el lado izquierdo vale $\frac{1}{4}$ y el derecho, $-\frac{1}{4}$. El seno es impar, y su cuadrado es par:
+
+$$
+\begin{aligned}
+\operatorname{sen}^2\left(-\theta\right) &= \left(-{\operatorname{sen} \theta}\right)^2 && \text{el seno es impar} \\
+&= \operatorname{sen}^2 \theta
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**La primera identidad pitagórica, con cuartas potencias:**
+
+$$
+\begin{aligned}
+1 - \cos^4 \theta &= \operatorname{sen}^4 \theta && \text{Incorrecto: la identidad es de cuadrados}
+\end{aligned}
+$$
+
+En $45^\circ$ el lado izquierdo vale $\frac{3}{4}$ y el derecho, $\frac{1}{4}$. Es la igualdad de la
+[sección 3 de la página de conceptos](l23_concept_identidades_trig.qmd#c3-probar), escrita de otra manera. Lo correcto: $1 - \cos^4 \theta$ es una diferencia de cuadrados, y
+se factoriza como en el [Ejercicio 6](#ejercicio-6-intermedio), parte (b).
+:::

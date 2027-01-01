@@ -59,3 +59,8 @@
 - [L21 · Ejercicios](https://devomh.github.io/mate3172-2027/u04_trig_angulos/l21_exercises_ley_senos.md)
 - [L22 · Ley de cosenos](https://devomh.github.io/mate3172-2027/u04_trig_angulos/l22_concept_ley_cosenos.md)
 - [L22 · Ejercicios](https://devomh.github.io/mate3172-2027/u04_trig_angulos/l22_exercises_ley_cosenos.md)
+
+## Unidad V — Identidades trigonométricas (L23)
+
+- [L23 · Identidades trigonométricas](https://devomh.github.io/mate3172-2027/u05_identidades/l23_concept_identidades_trig.md)
+- [L23 · Ejercicios](https://devomh.github.io/mate3172-2027/u05_identidades/l23_exercises_identidades_trig.md)

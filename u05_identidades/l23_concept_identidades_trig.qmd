@@ -1,0 +1,615 @@
+---
+title: "Identidades trigonométricas"
+unit: "E"
+lesson: 23
+type: concept
+tags: [identidad, identidades de cofunción, simplificar, demostrar una identidad, contraejemplo, conjugado, sustitución trigonométrica]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Objetivos de aprendizaje
+
+Al terminar esta lección podrás:
+
+- **Explicar** (a) por qué las identidades de cofunción valen para todo ángulo, y no solo para uno agudo; (b) para qué ángulos dice algo una identidad. *(Comprender)*
+- **Simplificar** una expresión trigonométrica (a) escribiéndola con senos y cosenos; (b) sumando fracciones; (c) factorizando. *(Aplicar)*
+- **Demostrar** una identidad (a) de un lado al otro; (b) con el conjugado de un denominador; (c) con cada lado por su cuenta. *(Aplicar)*
+- **Juzgar** (a) si una igualdad es una identidad, con una demostración o con un ángulo; (b) si una demostración, o una afirmación sobre identidades, es correcta. *(Evaluar)*
+- **Usar** una sustitución trigonométrica para (a) escribir una raíz sin la raíz; (b) elegir su signo con el intervalo del ángulo. *(Aplicar)*
+
+> **Dónde encaja:** La [L22](../u04_trig_angulos/l22_concept_ley_cosenos.qmd) cerró el trabajo con triángulos. Ahora vuelven las
+> identidades fundamentales de la [L12](../u03_trig_numeros_reales/l12_concept_funciones_trig_reales.qmd#c4-pitagoras), con dos
+> usos nuevos: simplificar expresiones y demostrar otras identidades.
+
+> **Práctica:** [Ejercicios resueltos](l23_exercises_identidades_trig.qmd)
+
+> **En clase y después.** La clase recorre Por qué importa y las secciones de la 1 a la 4. Lo
+> marcado **Para leer después** amplía la lección. Los errores comunes, la pregunta frecuente y los
+> ejercicios son para repasar.
+
+## Por qué importa {#por-que-importa}
+
+**La escalera y la caja.** Una caja de 1&nbsp;m de ancho y 1&nbsp;m de alto está contra una pared. Una escalera va del suelo a la pared y toca el borde de la caja. Con el suelo forma un ángulo $\theta$, mayor que $0^\circ$ y menor que $90^\circ$. ¿Cuánto mide la escalera?
+
+![La escalera toca el borde de la caja.](assets/l23_escalera.svg){#fig-l23-escalera width="100%" fig-alt="Una pared vertical a la derecha y el suelo horizontal. En el rincón hay una caja cuadrada, con 1 metro marcado en su ancho y 1 metro en su alto. Una escalera negra sube desde el suelo, a la izquierda de la caja, toca el borde de arriba de la caja y termina en la pared. El ángulo entre la escalera y el suelo se llama theta. La escalera lleva un signo de interrogación."}
+
+Tres estudiantes dan tres fórmulas, en metros. Las tres usan [las relaciones del triángulo rectángulo](../u04_trig_angulos/l18_concept_trig_triangulo_rectangulo.qmd#c1-relaciones).
+
+- **Ana** suma dos tramos. Del suelo al borde hay $\csc \theta$, porque el alto de la caja, 1&nbsp;m, es el cateto opuesto a $\theta$. Del borde a la pared hay $\sec \theta$: la tapa de la caja es paralela al suelo, y su ancho, 1&nbsp;m, es el cateto adyacente a un ángulo igual a $\theta$.
+- **Beto** halla primero la distancia del rincón al pie de la escalera. Es $1 + \cot \theta$: el ancho de la caja y lo que queda fuera de ella. Esa distancia es el cateto adyacente a $\theta$, y Beto la divide entre $\cos \theta$.
+- **Carla** piensa que el borde está en la mitad de la escalera, y duplica el tramo de arriba.
+
+| | Ana | Beto | Carla |
+|---|---|---|---|
+| largo de la escalera | $\sec \theta + \csc \theta$ | $\dfrac{1 + \cot \theta}{\cos \theta}$ | $2\sec \theta$ |
+
+Prueba con $\theta = 45^\circ$. Las tres fórmulas dan $2\sqrt{2} \approx 2.828$&nbsp;m. (Los resultados de la calculadora se redondean; aquí, a 4 cifras significativas.)
+
+¿Son la misma fórmula, escrita de tres maneras? Un solo ángulo no alcanza para saberlo. La [sección 3](#c3-probar) lo decide.
+
+## 1. Las identidades fundamentales
+
+[]{#c1-lista}**Las que ya tienes.** La L12 dio estas igualdades para un número, con [las pitagóricas](../u03_trig_numeros_reales/l12_concept_funciones_trig_reales.qmd#c4-pitagoras) y [las par-impar](../u03_trig_numeros_reales/l12_concept_funciones_trig_reales.qmd#c4-par-impar) entre ellas. Valen también para un ángulo. Son la lista de trabajo de esta lección.
+
+**Recíprocas:**
+
+$$
+\csc \theta = \frac{1}{\operatorname{sen} \theta}
+\qquad
+\sec \theta = \frac{1}{\cos \theta}
+\qquad
+\cot \theta = \frac{1}{\tan \theta}
+$$
+
+**Cocientes:**
+
+$$
+\tan \theta = \frac{\operatorname{sen} \theta}{\cos \theta}
+\qquad
+\cot \theta = \frac{\cos \theta}{\operatorname{sen} \theta}
+$$
+
+**Pitagóricas,** la primera, la segunda y la tercera:
+
+$$
+\operatorname{sen}^2 \theta + \cos^2 \theta = 1
+\qquad
+\tan^2 \theta + 1 = \sec^2 \theta
+\qquad
+1 + \cot^2 \theta = \csc^2 \theta
+$$
+
+**Par-impar:**
+
+$$
+\operatorname{sen}\left(-\theta\right) = -{\operatorname{sen} \theta}
+\qquad
+\cos\left(-\theta\right) = \cos \theta
+\qquad
+\tan\left(-\theta\right) = -{\tan \theta}
+$$
+
+Una recíproca tiene la paridad de su función: la secante es par, y la cosecante y la cotangente son impares. La L12 llamó *fundamentales* a las recíprocas, los cocientes y las pitagóricas. Aquí ese nombre incluye también las par-impar y las de cofunción, que vienen más abajo.
+
+Todas son **identidades.**
+
+::: {.callout-note title="Identidad"}
+Una identidad es una igualdad que se cumple para todo ángulo en que sus dos lados están definidos. Donde un lado no está definido, no dice nada.
+:::
+
+El ángulo puede estar en grados o en radianes: la identidad es la misma. Las secciones de la 1 a la 3 usan grados, y la 4, radianes.
+
+Cada identidad se lee en las dos direcciones, y se puede despejar uno de sus términos. De la primera pitagórica sale, por ejemplo,
+
+$$
+1 - \cos^2 \theta = \operatorname{sen}^2 \theta
+$$
+
+**Un lado que no siempre está definido.** Con esa igualdad se obtiene otra identidad:
+
+$$
+\begin{aligned}
+\frac{1 - \cos^2 \theta}{\operatorname{sen} \theta} &= \frac{\operatorname{sen}^2 \theta}{\operatorname{sen} \theta} && \text{primera identidad pitagórica} \\[6pt]
+&= \operatorname{sen} \theta && \text{se cancela } {\operatorname{sen} \theta}
+\end{aligned}
+$$
+
+En $0^\circ$ el cociente no está definido, porque su denominador es 0. El seno sí lo está, y vale 0. Ahí los dos lados no son iguales. La identidad no se rompe: habla de los demás ángulos. Lo mismo pasa en los otros múltiplos de $180^\circ$, donde el seno también es 0. ([Los dominios de las seis funciones](../u03_trig_numeros_reales/l12_concept_funciones_trig_reales.qmd#c2-dominio) están en la L12.)
+
+### Las de cofunción {#c1-cofuncion}
+
+En un triángulo rectángulo, los dos ángulos agudos suman $90^\circ$, y [el seno de uno es el coseno del otro](../u04_trig_angulos/l18_concept_trig_triangulo_rectangulo.qmd#c1-relaciones). Esa relación no necesita el triángulo: vale para todo ángulo $\theta$. La razón es una reflexión.
+
+![La reflexión en la recta $y = x$ intercambia las coordenadas.](assets/l23_cofuncion.svg){#fig-l23-cofuncion width="100%" fig-alt="La circunferencia unitaria con sus ejes y la recta y = x, de rayas. Un punto azul, (x, y), está en el primer cuadrante, cerca del eje de x positivo. Un arco azul, theta, va desde el eje de x positivo hasta él, en contra de las manecillas del reloj. Un punto rojo, (y, x), es su reflexión en la recta y está cerca del eje de y positivo. Un arco rojo de igual tamaño, también theta, va desde el eje de y positivo hasta él, a favor de las manecillas."}
+
+Toma un punto $P(x, y)$ en el lado terminal de $\theta$, a la distancia $r$ del origen.
+
+1. La reflexión en la recta $y = x$ lleva $P$ al punto $(y, x)$, que está a la misma distancia $r$.
+2. Lleva también el eje de $x$ positivo al eje de $y$ positivo, e invierte el sentido del giro. Lo que era un giro de $\theta$ desde $0^\circ$ es ahora un giro de $\theta$ hacia atrás desde $90^\circ$.
+3. Así que $(y, x)$ está en el lado terminal de $90^\circ - \theta$.
+4. Por [la definición con un punto del lado terminal](../u04_trig_angulos/l19_concept_funciones_trig_angulos.qmd#c1-definicion), el seno de $90^\circ - \theta$ es la segunda coordenada entre $r$, es decir, $\frac{x}{r}$. Y $\frac{x}{r}$ es $\cos \theta$.
+
+Ningún paso pide que $\theta$ sea agudo. Con la primera coordenada sale el coseno de $90^\circ - \theta$, que es $\frac{y}{r} = \operatorname{sen} \theta$. Las otras cuatro son cocientes y recíprocas de estas dos, y valen donde están definidas. Las seis son las **identidades de cofunción:**
+
+$$
+\begin{aligned}
+\operatorname{sen}\left(90^\circ - \theta\right) &= \cos \theta & \qquad \cos\left(90^\circ - \theta\right) &= \operatorname{sen} \theta \\[4pt]
+\tan\left(90^\circ - \theta\right) &= \cot \theta & \qquad \cot\left(90^\circ - \theta\right) &= \tan \theta \\[4pt]
+\sec\left(90^\circ - \theta\right) &= \csc \theta & \qquad \csc\left(90^\circ - \theta\right) &= \sec \theta
+\end{aligned}
+$$
+
+En radianes, $90^\circ - \theta$ se escribe $\frac{\pi}{2} - \theta$.
+
+El nombre lo dice: el **co**seno de $\theta$ es el seno de lo que le falta a $\theta$ para llegar a $90^\circ$.
+
+**Con un ángulo agudo.** A $60^\circ$ le faltan $30^\circ$:
+
+$$
+\operatorname{sen} 60^\circ = \cos 30^\circ = \frac{\sqrt{3}}{2}
+$$
+
+**Con un ángulo obtuso.** Si $\theta = 150^\circ$, entonces $90^\circ - \theta = -60^\circ$. Los dos lados valen lo mismo:
+
+$$
+\operatorname{sen}\left(-60^\circ\right) = -\frac{\sqrt{3}}{2}
+\qquad
+\cos 150^\circ = -\frac{\sqrt{3}}{2}
+$$
+
+## 2. Simplificar
+
+[]{#c2-seno-coseno}**Todo con senos y cosenos.** En esta lección, **simplificar** una expresión trigonométrica es escribirla en una forma igual y más corta, con menos funciones y menos operaciones.
+
+No hay una sola forma final: $\sec \theta$ y $\frac{1}{\cos \theta}$ son igual de buenas. Se termina cuando no queda nada que juntar ni que cancelar. Lo que se halla es también una identidad: la primera expresión es igual a la última, donde las dos están definidas.
+
+Si no ves un camino mejor, escribe las otras cuatro funciones con seno y coseno. En un producto de cocientes se cancela mucho.
+
+**(1) Un producto.**
+
+$$
+\begin{aligned}
+\cot^2 \theta \sec \theta \operatorname{sen}^2 \theta &= \frac{\cos^2 \theta}{\operatorname{sen}^2 \theta} \cdot \frac{1}{\cos \theta} \cdot \operatorname{sen}^2 \theta && \text{cociente y recíproca} \\[6pt]
+&= \cos \theta && \text{se cancelan } {\operatorname{sen}^2 \theta} \text{ y un } {\cos \theta}
+\end{aligned}
+$$
+
+**(2) Con $-\theta$.** Primero, las par-impar. La secante no cambia. La tangente y el seno cambian de signo los dos, y por eso su producto no cambia.
+
+$$
+\begin{aligned}
+\sec\left(-\theta\right) - \tan\left(-\theta\right) \operatorname{sen}\left(-\theta\right) &= \sec \theta - \tan \theta \operatorname{sen} \theta && \text{par-impar} \\[6pt]
+&= \frac{1}{\cos \theta} - \frac{\operatorname{sen}^2 \theta}{\cos \theta} && \text{recíproca y cociente} \\[12pt]
+&= \frac{1 - \operatorname{sen}^2 \theta}{\cos \theta} && \text{mismo denominador} \\[12pt]
+&= \frac{\cos^2 \theta}{\cos \theta} && \text{primera identidad pitagórica} \\[6pt]
+&= \cos \theta && \text{se cancela } {\cos \theta}
+\end{aligned}
+$$
+
+En la tercera expresión las dos fracciones ya tienen el mismo denominador, y se restan sin más.
+
+### Sumar fracciones {#c2-fracciones}
+
+Dos fracciones con funciones se suman como dos fracciones con números: cada una se multiplica, arriba y abajo, por el denominador que le falta.
+
+- **Abajo,** deja el producto factorizado: luego se va a cancelar.
+- **Arriba,** desarrolla el cuadrado, y busca una identidad pitagórica que junte dos términos.
+
+$$
+\begin{aligned}
+\frac{\tan \theta}{1 + \sec \theta} + \frac{1 + \sec \theta}{\tan \theta} &= \frac{\tan^2 \theta + \left(1 + \sec \theta\right)^2}{\left(1 + \sec \theta\right)\tan \theta} && \text{denominador común} \\[12pt]
+&= \frac{\tan^2 \theta + 1 + 2\sec \theta + \sec^2 \theta}{\left(1 + \sec \theta\right)\tan \theta} && \text{cuadrado de una suma} \\[12pt]
+&= \frac{2\sec^2 \theta + 2\sec \theta}{\left(1 + \sec \theta\right)\tan \theta} && \text{segunda identidad pitagórica} \\[12pt]
+&= \frac{2\left(1 + \sec \theta\right)\sec \theta}{\left(1 + \sec \theta\right)\tan \theta} && \text{factor común } 2\sec \theta \\[12pt]
+&= \frac{2\sec \theta}{\tan \theta} && \text{se cancela } 1 + \sec \theta \\[6pt]
+&= 2\csc \theta && \text{recíproca y cociente}
+\end{aligned}
+$$
+
+En el tercer paso, $\tan^2 \theta + 1$ es $\sec^2 \theta$, y con el otro $\sec^2 \theta$ hacen dos. En el último, el coseno se cancela:
+
+$$
+\frac{\sec \theta}{\tan \theta} = \frac{1}{\cos \theta} \cdot \frac{\cos \theta}{\operatorname{sen} \theta} = \frac{1}{\operatorname{sen} \theta}
+$$
+
+**Comprueba con un ángulo.** En $60^\circ$, la tangente es $\sqrt{3}$, la secante es 2 y la cosecante es $\frac{2}{\sqrt{3}}$. La primera expresión y la última valen
+
+$$
+\frac{\sqrt{3}}{3} + \frac{3}{\sqrt{3}} = \frac{4\sqrt{3}}{3}
+\qquad
+2 \cdot \frac{2}{\sqrt{3}} = \frac{4\sqrt{3}}{3}
+$$
+
+Esta comprobación sirve para descubrir un descuido. No demuestra la igualdad.
+
+### Factorizar {#c2-factor}
+
+Dos patrones del álgebra hacen aparecer una identidad pitagórica: el **factor común** y la **diferencia de cuadrados,**
+
+$$
+A^2 - B^2 = (A - B)(A + B)
+$$
+
+Por eso $1 - \operatorname{sen}^2 \theta$ tiene dos formas útiles. Es $\cos^2 \theta$, y también es $\left(1 - \operatorname{sen} \theta\right)\left(1 + \operatorname{sen} \theta\right)$.
+
+**(1) Un factor común.**
+
+$$
+\begin{aligned}
+\operatorname{sen}^2 \theta - \operatorname{sen}^2 \theta \cos^2 \theta &= \left(1 - \cos^2 \theta\right)\operatorname{sen}^2 \theta && \text{factor común } {\operatorname{sen}^2 \theta} \\[4pt]
+&= \operatorname{sen}^2 \theta \operatorname{sen}^2 \theta && \text{primera identidad pitagórica} \\[4pt]
+&= \operatorname{sen}^4 \theta && \text{producto de potencias}
+\end{aligned}
+$$
+
+**(2) Una diferencia de cuadrados.** La identidad se lee de derecha a izquierda: $\cos^2 \theta$ se cambia por $1 - \operatorname{sen}^2 \theta$, que se factoriza.
+
+$$
+\begin{aligned}
+\frac{\cos^2 \theta}{1 - \operatorname{sen} \theta} &= \frac{1 - \operatorname{sen}^2 \theta}{1 - \operatorname{sen} \theta} && \text{primera identidad pitagórica} \\[12pt]
+&= \frac{\left(1 - \operatorname{sen} \theta\right)\left(1 + \operatorname{sen} \theta\right)}{1 - \operatorname{sen} \theta} && \text{diferencia de cuadrados} \\[6pt]
+&= 1 + \operatorname{sen} \theta && \text{se cancela } 1 - \operatorname{sen} \theta
+\end{aligned}
+$$
+
+En la primera vuelta, el cociente no está definido en $90^\circ$, porque ahí $\operatorname{sen} \theta = 1$. La expresión simplificada sí lo está, y vale 2. La igualdad se cumple en los demás ángulos.
+
+::: {.callout-important title="Se cancelan factores, no sumandos"}
+Un factor de todo el numerador se cancela con el mismo factor de todo el denominador. Un sumando no se cancela.
+:::
+
+## 3. ¿Es una identidad?
+
+[]{#c3-probar}**Primero, prueba con un ángulo.** Una identidad habla de todos los ángulos en que sus dos lados están definidos. Entonces uno solo de ellos la puede derribar. Un **contraejemplo** es un ángulo en que los dos lados están definidos y valen distinto. Basta uno para saber que la igualdad no es una identidad. Que se cumpla en algunos ángulos no la demuestra.
+
+**(1) Cuatro pruebas que pasan.** ¿Es una identidad esta igualdad?
+
+$$
+\operatorname{sen}^4 \theta + \cos^4 \theta = 1
+$$
+
+En $0^\circ$, $90^\circ$, $180^\circ$ y $270^\circ$, uno de los dos, el seno o el coseno, es 0, y el otro es 1 o $-1$. A la cuarta potencia quedan un 0 y un 1, y la igualdad dice $1 = 1$. En $45^\circ$ los dos valen $\frac{\sqrt{2}}{2}$, y su cuarta potencia es $\frac{1}{4}$:
+
+$$
+\operatorname{sen}^4 45^\circ + \cos^4 45^\circ = \frac{1}{4} + \frac{1}{4} = \frac{1}{2}
+$$
+
+El lado izquierdo vale $\frac{1}{2}$, y el derecho, 1. El ángulo de $45^\circ$ es un contraejemplo: la igualdad no es una identidad.
+
+![Los dos lados de la igualdad, de $0^\circ$ a $360^\circ$.](assets/l23_cuartas.svg){#fig-l23-cuartas width="100%" fig-alt="Dos gráficas para theta de 0 a 360 grados. La recta y = 1 es roja y de rayas. La curva azul, seno a la cuarta más coseno a la cuarta, baja desde 1 hasta un medio en 45 grados, vuelve a 1 en 90 grados y repite lo mismo cada 90 grados. Cinco puntos negros, en 0, 90, 180, 270 y 360 grados, marcan donde la curva toca la recta."}
+
+La curva azul toca la recta roja solo en los puntos negros. Entre ellos está por debajo.
+
+::: {.callout-tip title="Con qué ángulo probar"}
+Los múltiplos de $90^\circ$ son demasiado fáciles: ahí coinciden a menudo expresiones distintas. (Si en uno de ellos los lados están definidos y son distintos, es un contraejemplo como cualquier otro.) El de $45^\circ$ sirve, pero engaña cuando el seno y el coseno intercambian sus papeles, porque ahí son iguales. Si un ángulo no separa los dos lados, prueba con otro.
+:::
+
+**(2) La escalera, otra vez.** En $45^\circ$ las tres fórmulas coinciden. En $60^\circ$, $\sec \theta = 2$, $\csc \theta = \frac{2\sqrt{3}}{3}$ y $\cot \theta = \frac{\sqrt{3}}{3}$:
+
+| | Ana | Beto | Carla |
+|---|---|---|---|
+| fórmula | $\sec \theta + \csc \theta$ | $\frac{1 + \cot \theta}{\cos \theta}$ | $2\sec \theta$ |
+| en $60^\circ$ | $2 + \frac{2\sqrt{3}}{3}$ | $2(1 + \frac{\sqrt{3}}{3})$ | $2 \cdot 2$ |
+| metros | 3.155 | 3.155 | 4 |
+
+La de Carla es otra fórmula. El borde de la caja está en la mitad de la escalera solo cuando $\theta = 45^\circ$.
+
+Las de Ana y Beto ya coinciden en dos ángulos. ¿Está demostrado que son la misma? No. También la igualdad de las cuartas potencias pasó cuatro pruebas.
+
+### Demostrar, de un lado al otro {#c3-un-lado}
+
+**Demostrar una identidad** (o verificarla, como dicen algunos libros) es tomar un lado y transformarlo en el otro con una cadena de igualdades. Cada igualdad es cierta por álgebra o por una identidad conocida.
+
+1. Toma un lado, casi siempre el más complicado.
+2. Suma las fracciones, factoriza o usa una identidad.
+3. Si no se te ocurre nada, escribe todo con senos y cosenos.
+4. Mira a dónde vas: el otro lado te dice qué tiene que quedar.
+
+**(1) De la fórmula de Beto a la de Ana.** La de Beto es una fracción, y la de Ana, una suma. El primer paso separa la fracción en dos.
+
+$$
+\begin{aligned}
+\frac{1 + \cot \theta}{\cos \theta} &= \frac{1}{\cos \theta} + \frac{\cot \theta}{\cos \theta} && \text{se separa la fracción} \\[12pt]
+&= \frac{1}{\cos \theta} + \frac{\cos \theta}{\operatorname{sen} \theta \cos \theta} && \text{cociente} \\[12pt]
+&= \frac{1}{\cos \theta} + \frac{1}{\operatorname{sen} \theta} && \text{se cancela } {\cos \theta} \\[6pt]
+&= \sec \theta + \csc \theta && \text{recíprocas}
+\end{aligned}
+$$
+
+Ahora sí: Ana y Beto tienen la misma fórmula, para todos los ángulos de la escalera.
+
+**(2) Lo que les falta a las cuartas potencias.** Son los cuadrados de $\operatorname{sen}^2 \theta$ y de $\cos^2 \theta$. El cuadrado de una suma trae además un doble producto, que aquí se resta:
+
+$$
+\begin{aligned}
+\operatorname{sen}^4 \theta + \cos^4 \theta &= \left(\operatorname{sen}^2 \theta + \cos^2 \theta\right)^2 - 2\operatorname{sen}^2 \theta \cos^2 \theta && \text{cuadrado de una suma} \\[4pt]
+&= 1 - 2\operatorname{sen}^2 \theta \cos^2 \theta && \text{primera identidad pitagórica}
+\end{aligned}
+$$
+
+El término que se resta es lo que separa esta suma de 1. Vale 0 en $0^\circ$, $90^\circ$, $180^\circ$ y $270^\circ$, y por eso las cuatro pruebas pasaron.
+
+**¿Por qué no partir de la igualdad?** Porque quien parte de ella la da por cierta, y eso es lo que falta demostrar. Además, de una igualdad falsa puede salir una cierta. Mira esta:
+
+$$
+\cos \theta = \sqrt{1 - \operatorname{sen}^2 \theta}
+$$
+
+Si elevas al cuadrado los dos lados, queda $\cos^2 \theta = 1 - \operatorname{sen}^2 \theta$, que es una identidad. Pero la igualdad de la que partiste no lo es:
+
+- en $60^\circ$ los dos lados valen $\frac{1}{2}$;
+- en $180^\circ$ el izquierdo vale $-1$, y el derecho, 1.
+
+Elevar al cuadrado no se puede deshacer, porque pierde el signo.
+
+::: {.callout-warning title="No partas de la igualdad que quieres demostrar"}
+La cadena empieza con un solo lado y termina en el otro. Si empieza con la igualdad completa, ya la usaste.
+:::
+
+### Multiplicar por el conjugado {#c3-conjugado}
+
+A veces un denominador tiene dos términos y no hay nada que cancelar. Entonces sirve multiplicar arriba y abajo por lo mismo. Eso no cambia la fracción, donde aquello por lo que se multiplica no es 0.
+
+Se escoge el **conjugado:** los mismos dos términos, con el signo del segundo cambiado. El de $1 + \operatorname{sen} \theta$ es $1 - \operatorname{sen} \theta$. Su producto es una diferencia de cuadrados, y la identidad pitagórica la convierte en un solo término:
+
+$$
+\begin{aligned}
+\left(1 + \operatorname{sen} \theta\right)\left(1 - \operatorname{sen} \theta\right) &= 1 - \operatorname{sen}^2 \theta && \text{diferencia de cuadrados} \\[4pt]
+&= \cos^2 \theta && \text{primera identidad pitagórica}
+\end{aligned}
+$$
+
+Sirve también con otros denominadores:
+
+| Denominador | Producto por su conjugado |
+|---|---|
+| $1 \pm \cos \theta$ | $\operatorname{sen}^2 \theta$ |
+| $\sec \theta \pm 1$ | $\tan^2 \theta$ |
+| $\csc \theta \pm 1$ | $\cot^2 \theta$ |
+
+**Ejemplo.** Demuestra que
+
+$$
+\frac{1}{1 + \operatorname{sen} \theta} = \sec^2 \theta - \sec \theta \tan \theta
+$$
+
+El lado derecho es el más complicado. Aun así, conviene empezar por el izquierdo: tiene un denominador de dos términos, y se ve qué hacer con él.
+
+$$
+\begin{aligned}
+\frac{1}{1 + \operatorname{sen} \theta} &= \frac{1}{1 + \operatorname{sen} \theta} \cdot \frac{1 - \operatorname{sen} \theta}{1 - \operatorname{sen} \theta} && \text{por el conjugado, arriba y abajo} \\[12pt]
+&= \frac{1 - \operatorname{sen} \theta}{1 - \operatorname{sen}^2 \theta} && \text{diferencia de cuadrados} \\[12pt]
+&= \frac{1 - \operatorname{sen} \theta}{\cos^2 \theta} && \text{primera identidad pitagórica} \\[12pt]
+&= \frac{1}{\cos^2 \theta} - \frac{\operatorname{sen} \theta}{\cos^2 \theta} && \text{se separa la fracción} \\[6pt]
+&= \sec^2 \theta - \sec \theta \tan \theta && \text{recíprocas y cociente}
+\end{aligned}
+$$
+
+En el último paso, $\frac{\operatorname{sen} \theta}{\cos^2 \theta}$ es $\frac{1}{\cos \theta}$ por $\frac{\operatorname{sen} \theta}{\cos \theta}$, es decir, $\sec \theta \tan \theta$.
+
+¿Y si el factor $1 - \operatorname{sen} \theta$ es 0? Entonces $\operatorname{sen} \theta = 1$ y $\cos \theta = 0$, y el lado derecho no está definido. De esos ángulos la identidad no dice nada: no se perdió ninguno.
+
+### Cada lado por su cuenta {#c3-dos-lados}
+
+Cuando los dos lados son complicados, simplifica cada uno solo, en su propia cadena, sin pasar nada de un lado al otro. Si los dos llegan a la misma expresión, son iguales: de $A = C$ y $B = C$ sale $A = B$.
+
+**Ejemplo.** Demuestra que
+
+$$
+\frac{\cos^2 \theta}{1 - \operatorname{sen} \theta} = \frac{\csc \theta + 1}{\csc \theta}
+$$
+
+**El lado izquierdo** se simplificó [con una diferencia de cuadrados](#c2-factor):
+
+$$
+\begin{aligned}
+\frac{\cos^2 \theta}{1 - \operatorname{sen} \theta} &= \frac{1 - \operatorname{sen}^2 \theta}{1 - \operatorname{sen} \theta} && \text{primera identidad pitagórica} \\[12pt]
+&= \frac{\left(1 - \operatorname{sen} \theta\right)\left(1 + \operatorname{sen} \theta\right)}{1 - \operatorname{sen} \theta} && \text{diferencia de cuadrados} \\[6pt]
+&= 1 + \operatorname{sen} \theta && \text{se cancela } 1 - \operatorname{sen} \theta
+\end{aligned}
+$$
+
+**El lado derecho** es una fracción que se separa en dos:
+
+$$
+\begin{aligned}
+\frac{\csc \theta + 1}{\csc \theta} &= 1 + \frac{1}{\csc \theta} && \text{se separa la fracción} \\[6pt]
+&= 1 + \operatorname{sen} \theta && \text{recíproca}
+\end{aligned}
+$$
+
+Los dos lados son iguales a $1 + \operatorname{sen} \theta$. La identidad queda demostrada, para todo ángulo en que los dos están definidos.
+
+## 4. Sustitución trigonométrica
+
+[]{#c4-sustitucion}**Una raíz sin raíz.** En cálculo, una raíz como $\sqrt{a^2 - x^2}$ estorba. Una identidad pitagórica la quita, si $x$ se cambia por una función de un ángulo. Es una **sustitución trigonométrica.** Con $a > 0$ y $\theta$ en radianes:
+
+| Sustitución | Intervalo | La raíz |
+|---|---|---|
+| $x = a\operatorname{sen} \theta$ | $-\dfrac{\pi}{2} \leq \theta \leq \dfrac{\pi}{2}$ | $\sqrt{a^2 - x^2} = a\cos \theta$ |
+| $x = a\tan \theta$ | $-\dfrac{\pi}{2} < \theta < \dfrac{\pi}{2}$ | $\sqrt{a^2 + x^2} = a\sec \theta$ |
+
+El intervalo no es un adorno. La raíz de un cuadrado es un valor absoluto:
+
+$$
+\sqrt{A^2} = \left|A\right|
+$$
+
+Sin el intervalo solo se sabe que las raíces son $a\left|\cos \theta\right|$ y $a\left|\sec \theta\right|$. El intervalo dice el signo y quita el valor absoluto.
+
+La L20 hizo [el camino contrario](../u04_trig_angulos/l20_concept_inversas_triangulo_rectangulo.qmd#c3-equis): de una función de un ángulo a una expresión con $x$.
+
+**(1) Con el seno.** Escribe $\sqrt{25 - x^2}$ sin la raíz, con $x = 5\operatorname{sen} \theta$. Al sustituir, $x^2$ es $25\operatorname{sen}^2 \theta$:
+
+$$
+\begin{aligned}
+\sqrt{25 - 25\operatorname{sen}^2 \theta} &= \sqrt{25\left(1 - \operatorname{sen}^2 \theta\right)} && \text{factor común} \\[4pt]
+&= \sqrt{25\cos^2 \theta} && \text{primera identidad pitagórica} \\[4pt]
+&= 5\left|\cos \theta\right| && \text{raíz de un cuadrado}
+\end{aligned}
+$$
+
+El signo lo da el intervalo:
+
+- Si $-\frac{\pi}{2} \leq \theta \leq \frac{\pi}{2}$, el coseno no es negativo, y la raíz es $5\cos \theta$.
+
+- Si $\frac{\pi}{2} \leq \theta \leq \frac{3\pi}{2}$, el coseno no es positivo, y la raíz es $-5\cos \theta$.
+
+El signo menos del segundo caso no hace negativa la raíz. Prueba con $\theta = \frac{5\pi}{6}$. Entonces $x = 5 \cdot \frac{1}{2} = \frac{5}{2}$, y
+
+$$
+\sqrt{25 - \left(\frac{5}{2}\right)^2} = \sqrt{\frac{75}{4}} = \frac{5\sqrt{3}}{2}
+\qquad
+5\cos \frac{5\pi}{6} = -\frac{5\sqrt{3}}{2}
+$$
+
+Una raíz no es negativa: aquí es $-5\cos \theta$, y no $5\cos \theta$.
+
+![El triángulo de $x = 5\operatorname{sen} \theta$, con $\theta$ agudo.](assets/l23_sustitucion.svg){#fig-l23-sustitucion width="100%" fig-alt="Un triángulo rectángulo negro. El ángulo theta está abajo a la izquierda y el ángulo recto abajo a la derecha. La hipotenusa mide 5, el cateto opuesto a theta mide x, y el cateto adyacente mide la raíz cuadrada de 25 menos x al cuadrado."}
+
+Si $\theta$ es agudo, el triángulo muestra lo mismo. El cateto opuesto entre la hipotenusa es $\operatorname{sen} \theta = \frac{x}{5}$. El adyacente es $\sqrt{25 - x^2}$, y también es $5\cos \theta$.
+
+**(2) Con la tangente.** Escribe sin la raíz
+
+$$
+\frac{\sqrt{x^2 + 16}}{x}
+$$
+
+con $x = 4\tan \theta$ y $0 < \theta < \frac{\pi}{2}$. Al sustituir, $x^2$ es $16\tan^2 \theta$. El 16 es factor común, y $\tan^2 \theta + 1$ es $\sec^2 \theta$:
+
+$$
+\begin{aligned}
+\frac{\sqrt{16\tan^2 \theta + 16}}{4\tan \theta} &= \frac{\sqrt{16\sec^2 \theta}}{4\tan \theta} && \text{segunda identidad pitagórica}
+\end{aligned}
+$$
+
+En ese intervalo la secante es positiva, y $\sqrt{16\sec^2 \theta}$ es $4\sec \theta$. Queda
+
+$$
+\begin{aligned}
+\frac{4\sec \theta}{4\tan \theta} &= \csc \theta && \text{recíproca y cociente}
+\end{aligned}
+$$
+
+Este último paso es el mismo de [la suma de fracciones](#c2-fracciones): $\frac{\sec \theta}{\tan \theta} = \frac{1}{\operatorname{sen} \theta}$.
+
+## Para leer después {#leer-despues}
+
+### Una cuarta fórmula para la escalera
+
+La escalera, el suelo y la pared forman un triángulo rectángulo. Desde el rincón, el pie está a $1 + \cot \theta$ metros y la punta está a $1 + \tan \theta$ metros. Por el teorema de Pitágoras, el cuadrado del largo de la escalera es
+
+$$
+\left(1 + \cot \theta\right)^2 + \left(1 + \tan \theta\right)^2
+$$
+
+¿Es el cuadrado de la fórmula de Ana? Desarrollarlo todo es largo. Es más corto escribir cada paréntesis como una sola fracción, porque las dos tienen el mismo numerador:
+
+$$
+1 + \cot \theta = \frac{\operatorname{sen} \theta + \cos \theta}{\operatorname{sen} \theta}
+\qquad
+1 + \tan \theta = \frac{\operatorname{sen} \theta + \cos \theta}{\cos \theta}
+$$
+
+Con eso,
+
+$$
+\begin{aligned}
+&\left(1 + \cot \theta\right)^2 + \left(1 + \tan \theta\right)^2 \\[6pt]
+&= \left(\frac{\operatorname{sen} \theta + \cos \theta}{\operatorname{sen} \theta}\right)^2 +\left(\frac{\operatorname{sen} \theta + \cos \theta}{\cos \theta}\right)^2 && \text{cocientes} \\[12pt]
+&=\left(\operatorname{sen} \theta + \cos \theta\right)^2\left(\frac{1}{\operatorname{sen}^2 \theta} + \frac{1}{\cos^2 \theta}\right) && \text{factor común} \\[12pt]
+&=\left(\operatorname{sen} \theta + \cos \theta\right)^2 \cdot \frac{1}{\operatorname{sen}^2 \theta \cos^2 \theta} && \text{suma y pitagórica} \\[12pt]
+&=\left(\frac{\operatorname{sen} \theta + \cos \theta}{\operatorname{sen} \theta \cos \theta}\right)^2 && \text{un solo cuadrado} \\[12pt]
+&=\left(\sec \theta + \csc \theta\right)^2 && \text{se separa la fracción}
+\end{aligned}
+$$
+
+En el tercer paso se suman las dos fracciones. Arriba queda $\cos^2 \theta + \operatorname{sen}^2 \theta$, que es 1.
+
+Los cuadrados son iguales. ¿Lo son las longitudes? Aquí sí, porque las dos fórmulas son positivas, y dos números positivos con el mismo cuadrado son iguales. La cuarta fórmula también es la de Ana:
+
+$$
+\sqrt{\left(1 + \cot \theta\right)^2 + \left(1 + \tan \theta\right)^2} = \sec \theta + \csc \theta
+$$
+
+En cambio, en [la igualdad del coseno y la raíz](#c3-un-lado), un lado podía ser negativo, y de los cuadrados iguales no salía la igualdad. Por eso importaba el signo.
+
+**Con números.** Si $\theta = 55^\circ$, el pie está a unos 1.700&nbsp;m del rincón y la punta a unos 2.428&nbsp;m. La escalera mide unos 2.964&nbsp;m, con Pitágoras y con la fórmula de Ana.
+
+## Errores comunes {#errores-comunes}
+
+Cada uno se delata con un ángulo.
+
+1. **Sacar la raíz término a término.** De $\tan^2 \theta + 1 = \sec^2 \theta$ no sale que $\sec \theta$ sea $1 + \tan \theta$. Lo que lo delata: en $45^\circ$, la secante es $\sqrt{2}$, y $1 + \tan \theta$ es 2. Lo correcto es $\sec \theta = \pm\sqrt{1 + \tan^2 \theta}$, con el signo que le toca a la secante en el cuadrante de $\theta$.
+
+2. **Cancelar un sumando.** Es un error tachar los dos senos de $\frac{1 + \operatorname{sen} \theta}{\operatorname{sen} \theta}$ y dejar 1. Lo que lo delata: en $30^\circ$ la fracción vale 3, y no 1. El seno de arriba es un sumando, no un factor de todo el numerador. Lo correcto es separar la fracción:
+
+    $$
+    \begin{aligned}
+    \frac{1 + \operatorname{sen} \theta}{\operatorname{sen} \theta} &= \frac{1}{\operatorname{sen} \theta} + \frac{\operatorname{sen} \theta}{\operatorname{sen} \theta} \\[6pt]
+    &= \csc \theta + 1
+    \end{aligned}
+    $$
+
+3. **Olvidar el doble producto.** Es un error cambiar $\left(1 + \tan \theta\right)^2$ por $\sec^2 \theta$. Lo que lo delata: en $45^\circ$ el primero vale 4, y el segundo, 2. Lo correcto es
+
+    $$
+    \begin{aligned}
+    \left(1 + \tan \theta\right)^2 &= 1 + 2\tan \theta + \tan^2 \theta \\[4pt]
+    &= \sec^2 \theta + 2\tan \theta
+    \end{aligned}
+    $$
+
+4. **Repartir el seno en una resta.** Como $\operatorname{sen} 90^\circ = 1$, parece que $\operatorname{sen}\left(90^\circ - \theta\right)$ es $1 - \operatorname{sen} \theta$. No lo es. Lo que lo delata: en $30^\circ$ el primero vale $\frac{\sqrt{3}}{2}$, y el segundo, $\frac{1}{2}$. Lo correcto es $\operatorname{sen}\left(90^\circ - \theta\right) = \cos \theta$. El seno no multiplica a lo que tiene dentro. La L24 da la fórmula para el seno de una resta.
+
+## Pregunta frecuente {#pregunta-frecuente}
+
+**¿Cómo sé por dónde empezar?** No hay una receta que siempre dé el camino corto, y un camino que no lleva a nada no es un error. Ayudan cuatro preguntas, en este orden:
+
+1. ¿Qué lado da más que hacer? Puede tener una suma de fracciones, o un producto por desarrollar.
+2. ¿Hay cuadrados, o un 1 al lado de un cuadrado? Busca una identidad pitagórica.
+3. ¿Hay un denominador con dos términos? Prueba con su conjugado.
+4. ¿Nada de eso? Escribe todo con senos y cosenos.
+
+Mientras tanto, mira el otro lado. Si solo tiene tangentes, a tangentes hay que llegar. Y si después de un rato no sale nada, prueba con un ángulo: quizás la igualdad no es una identidad.
+
+## Ejercicios
+
+- En la [página de ejercicios](l23_exercises_identidades_trig.qmd):
+    - [Las identidades fundamentales](l23_exercises_identidades_trig.qmd#sec-fundamentales) (Ejercicios 1 a 3): una función y su cofunción, dónde un lado no está definido, y un cuarto de vuelta más.
+    - [Simplificar](l23_exercises_identidades_trig.qmd#sec-simplificar) (Ejercicios 4 a 7): con senos y cosenos, con fracciones y con factores.
+    - [Demostrar o desmentir](l23_exercises_identidades_trig.qmd#sec-demostrar) (Ejercicios 8 a 12): de un lado al otro, con el conjugado, con cada lado por su cuenta, y con un contraejemplo.
+    - [Sustitución trigonométrica](l23_exercises_identidades_trig.qmd#sec-sustitucion) (Ejercicios 13 y 14): quitar la raíz y elegir su signo.
+    - [Juicio](l23_exercises_identidades_trig.qmd#sec-juicio) (Ejercicios 15 y 16): una cuenta que se borra, y ocho afirmaciones.
+    - [Casos especiales y errores comunes](l23_exercises_identidades_trig.qmd#sec-casos).
+- **Ejercicios del texto:** sección 7.1, impares 1-99.
+
+## Resumen
+
+| Idea | Fórmula o paso | Cuidado |
+|---|---|---|
+| identidad | se cumple para todo $\theta$ en que los dos lados están definidos | en los demás no dice nada |
+| cofunción | $\operatorname{sen}\left(90^\circ - \theta\right) = \cos \theta$ | para todo $\theta$, no solo agudo |
+| simplificar | senos y cosenos; denominador común; factorizar | se cancelan factores, no sumandos |
+| no es identidad | un contraejemplo | los dos lados tienen que estar definidos |
+| demostrar | de un lado al otro, con igualdades | no partas de la igualdad que quieres demostrar |
+| conjugado | $\left(1 + \operatorname{sen} \theta\right)\left(1 - \operatorname{sen} \theta\right) = \cos^2 \theta$ | multiplica arriba y abajo |
+| cada lado por su cuenta | los dos llegan a la misma expresión | no pases nada de un lado al otro |
+| sustitución | $\sqrt{a^2 - x^2} = a\left\lvert\cos \theta\right\rvert$ con $x = a\operatorname{sen} \theta$ | el intervalo de $\theta$ da el signo |
+
+## Ideas clave
+
+- Una identidad es una igualdad que se cumple para todo ángulo en que sus dos lados están definidos. Las fundamentales son las recíprocas, los cocientes, las pitagóricas, las par-impar y las de cofunción. En estas últimas, una función de $90^\circ - \theta$ es la cofunción de $\theta$: $\operatorname{sen}\left(90^\circ - \theta\right) = \cos \theta$, sea $\theta$ agudo o no.
+
+- Para simplificar, escribe todo con senos y cosenos, suma las fracciones con un denominador común o factoriza, y busca una identidad pitagórica. Se cancelan factores, no sumandos.
+
+- Para demostrar una identidad, toma un lado, casi siempre el más complicado, y transfórmalo en el otro. Si un denominador es $1 + \operatorname{sen} \theta$, multiplica arriba y abajo por su conjugado, $1 - \operatorname{sen} \theta$: abajo queda $\cos^2 \theta$. También puedes llevar cada lado, por su cuenta, a una misma expresión.
+
+- Basta un ángulo en que los dos lados estén definidos y valgan distinto para saber que una igualdad no es una identidad. Que se cumpla en algunos ángulos no la demuestra.
+
+- Con $a > 0$ y $x = a\operatorname{sen} \theta$, la raíz $\sqrt{a^2 - x^2}$ es $a\left|\cos \theta\right|$. El intervalo de $\theta$ decide el signo: si $-\frac{\pi}{2} \leq \theta \leq \frac{\pi}{2}$, queda $a\cos \theta$.
+
+## Lecturas adicionales
+
+- **Texto del curso:** Stewart, Redlin y Watson, *Precálculo*, sexta edición, sección 7.1 (las identidades trigonométricas).
