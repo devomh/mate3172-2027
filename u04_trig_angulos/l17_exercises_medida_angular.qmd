@@ -1,0 +1,1979 @@
+---
+title: "Medida angular: ejercicios"
+unit: "D"
+lesson: 17
+type: exercises
+tags: [medida angular, radianes, ángulos coterminales, longitud de arco, área de un sector, velocidad angular]
+difficulty: introductory
+---
+
+# Medida angular: ejercicios
+
+> **Página de conceptos:** [Medida angular](l17_concept_medida_angular.qmd). Léela primero.
+
+En esta página, un ángulo en grados lleva siempre su signo, como $84^\circ$; un ángulo sin ese signo está en radianes. La primera vuelta es
+$[0^\circ, 360^\circ)$, o $[0, 2\pi)$ en radianes. Las respuestas se dan exactas, con $\pi$ cuando aparece, y luego en decimales, con varias
+cifras significativas: aquí, 4. Las cuentas siguen con el valor exacto, no con el redondeado. Intenta cada ejercicio antes de abrir la solución.
+
+## Medir un giro {#sec-medir}
+
+La [sección 1 de la página de conceptos](l17_concept_medida_angular.qmd#c1-giro) explica el ángulo como giro, el
+[radián](l17_concept_medida_angular.qmd#c1-radian) y las [dos conversiones](l17_concept_medida_angular.qmd#c1-convertir).
+
+#### Ejercicio 1 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Escribe en radianes, exacto y redondeado, el ángulo de $84^\circ$.
+
+::: {.guiado}
+Exacto, el ángulo es [$7$]{.casilla} por $\frac{\pi}{15}$. Redondeado, es [$\frac{7\pi}{15} \approx 1.466$]{.casilla}
+
+::: {.paso}
+Lo que hay que calcular es
+
+- $84^\circ \cdot \frac{180^\circ}{\pi}$
+
+  Ese factor está al revés: lleva de radianes a grados. Aquí el signo de grados no se cancela.
+
+- [$84^\circ \cdot \frac{\pi}{180^\circ}$]{.correcta}
+
+- $84^\circ \cdot \frac{\pi}{360^\circ}$
+
+  $360^\circ$ es una vuelta entera y $\pi$ es media vuelta. Arriba y abajo tiene que ir el mismo ángulo.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $84^\circ = \frac{7\pi}{15} \approx 1.466$
+
+Media vuelta es $180^\circ$, o $\pi$&nbsp;radianes. Para pasar de grados a radianes se multiplica por $\frac{\pi}{180^\circ}$:
+
+$$
+\begin{aligned}
+84^\circ &= 84^\circ \cdot \frac{\pi}{180^\circ} && \text{el signo de grados se cancela} \\[6pt]
+&= \frac{84\pi}{180}
+\end{aligned}
+$$
+
+El factor común de 84 y 180 es 12:
+
+$$
+\begin{aligned}
+\frac{84}{12} &= 7 \\[6pt]
+\frac{180}{12} &= 15
+\end{aligned}
+$$
+
+Queda la fracción simplificada, y luego el decimal:
+
+$$
+\begin{aligned}
+84^\circ &= \frac{7\pi}{15} \\[6pt]
+&\approx 1.466
+\end{aligned}
+$$
+
+**Comprobación por el tamaño.** $84^\circ$ es menos de media vuelta, y $1.466$ es menos que $\pi \approx 3.142$. Los dos son positivos.
+:::
+
+::: {.error-comun}
+Usar el factor al revés:
+
+$$
+\begin{aligned}
+84^\circ \cdot \frac{180^\circ}{\pi} &\approx 4813 && \text{Incorrecto: ese factor lleva de radianes a grados}
+\end{aligned}
+$$
+
+El tamaño avisa: una vuelta entera son $2\pi \approx 6.283$&nbsp;radianes, y $84^\circ$ no llega ni a un cuarto de vuelta. El factor correcto
+tiene los grados abajo, para que se cancelen:
+
+$$
+\begin{aligned}
+84^\circ \cdot \frac{\pi}{180^\circ} &\approx 1.466
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Escribe en radianes, exacto y redondeado, el ángulo de $-130^\circ$.
+
+::: {.guiado}
+Exacto, el ángulo es [$-13$]{.casilla} por $\frac{\pi}{18}$. Redondeado, es [$-\frac{13\pi}{18} \approx -2.269$]{.casilla}
+
+::: {.paso}
+Lo que hay que calcular es
+
+- $-130^\circ \cdot \frac{\pi}{360^\circ}$
+
+  $360^\circ$ es una vuelta entera y $\pi$ es media vuelta. Arriba y abajo tiene que ir el mismo ángulo.
+
+- $-130^\circ \cdot \frac{180^\circ}{\pi}$
+
+  Ese factor está al revés: lleva de radianes a grados. Aquí el signo de grados no se cancela.
+
+- [$-130^\circ \cdot \frac{\pi}{180^\circ}$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $-130^\circ = -\frac{13\pi}{18} \approx -2.269$
+
+Se multiplica por $\frac{\pi}{180^\circ}$, y el signo menos se queda:
+
+$$
+\begin{aligned}
+-130^\circ &= -130^\circ \cdot \frac{\pi}{180^\circ} && \text{el signo de grados se cancela} \\[6pt]
+&= -\frac{130\pi}{180}
+\end{aligned}
+$$
+
+El factor común de 130 y 180 es 10:
+
+$$
+\begin{aligned}
+\frac{-130}{10} &= -13 \\[6pt]
+\frac{180}{10} &= 18
+\end{aligned}
+$$
+
+Queda la fracción simplificada, y luego el decimal:
+
+$$
+\begin{aligned}
+-130^\circ &= -\frac{13\pi}{18} \\[6pt]
+&\approx -2.269
+\end{aligned}
+$$
+
+**Comprobación por el tamaño.** $-130^\circ$ está entre $-180^\circ$ y $0^\circ$, y $-2.269$ está entre $-\pi \approx -3.142$ y 0. Los dos son
+negativos.
+:::
+::::
+
+:::: {.variante}
+Escribe en radianes, exacto y redondeado, el ángulo de $405^\circ$.
+
+::: {.guiado}
+Exacto, el ángulo es [$9$]{.casilla} por $\frac{\pi}{4}$. Redondeado, es [$\frac{9\pi}{4} \approx 7.069$]{.casilla}
+
+::: {.paso}
+Lo que hay que calcular es
+
+- [$405^\circ \cdot \frac{\pi}{180^\circ}$]{.correcta}
+
+- $405^\circ \cdot \frac{\pi}{360^\circ}$
+
+  $360^\circ$ es una vuelta entera y $\pi$ es media vuelta. Arriba y abajo tiene que ir el mismo ángulo.
+
+- $405^\circ \cdot \frac{180^\circ}{\pi}$
+
+  Ese factor está al revés: lleva de radianes a grados. Aquí el signo de grados no se cancela.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $405^\circ = \frac{9\pi}{4} \approx 7.069$
+
+Se multiplica por $\frac{\pi}{180^\circ}$:
+
+$$
+\begin{aligned}
+405^\circ &= 405^\circ \cdot \frac{\pi}{180^\circ} && \text{el signo de grados se cancela} \\[6pt]
+&= \frac{405\pi}{180}
+\end{aligned}
+$$
+
+El factor común de 405 y 180 es 45:
+
+$$
+\begin{aligned}
+\frac{405}{45} &= 9 \\[6pt]
+\frac{180}{45} &= 4
+\end{aligned}
+$$
+
+Queda la fracción simplificada, y luego el decimal:
+
+$$
+\begin{aligned}
+405^\circ &= \frac{9\pi}{4} \\[6pt]
+&\approx 7.069
+\end{aligned}
+$$
+
+**Comprobación por el tamaño.** $405^\circ$ es más de una vuelta, y $7.069$ es más que $2\pi \approx 6.283$. Los dos son positivos.
+:::
+::::
+:::::
+
+#### Ejercicio 2 (Intermedio)
+
+Escribe en grados los ángulos de (a), (b)&nbsp;y (c), que están en radianes.
+
+**(a)** $\frac{11\pi}{12}$
+
+**(b)** $-\frac{7\pi}{5}$
+
+**(c)** $4.2$, redondeado
+
+**(d)** Ordena de menor a mayor estos tres ángulos. El primero está en grados y los otros dos, en radianes: $170^\circ$, $3$ y $\frac{19\pi}{20}$.
+
+::: {.solucion}
+**Respuesta:** (a)&nbsp;$165^\circ$; (b)&nbsp;$-252^\circ$; (c)&nbsp;aproximadamente $240.6^\circ$; (d)&nbsp;$170^\circ$, $\frac{19\pi}{20}$, $3$
+
+Para pasar de radianes a grados se multiplica por $\frac{180^\circ}{\pi}$.
+
+**(a)**
+
+$$
+\begin{aligned}
+\frac{11\pi}{12} \cdot \frac{180^\circ}{\pi} &= 11 \cdot 15^\circ && \text{se cancela } \pi \text{, y } 180 \div 12 = 15 \\[6pt]
+&= 165^\circ
+\end{aligned}
+$$
+
+**(b)**
+
+$$
+\begin{aligned}
+-\frac{7\pi}{5} \cdot \frac{180^\circ}{\pi} &= -7 \cdot 36^\circ && \text{se cancela } \pi \text{, y } 180 \div 5 = 36 \\[6pt]
+&= -252^\circ
+\end{aligned}
+$$
+
+**(c)** Aquí no hay un $\pi$ que se cancele, y el resultado se redondea:
+
+$$
+\begin{aligned}
+4.2 \cdot \frac{180^\circ}{\pi} &\approx 240.6^\circ
+\end{aligned}
+$$
+
+**(d)** Los ángulos se comparan en una misma unidad. En grados:
+
+$$
+\begin{aligned}
+\frac{19\pi}{20} \cdot \frac{180^\circ}{\pi} &= 171^\circ
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+3 \cdot \frac{180^\circ}{\pi} &\approx 171.9^\circ
+\end{aligned}
+$$
+
+El orden es $170^\circ < 171^\circ < 171.9^\circ$: primero $170^\circ$, luego $\frac{19\pi}{20}$ y al final $3$.
+:::
+
+::: {.error-comun}
+En (c), poner un $\pi$ que no está:
+
+$$
+\begin{aligned}
+4.2 &= 4.2\pi && \text{Incorrecto: } 4.2 \text{ ya está en radianes}
+\end{aligned}
+$$
+
+Un ángulo sin el signo de grados está en radianes, con $\pi$ o sin él. El número que se convierte es $4.2$, tal como está.
+:::
+
+#### Ejercicio 3 (Intermedio)
+
+Tres ángulos centrales están dibujados cada uno en su propio círculo:
+
+| Ángulo | Radio (cm) | Arco (cm) |
+|:---:|:---:|:---:|
+| $A$ | $3$ | $7.5$ |
+| $B$ | $8$ | $20$ |
+| $C$ | $5$ | $13$ |
+
+**(a)** Sin usar grados, halla la medida de cada uno. ¿Cuál abre más? ¿Hay dos iguales?
+
+**(b)** Alguien dice que el que más abre es $B$, porque su arco es el más largo. ¿Es una buena razón?
+
+**(c)** En el círculo de $A$, ¿cuánto mide el arco de un ángulo de 1&nbsp;radián? ¿Y la vuelta entera? ¿Por qué en una vuelta de cualquier
+círculo hay un poco más de 6&nbsp;radianes?
+
+**(d)** Para cerrar una llave de agua, su manija da $2.5$&nbsp;vueltas en el sentido de las manecillas del reloj. Escribe ese ángulo en grados y
+en radianes. ¿Dónde termina la manija, comparada con el comienzo? ¿Qué dice el signo del ángulo, y qué dice su tamaño?
+
+::: {.solucion}
+**Respuesta:** (a)&nbsp;$A$ y $B$ miden $2.5$&nbsp;radianes y $C$ mide $2.6$: el que más abre es $C$, y $A$ y $B$ son iguales. (b)&nbsp;No. (c)&nbsp;El arco
+mide $3$&nbsp;cm y la vuelta, $6\pi$&nbsp;cm; en una vuelta hay $2\pi \approx 6.283$&nbsp;radianes. (d)&nbsp;$-900^\circ$, o $-5\pi$&nbsp;radianes; la manija termina en el
+lado opuesto al del comienzo.
+
+**(a)** La medida en radianes dice [cuántos radios mide el arco](l17_concept_medida_angular.qmd#c1-radian): arco entre radio, no al revés.
+
+Para $A$:
+
+$$
+\begin{aligned}
+\frac{7.5}{3} &= 2.5
+\end{aligned}
+$$
+
+Para $B$:
+
+$$
+\begin{aligned}
+\frac{20}{8} &= 2.5
+\end{aligned}
+$$
+
+Para $C$:
+
+$$
+\begin{aligned}
+\frac{13}{5} &= 2.6
+\end{aligned}
+$$
+
+**(b)** El arco también crece con el radio, así que el arco solo no dice cuánto abre un ángulo. $B$ tiene el arco más largo de los tres y abre lo
+mismo que $A$, que tiene el más corto.
+
+**(c)** El arco de 1&nbsp;radián mide un radio: $3$&nbsp;cm. La vuelta entera es la circunferencia:
+
+$$
+\begin{aligned}
+2\pi \cdot 3 &= 6\pi
+\end{aligned}
+$$
+
+En un círculo de radio $r$, la vuelta mide $2\pi r$. Los radianes de la vuelta son los radios que mide:
+
+$$
+\begin{aligned}
+\frac{2\pi r}{r} &= 2\pi \\[6pt]
+&\approx 6.283
+\end{aligned}
+$$
+
+El radio se cancela, y por eso el número es el mismo en todos los círculos.
+
+**(d)** El giro va en el sentido de las manecillas, así que el ángulo es negativo. En grados:
+
+$$
+\begin{aligned}
+-2.5 \cdot 360^\circ &= -900^\circ
+\end{aligned}
+$$
+
+En radianes:
+
+$$
+\begin{aligned}
+-2.5 \cdot 2\pi &= -5\pi
+\end{aligned}
+$$
+
+Las dos vueltas enteras dejan la manija como estaba, y la media vuelta que queda la pone en el lado opuesto. El signo dice hacia qué lado giró.
+El tamaño dice cuánto giró, con las vueltas incluidas.
+:::
+
+#### Ejercicio 4 (Avanzado)
+
+Visto desde el suelo, el Sol da una vuelta cada $24$&nbsp;horas. Para simplificar, supón que va siempre igual de rápido. Entonces una hora es también
+una medida de ángulo.
+
+**(a)** ¿Cuánto gira el Sol en una hora, en grados y en radianes?
+
+**(b)** ¿Cuánto gira desde las $9{:}40$ hasta las $14{:}10$ del mismo día, en grados y en radianes?
+
+**(c)** Escribe el factor que lleva de radianes a horas. ¿Cuántas horas son 1&nbsp;radián?
+
+**(d)** Los relojes de un país siguen al Sol de un meridiano que está a $60^\circ$ al oeste. Un pueblo está más al oeste, a $66^\circ$. ¿Cuántos
+minutos después que sobre el meridiano está el Sol en su punto más alto sobre el pueblo?
+
+::: {.solucion title="Pista"}
+Para (c), escribe media vuelta en las dos unidades, como en $180^\circ = \pi$.
+:::
+
+::: {.solucion}
+**Respuesta:** (a)&nbsp;$15^\circ$, o $\frac{\pi}{12}$&nbsp;radianes; (b)&nbsp;$67.5^\circ$, o $\frac{3\pi}{8}$&nbsp;radianes; (c)&nbsp;el factor es $\frac{12}{\pi}$, y 1&nbsp;radián
+son aproximadamente $3.820$&nbsp;horas; (d)&nbsp;$24$&nbsp;minutos
+
+**(a)** La vuelta se reparte entre 24&nbsp;horas:
+
+$$
+\begin{aligned}
+\frac{360^\circ}{24} &= 15^\circ
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{2\pi}{24} &= \frac{\pi}{12}
+\end{aligned}
+$$
+
+**(b)** De las 9:40 a las 13:40 pasan 4&nbsp;horas, y hasta las 14:10, 30&nbsp;minutos más: son $4.5$&nbsp;horas.
+
+$$
+\begin{aligned}
+4.5 \cdot 15^\circ &= 67.5^\circ
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+4.5 \cdot \frac{\pi}{12} &= \frac{3\pi}{8}
+\end{aligned}
+$$
+
+Cuidado con los minutos: 9:40 no es $9.40$&nbsp;horas, porque una hora no tiene 100&nbsp;minutos. 40&nbsp;minutos son dos tercios de una hora.
+
+**(c)** Media vuelta son 12&nbsp;horas, o $\pi$&nbsp;radianes. De radianes a horas se multiplica por 12 y se divide entre $\pi$. Para 1&nbsp;radián:
+
+$$
+\begin{aligned}
+1 \cdot \frac{12}{\pi} &\approx 3.820
+\end{aligned}
+$$
+
+**(d)** El pueblo y el meridiano están separados por estos grados:
+
+$$
+\begin{aligned}
+66^\circ - 60^\circ &= 6^\circ
+\end{aligned}
+$$
+
+El Sol gira $15^\circ$ en 60&nbsp;minutos, así que tarda 4&nbsp;minutos en cada grado:
+
+$$
+\begin{aligned}
+6 \cdot \frac{60}{15} &= 24
+\end{aligned}
+$$
+:::
+
+## Posición normal y ángulos coterminales {#sec-posicion}
+
+La [sección 2 de la página de conceptos](l17_concept_medida_angular.qmd#c2-normal) pone los ángulos en posición normal, define los
+[ángulos coterminales](l17_concept_medida_angular.qmd#c2-coterminal) y halla [el de la primera vuelta](l17_concept_medida_angular.qmd#c2-una-vuelta).
+
+#### Ejercicio 5 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Halla el ángulo de la primera vuelta que es coterminal con $1190^\circ$, y di en qué cuadrante está su lado terminal.
+
+::: {.guiado}
+Se quitan [$3$]{.casilla}&nbsp;vueltas, y el ángulo de la primera vuelta es [$110^\circ$]{.casilla}
+
+::: {.paso}
+El lado terminal está en el cuadrante
+
+- I
+
+  Los ángulos de la primera vuelta que terminan ahí miden menos de $90^\circ$.
+
+- IV
+
+  Los ángulos de la primera vuelta que terminan ahí miden más de $270^\circ$.
+
+- [II]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $110^\circ$, en el cuadrante II
+
+**Vueltas.** Se divide el ángulo entre una vuelta:
+
+$$
+\begin{aligned}
+\frac{1190^\circ}{360^\circ} &\approx 3.306
+\end{aligned}
+$$
+
+El mayor número entero que no pasa de $3.306$ es 3. Es positivo, así que se quitan 3&nbsp;vueltas, que son $1080^\circ$:
+
+$$
+\begin{aligned}
+\frac{1080^\circ}{360^\circ} &= 3
+\end{aligned}
+$$
+
+**El ángulo.**
+
+$$
+\begin{aligned}
+1190^\circ - 3 \cdot 360^\circ &= 1190^\circ - 1080^\circ \\
+&= 110^\circ
+\end{aligned}
+$$
+
+Está en la primera vuelta, porque $0^\circ \leq 110^\circ < 360^\circ$.
+
+**El cuadrante.** Como $90^\circ < 110^\circ < 180^\circ$, el lado terminal está en el cuadrante II. La @fig-l17-ej5 lo muestra.
+
+![El ángulo de $110^\circ$ en posición normal.](assets/l17_exercises_ej5.svg){#fig-l17-ej5 width="100%" fig-alt="Dos ejes, x e y. El lado inicial, negro, va sobre el eje x positivo. El lado terminal, un rayo azul, apunta hacia arriba y un poco a la izquierda, en el cuadrante II. Un arco rojo con flecha va del lado inicial al terminal en sentido contrario a las manecillas del reloj, con la medida 110 grados."}
+:::
+
+::: {.error-comun}
+Parar después de dos vueltas:
+
+$$
+\begin{aligned}
+\text{el de la primera vuelta} &= 1190^\circ - 2 \cdot 360^\circ = 470^\circ && \text{Incorrecto: } 470^\circ \text{ pasa de una vuelta}
+\end{aligned}
+$$
+
+El ángulo de $470^\circ$ es coterminal con el dado, pero no es el de la primera vuelta. Falta quitar otra:
+
+$$
+\begin{aligned}
+470^\circ - 360^\circ &= 110^\circ
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Halla el ángulo de la primera vuelta que es coterminal con $-640^\circ$, y di en qué cuadrante está su lado terminal.
+
+::: {.guiado}
+Se suman [$2$]{.casilla}&nbsp;vueltas, y el ángulo de la primera vuelta es [$80^\circ$]{.casilla}
+
+::: {.paso}
+El lado terminal está en el cuadrante
+
+- [I]{.correcta}
+
+- III
+
+  Los ángulos de la primera vuelta que terminan ahí miden más de $180^\circ$ y menos de $270^\circ$.
+
+- IV
+
+  Los ángulos de la primera vuelta que terminan ahí miden más de $270^\circ$.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $80^\circ$, en el cuadrante I
+
+**Vueltas.** Se divide el ángulo entre una vuelta:
+
+$$
+\begin{aligned}
+\frac{-640^\circ}{360^\circ} &\approx -1.778
+\end{aligned}
+$$
+
+El mayor número entero que no pasa de $-1.778$ es $-2$. Es negativo, así que se suman 2&nbsp;vueltas, que son $720^\circ$:
+
+$$
+\begin{aligned}
+\frac{720^\circ}{360^\circ} &= 2
+\end{aligned}
+$$
+
+**El ángulo.**
+
+$$
+\begin{aligned}
+-640^\circ + 2 \cdot 360^\circ &= -640^\circ + 720^\circ \\
+&= 80^\circ
+\end{aligned}
+$$
+
+Está en la primera vuelta, porque $0^\circ \leq 80^\circ < 360^\circ$.
+
+**El cuadrante.** Como $0^\circ < 80^\circ < 90^\circ$, el lado terminal está en el cuadrante I. La @fig-l17-ej5-v2 lo muestra.
+
+![El ángulo de $80^\circ$ en posición normal.](assets/l17_exercises_ej5_v2.svg){#fig-l17-ej5-v2 width="100%" fig-alt="Dos ejes, x e y. El lado inicial, negro, va sobre el eje x positivo. El lado terminal, un rayo azul, apunta hacia arriba y un poco a la derecha, en el cuadrante I. Un arco rojo con flecha va del lado inicial al terminal en sentido contrario a las manecillas del reloj, con la medida 80 grados."}
+:::
+::::
+
+:::: {.variante}
+Halla el ángulo de la primera vuelta que es coterminal con $\frac{43\pi}{8}$, y di en qué cuadrante está su lado terminal.
+
+::: {.guiado}
+Se quitan [$2$]{.casilla}&nbsp;vueltas, y el ángulo de la primera vuelta es [$11$]{.casilla} por $\frac{\pi}{8}$
+
+::: {.paso}
+El lado terminal está en el cuadrante
+
+- II
+
+  Los ángulos de la primera vuelta que terminan ahí miden más de $\frac{\pi}{2}$ y menos de $\pi$.
+
+- [III]{.correcta}
+
+- IV
+
+  Los ángulos de la primera vuelta que terminan ahí miden más de $\frac{3\pi}{2}$.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\frac{11\pi}{8}$, en el cuadrante III
+
+**Vueltas.** Una vuelta es $2\pi = \frac{16\pi}{8}$. Se divide el ángulo entre una vuelta:
+
+$$
+\begin{aligned}
+\frac{43\pi/8}{16\pi/8} &= \frac{43}{16} \\[6pt]
+&= 2.6875
+\end{aligned}
+$$
+
+El mayor número entero que no pasa de $2.6875$ es 2. Es positivo, así que se quitan 2&nbsp;vueltas, que son $\frac{32\pi}{8}$:
+
+$$
+\begin{aligned}
+\frac{32\pi/8}{16\pi/8} &= 2
+\end{aligned}
+$$
+
+**El ángulo.** Con el mismo denominador se restan los números de arriba:
+
+$$
+\begin{aligned}
+43 - 32 &= 11
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{43\pi}{8} - 2 \cdot 2\pi &= \frac{43\pi}{8} - \frac{32\pi}{8} \\[6pt]
+&= \frac{11\pi}{8}
+\end{aligned}
+$$
+
+Está en la primera vuelta, porque $0 \leq \frac{11\pi}{8} < \frac{16\pi}{8}$.
+
+**El cuadrante.** Con denominador 8, $\pi = \frac{8\pi}{8}$ y $\frac{3\pi}{2} = \frac{12\pi}{8}$. Como $\frac{11\pi}{8}$ está entre los dos, el lado terminal
+está en el cuadrante III. La @fig-l17-ej5-v3 lo muestra.
+
+![El ángulo de $\frac{11\pi}{8}$ en posición normal.](assets/l17_exercises_ej5_v3.svg){#fig-l17-ej5-v3 width="100%" fig-alt="Dos ejes, x e y. El lado inicial, negro, va sobre el eje x positivo. El lado terminal, un rayo azul, apunta hacia abajo y a la izquierda, en el cuadrante III. Un arco rojo con flecha va del lado inicial al terminal en sentido contrario a las manecillas del reloj y pasa de media vuelta, con la medida 11 pi sobre 8."}
+:::
+::::
+:::::
+
+#### Ejercicio 6 (Intermedio)
+
+En (a) a (e), ¿son coterminales los dos ángulos? Di por qué.
+
+**(a)** $25^\circ$ y $745^\circ$
+
+**(b)** $-40^\circ$ y $300^\circ$
+
+**(c)** $\frac{5\pi}{7}$ y $-\frac{9\pi}{7}$
+
+**(d)** $\frac{\pi}{5}$ y $\frac{16\pi}{5}$
+
+**(e)** $90^\circ$ y $\frac{17\pi}{2}$
+
+**(f)** Escribe dos ángulos positivos y dos negativos que sean coterminales con $-\frac{2\pi}{9}$.
+
+::: {.solucion}
+**Respuesta:** (a)&nbsp;sí; (b)&nbsp;no; (c)&nbsp;sí; (d)&nbsp;no; (e)&nbsp;sí; (f)&nbsp;por ejemplo, $\frac{16\pi}{9}$, $\frac{34\pi}{9}$, $-\frac{20\pi}{9}$ y $-\frac{38\pi}{9}$
+
+Dos ángulos son coterminales cuando su diferencia es un número entero de vueltas. En cada parte se resta el menor del mayor.
+
+**(a)** Sí: la diferencia es de dos vueltas.
+
+$$
+\begin{aligned}
+745^\circ - 25^\circ &= 720^\circ \\
+&= 2 \cdot 360^\circ
+\end{aligned}
+$$
+
+**(b)** No: la diferencia no llega a una vuelta.
+
+$$
+\begin{aligned}
+300^\circ - (-40^\circ) &= 340^\circ
+\end{aligned}
+$$
+
+**(c)** Sí: la diferencia es de una vuelta.
+
+$$
+\begin{aligned}
+\frac{5\pi}{7} - \left(-\frac{9\pi}{7}\right) &= \frac{14\pi}{7} \\[6pt]
+&= 2\pi
+\end{aligned}
+$$
+
+**(d)** No: la diferencia es de una vuelta y media.
+
+$$
+\begin{aligned}
+\frac{16\pi}{5} - \frac{\pi}{5} &= \frac{15\pi}{5} \\[6pt]
+&= 3\pi
+\end{aligned}
+$$
+
+Un múltiplo de $\pi$ no basta: una vuelta es $2\pi$, y $3\pi$ no es un número entero de vueltas.
+
+**(e)** Sí. Primero, los dos en radianes: $90^\circ = \frac{\pi}{2}$. La diferencia es de cuatro vueltas:
+
+$$
+\begin{aligned}
+\frac{17\pi}{2} - \frac{\pi}{2} &= 8\pi \\[6pt]
+&= 4 \cdot 2\pi
+\end{aligned}
+$$
+
+**(f)** Se suman una y dos vueltas, y se restan una y dos. Una vuelta es $2\pi = \frac{18\pi}{9}$:
+
+$$
+\begin{aligned}
+-\frac{2\pi}{9} + 2\pi &= \frac{16\pi}{9}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+-\frac{2\pi}{9} + 4\pi &= \frac{34\pi}{9}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+-\frac{2\pi}{9} - 2\pi &= -\frac{20\pi}{9}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+-\frac{2\pi}{9} - 4\pi &= -\frac{38\pi}{9}
+\end{aligned}
+$$
+
+Si se suman o se restan más vueltas enteras, salen otras respuestas correctas.
+:::
+
+#### Ejercicio 7 (Intermedio)
+
+La marca de una perilla apunta a la derecha, sobre el eje $x$ positivo. El origen está en el centro de la perilla, como en la @fig-l17-ej7.
+Alguien la gira tres veces, en este orden: $200^\circ$, $-530^\circ$ y $75^\circ$.
+
+![La perilla antes de girarla.](assets/l17_exercises_ej7.svg){#fig-l17-ej7 width="100%" fig-alt="Un círculo gris, la perilla, con su centro en el origen de los ejes x e y. Una punta de flecha negra, la marca, está junto al borde sobre el eje x positivo y apunta a la derecha."}
+
+**(a)** ¿Hacia qué lado es cada giro? ¿Dónde termina la marca: en qué ángulo de la primera vuelta y en qué cuadrante?
+
+**(b)** ¿Cuánto ha girado la perilla en total, si se suma lo que giró hacia un lado y hacia el otro? Da la respuesta en grados y en vueltas.
+
+**(c)** ¿Cuál es el giro más corto que lleva la marca de regreso a donde empezó?
+
+**(d)** Alguien dice: "los tres giros son lo mismo que uno solo, del ángulo que se halló en (a)". ¿En qué tiene razón y en qué no?
+
+::: {.solucion}
+**Respuesta:** (a)&nbsp;En sentido contrario a las manecillas del reloj, en el sentido de las manecillas, y otra vez en sentido contrario; la
+marca termina en $105^\circ$, en el cuadrante II. (b)&nbsp;$805^\circ$, aproximadamente $2.236$&nbsp;vueltas. (c)&nbsp;$-105^\circ$. (d)&nbsp;Tiene razón en dónde
+termina la marca, pero no en cuánto giró la perilla.
+
+**(a)** El signo dice el lado: los dos giros positivos van en sentido contrario a las manecillas y el negativo, en el sentido de las manecillas.
+Para saber dónde termina la marca, se suman con sus signos:
+
+$$
+\begin{aligned}
+200^\circ - 530^\circ + 75^\circ &= -255^\circ
+\end{aligned}
+$$
+
+Falta llevarlo a la primera vuelta:
+
+$$
+\begin{aligned}
+-255^\circ + 360^\circ &= 105^\circ
+\end{aligned}
+$$
+
+Está entre $90^\circ$ y $180^\circ$: cuadrante II.
+
+**(b)** Ahora cuenta el tamaño de cada giro, sin el signo:
+
+$$
+\begin{aligned}
+200^\circ + 530^\circ + 75^\circ &= 805^\circ
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{805^\circ}{360^\circ} &\approx 2.236
+\end{aligned}
+$$
+
+La suma con signos, $-255^\circ$, no contesta esta pregunta: dice dónde termina la marca, no cuánto giró la perilla.
+
+**(c)** La marca está en $105^\circ$. Si se gira en sentido contrario a las manecillas, hasta completar la vuelta, faltan
+
+$$
+\begin{aligned}
+360^\circ - 105^\circ &= 255^\circ
+\end{aligned}
+$$
+
+En el sentido de las manecillas, de regreso a $0^\circ$, el giro es más corto:
+
+$$
+\begin{aligned}
+0^\circ - 105^\circ &= -105^\circ
+\end{aligned}
+$$
+
+**(d)** Un solo giro de $105^\circ$ deja la marca en el mismo lugar, y en eso tiene razón. Pero la perilla no ha girado lo mismo: con los tres
+giros, la suma es $-255^\circ$, y $-255^\circ$ y $105^\circ$ son coterminales, pero son ángulos diferentes.
+:::
+
+#### Ejercicio 8 (Avanzado)
+
+Trabaja en grados. Sean $\alpha$ y $\beta$ dos ángulos coterminales.
+
+**(a)** Demuestra que $-\alpha$ y $-\beta$ son coterminales, y que $2\alpha$ y $2\beta$ también lo son.
+
+**(b)** ¿Qué ángulos de la primera vuelta son coterminales con su propio opuesto?
+
+**(c)** ¿Son $\frac{\alpha}{2}$ y $\frac{\beta}{2}$ siempre coterminales? Demuéstralo, o da un ejemplo que lo refute y di de qué depende.
+
+::: {.solucion title="Pista"}
+Para (c), prueba con dos ángulos que tengan una vuelta de diferencia.
+:::
+
+::: {.solucion}
+**Respuesta:** (a)&nbsp;Se demuestra con la definición, abajo. (b)&nbsp;$0^\circ$ y $180^\circ$. (c)&nbsp;No siempre: $80^\circ$ y $440^\circ$ son coterminales, pero sus
+mitades, $40^\circ$ y $220^\circ$, no lo son. Depende de si el número de vueltas de diferencia es par o impar.
+
+**(a)** Por la [definición](l17_concept_medida_angular.qmd#c2-coterminal), $\beta = \alpha + 360^\circ k$ para algún número entero $k$. Se multiplica por $-1$, y entonces $-\beta$ es
+
+$$
+\begin{aligned}
+-(\alpha + 360^\circ k) &= -\alpha + 360^\circ(-k)
+\end{aligned}
+$$
+
+Como $k$ es entero, $-k$ también lo es. Entonces $-\beta$ y $-\alpha$ se diferencian en un número entero de vueltas: son coterminales. Ahora se multiplica
+por 2, y $2\beta$ es
+
+$$
+\begin{aligned}
+2(\alpha + 360^\circ k) &= 2\alpha + 360^\circ(2k)
+\end{aligned}
+$$
+
+Como $2k$ es entero, $2\alpha$ y $2\beta$ son coterminales.
+
+**(b)** Sea $\theta$ un ángulo de la primera vuelta. Su diferencia con su opuesto es
+
+$$
+\begin{aligned}
+\theta - (-\theta) &= 2\theta
+\end{aligned}
+$$
+
+Los dos son coterminales cuando $2\theta$ es un número entero de vueltas: $2\theta = 360^\circ k$, es decir, $\theta = 180^\circ k$. En la primera vuelta
+solo hay dos de esos ángulos: $0^\circ$, con $k = 0$, y $180^\circ$, con $k = 1$. Con $k = 2$ ya se llega a $360^\circ$, que no es de la primera vuelta.
+
+**(c)** La diferencia de $80^\circ$ y $440^\circ$ es de una vuelta. La de sus mitades es de media:
+
+$$
+\begin{aligned}
+440^\circ - 80^\circ &= 360^\circ
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+220^\circ - 40^\circ &= 180^\circ
+\end{aligned}
+$$
+
+Ese ejemplo basta para refutar el "siempre". Para ver de qué depende, se divide entre 2 la igualdad $\beta = \alpha + 360^\circ k$. Entonces $\frac{\beta}{2}$ es
+
+$$
+\begin{aligned}
+\frac{\alpha + 360^\circ k}{2} &= \frac{\alpha}{2} + 180^\circ k
+\end{aligned}
+$$
+
+- Si $k$ es par, $180^\circ k$ es un número entero de vueltas, y las mitades son coterminales.
+- Si $k$ es impar, a las vueltas enteras les sobra media vuelta: los lados terminales de las mitades son opuestos.
+
+Un ejemplo en que se cumple no demuestra nada. Los ángulos $80^\circ$ y $800^\circ$ tienen dos vueltas de diferencia, y sus mitades sí son coterminales,
+pero eso pasa porque 2 es par.
+:::
+
+## Arcos y sectores {#sec-arcos}
+
+La [sección 3 de la página de conceptos](l17_concept_medida_angular.qmd#c3-arco) da la longitud de un arco, $s = r\theta$, y el
+[área de un sector](l17_concept_medida_angular.qmd#c3-sector), $A = \frac{1}{2}r^2\theta$. En las dos, $\theta$ está en radianes.
+
+#### Ejercicio 9 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Un círculo tiene radio de $9$&nbsp;cm. Halla la longitud del arco y el área del sector de un ángulo central de $100^\circ$, exactas y redondeadas.
+
+::: {.guiado}
+Redondeado: $\theta \approx$ [$\frac{5\pi}{9} \approx 1.745$]{.casilla}; el arco mide [$5\pi \approx 15.71$]{.casilla}&nbsp;cm; el sector tiene
+[$\frac{45\pi}{2} \approx 70.69$]{.casilla}&nbsp;cm$^2$
+
+::: {.paso}
+En las dos fórmulas, en el lugar de $\theta$ va
+
+- [$\frac{5\pi}{9}$]{.correcta}
+
+- $100$
+
+  Ese número es el ángulo en grados. Las dos fórmulas lo piden en radianes.
+
+- $\frac{5}{9}$
+
+  Falta el $\pi$: el ángulo es $\frac{5}{9}$ de media vuelta, y media vuelta son $\pi$&nbsp;radianes.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** el arco mide $5\pi \approx 15.71$&nbsp;cm, y el sector tiene un área de $\frac{45\pi}{2} \approx 70.69$&nbsp;cm$^2$.
+
+**El ángulo, en radianes.** El factor común de 100 y 180 es 20:
+
+$$
+\begin{aligned}
+100^\circ &= 100^\circ \cdot \frac{\pi}{180^\circ} \\[6pt]
+&= \frac{5\pi}{9} \\[6pt]
+&\approx 1.745
+\end{aligned}
+$$
+
+**El arco.** Con $r = 9$ y $\theta = \frac{5\pi}{9}$:
+
+$$
+\begin{aligned}
+s &= r\theta \\
+&= 9 \cdot \frac{5\pi}{9} \\[6pt]
+&= 5\pi \\
+&\approx 15.71
+\end{aligned}
+$$
+
+**El área.**
+
+$$
+\begin{aligned}
+A &= \frac{1}{2}r^2\theta \\[6pt]
+&= \frac{1}{2} \cdot 9^2 \cdot \frac{5\pi}{9} \\[6pt]
+&= \frac{45\pi}{2} \\[6pt]
+&\approx 70.69
+\end{aligned}
+$$
+
+El radio está en centímetros, así que el arco sale en centímetros y el área, en centímetros cuadrados.
+:::
+
+::: {.error-comun}
+Multiplicar el radio por los grados:
+
+$$
+\begin{aligned}
+9 \cdot 100^\circ &= 900 && \text{Incorrecto: la fórmula pide radianes}
+\end{aligned}
+$$
+
+El tamaño avisa: la vuelta entera mide $2\pi \cdot 9 = 18\pi$&nbsp;cm, que no llega a 60, y ese arco es solo una parte. Con el ángulo en radianes:
+
+$$
+\begin{aligned}
+9 \cdot \frac{5\pi}{9} &= 5\pi
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Un círculo tiene radio de $12$&nbsp;m. Halla la longitud del arco y el área del sector de un ángulo central de $55^\circ$, exactas y redondeadas.
+
+::: {.guiado}
+Redondeado: $\theta \approx$ [$\frac{11\pi}{36} \approx 0.9599$]{.casilla}; el arco mide [$\frac{11\pi}{3} \approx 11.52$]{.casilla}&nbsp;m; el sector tiene
+[$22\pi \approx 69.12$]{.casilla}&nbsp;m$^2$
+
+::: {.paso}
+En las dos fórmulas, en el lugar de $\theta$ va
+
+- $55$
+
+  Ese número es el ángulo en grados. Las dos fórmulas lo piden en radianes.
+
+- $\frac{11}{36}$
+
+  Falta el $\pi$: el ángulo es $\frac{11}{36}$ de media vuelta, y media vuelta son $\pi$&nbsp;radianes.
+
+- [$\frac{11\pi}{36}$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** el arco mide $\frac{11\pi}{3} \approx 11.52$&nbsp;m, y el sector tiene un área de $22\pi \approx 69.12$&nbsp;m$^2$.
+
+**El ángulo, en radianes.** El factor común de 55 y 180 es 5:
+
+$$
+\begin{aligned}
+55^\circ &= 55^\circ \cdot \frac{\pi}{180^\circ} \\[6pt]
+&= \frac{11\pi}{36} \\[6pt]
+&\approx 0.9599
+\end{aligned}
+$$
+
+**El arco.** Con $r = 12$ y $\theta = \frac{11\pi}{36}$:
+
+$$
+\begin{aligned}
+s &= r\theta \\
+&= 12 \cdot \frac{11\pi}{36} \\[6pt]
+&= \frac{11\pi}{3} \\[6pt]
+&\approx 11.52
+\end{aligned}
+$$
+
+**El área.**
+
+$$
+\begin{aligned}
+A &= \frac{1}{2}r^2\theta \\[6pt]
+&= \frac{1}{2} \cdot 12^2 \cdot \frac{11\pi}{36} \\[6pt]
+&= 22\pi \\
+&\approx 69.12
+\end{aligned}
+$$
+
+El radio está en metros, así que el arco sale en metros y el área, en metros cuadrados.
+:::
+::::
+
+:::: {.variante}
+Un círculo tiene radio de $20$&nbsp;cm. Halla la longitud del arco y el área del sector de un ángulo central de $153^\circ$, exactas y redondeadas.
+
+::: {.guiado}
+Redondeado: $\theta \approx$ [$\frac{17\pi}{20} \approx 2.670$]{.casilla}; el arco mide [$17\pi \approx 53.41$]{.casilla}&nbsp;cm; el sector tiene
+[$170\pi \approx 534.1$]{.casilla}&nbsp;cm$^2$
+
+::: {.paso}
+En las dos fórmulas, en el lugar de $\theta$ va
+
+- $\frac{17}{20}$
+
+  Falta el $\pi$: el ángulo es $\frac{17}{20}$ de media vuelta, y media vuelta son $\pi$&nbsp;radianes.
+
+- [$\frac{17\pi}{20}$]{.correcta}
+
+- $153$
+
+  Ese número es el ángulo en grados. Las dos fórmulas lo piden en radianes.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** el arco mide $17\pi \approx 53.41$&nbsp;cm, y el sector tiene un área de $170\pi \approx 534.1$&nbsp;cm$^2$.
+
+**El ángulo, en radianes.** El factor común de 153 y 180 es 9:
+
+$$
+\begin{aligned}
+153^\circ &= 153^\circ \cdot \frac{\pi}{180^\circ} \\[6pt]
+&= \frac{17\pi}{20} \\[6pt]
+&\approx 2.670
+\end{aligned}
+$$
+
+**El arco.** Con $r = 20$ y $\theta = \frac{17\pi}{20}$:
+
+$$
+\begin{aligned}
+s &= r\theta \\
+&= 20 \cdot \frac{17\pi}{20} \\[6pt]
+&= 17\pi \\
+&\approx 53.41
+\end{aligned}
+$$
+
+**El área.**
+
+$$
+\begin{aligned}
+A &= \frac{1}{2}r^2\theta \\[6pt]
+&= \frac{1}{2} \cdot 20^2 \cdot \frac{17\pi}{20} \\[6pt]
+&= 170\pi \\
+&\approx 534.1
+\end{aligned}
+$$
+
+El radio está en centímetros, así que el arco sale en centímetros y el área, en centímetros cuadrados.
+:::
+::::
+:::::
+
+#### Ejercicio 10 (Intermedio)
+
+**(a)** Un arco mide $21$&nbsp;cm y su radio, $6$&nbsp;cm. Halla el ángulo central, en radianes y en grados.
+
+**(b)** Un arco mide $14\pi$&nbsp;m y su ángulo central, $168^\circ$. Halla el radio.
+
+**(c)** Un sector tiene un área de $54\pi$&nbsp;m$^2$ y un ángulo central de $240^\circ$. Halla el radio.
+
+**(d)** ¿Existe un sector de $100$&nbsp;cm$^2$ de área y $5$&nbsp;cm de radio?
+
+::: {.solucion}
+**Respuesta:** (a)&nbsp;$3.5$&nbsp;radianes, aproximadamente $200.5^\circ$; (b)&nbsp;$15$&nbsp;m; (c)&nbsp;$9$&nbsp;m; (d)&nbsp;no
+
+**(a)** De $s = r\theta$ se despeja el ángulo, que sale en radianes:
+
+$$
+\begin{aligned}
+\theta &= \frac{s}{r} \\[6pt]
+&= \frac{21}{6} \\[6pt]
+&= 3.5
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+3.5 \cdot \frac{180^\circ}{\pi} &\approx 200.5^\circ
+\end{aligned}
+$$
+
+**(b)** Primero, el ángulo en radianes:
+
+$$
+\begin{aligned}
+168^\circ \cdot \frac{\pi}{180^\circ} &= \frac{14\pi}{15}
+\end{aligned}
+$$
+
+Después, el radio:
+
+$$
+\begin{aligned}
+r &= \frac{s}{\theta} \\[6pt]
+&= 14\pi \cdot \frac{15}{14\pi} && \text{dividir es multiplicar por el recíproco} \\[6pt]
+&= 15
+\end{aligned}
+$$
+
+**(c)** El ángulo en radianes:
+
+$$
+\begin{aligned}
+240^\circ \cdot \frac{\pi}{180^\circ} &= \frac{4\pi}{3}
+\end{aligned}
+$$
+
+De $A = \frac{1}{2}r^2\theta$ sale $r^2 = \frac{2A}{\theta}$, y el radio es la raíz positiva. Arriba queda $2 \cdot 54\pi = 108\pi$:
+
+$$
+\begin{aligned}
+r &= \sqrt{\frac{2A}{\theta}} \\[12pt]
+&= \sqrt{108\pi \cdot \frac{3}{4\pi}} \\[12pt]
+&= \sqrt{81} \\
+&= 9
+\end{aligned}
+$$
+
+**(d)** La fórmula daría este ángulo:
+
+$$
+\begin{aligned}
+\theta &= \frac{2A}{r^2} \\[6pt]
+&= \frac{2 \cdot 100}{5^2} \\[6pt]
+&= 8
+\end{aligned}
+$$
+
+Una vuelta entera son $2\pi \approx 6.283$&nbsp;radianes, y 8 es más que una vuelta. El área lo confirma. El círculo entero de radio 5&nbsp;cm tiene, en centímetros cuadrados,
+
+$$
+\begin{aligned}
+\pi \cdot 5^2 &= 25\pi \\
+&\approx 78.54
+\end{aligned}
+$$
+
+El sector sería más grande que su propio círculo.
+:::
+
+::: {.error-comun}
+En (b), dividir entre los grados:
+
+$$
+\begin{aligned}
+\frac{14\pi}{168^\circ} &= \frac{14\pi}{168} && \text{Incorrecto: } 168 \text{ es el ángulo en grados}
+\end{aligned}
+$$
+
+La fórmula $s = r\theta$ pide radianes, también cuando se despeja el radio. Primero se convierte el ángulo, y después se divide. El radio,
+en metros:
+
+$$
+\begin{aligned}
+14\pi \div \frac{14\pi}{15} &= 14\pi \cdot \frac{15}{14\pi} \\[6pt]
+&= 15
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 11 (Avanzado)
+
+Un jardín tiene la forma de un sector de radio $r$&nbsp;metros y ángulo central $\theta$, como en la @fig-l17-ej11. Todo su borde, los dos radios y el arco, lleva
+verja, y se usan los $20$&nbsp;metros de verja que hay.
+
+![El jardín, con su borde de dos radios y un arco.](assets/l17_exercises_ej11.svg){#fig-l17-ej11 width="100%" fig-alt="Un sector circular de relleno rojo pálido, con la esquina abajo. Los dos radios, negros, llevan la letra r; el arco, rojo, lleva la letra s; el ángulo de la esquina lleva la letra theta. Un letrero dice que el dibujo no está a escala."}
+
+**(a)** Escribe el arco $s$ con $r$, y luego $\theta$ con $r$.
+
+**(b)** Escribe el área $A$ solo con $r$.
+
+**(c)** ¿Con qué $r$ es mayor el área? Halla también $\theta$, en radianes y en grados, y el área. ¿Sirve ese $\theta$ para un sector?
+
+**(d)** ¿Cuánta área se pierde si la esquina tiene que ser un ángulo recto?
+
+::: {.solucion title="Pista"}
+Para (c), completa el cuadrado: la gráfica del área es una parábola que abre hacia abajo.
+:::
+
+::: {.solucion}
+**Respuesta:** (a)&nbsp;$s = 20 - 2r$ y $\theta = \dfrac{20 - 2r}{r}$
+
+(b)&nbsp;$A = 10r - r^2$; (c)&nbsp;$r = 5$&nbsp;m, con $\theta = 2$&nbsp;radianes, aproximadamente $114.6^\circ$, y un área
+de $25$&nbsp;m$^2$: sirve; (d)&nbsp;aproximadamente $0.3612$&nbsp;m$^2$
+
+**(a)** La verja cubre los dos radios y el arco, no solo el arco: $2r + s = 20$. Entonces $s = 20 - 2r$. El ángulo, en radianes, es
+
+$$
+\begin{aligned}
+\theta &= \frac{s}{r}
+\end{aligned}
+$$
+
+Se sustituye $s$:
+
+$$
+\begin{aligned}
+\theta &= \frac{20 - 2r}{r}
+\end{aligned}
+$$
+
+**(b)** Se sustituye $\theta$ en el área del sector, $A = \frac{1}{2}r^2\theta$:
+
+$$
+\begin{aligned}
+A &= \frac{1}{2}r^2 \cdot \frac{20 - 2r}{r} \\[6pt]
+&= \frac{1}{2}r(20 - 2r) && \text{se cancela una } r \\[6pt]
+&= 10r - r^2
+\end{aligned}
+$$
+
+**(c)** Se completa el cuadrado:
+
+$$
+\begin{aligned}
+10r - r^2 &= 25 - (r^2 - 10r + 25) \\
+&= 25 - (r - 5)^2
+\end{aligned}
+$$
+
+A 25 se le resta un cuadrado, que nunca es negativo. El área es mayor cuando ese cuadrado es 0: con $r = 5$, y entonces es de 25&nbsp;m$^2$. El ángulo es
+
+$$
+\begin{aligned}
+\frac{20 - 2 \cdot 5}{5} &= 2
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+2 \cdot \frac{180^\circ}{\pi} &\approx 114.6^\circ
+\end{aligned}
+$$
+
+Sirve para un sector, porque es positivo y menor que una vuelta.
+
+**(d)** Con un ángulo recto, $\theta = \frac{\pi}{2}$, y el arco es $\frac{\pi}{2}r$. La verja da $2r + \frac{\pi}{2}r = 20$. Se multiplica por 2, y queda $(4 + \pi)r = 40$:
+
+$$
+\begin{aligned}
+r &= \frac{40}{4 + \pi} \\[6pt]
+&\approx 5.601
+\end{aligned}
+$$
+
+El área, con el radio exacto:
+
+$$
+\begin{aligned}
+\frac{1}{2} \cdot \left(\frac{40}{4 + \pi}\right)^2 \cdot \frac{\pi}{2} &= \frac{400\pi}{(4 + \pi)^2} \\[6pt]
+&\approx 24.64
+\end{aligned}
+$$
+
+Lo que se pierde, también con el valor exacto:
+
+$$
+\begin{aligned}
+25 - \frac{400\pi}{(4 + \pi)^2} &\approx 0.3612
+\end{aligned}
+$$
+:::
+
+## Velocidades {#sec-velocidades}
+
+La [sección 4 de la página de conceptos](l17_concept_medida_angular.qmd#c4-velocidades) define la velocidad angular, $\omega = \frac{\theta}{t}$, y la velocidad lineal,
+$v = \frac{s}{t}$, y las une con [la relación](l17_concept_medida_angular.qmd#c4-relacion) $v = r\omega$.
+
+#### Ejercicio 12 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Un punto recorre una circunferencia de radio $0.5$&nbsp;m, siempre igual de rápido, y da $18$&nbsp;vueltas en $12$&nbsp;segundos. Halla su velocidad angular, en rad/s, y su
+velocidad lineal, en m/s, exactas y redondeadas.
+
+::: {.guiado}
+Redondeadas, la velocidad angular es [$3\pi \approx 9.425$]{.casilla}&nbsp;rad/s y la velocidad lineal es [$\frac{3\pi}{2} \approx 4.712$]{.casilla}&nbsp;m/s
+
+::: {.paso}
+En los $12$&nbsp;segundos, el punto gira estos radianes:
+
+- $18$
+
+  Esas son las vueltas. Cada vuelta son $2\pi$&nbsp;radianes.
+
+- $18\pi$
+
+  Con $\pi$ por cada vuelta se cuentan medias vueltas. Una vuelta son $2\pi$&nbsp;radianes.
+
+- [$36\pi$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\omega = 3\pi \approx 9.425$&nbsp;rad/s y $v = \frac{3\pi}{2} \approx 4.712$&nbsp;m/s
+
+**Los radianes.** Cada vuelta son $2\pi$:
+
+$$
+\begin{aligned}
+\theta &= 18 \cdot 2\pi \\
+&= 36\pi
+\end{aligned}
+$$
+
+**La velocidad angular.** Son los radianes entre el tiempo:
+
+$$
+\begin{aligned}
+\omega &= \frac{\theta}{t} \\[6pt]
+&= \frac{36\pi}{12} \\[6pt]
+&= 3\pi \\
+&\approx 9.425
+\end{aligned}
+$$
+
+**La velocidad lineal.** Con $r = 0.5$ y $\omega = 3\pi$:
+
+$$
+\begin{aligned}
+v &= r\omega \\
+&= 0.5 \cdot 3\pi \\
+&= \frac{3\pi}{2} \\[6pt]
+&\approx 4.712
+\end{aligned}
+$$
+
+El radio está en metros y el tiempo, en segundos: $v$ sale en m/s.
+:::
+
+::: {.error-comun}
+Dividir las vueltas entre los segundos:
+
+$$
+\begin{aligned}
+\text{velocidad angular} &= \frac{18}{12} = 1.5 && \text{Incorrecto: esas son las vueltas por segundo}
+\end{aligned}
+$$
+
+Para la velocidad angular se cuentan radianes, $2\pi$ por cada vuelta:
+
+$$
+\begin{aligned}
+1.5 \cdot 2\pi &= 3\pi
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Un punto recorre una circunferencia de radio $0.3$&nbsp;m, siempre igual de rápido, y da $50$&nbsp;vueltas en $40$&nbsp;segundos. Halla su velocidad angular, en rad/s, y su
+velocidad lineal, en m/s, exactas y redondeadas.
+
+::: {.guiado}
+Redondeadas, la velocidad angular es [$\frac{5\pi}{2} \approx 7.854$]{.casilla}&nbsp;rad/s y la velocidad lineal es [$\frac{3\pi}{4} \approx 2.356$]{.casilla}&nbsp;m/s
+
+::: {.paso}
+En los $40$&nbsp;segundos, el punto gira estos radianes:
+
+- [$100\pi$]{.correcta}
+
+- $50$
+
+  Esas son las vueltas. Cada vuelta son $2\pi$&nbsp;radianes.
+
+- $50\pi$
+
+  Con $\pi$ por cada vuelta se cuentan medias vueltas. Una vuelta son $2\pi$&nbsp;radianes.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\omega = \frac{5\pi}{2} \approx 7.854$&nbsp;rad/s y $v = \frac{3\pi}{4} \approx 2.356$&nbsp;m/s
+
+**Los radianes.** Cada vuelta son $2\pi$:
+
+$$
+\begin{aligned}
+\theta &= 50 \cdot 2\pi \\
+&= 100\pi
+\end{aligned}
+$$
+
+**La velocidad angular.** Son los radianes entre el tiempo:
+
+$$
+\begin{aligned}
+\omega &= \frac{\theta}{t} \\[6pt]
+&= \frac{100\pi}{40} \\[6pt]
+&= \frac{5\pi}{2} \\[6pt]
+&\approx 7.854
+\end{aligned}
+$$
+
+**La velocidad lineal.** Con $r = 0.3$ y $\omega = \frac{5\pi}{2}$:
+
+$$
+\begin{aligned}
+v &= r\omega \\
+&= 0.3 \cdot \frac{5\pi}{2} \\[6pt]
+&= \frac{3\pi}{4} \\[6pt]
+&\approx 2.356
+\end{aligned}
+$$
+
+El radio está en metros y el tiempo, en segundos: $v$ sale en m/s.
+:::
+::::
+
+:::: {.variante}
+Un punto recorre una circunferencia de radio $2$&nbsp;m, siempre igual de rápido, y da $14$&nbsp;vueltas en $35$&nbsp;segundos. Halla su velocidad angular, en rad/s, y su
+velocidad lineal, en m/s, exactas y redondeadas.
+
+::: {.guiado}
+Redondeadas, la velocidad angular es [$\frac{4\pi}{5} \approx 2.513$]{.casilla}&nbsp;rad/s y la velocidad lineal es [$\frac{8\pi}{5} \approx 5.027$]{.casilla}&nbsp;m/s
+
+::: {.paso}
+En los $35$&nbsp;segundos, el punto gira estos radianes:
+
+- $14\pi$
+
+  Con $\pi$ por cada vuelta se cuentan medias vueltas. Una vuelta son $2\pi$&nbsp;radianes.
+
+- [$28\pi$]{.correcta}
+
+- $14$
+
+  Esas son las vueltas. Cada vuelta son $2\pi$&nbsp;radianes.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\omega = \frac{4\pi}{5} \approx 2.513$&nbsp;rad/s y $v = \frac{8\pi}{5} \approx 5.027$&nbsp;m/s
+
+**Los radianes.** Cada vuelta son $2\pi$:
+
+$$
+\begin{aligned}
+\theta &= 14 \cdot 2\pi \\
+&= 28\pi
+\end{aligned}
+$$
+
+**La velocidad angular.** Son los radianes entre el tiempo:
+
+$$
+\begin{aligned}
+\omega &= \frac{\theta}{t} \\[6pt]
+&= \frac{28\pi}{35} \\[6pt]
+&= \frac{4\pi}{5} \\[6pt]
+&\approx 2.513
+\end{aligned}
+$$
+
+**La velocidad lineal.** Con $r = 2$ y $\omega = \frac{4\pi}{5}$:
+
+$$
+\begin{aligned}
+v &= r\omega \\
+&= 2 \cdot \frac{4\pi}{5} \\[6pt]
+&= \frac{8\pi}{5} \\[6pt]
+&\approx 5.027
+\end{aligned}
+$$
+
+El radio está en metros y el tiempo, en segundos: $v$ sale en m/s.
+:::
+::::
+:::::
+
+#### Ejercicio 13 (Intermedio)
+
+Cuando exprime la ropa, el tambor de una lavadora gira siempre igual de rápido, a $1200$&nbsp;rpm. Su radio es de $0.25$&nbsp;m.
+
+**(a)** Halla la velocidad angular del tambor, en rad/s, y la velocidad lineal de su pared, en m/s y en km/h.
+
+**(b)** Una media está a $0.125$&nbsp;m del eje. Halla sus dos velocidades.
+
+**(c)** ¿A cuántas rpm va la pared a $20$&nbsp;m/s?
+
+**(d)** ¿Cuántos metros recorre un punto de la pared en $6$&nbsp;minutos, a la velocidad de (a)?
+
+::: {.solucion}
+**Respuesta:** (a)&nbsp;$40\pi \approx 125.7$&nbsp;rad/s; $10\pi \approx 31.42$&nbsp;m/s, aproximadamente $113.1$&nbsp;km/h. (b)&nbsp;$40\pi$&nbsp;rad/s y $5\pi \approx 15.71$&nbsp;m/s. (c)&nbsp;A
+$\frac{2400}{\pi} \approx 763.9$&nbsp;rpm. (d)&nbsp;$3600\pi \approx 11310$&nbsp;m
+
+**(a)** Son 1200&nbsp;vueltas en 60&nbsp;segundos:
+
+$$
+\begin{aligned}
+\omega &= \frac{1200 \cdot 2\pi}{60} \\[6pt]
+&= 40\pi \\
+&\approx 125.7
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+v &= 0.25 \cdot 40\pi \\
+&= 10\pi \\
+&\approx 31.42
+\end{aligned}
+$$
+
+Un metro por segundo son 3.6&nbsp;kilómetros por hora:
+
+$$
+\begin{aligned}
+10\pi \cdot 3.6 &= 36\pi \\
+&\approx 113.1
+\end{aligned}
+$$
+
+**(b)** La media gira con el tambor: su velocidad angular es la misma, $40\pi$&nbsp;rad/s. Está a la mitad del radio, y recorre la mitad en el mismo tiempo:
+
+$$
+\begin{aligned}
+0.125 \cdot 40\pi &= 5\pi \\
+&\approx 15.71
+\end{aligned}
+$$
+
+**(c)** De $v = r\omega$ se despeja $\omega$: se divide entre el radio.
+
+$$
+\begin{aligned}
+\frac{20}{0.25} &= 80
+\end{aligned}
+$$
+
+Son 80&nbsp;rad/s. En un minuto hay 60&nbsp;segundos, y cada vuelta son $2\pi$&nbsp;radianes:
+
+$$
+\begin{aligned}
+\frac{80 \cdot 60}{2\pi} &= \frac{2400}{\pi} \\[6pt]
+&\approx 763.9
+\end{aligned}
+$$
+
+**(d)** 6&nbsp;minutos son 360&nbsp;segundos:
+
+$$
+\begin{aligned}
+10\pi \cdot 360 &= 3600\pi \\
+&\approx 11310
+\end{aligned}
+$$
+
+Son más de 11&nbsp;km.
+:::
+
+::: {.error-comun}
+En (c), multiplicar por el radio:
+
+$$
+\begin{aligned}
+\frac{20}{0.25} &= 20 \cdot 0.25 && \text{Incorrecto: } \omega \text{ es } v \text{ entre } r \text{, no } v \text{ por } r
+\end{aligned}
+$$
+
+En $v = r\omega$ el radio ya multiplica a $\omega$. Para despejar $\omega$ se divide entre el radio. En rad/s:
+
+$$
+\begin{aligned}
+\frac{20}{0.25} &= 80
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 14 (Avanzado)
+
+Una correa que no resbala une dos poleas, como en la @fig-l17-ej14. La pequeña tiene radio de $6$&nbsp;cm y la grande, de $15$&nbsp;cm. La pequeña gira a $200$&nbsp;rpm.
+
+![Las dos poleas y la correa.](assets/l17_exercises_ej14.svg){#fig-l17-ej14 width="100%" fig-alt="Dos círculos grises de diferente tamaño, uno al lado del otro: el pequeño a la izquierda, con su radio rotulado 6 cm, y el grande a la derecha, con su radio rotulado 15 cm. Una correa negra los rodea a los dos, y una flecha en su tramo de arriba apunta hacia la polea pequeña."}
+
+**(a)** ¿Qué tan rápido va la correa, en cm/s?
+
+**(b)** ¿A cuántas rpm gira la polea grande?
+
+**(c)** Alguien dice: "como $v = r\omega$, el borde de la polea grande va más rápido que el de la pequeña". ¿Es cierto aquí? Di qué tienen en común los dos bordes, y
+compara con dos ruedas de diferente radio fijas en un mismo eje.
+
+**(d)** ¿Qué relación hay entre el radio y las rpm de las dos poleas? ¿Qué radio tendría que tener la grande para girar a $50$&nbsp;rpm?
+
+::: {.solucion title="Pista"}
+Para (b), la correa toca los dos bordes y no resbala. ¿Qué hace igual en ellos: $\omega$ o $v$?
+:::
+
+::: {.solucion}
+**Respuesta:** (a)&nbsp;$40\pi \approx 125.7$&nbsp;cm/s. (b)&nbsp;A $80$&nbsp;rpm. (c)&nbsp;Es falso: los dos bordes tienen la misma velocidad lineal, la de la correa. En un mismo eje sí
+sería cierto. (d)&nbsp;El radio por las rpm da lo mismo en las dos; para 50&nbsp;rpm, el radio sería de $24$&nbsp;cm.
+
+**(a)** La correa va tan rápido como el borde de la polea pequeña. La velocidad angular de esa polea, en rad/s, es
+
+$$
+\begin{aligned}
+\frac{200 \cdot 2\pi}{60} &= \frac{20\pi}{3}
+\end{aligned}
+$$
+
+Y la velocidad lineal de su borde, en cm/s:
+
+$$
+\begin{aligned}
+6 \cdot \frac{20\pi}{3} &= 40\pi \\[6pt]
+&\approx 125.7
+\end{aligned}
+$$
+
+**(b)** El borde de la grande va también a $40\pi$&nbsp;cm/s. Su velocidad angular, en rad/s:
+
+$$
+\begin{aligned}
+\frac{40\pi}{15} &= \frac{8\pi}{3}
+\end{aligned}
+$$
+
+En rpm, con 60&nbsp;segundos por minuto y $2\pi$&nbsp;radianes por vuelta:
+
+$$
+\begin{aligned}
+\frac{8\pi}{3} \cdot \frac{60}{2\pi} &= 80
+\end{aligned}
+$$
+
+La polea grande gira a menos rpm que la pequeña, no a más: los dos bordes van igual de rápido, y el suyo es más largo, así que tarda más en dar la vuelta.
+
+**(c)** La fórmula $v = r\omega$ dice que $v$ crece con $r$ cuando $\omega$ es la misma. Aquí no lo es: la correa les da a los dos bordes la misma $v$, así que la polea de
+mayor $r$ tiene la menor $\omega$.
+
+Dos ruedas fijas en un mismo eje giran juntas: tienen la misma $\omega$, como las dos niñas [del carrusel](l17_concept_medida_angular.qmd#c4-relacion). Ahí la de mayor $r$ tiene la
+mayor $v$, y la frase sería cierta.
+
+**(d)** En las dos poleas, $v$ es $2\pi$ por el radio por las rpm, entre 60. Como $v$ es la misma, el radio por las rpm también lo es:
+
+$$
+\begin{aligned}
+6 \cdot 200 &= 1200
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+15 \cdot 80 &= 1200
+\end{aligned}
+$$
+
+Para girar a 50&nbsp;rpm, el radio en centímetros sería
+
+$$
+\begin{aligned}
+\frac{1200}{50} &= 24
+\end{aligned}
+$$
+:::
+
+## Juicio {#sec-juicio}
+
+Aquí se decide si una cuenta o una afirmación sirve, y se corrige la que no sirve.
+
+#### Ejercicio 15 (Avanzado)
+
+El velocímetro y el odómetro de un carro no miden la carretera: cuentan las vueltas de las ruedas y multiplican, suponiendo el radio de las gomas con que se
+fabricó el carro. Ese radio es de $30$&nbsp;cm. El dueño le pone unas gomas más grandes, de $32$&nbsp;cm de radio. El límite de la carretera es de $65$&nbsp;millas por hora (mi/h).
+
+**(a)** El velocímetro marca exactamente el límite. ¿A qué velocidad va en realidad el carro? ¿Respeta el límite?
+
+**(b)** Según el odómetro, el carro ha recorrido $300$&nbsp;km con las gomas nuevas. ¿Cuántos ha recorrido?
+
+**(c)** El dueño halla la diferencia de (a) y decide: "se la quito a lo que marca, y esa es siempre mi velocidad real". ¿Sirve su regla? Pruébala cuando marca
+$45$&nbsp;mi/h. Si no sirve, corrígela.
+
+**(d)** ¿Cuánto debe marcar para que la velocidad real sea la del límite?
+
+**(e)** Unas gomas gastadas tienen un radio de $29.2$&nbsp;cm. Con ellas, y el velocímetro en el límite, ¿respeta el carro el límite?
+
+::: {.solucion title="Pista"}
+Para (a), el velocímetro conoce $\omega$. ¿Qué pone en el lugar de $r$?
+:::
+
+::: {.solucion}
+**Respuesta:** (a)&nbsp;Va a unas $69.33$&nbsp;mi/h: no respeta el límite. (b)&nbsp;$320$&nbsp;km. (c)&nbsp;No sirve: cuando marca $45$, va a $48$. Hay que multiplicar
+lo que marca por $\frac{16}{15}$. (d)&nbsp;Aproximadamente $60.94$&nbsp;mi/h. (e)&nbsp;Sí: va a unas $63.27$&nbsp;mi/h.
+
+**(a)** El velocímetro calcula $v = r\omega$ con un radio de 30&nbsp;cm, pero el de las gomas nuevas es de 32&nbsp;cm. Para la misma $\omega$, si $r$ se multiplica por un número, $v$ se multiplica por ese mismo número.
+La velocidad real entre la que marca es
+
+$$
+\begin{aligned}
+\frac{32}{30} &= \frac{16}{15}
+\end{aligned}
+$$
+
+Los dos radios están en centímetros, y los centímetros se cancelan en el cociente: la velocidad sigue en mi/h.
+
+Cuando marca 65:
+
+$$
+\begin{aligned}
+65 \cdot \frac{16}{15} &= \frac{208}{3} \\[6pt]
+&\approx 69.33
+\end{aligned}
+$$
+
+Es más que 65: pasa del límite.
+
+**(b)** El odómetro cuenta las mismas vueltas con el mismo radio de fábrica, así que lleva el mismo factor:
+
+$$
+\begin{aligned}
+300 \cdot \frac{16}{15} &= 320
+\end{aligned}
+$$
+
+**(c)** La diferencia de (a) es
+
+$$
+\begin{aligned}
+\frac{208}{3} - 65 &= \frac{13}{3} \\[6pt]
+&\approx 4.333
+\end{aligned}
+$$
+
+Cuando marca 45, la regla del dueño da
+
+$$
+\begin{aligned}
+45 - \frac{13}{3} &= \frac{122}{3} \\[6pt]
+&\approx 40.67
+\end{aligned}
+$$
+
+y la velocidad real es
+
+$$
+\begin{aligned}
+45 \cdot \frac{16}{15} &= 48
+\end{aligned}
+$$
+
+La regla tiene dos errores. El primero: el carro va más rápido de lo que marca, así que no hay nada que quitar. El segundo: la diferencia no es fija. Aquí es
+$48 - 45 = 3$, y en (a) era de aproximadamente $4.333$. Lo que sirve a cualquier velocidad es multiplicar lo que marca por $\frac{16}{15}$.
+
+**(d)** Ahora se conoce la velocidad real y se busca la que marca. Se divide entre $\frac{16}{15}$, no se multiplica otra vez:
+
+$$
+\begin{aligned}
+65 \cdot \frac{15}{16} &= \frac{975}{16} \\[6pt]
+&\approx 60.94
+\end{aligned}
+$$
+
+**(e)** Con el radio gastado, la velocidad real es
+
+$$
+\begin{aligned}
+65 \cdot \frac{29.2}{30} &\approx 63.27
+\end{aligned}
+$$
+
+Es menos que 65: respeta el límite.
+:::
+
+#### Ejercicio 16 (Intermedio)
+
+Di si cada afirmación es verdadera o falsa, y por qué.
+
+**(1)** Un ángulo de 1&nbsp;radián es mayor que uno de $50^\circ$.
+
+**(2)** Si dos arcos tienen la misma longitud, sus ángulos centrales son iguales.
+
+**(3)** Dos ángulos coterminales tienen la misma medida.
+
+**(4)** Si el radio se duplica y el ángulo central no cambia, el área del sector se duplica.
+
+**(5)** En posición normal, el lado terminal de un ángulo de 4&nbsp;radianes está en el cuadrante II.
+
+**(6)** $-40^\circ$ y $320^\circ$ son coterminales.
+
+**(7)** Si un disco gira al doble de rpm, se duplica la velocidad lineal de cada uno de sus puntos que no es el centro.
+
+**(8)** El sector de radio $r$ y ángulo central de 2&nbsp;radianes tiene área $r^2$.
+
+::: {.solucion}
+**Respuesta:** (1)&nbsp;verdadera; (2)&nbsp;falsa; (3)&nbsp;falsa; (4)&nbsp;falsa; (5)&nbsp;falsa; (6)&nbsp;verdadera; (7)&nbsp;verdadera; (8)&nbsp;verdadera
+
+**(1) Verdadera.** En grados, 1&nbsp;radián es más que $50^\circ$:
+
+$$
+\begin{aligned}
+1 \cdot \frac{180^\circ}{\pi} &\approx 57.30^\circ
+\end{aligned}
+$$
+
+**(2) Falsa.** El ángulo depende también del radio. Un arco de 6&nbsp;cm con radio de 2&nbsp;cm tiene un ángulo de $\frac{6}{2} = 3$&nbsp;radianes; con radio de 3&nbsp;cm, de $\frac{6}{3} = 2$.
+Lo cierto es que arcos de la misma longitud y del mismo radio tienen ángulos iguales.
+
+**(3) Falsa.** No siempre: $0^\circ$ y $360^\circ$ son coterminales, y uno es no girar y el otro, girar una vuelta. Lo que tienen igual es el lado terminal, en posición normal.
+
+**(4) Falsa.** En $A = \frac{1}{2}r^2\theta$ el radio está al cuadrado, y el área se multiplica por 4:
+
+$$
+\begin{aligned}
+\frac{1}{2}(2r)^2\theta &= 4 \cdot \frac{1}{2}r^2\theta
+\end{aligned}
+$$
+
+Lo que se duplica es el arco, porque en $s = r\theta$ el radio no está al cuadrado.
+
+**(5) Falsa.** El ángulo de 4&nbsp;radianes está entre $\pi \approx 3.142$ y $\frac{3\pi}{2} \approx 4.712$: su lado terminal está en el cuadrante III.
+
+**(6) Verdadera.** Se diferencian en una vuelta:
+
+$$
+\begin{aligned}
+320^\circ - (-40^\circ) &= 360^\circ
+\end{aligned}
+$$
+
+**(7) Verdadera.** Al doble de rpm, $\omega$ se duplica. Cada punto sigue a la misma distancia $r$ del centro, y en $v = r\omega$, con la misma $r$, se duplica $v$.
+
+**(8) Verdadera.** Con $\theta = 2$:
+
+$$
+\begin{aligned}
+\frac{1}{2}r^2 \cdot 2 &= r^2
+\end{aligned}
+$$
+:::
+
+## Casos especiales y errores comunes {#sec-casos}
+
+::: {.error-comun}
+**Olvidar el signo de grados.** Alguien quiere decir treinta grados y escribe "un ángulo de 30":
+
+$$
+\begin{aligned}
+30 &= \frac{\pi}{6} && \text{Incorrecto: sin el signo de grados, } 30 \text{ son radianes}
+\end{aligned}
+$$
+
+Un ángulo de 30&nbsp;radianes da 4&nbsp;vueltas enteras y todavía le sobra una parte de otra:
+
+$$
+\begin{aligned}
+30 - 4 \cdot 2\pi &= 30 - 8\pi \\
+&\approx 4.867
+\end{aligned}
+$$
+
+Lo que sobra está entre $\frac{3\pi}{2} \approx 4.712$ y $2\pi \approx 6.283$. Su lado terminal está en el cuadrante IV. El de $30^\circ$ está en el cuadrante I. Con el signo, la igualdad es correcta:
+
+$$
+\begin{aligned}
+30^\circ &= \frac{\pi}{6}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Dejar negativo el ángulo de la primera vuelta.** Se busca el que es coterminal con $-830^\circ$:
+
+$$
+\begin{aligned}
+\text{el de la primera vuelta} &= -830^\circ + 2 \cdot 360^\circ = -110^\circ && \text{Incorrecto: todavía es negativo}
+\end{aligned}
+$$
+
+La primera vuelta empieza en $0^\circ$. El ángulo de $-110^\circ$ es coterminal con el dado, pero le falta una vuelta:
+
+$$
+\begin{aligned}
+-830^\circ + 3 \cdot 360^\circ &= 250^\circ
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Quitar medias vueltas.** Se busca el ángulo de la primera vuelta que es coterminal con $\frac{17\pi}{4}$:
+
+$$
+\begin{aligned}
+\text{el de la primera vuelta} &= \frac{17\pi}{4} - 3\pi = \frac{5\pi}{4} && \text{Incorrecto: } 3\pi \text{ es una vuelta y media}
+\end{aligned}
+$$
+
+Con $3\pi$ de menos se termina en el lado opuesto. Una vuelta es $2\pi$, así que solo un número par de $\pi$ son vueltas enteras. Se quitan dos vueltas, $4\pi$:
+
+$$
+\begin{aligned}
+\frac{17\pi}{4} - 4\pi &= \frac{\pi}{4}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Mezclar unidades de longitud.** Un punto está a 50&nbsp;cm del eje y gira a 3&nbsp;rad/s:
+
+$$
+\begin{aligned}
+\text{velocidad lineal, en m/s} &= 50 \cdot 3 = 150 && \text{Incorrecto: el radio está en centímetros}
+\end{aligned}
+$$
+
+El producto es correcto, pero son $150$&nbsp;cm/s. Para dar la respuesta en m/s, el radio se escribe primero en metros, $0.5$:
+
+$$
+\begin{aligned}
+0.5 \cdot 3 &= 1.5
+\end{aligned}
+$$
+
+Son $1.5$&nbsp;m/s, que es lo mismo que $150$&nbsp;cm/s.
+:::

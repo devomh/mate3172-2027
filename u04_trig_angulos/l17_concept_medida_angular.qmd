@@ -1,0 +1,612 @@
+---
+title: "Medida angular"
+unit: "D"
+lesson: 17
+type: concept
+tags: [ángulo, grado, radián, posición normal, ángulos coterminales, longitud de arco, sector circular, velocidad angular, velocidad lineal]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Objetivos de aprendizaje
+
+Al terminar esta lección podrás:
+
+- **Explicar** (a) qué es un radián, con arcos de circunferencias de distinto radio, y por qué no importa cuál se escoja; (b) qué dicen de un giro el signo y el tamaño de un ángulo. *(Comprender)*
+- **Convertir** la medida de un ángulo (a) de grados a radianes; (b) de radianes a grados, exacta o redondeada. *(Aplicar)*
+- **Trabajar** con ángulos en posición normal: (a) decir dónde está el lado terminal; (b) hallar ángulos coterminales, también el de la primera vuelta, y decidir si dos ángulos lo son. *(Aplicar)*
+- **Hallar,** con el ángulo central en radianes, (a) la longitud de un arco, y a partir de ella el ángulo o el radio; (b) el área de un sector, y a partir de ella el ángulo o el radio. *(Aplicar)*
+- **Calcular,** de un punto que da vueltas, (a) la velocidad angular y la velocidad lineal, a partir de las vueltas y el tiempo; (b) una a partir de la otra, con $v = r\omega$ y en las unidades que se pidan. *(Aplicar)*
+- **Juzgar** (a) afirmaciones sobre ángulos, arcos, sectores y velocidades; (b) si un cálculo con ruedas sirve para una decisión, y corregirlo. *(Evaluar)*
+
+> **Dónde encaja:** La [L16](../u03_trig_numeros_reales/l16_concept_movimiento_armonico.qmd) siguió la altura de un punto que da vueltas siempre igual de rápido.
+> Esta lección mide el giro mismo: cuánto gira, qué distancia recorre y qué tan rápido va.
+
+> **Práctica:** [Ejercicios resueltos](l17_exercises_medida_angular.qmd)
+
+> **En clase y después.** La clase recorre Por qué importa y las secciones de la 1 a la 4. Lo
+> marcado **Para leer después** amplía la lección. Los errores comunes, la pregunta frecuente y los
+> ejercicios son para repasar.
+
+## Por qué importa {#por-que-importa}
+
+Un carrusel gira en sentido contrario a las manecillas del reloj, siempre igual de rápido, y da una vuelta cada 20&nbsp;segundos. Una niña va a 2&nbsp;m del centro. Otra va a 5&nbsp;m, en la misma línea. La figura las muestra al empezar y 6&nbsp;segundos después.
+
+![El carrusel visto desde arriba: lo que recorre cada niña en 6&nbsp;segundos.](assets/l17_carrusel.svg){#fig-l17-carrusel width="100%" fig-alt="Una plataforma circular vista desde arriba. Desde el centro salen dos radios: uno dice al empezar y el otro, 6 segundos después. En cada radio hay dos puntos, uno a 2 metros del centro y otro a 5 metros. Dos arcos rojos con flecha, en sentido contrario a las manecillas del reloj, llevan cada punto del primer radio al segundo. El arco de afuera es más largo que el de adentro."}
+
+La niña de afuera ha recorrido mucho más. Pero las dos han girado lo mismo: siguen en la misma línea.
+
+Dos preguntas:
+
+1. ¿Qué número dice cuánto han girado, el mismo para las dos, y da fácilmente lo que ha recorrido cada una?
+2. ¿Qué tan rápido va cada una?
+
+La [sección 1](#c1-radian) halla el número de la primera, y la [sección 4](#c4-relacion) contesta la segunda.
+
+## 1. Medir un giro
+
+[]{#c1-giro}**Un ángulo es un giro.** Un rayo gira alrededor de su extremo, el **vértice**. Empieza en el **lado inicial** y termina en el **lado terminal**. Ese giro es un **ángulo**. Su medida dice dos cosas:
+
+- con su tamaño, cuánto gira;
+- con su signo, hacia qué lado: positiva en sentido contrario a las manecillas del reloj y negativa en el sentido de las manecillas, igual que [los números de la L11](../u03_trig_numeros_reales/l11_concept_circulo_unitario.qmd#c2-recorrer) al recorrer la circunferencia.
+
+Un **grado**, $1^\circ$, es $\frac{1}{360}$ de vuelta. Una vuelta son $360^\circ$; media vuelta, $180^\circ$; un cuarto de vuelta, $90^\circ$. Y un giro puede pasar de una vuelta.
+
+![Tres ángulos: $140^\circ$, $-70^\circ$ y $410^\circ$.](assets/l17_angulos.svg){#fig-l17-angulos width="100%" fig-alt="Tres ángulos, uno al lado del otro. En cada uno, el lado inicial es un segmento negro horizontal hacia la derecha, el lado terminal es un rayo azul y el giro es una flecha roja. En el primero, de 140 grados, están los nombres vértice, lado inicial y lado terminal; la flecha sube y pasa a la izquierda. En el segundo, de menos 70 grados, la flecha baja en el sentido de las manecillas. En el tercero, de 410 grados, la flecha es una espiral que da una vuelta entera y sigue un poco más."}
+
+- $140^\circ$ es menos de media vuelta, en sentido contrario a las manecillas.
+- $-70^\circ$ es menos de un cuarto de vuelta, en el sentido de las manecillas.
+- $410^\circ$ es una vuelta y $50^\circ$ más: $410^\circ = 360^\circ + 50^\circ$.
+
+El dibujo de los dos lados, sin más, no dice cuál es el ángulo. En el tercero, los mismos lados sirven para $50^\circ$. Lo que dice cuánto se giró es la flecha.
+
+### El radián: cuántos radios mide el arco {#c1-radian}
+
+¿Se puede medir el giro del carrusel con lo que recorre una niña? El arco solo no sirve: depende de a cuál de las dos se mire. Pero el arco dividido entre el radio no depende de eso.
+
+La razón es que toda vuelta mide $2\pi$ veces su radio, y un giro es la misma parte de todas las vueltas. Si $s$ es el arco y $r$ es el radio,
+
+$$
+\frac{s}{r} = \frac{\text{parte de la vuelta} \cdot 2\pi r}{r} = \text{parte de la vuelta} \cdot 2\pi
+$$
+
+El radio se cancela. Queda un número que solo habla del giro.
+
+::: {.callout-note title="Medida en radianes"}
+La **medida en radianes** de un ángulo es el arco que recorre un punto al girar, dividido entre su distancia al vértice, con el signo del giro. Si el giro es en sentido contrario a las manecillas,
+
+$$
+\theta = \frac{s}{r}
+$$
+
+En el sentido de las manecillas, lleva el signo menos.
+:::
+
+Un **radián** es entonces el ángulo cuyo arco mide lo mismo que el radio.
+
+![Un radián, en dos circunferencias de distinto radio.](assets/l17_radian.svg){#fig-l17-radian width="100%" fig-alt="Dos circunferencias grises separadas, una pequeña a la izquierda y una grande a la derecha. Cada una tiene en su centro un ángulo que dice 1 radián, y los dos ángulos son iguales. En cada circunferencia hay un radio y un arco rojos, igual de gruesos, y los dos llevan la letra r: en cada una, el arco mide lo mismo que su radio."}
+
+En cada circunferencia, el arco rojo mide lo mismo que su propio radio. La grande tiene un arco más largo, pero también un radio más largo, y el ángulo es el mismo.
+
+Tres consecuencias:
+
+- Una vuelta entera son $2\pi$&nbsp;radianes.
+- Si el radio es 1, la medida es el arco mismo, con su signo. Es [el número $t$ de la L11](../u03_trig_numeros_reales/l11_concept_circulo_unitario.qmd#c2-recorrer).
+- Es una longitud entre otra longitud, así que no tiene unidad. Por eso **un ángulo sin el signo de grados está en radianes.**
+
+**El carrusel.** En 6 de los 20&nbsp;segundos gira $\frac{6}{20} = \frac{3}{10}$ de vuelta. Una vuelta mide $2\pi \cdot 2 = 4\pi$&nbsp;metros para la niña de adentro y $2\pi \cdot 5 = 10\pi$&nbsp;metros para la de afuera. Los arcos, en metros, son
+
+$$
+\begin{aligned}
+\text{adentro:} \quad \frac{3}{10} \cdot 4\pi &= \frac{6\pi}{5} \approx 3.770 \\[6pt]
+\text{afuera:} \quad \frac{3}{10} \cdot 10\pi &= 3\pi \approx 9.425
+\end{aligned}
+$$
+
+Un valor exacto se escribe con $\pi$, y después, si hace falta, su decimal: aquí, con 4 cifras significativas. Los cálculos siguen con el valor exacto.
+
+Ahora, cada arco entre su radio:
+
+$$
+\begin{aligned}
+\text{adentro:} \quad \frac{6\pi}{5} \div 2 &= \frac{3\pi}{5} \\[6pt]
+\text{afuera:} \quad 3\pi \div 5 &= \frac{3\pi}{5}
+\end{aligned}
+$$
+
+Las dos han girado $\frac{3\pi}{5} \approx 1.885$&nbsp;radianes. Ese es el número de la primera pregunta: el arco de cada una mide casi 1.9 veces su radio.
+
+### De grados a radianes y al revés {#c1-convertir}
+
+Media vuelta tiene dos medidas, y son iguales:
+
+$$
+180^\circ = \pi \text{ radianes}
+$$
+
+Por eso cada una dividida entre la otra es 1:
+
+$$
+\frac{\pi}{180^\circ} = 1 \qquad\qquad \frac{180^\circ}{\pi} = 1
+$$
+
+Multiplicar por 1 no cambia el ángulo, solo la unidad en que se dice:
+
+- **hacia radianes,** se multiplica por $\frac{\pi}{180^\circ}$: el signo de grados está abajo y se cancela;
+
+- **hacia grados,** se multiplica por $\frac{180^\circ}{\pi}$: el signo de grados está arriba y queda.
+
+Así, 1&nbsp;radián son unos $57.30^\circ$, y $1^\circ$ son unos 0.01745&nbsp;radianes.
+
+**Cuatro conversiones.**
+
+**(1)** El giro del carrusel es $\frac{3}{10}$ de $360^\circ$, que son $108^\circ$. En radianes vuelve a salir el número de antes:
+
+$$
+108^\circ = 108^\circ \cdot \frac{\pi}{180^\circ} = \frac{3\pi}{5}
+$$
+
+**(2)** El signo del giro se conserva:
+
+$$
+-200^\circ = -200^\circ \cdot \frac{\pi}{180^\circ} = -\frac{10\pi}{9}
+$$
+
+**(3)** De radianes a grados, $\pi$ se cancela:
+
+$$
+\frac{13\pi}{12} = \frac{13\pi}{12} \cdot \frac{180^\circ}{\pi} = 195^\circ
+$$
+
+**(4)** El ángulo 2.5 no lleva el signo de grados, así que está en radianes:
+
+$$
+2.5 = 2.5 \cdot \frac{180^\circ}{\pi} \approx 143.2^\circ
+$$
+
+En (4) no hay ningún $\pi$, y el ángulo está en radianes de todos modos. $\pi$ es un número, no el signo de los radianes.
+
+Estos ángulos salen a menudo, y conviene recordarlos:
+
+| Grados | $0^\circ$ | $30^\circ$ | $45^\circ$ | $60^\circ$ | $90^\circ$ | $180^\circ$ | $270^\circ$ | $360^\circ$ |
+|---|---|---|---|---|---|---|---|---|
+| **Radianes** | $0$ | $\frac{\pi}{6}$ | $\frac{\pi}{4}$ | $\frac{\pi}{3}$ | $\frac{\pi}{2}$ | $\pi$ | $\frac{3\pi}{2}$ | $2\pi$ |
+
+## 2. Ángulos en el plano
+
+[]{#c2-normal}**Posición normal.** Para comparar ángulos, todos se dibujan desde el mismo lugar. Un ángulo está en **posición normal** si su vértice está en el origen y su lado inicial está en el eje $x$ positivo.
+
+Entonces el lado terminal dice dónde acaba el giro: en un cuadrante, o sobre un eje, y en ese caso no está en ningún cuadrante. Si el ángulo mide $\theta$&nbsp;radianes, su lado terminal corta la circunferencia unitaria en [el punto terminal del número $\theta$](../u03_trig_numeros_reales/l11_concept_circulo_unitario.qmd#c2-recorrer).
+
+Para hallar el cuadrante, se compara el ángulo con los cuartos de vuelta:
+
+| | un cuarto | media vuelta | tres cuartos | una vuelta |
+|---|---|---|---|---|
+| en grados | $90^\circ$ | $180^\circ$ | $270^\circ$ | $360^\circ$ |
+| en radianes | $\frac{\pi}{2} \approx 1.571$ | $\pi \approx 3.142$ | $\frac{3\pi}{2} \approx 4.712$ | $2\pi \approx 6.283$ |
+
+Si el ángulo es negativo, los cuartos se cuentan en el sentido de las manecillas: el primero que se recorre es el cuadrante IV.
+
+![Cuatro ángulos en posición normal.](assets/l17_normal.svg){#fig-l17-normal .figura-alta width="100%" fig-alt="Cuatro planos con ejes, numerados del 1 al 4, cada uno con un ángulo en posición normal: el lado inicial negro en el eje x positivo, el lado terminal azul y el giro rojo con flecha. En el 1, de 250 grados, el lado terminal está en el cuadrante tres. En el 2, de menos pi octavos, está en el cuadrante cuatro, cerca del eje x. En el 3, de 1.8, está en el cuadrante dos, cerca del eje y. En el 4, de menos 270 grados, el giro va en el sentido de las manecillas y el lado terminal cae sobre el eje y positivo."}
+
+**(1)** $250^\circ$ está entre $180^\circ$ y $270^\circ$: cuadrante III.
+
+**(2)** $-\frac{\pi}{8}$ es negativo y no llega a un cuarto de vuelta: cuadrante IV.
+
+**(3)** $1.8$ está en radianes, entre $1.571$ y $3.142$: cuadrante II.
+
+**(4)** $-270^\circ$ son tres cuartos de vuelta en el sentido de las manecillas. El lado terminal cae en el eje $y$ positivo, y no está en ningún cuadrante.
+
+### Ángulos coterminales {#c2-coterminal}
+
+Después de una vuelta entera, el rayo está otra vez donde estaba. Así que sumar o restar vueltas enteras no cambia el lado terminal.
+
+::: {.callout-note title="Ángulos coterminales"}
+Dos ángulos son **coterminales** si en posición normal tienen el mismo lado terminal. Los coterminales con $\theta$ son, con $k$ entero,
+
+$$
+\theta + 360^\circ k \quad \text{en grados}, \qquad\qquad \theta + 2\pi k \quad \text{en radianes}
+$$
+:::
+
+Dos ángulos coterminales pueden ser giros distintos que terminan en el mismo lugar. Con $k = 0$ sale el mismo ángulo: cada uno es coterminal consigo mismo.
+
+**(1)** A partir de $140^\circ$, con una y dos vueltas más, y con una y dos menos:
+
+$$
+\begin{aligned}
+140^\circ + 360^\circ &= 500^\circ \\
+140^\circ + 2 \cdot 360^\circ &= 860^\circ \\
+140^\circ - 360^\circ &= -220^\circ \\
+140^\circ - 2 \cdot 360^\circ &= -580^\circ
+\end{aligned}
+$$
+
+![Tres ángulos coterminales: $140^\circ$, $500^\circ$ y $-220^\circ$.](assets/l17_coterminales.svg){#fig-l17-coterminales width="100%" fig-alt="Tres planos con ejes y el mismo lado terminal azul, en el cuadrante dos. En el primero, el giro rojo es de 140 grados. En el segundo es de 500 grados, una espiral que da una vuelta entera antes de llegar. En el tercero es de menos 220 grados, y llega en el sentido de las manecillas."}
+
+El lado terminal es el mismo en los tres. Lo que cambia es la flecha.
+
+**(2)** El carrusel gira $\frac{3\pi}{5}$ en 6&nbsp;segundos. A los 26 y a los 46&nbsp;segundos las niñas están donde estaban a los 6, porque han dado una y dos vueltas más:
+
+$$
+\begin{aligned}
+\frac{3\pi}{5} + 2\pi &= \frac{13\pi}{5} \\[6pt]
+\frac{3\pi}{5} + 2 \cdot 2\pi &= \frac{23\pi}{5}
+\end{aligned}
+$$
+
+Con una vuelta menos sale un giro en el sentido de las manecillas que termina en el mismo lugar:
+
+$$
+\frac{3\pi}{5} - 2\pi = -\frac{7\pi}{5}
+$$
+
+**¿Son coterminales?** Para decidirlo, se restan los dos ángulos y la diferencia se divide entre una vuelta. Son coterminales si sale un número entero, y no lo son si no sale entero.
+
+**(3)** $-70^\circ$ y $650^\circ$: la diferencia es $650^\circ - (-70^\circ) = 720^\circ$, y $\frac{720^\circ}{360^\circ} = 2$&nbsp;vueltas. Son coterminales.
+
+**(4)** $35^\circ$ y $215^\circ$: la diferencia es $215^\circ - 35^\circ = 180^\circ$, y $\frac{180^\circ}{360^\circ} = \frac{1}{2}$&nbsp;vuelta. No son coterminales: los lados terminales son opuestos.
+
+### El de la primera vuelta {#c2-una-vuelta}
+
+De todos los ángulos coterminales con uno dado, hay exactamente uno en la primera vuelta, es decir, en $[0^\circ, 360^\circ)$ o, en radianes, en $[0, 2\pi)$. La razón es la misma que con [los números de la L11](../u03_trig_numeros_reales/l11_concept_circulo_unitario.qmd#c2-vueltas): en menos de una vuelta no se repite ningún lugar. Se halla así:
+
+1. Divide el ángulo entre una vuelta, en su misma unidad.
+2. Busca el mayor número entero que no pasa de ese cociente. Si es positivo, resta esas vueltas. Si es negativo, suma ese número de vueltas sin el signo menos: con $-2$, se suman 2. Si es 0, el ángulo ya está en la primera vuelta.
+3. Di en qué cuadrante está, o en qué eje.
+
+**Cuatro ejemplos.** En cada uno, el cociente, las vueltas y el cuadrante.
+
+**(1)** $1000^\circ$. El cociente es $\frac{1000^\circ}{360^\circ} \approx 2.778$, y se restan 2&nbsp;vueltas:
+
+$$
+1000^\circ - 2 \cdot 360^\circ = 280^\circ
+$$
+
+Está en el cuadrante IV.
+
+**(2)** $-500^\circ$. El cociente es $\frac{-500^\circ}{360^\circ} \approx -1.389$. El mayor entero que no pasa de él es $-2$ (no es $-1$, que sí pasa de él: $-1 > -1.389$), y se suman 2&nbsp;vueltas:
+
+$$
+-500^\circ + 2 \cdot 360^\circ = 220^\circ
+$$
+
+Está en el cuadrante III. En $500^\circ$ cabe una sola vuelta entera, pero sumar una no basta: daría $-140^\circ$, todavía negativo.
+
+::: {.callout-tip title="Con un ángulo negativo, una vuelta más"}
+Si el ángulo es negativo, se suma una vuelta más que las enteras que caben en él. La excepción es un número entero de vueltas: entonces bastan esas, y queda 0.
+:::
+
+**(3)** $\frac{37\pi}{5}$. Está en radianes, y una vuelta es $2\pi = \frac{10\pi}{5}$. El cociente es $\frac{37}{10} = 3.7$, y se restan 3&nbsp;vueltas:
+
+$$
+\frac{37\pi}{5} - 3 \cdot \frac{10\pi}{5} = \frac{7\pi}{5}
+$$
+
+Está entre $\pi = \frac{5\pi}{5}$ y $\frac{3\pi}{2} = \frac{7.5\pi}{5}$: cuadrante III.
+
+**(4)** $-9$. No lleva el signo de grados: está en radianes, y una vuelta es $2\pi$, no 360. El cociente es $\frac{-9}{2\pi} \approx -1.432$, y se suman 2&nbsp;vueltas. $\pi$ se queda hasta el último paso:
+
+$$
+-9 + 2 \cdot 2\pi = 4\pi - 9 \approx 3.566
+$$
+
+Está entre $3.142$ y $4.712$: cuadrante III.
+
+## 3. Arcos y sectores
+
+[]{#c3-arco}**Longitud de arco.** Un **ángulo central** tiene el vértice en el centro de la circunferencia. Su medida en radianes dice cuántos radios mide su arco. Para hallar el arco, entonces, se toman esos radios: de $\theta = \frac{s}{r}$ sale
+
+$$
+s = r\theta
+$$
+
+con $\theta$ en radianes y $0 < \theta \leq 2\pi$. Aquí $s$ es la **longitud de arco** y $r$ es el radio, que en [la laguna de la L11](../u03_trig_numeros_reales/l11_concept_circulo_unitario.qmd#c5-laguna) era $R$. La misma ecuación da el ángulo o el radio:
+
+$$
+\theta = \frac{s}{r} \qquad\qquad r = \frac{s}{\theta}
+$$
+
+Si un punto gira más de una vuelta, $r\theta$ es la distancia que recorre. También es lo que avanza una rueda que no resbala: apoya su borde en el suelo, así que en cada vuelta avanza $2\pi r$, y al girar $\theta$&nbsp;radianes, $r\theta$. En una distancia, $\theta$ es cuánto se gira, sin el signo del giro.
+
+::: {.callout-important title="Antes de usar la fórmula"}
+El ángulo tiene que estar en radianes, y las longitudes, en una misma unidad.
+:::
+
+**(1) El carrusel.** Los dos arcos salen ahora en un paso. En metros, el de la niña de adentro es
+
+$$
+s = r\theta = 2 \cdot \frac{3\pi}{5} = \frac{6\pi}{5} \approx 3.770
+$$
+
+y el de la niña de afuera,
+
+$$
+s = r\theta = 5 \cdot \frac{3\pi}{5} = 3\pi \approx 9.425
+$$
+
+A los 26&nbsp;segundos ha girado $\frac{13\pi}{5}$, y la niña de afuera ha recorrido
+
+$$
+s = r\theta = 5 \cdot \frac{13\pi}{5} = 13\pi \approx 40.84
+$$
+
+metros. Está en el mismo lugar que a los 6&nbsp;segundos, pero no ha recorrido la misma distancia.
+
+**(2) Falta el ángulo.** Una curva de una carretera es un arco de 45&nbsp;m de largo y 60&nbsp;m de radio. Su ángulo central, en radianes, es
+
+$$
+\theta = \frac{s}{r} = \frac{45}{60} = 0.75
+$$
+
+En grados,
+
+$$
+0.75 \cdot \frac{180^\circ}{\pi} \approx 42.97^\circ
+$$
+
+**(3) Falta el radio.** Otra curva mide 90&nbsp;m y su ángulo central es de $50^\circ$. Primero, el ángulo en radianes:
+
+$$
+50^\circ = 50^\circ \cdot \frac{\pi}{180^\circ} = \frac{5\pi}{18}
+$$
+
+Después, el radio, en metros:
+
+$$
+r = \frac{s}{\theta} = 90 \div \frac{5\pi}{18} = 90 \cdot \frac{18}{5\pi} = \frac{324}{\pi} \approx 103.1
+$$
+
+**(4) Una rueda.** La rueda de una carretilla tiene 0.2&nbsp;m de radio y da 30&nbsp;vueltas sin resbalar. Gira $30 \cdot 2\pi = 60\pi$&nbsp;radianes, y la carretilla avanza, en metros,
+
+$$
+s = r\theta = 0.2 \cdot 60\pi = 12\pi \approx 37.70
+$$
+
+### Área de un sector circular {#c3-sector}
+
+Un **sector circular** es la parte del círculo entre dos radios y su arco, como una porción de pizza. Es la misma parte del círculo que su ángulo es de la vuelta: $\frac{\theta}{2\pi}$. El círculo entero tiene área $\pi r^2$, así que
+
+$$
+A = \frac{\theta}{2\pi} \cdot \pi r^2 = \frac{1}{2}r^2\theta
+$$
+
+con $\theta$ en radianes y $0 < \theta \leq 2\pi$.
+
+![El arco y el sector de un mismo ángulo central.](assets/l17_arco_sector.svg){#fig-l17-arco-sector width="100%" fig-alt="Dos circunferencias iguales, cada una con dos radios, de longitud r, que forman un ángulo central theta. En la de la izquierda, el arco entre los dos radios es rojo y grueso, y dice s igual a r por theta. En la de la derecha, la porción entre los dos radios está rellena de rojo claro, y dice A igual a un medio de r al cuadrado por theta."}
+
+A la izquierda se mide un borde, que es una longitud. A la derecha, lo que hay dentro, que es un área.
+
+En el área, el radio cuenta dos veces, y el ángulo, una. Con el mismo ángulo, si el radio se multiplica por un número positivo $n$, el arco se multiplica por $n$ y el área por $n^2$:
+
+$$
+(nr)\theta = n \cdot r\theta \qquad\qquad \frac{1}{2}(nr)^2\theta = n^2 \cdot \frac{1}{2}r^2\theta
+$$
+
+Y si lo que falta es el ángulo o el radio, se despeja:
+
+$$
+\theta = \frac{2A}{r^2} \qquad\qquad r = \sqrt{\frac{2A}{\theta}}
+$$
+
+**(1) ¿Qué porción es más grande?** Una pizza de 12&nbsp;pulgadas de diámetro se corta en 6 porciones iguales, y una de 16&nbsp;pulgadas, en 8. Los radios son 6 y 8&nbsp;pulgadas. Los ángulos de una porción son $\frac{2\pi}{6} = \frac{\pi}{3}$ y $\frac{2\pi}{8} = \frac{\pi}{4}$. En pulgadas cuadradas, el área de una porción de la primera es
+
+$$
+A = \frac{1}{2}r^2\theta = \frac{1}{2} \cdot 6^2 \cdot \frac{\pi}{3} = 6\pi \approx 18.85
+$$
+
+y la de una porción de la segunda,
+
+$$
+A = \frac{1}{2}r^2\theta = \frac{1}{2} \cdot 8^2 \cdot \frac{\pi}{4} = 8\pi \approx 25.13
+$$
+
+Es más grande la de la segunda, aunque su ángulo es menor.
+
+**(2) Falta el radio.** Un sector tiene un área de 30&nbsp;metros cuadrados y un ángulo central de 1.2&nbsp;radianes. Su radio, en metros, es
+
+$$
+r = \sqrt{\frac{2A}{\theta}} = \sqrt{\frac{2 \cdot 30}{1.2}} = \sqrt{50} = 5\sqrt{2} \approx 7.071
+$$
+
+**(3) Falta el ángulo.** Un sector tiene un área de 70&nbsp;centímetros cuadrados y un radio de 10&nbsp;cm. Su ángulo central, en radianes, es
+
+$$
+\theta = \frac{2A}{r^2} = \frac{2 \cdot 70}{10^2} = 1.4
+$$
+
+En grados,
+
+$$
+1.4 \cdot \frac{180^\circ}{\pi} \approx 80.21^\circ
+$$
+
+## 4. Dar vueltas con prisa
+
+[]{#c4-velocidades}**Dos maneras de decir qué tan rápido.** De un punto que da vueltas siempre igual de rápido se pueden preguntar dos cosas: cuánto gira en cada segundo, o qué distancia recorre en cada segundo.
+
+::: {.callout-note title="Velocidad angular y velocidad lineal"}
+Un punto gira $\theta$&nbsp;radianes, contados sin el signo del giro, y recorre la distancia $s$ en el tiempo $t$.
+
+- Su **velocidad angular** es lo que gira por unidad de tiempo, en radianes por segundo o por minuto.
+- Su **velocidad lineal** es la distancia que recorre por unidad de tiempo, en metros por segundo o en otra unidad de longitud por unidad de tiempo.
+
+$$
+\omega = \frac{\theta}{t} \qquad\qquad v = \frac{s}{t}
+$$
+:::
+
+$\omega$ es la letra griega omega. Las dos velocidades son positivas: dicen qué tan rápido va, no hacia qué lado.
+
+La velocidad de una máquina se da a menudo en **revoluciones por minuto** (rpm), que son vueltas en un minuto. Cada vuelta son $2\pi$&nbsp;radianes.
+
+**Un molino de viento.** Cada aspa mide 50&nbsp;m, del centro a la punta, y el molino gira a 15&nbsp;rpm. En un minuto gira $15 \cdot 2\pi = 30\pi$&nbsp;radianes, y la punta recorre $50 \cdot 30\pi = 1500\pi$&nbsp;metros. Un minuto son 60&nbsp;segundos. La velocidad angular, en rad/s, es
+
+$$
+\omega = \frac{\theta}{t} = \frac{30\pi}{60} = \frac{\pi}{2}
+$$
+
+y la velocidad lineal de la punta, en m/s,
+
+$$
+v = \frac{s}{t} = \frac{1500\pi}{60} = 25\pi \approx 78.54
+$$
+
+Para decir la velocidad lineal en kilómetros por hora: en una hora hay 3600&nbsp;segundos, y un kilómetro son 1000&nbsp;metros, así que 1&nbsp;m/s son 3.6&nbsp;km/h. La punta va a
+
+$$
+25\pi \cdot 3.6 = 90\pi \approx 282.7
+$$
+
+kilómetros por hora. El molino parece girar despacio, un cuarto de vuelta cada segundo, y su punta va a más de 280&nbsp;km/h.
+
+### El carrusel: la respuesta {#c4-relacion}
+
+Las dos velocidades están unidas por $s = r\theta$. En $v = \frac{s}{t}$, se escribe $r\theta$ en lugar de $s$:
+
+$$
+v = \frac{r\theta}{t} = r \cdot \frac{\theta}{t}
+$$
+
+Y $\frac{\theta}{t}$ es $\omega$. Así, con $\omega$ en radianes por unidad de tiempo,
+
+$$
+v = r\omega
+$$
+
+En una plataforma que gira, todos los que van en ella dan la vuelta en el mismo tiempo, así que tienen la misma $\omega$. Pero quien está al doble de distancia del centro va al doble de velocidad.
+
+**(1) El carrusel.** Da una vuelta cada 20&nbsp;segundos:
+
+$$
+\omega = \frac{\theta}{t} = \frac{2\pi}{20} = \frac{\pi}{10}
+$$
+
+Son $\frac{\pi}{10}$&nbsp;rad/s para las dos niñas. En metros por segundo, la velocidad lineal de la niña de adentro es
+
+$$
+v = r\omega = 2 \cdot \frac{\pi}{10} = \frac{\pi}{5} \approx 0.6283
+$$
+
+y la de la niña de afuera,
+
+$$
+v = r\omega = 5 \cdot \frac{\pi}{10} = \frac{\pi}{2} \approx 1.571
+$$
+
+Esa es la respuesta de la segunda pregunta. Las dos giran igual de rápido, y la de afuera recorre más metros en cada segundo.
+
+**(2) Al revés.** ¿A qué distancia del centro se va a 1&nbsp;m/s? En metros,
+
+$$
+r = \frac{v}{\omega} = 1 \div \frac{\pi}{10} = \frac{10}{\pi} \approx 3.183
+$$
+
+**(3) Una correa transportadora.** Un rodillo de 0.15&nbsp;m de radio mueve una correa que no resbala, a 0.6&nbsp;m/s. El borde del rodillo va a la misma velocidad que la correa, así que la velocidad angular del rodillo, en rad/s, es
+
+$$
+\omega = \frac{v}{r} = \frac{0.6}{0.15} = 4
+$$
+
+En un minuto gira $60 \cdot 4 = 240$&nbsp;radianes. Cada vuelta son $2\pi$:
+
+$$
+\frac{240}{2\pi} \approx 38.20
+$$
+
+El rodillo gira a unas 38.20&nbsp;rpm.
+
+**El número de la L16.** La altura de [un punto que da vueltas](../u03_trig_numeros_reales/l16_concept_movimiento_armonico.qmd#c1-vuelta) era $y = a\operatorname{sen} kt$. Allí $k$ era lo que crecía el número del punto en cada unidad de tiempo. Ahora tiene nombre: es la velocidad angular del punto, $\omega$.
+
+## Para leer después {#leer-despues}
+
+### ¿Y si el ángulo se queda en grados?
+
+También se puede. Si $g$ es el número de grados del ángulo central, la parte de la vuelta es $\frac{g}{360}$. Con esa parte de la circunferencia y del círculo,
+
+$$
+\begin{aligned}
+s &= \frac{g}{360} \cdot 2\pi r = \frac{\pi r g}{180} \\[6pt]
+A &= \frac{g}{360} \cdot \pi r^2 = \frac{\pi r^2 g}{360}
+\end{aligned}
+$$
+
+Para la niña de afuera, $g = 108$ y $r = 5$. Su arco, en metros, es el mismo con los grados y con los radianes:
+
+$$
+\frac{\pi \cdot 5 \cdot 108}{180} = 5 \cdot \frac{3\pi}{5} = 3\pi
+$$
+
+Y también el área del sector, en metros cuadrados:
+
+$$
+\frac{\pi \cdot 5^2 \cdot 108}{360} = \frac{1}{2} \cdot 5^2 \cdot \frac{3\pi}{5} = \frac{15\pi}{2}
+$$
+
+Las fórmulas con grados son correctas, y más largas: llevan la conversión dentro. En $\frac{\pi r g}{180}$ está $r$ por $g \cdot \frac{\pi}{180}$, que es el ángulo en radianes.
+
+Con cualquier otra unidad quedaría un número así delante de $r$ por el ángulo. El radián es la que deja $s = r\theta$, porque se definió para eso. Por eso se usa de aquí al cálculo.
+
+## Errores comunes {#errores-comunes}
+
+- **Poner los grados en $s = r\theta$.** El carrusel gira $108^\circ$, y con $r = 5$ la fórmula daría 540&nbsp;metros: la niña de afuera habría recorrido medio kilómetro en seis segundos. Con $\theta = \frac{3\pi}{5}$ salen los 9.425&nbsp;metros correctos.
+
+- **Poner el factor al revés.** Multiplicar 108 por $\frac{180}{\pi}$ da unos 6188, y lo correcto es $\frac{3\pi}{5} \approx 1.885$. Se nota enseguida: un giro de menos de media vuelta no puede pasar de $\pi$&nbsp;radianes.
+
+- **Tomar el diámetro por el radio.** La segunda pizza tiene 16&nbsp;pulgadas de diámetro. Con 16 en lugar del radio, el área de la porción daría $32\pi$&nbsp;pulgadas cuadradas. Con el radio, 8, es $8\pi$. El error la hace 4 veces más grande, porque el radio cuenta dos veces.
+
+- **Tomar las rpm por $\omega$.** El molino gira a 15&nbsp;rpm. Con 15 como velocidad angular, la punta recorrería $50 \cdot 15 = 750$&nbsp;metros en un minuto. Lo correcto es $1500\pi \approx 4712$&nbsp;metros: cada vuelta son $2\pi$&nbsp;radianes, no 1.
+
+## Pregunta frecuente {#pregunta-frecuente}
+
+**¿Qué hacen los dos modos de la calculadora?** La [L12](../u03_trig_numeros_reales/l12_concept_funciones_trig_reales.qmd#c3-calculadora) pidió el modo de radianes y dejó el nombre para después. Ya se puede explicar:
+
+- en **modo de radianes,** la calculadora lee el número que escribes como radianes, que es el número $t$ de la L12;
+- en **modo de grados,** lo lee como grados, es decir, primero lo multiplica por $\frac{\pi}{180}$.
+
+La tecla es la misma; el ángulo, no. Con 90 en la pantalla, la tecla del seno da
+
+$$
+\begin{aligned}
+\text{en modo de grados:} \quad \operatorname{sen} 90^\circ &= 1 \\
+\text{en modo de radianes:} \quad \operatorname{sen} 90 &\approx 0.8940
+\end{aligned}
+$$
+
+El segundo es el seno de 90&nbsp;radianes, que son más de 14&nbsp;vueltas. Antes de cada cálculo, pregúntate dos cosas: ¿en qué unidad está mi ángulo, y en qué modo está la calculadora?
+
+## Ejercicios
+
+- En la [página de ejercicios](l17_exercises_medida_angular.qmd):
+    - [Medir un giro](l17_exercises_medida_angular.qmd#sec-medir) (Ejercicios 1 a 4): conversiones, qué ángulo abre más, y la hora como ángulo.
+    - [Posición normal y ángulos coterminales](l17_exercises_medida_angular.qmd#sec-posicion) (Ejercicios 5 a 8): la primera vuelta, parejas de ángulos, una perilla, y opuestos, dobles y mitades.
+    - [Arcos y sectores](l17_exercises_medida_angular.qmd#sec-arcos) (Ejercicios 9 a 11): un arco y su sector, el dato que falta, y un jardín con la verja contada.
+    - [Velocidades](l17_exercises_medida_angular.qmd#sec-velocidades) (Ejercicios 12 a 14): de las vueltas a las velocidades, una lavadora, y dos poleas con una correa.
+    - [Juicio](l17_exercises_medida_angular.qmd#sec-juicio) (Ejercicios 15 y 16): unas gomas nuevas, y ocho afirmaciones.
+    - [Casos especiales y errores comunes](l17_exercises_medida_angular.qmd#sec-casos).
+- **Ejercicios del texto:** sección 6.1, impares 1-73.
+
+## Resumen
+
+| Idea | Fórmula | Cuidado |
+|---|---|---|
+| medida en radianes | $\theta = \dfrac{s}{r}$ | con el signo del giro |
+| de grados a radianes | por $\frac{\pi}{180^\circ}$ | el signo de grados se cancela |
+| de radianes a grados | por $\frac{180^\circ}{\pi}$ | el signo de grados queda |
+| ángulos coterminales | $\theta + 360^\circ k$ o $\theta + 2\pi k$, con $k$ entero | vueltas enteras |
+| longitud de arco | $s = r\theta$ | $\theta$ en radianes |
+| área de un sector | $A = \frac{1}{2}r^2\theta$ | $\theta$ en radianes |
+| velocidad angular | $\omega = \dfrac{\theta}{t}$ | cada vuelta, $2\pi$; $\theta$ sin el signo del giro |
+| velocidad lineal | $v = \dfrac{s}{t} = r\omega$ | una sola unidad de longitud |
+
+## Ideas clave
+
+- La medida de un ángulo en radianes es el arco recorrido entre el radio, con el signo del giro, y no depende de la circunferencia que se use. Media vuelta es $180^\circ = \pi$&nbsp;radianes: de grados a radianes se multiplica por $\frac{\pi}{180^\circ}$, y de radianes a grados, por $\frac{180^\circ}{\pi}$.
+- Dos ángulos en posición normal son coterminales si tienen el mismo lado terminal: su diferencia es un número entero de vueltas, de $360^\circ$ o de $2\pi$. En la primera vuelta hay exactamente uno coterminal con cada ángulo.
+- Con el ángulo central en radianes, y solo así, la longitud de un arco es $s = r\theta$ y el área de un sector es $A = \frac{1}{2}r^2\theta$. Las dos dicen qué parte de la vuelta se toma: una, de la circunferencia; la otra, del círculo.
+- La velocidad angular dice cuántos radianes se giran por unidad de tiempo, $\omega = \frac{\theta}{t}$, y la velocidad lineal, qué distancia se recorre, $v = \frac{s}{t}$. Aquí $\theta$ es cuánto se gira, sin el signo del giro. Cada vuelta son $2\pi$&nbsp;radianes, y $v = r\omega$.
+- El ángulo no dice el tamaño: con el mismo ángulo central, si el radio se multiplica por un número, el arco se multiplica por ese número, y el área del sector, por su cuadrado. En algo rígido que gira, todos los puntos que dan vueltas tienen la misma velocidad angular; por eso va más rápido el que está más lejos del centro.
+
+## Lecturas adicionales
+
+- **Texto del curso:** Stewart, Redlin y Watson, *Precálculo*, sexta edición, sección 6.1 (medida de un ángulo).
