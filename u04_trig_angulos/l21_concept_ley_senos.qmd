@@ -1,0 +1,534 @@
+---
+title: "Ley de senos"
+unit: "D"
+lesson: 21
+type: concept
+tags: [ley de senos, ángulo opuesto, lado opuesto, altura, resolver un triángulo, caso ambiguo, ángulo obtuso]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Objetivos de aprendizaje
+
+Al terminar esta lección podrás:
+
+- **Explicar** (a) por qué la ley de senos vale en todo triángulo, con una altura vista desde dos ángulos; (b) qué dice de los lados y los ángulos, y con qué datos se puede empezar con ella. *(Comprender)*
+- **Resolver** un triángulo con dos ángulos y un lado: (a) el lado entre los dos ángulos; (b) un lado opuesto a uno de ellos. *(Aplicar)*
+- **Analizar** los datos cuando son dos lados y el ángulo opuesto a uno de ellos: (a) decidir cuántos triángulos hay; (b) resolver cada uno. *(Analizar)*
+- **Hallar,** en una situación, una longitud que no se midió (a) con un triángulo; (b) con dos triángulos que comparten un lado. *(Aplicar)*
+- **Juzgar** (a) afirmaciones sobre triángulos y la ley de senos; (b) si los datos de una situación dejan un solo triángulo, y qué otro dato o criterio decide. *(Evaluar)*
+
+> **Dónde encaja:** La [L20](l20_concept_inversas_triangulo_rectangulo.qmd) halló ángulos de triángulos rectángulos, y vio que
+> entre $0^\circ$ y $180^\circ$ dos ángulos pueden tener el mismo seno. Aquí el triángulo es cualquiera, y esos dos ángulos vuelven en la sección 3.
+
+> **Práctica:** [Ejercicios resueltos](l21_exercises_ley_senos.qmd)
+
+> **En clase y después.** La clase recorre Por qué importa y las secciones de la 1 a la 3. Lo
+> marcado **Para leer después** amplía la lección. Los errores comunes, la pregunta frecuente y los
+> ejercicios son para repasar.
+
+## Por qué importa {#por-que-importa}
+
+En una playa recta hay dos torres de salvavidas, a 900&nbsp;m una de la otra. Desde las dos se ve un kayak en el mar. Cada salvavidas mide el ángulo entre la playa, hacia la otra torre, y su línea hasta el kayak. En la torre 1 es de $38^\circ$. En la torre 2 es de $74^\circ$.
+
+![La playa, las dos torres y el kayak, vistos desde arriba.](assets/l21_kayak.svg){#fig-l21-kayak width="100%" fig-alt="La playa, vista desde arriba, es una línea negra horizontal con dos puntos: la torre 1 a la izquierda y la torre 2 a la derecha, a 900 metros. Más arriba, en el mar, otro punto es el kayak. Una línea une cada torre con el kayak, y cada línea lleva un signo de interrogación. El ángulo entre la playa y la línea es de 38 grados en la torre 1 y de 74 grados en la torre 2."}
+
+¿A qué distancia está el kayak de cada torre?
+
+La L18 resolvió [triángulos con un ángulo recto](l18_concept_trig_triangulo_rectangulo.qmd#c3-hipotenusa). En el triángulo de las torres y el kayak no hay ninguno.
+
+Otro día, la torre 1 mide su ángulo, pero la torre 2 solo puede medir su distancia al kayak. ¿Basta eso para saber dónde está?
+
+La [sección 2](#c2-ala) responde la primera pregunta. La [sección 3](#c3-dos) responde la segunda.
+
+## 1. Un lado y el seno de su ángulo opuesto
+
+[]{#c1-altura}**Una altura, dos ángulos.** Las relaciones de la L18 necesitan un ángulo recto. Si el triángulo no lo tiene, una altura lo pone.
+
+En un triángulo $ABC$, cada lado lleva la letra minúscula de su vértice opuesto: $a$ está frente a $A$, $b$ frente a $B$ y $c$ frente a $C$. Cada ángulo lleva el nombre de su vértice. Sea $h$ la altura desde $C$ hasta la recta de $A$ y $B$.
+
+![La altura $h$ desde $C$, con $A$ agudo y con $A$ obtuso.](assets/l21_altura.svg){#fig-l21-altura width="100%" fig-alt="Dos triángulos ABC, con A abajo a la izquierda, B abajo a la derecha y C arriba. El lado a es rojo, el lado b es azul y el lado c es negro. Una línea gris de rayas, h, baja desde C en ángulo recto. En el triángulo de la izquierda, los ángulos A y B son agudos y la altura cae dentro, sobre el lado c. En el de la derecha, el ángulo A es obtuso y la altura cae fuera, a la izquierda de A, sobre la prolongación del lado c, que es una línea de rayas."}
+
+La altura se puede ver desde $A$ o desde $B$.
+
+**Desde $A$,** si es agudo, $h$ es el cateto opuesto de un triángulo rectángulo de hipotenusa $b$. Entonces $h = b\operatorname{sen} A$.
+
+- Si $A$ es obtuso, la altura cae fuera. Ese triángulo rectángulo tiene el ángulo $180^\circ - A$, que tiene el mismo seno que $A$. Así que otra vez $h = b\operatorname{sen} A$. Es lo que hizo la L19 con [el área de un triángulo](l19_concept_funciones_trig_angulos.qmd#c4-area).
+- Si $A$ es recto, la altura es el mismo lado $b$. Como el seno de $90^\circ$ es 1, también $h = b\operatorname{sen} A$.
+
+**Desde $B$** pasa lo mismo, con hipotenusa $a$: $h = a\operatorname{sen} B$.
+
+Es una sola altura, vista desde dos ángulos. Por eso
+
+$$
+b\operatorname{sen} A = a\operatorname{sen} B
+$$
+
+### La ley de senos {#c1-ley}
+
+Un ángulo de un triángulo está entre $0^\circ$ y $180^\circ$, sin llegar a ninguno de los dos, y ahí el seno no es 0. Así que la igualdad de la altura se puede dividir por $\operatorname{sen} A\operatorname{sen} B$:
+
+$$
+\begin{aligned}
+\frac{b\operatorname{sen} A}{\operatorname{sen} A\operatorname{sen} B} &= \frac{a\operatorname{sen} B}{\operatorname{sen} A\operatorname{sen} B} \\[6pt]
+\frac{b}{\operatorname{sen} B} &= \frac{a}{\operatorname{sen} A}
+\end{aligned}
+$$
+
+De la misma manera, la altura desde $A$ da $\frac{b}{\operatorname{sen} B} = \frac{c}{\operatorname{sen} C}$. Ese paso está en el [Ejercicio 3 de la página de ejercicios](l21_exercises_ley_senos.qmd#ejercicio-3-avanzado). Los tres cocientes son iguales.
+
+::: {.callout-important title="Ley de senos"}
+En todo triángulo, cada lado dividido por el seno de su ángulo opuesto da el mismo número. En un triángulo $ABC$:
+
+$$
+{\frac{a}{\operatorname{sen} A} = \frac{b}{\operatorname{sen} B} = \frac{c}{\operatorname{sen} C}}
+$$
+
+O, al revés:
+
+$$
+{\frac{\operatorname{sen} A}{a} = \frac{\operatorname{sen} B}{b} = \frac{\operatorname{sen} C}{c}}
+$$
+:::
+
+Las dos formas dicen lo mismo. Conviene tener arriba lo que se busca: los lados, si buscas un lado; los senos, si buscas un ángulo.
+
+Aquí está la ley en dos triángulos cuyos lados ya se conocen sin ella.
+
+**(1) Un triángulo rectángulo.** Sus lados miden $a = 7$, $b = 24$ y $c = 25$&nbsp;cm, con el ángulo recto en $C$. Entonces $\operatorname{sen} A = \frac{7}{25}$, $\operatorname{sen} B = \frac{24}{25}$ y $\operatorname{sen} C = 1$. Los tres cocientes son
+
+$$
+\begin{aligned}
+\frac{7}{\frac{7}{25}} &= 25 \\[14pt]
+\frac{24}{\frac{24}{25}} &= 25 \\[14pt]
+\frac{25}{1} &= 25
+\end{aligned}
+$$
+
+**(2) Un triángulo con dos ángulos iguales.** La L18 partió [un triángulo equilátero en dos mitades](l18_concept_trig_triangulo_rectangulo.qmd#c2-especiales). Si el equilátero tiene lados de 6&nbsp;cm, las dos mitades también se pueden juntar por su cateto corto. Sale un triángulo con $A = 120^\circ$, $B = 30^\circ$ y $C = 30^\circ$. Sus lados miden $b = 6$, $c = 6$ y $a = 6\sqrt{3}$&nbsp;cm.
+
+Aquí $\operatorname{sen} A = \frac{\sqrt{3}}{2}$, y los otros dos senos son $\frac{1}{2}$. El cociente de $a$ y el de $b$, que es también el de $c$, son
+
+$$
+\begin{aligned}
+\frac{6\sqrt{3}}{\frac{\sqrt{3}}{2}} &= 12 \\[14pt]
+\frac{6}{\frac{1}{2}} &= 12
+\end{aligned}
+$$
+
+En este triángulo $A$ es 4 veces $B$, pero $a$ es solo $\sqrt{3}$ veces $b$. El seno de $A$ también es $\sqrt{3}$ veces el de $B$. Los lados son proporcionales a los senos de sus ángulos opuestos, no a los ángulos.
+
+### ¿Con qué datos se empieza? {#c1-casos}
+
+Cuando los datos son lados y ángulos, la ley se usa con dos de sus cocientes, es decir, con cuatro números. Para hallar uno hay que conocer los otros tres. Y entre esos tres siempre hay **un lado con su ángulo opuesto**.
+
+Los casos se nombran con las letras de sus datos. En esos nombres, la A es "ángulo" y la L es "lado".
+
+| Los datos | El nombre | ¿Hay un lado con su ángulo opuesto? | ¿Sirve para empezar? |
+|---|---|---|---|
+| dos ángulos y el lado entre ellos | ALA (ángulo, lado, ángulo) | sí, al hallar el tercer ángulo | sí |
+| dos ángulos y otro lado | LAA (lado, ángulo, ángulo) | sí | sí |
+| dos lados y el ángulo opuesto a uno de ellos | LLA (lado, lado, ángulo) | sí | sí, pero puede haber más de un triángulo: [sección 3](#c3-dos) |
+| dos lados y el ángulo entre ellos | LAL (lado, ángulo, lado) | no | en general, no |
+| tres lados | LLL (lado, lado, lado) | no | en general, no |
+
+"En general", porque hay excepciones:
+
+- Si los dos lados de LAL son iguales, los otros dos ángulos también lo son. La suma de los ángulos los da, y entonces la ley puede empezar.
+- Si los tres lados de LLL son iguales, cada ángulo mide $60^\circ$, sin ninguna ley.
+
+Las dos últimas filas son para la ley de cosenos, en la próxima lección.
+
+**¿Y con tres ángulos, sin ningún lado?** No se decide el tamaño. Si $a$, $b$ y $c$ cumplen la ley con esos ángulos, también la cumplen los tres multiplicados por un mismo número positivo. Esos triángulos son *semejantes*, como [los triángulos rectángulos de la L18](l18_concept_trig_triangulo_rectangulo.qmd#c1-semejantes) que tienen los mismos ángulos.
+
+## 2. Dos ángulos y un lado
+
+[]{#c2-ala}**El lado entre los dos ángulos.** En el primer día del kayak se conocen dos ángulos y el lado entre ellos. El ángulo opuesto a ese lado no está entre los datos. Pero los tres ángulos suman $180^\circ$, y con eso se halla.
+
+Con dos ángulos y un lado, los pasos son:
+
+1. Haz un dibujo, con cada lado frente a la letra de su ángulo opuesto.
+2. Halla el tercer ángulo: lo que falta para $180^\circ$.
+3. Para cada lado que falta, iguala su cociente con el del lado conocido. Lo que se busca va arriba.
+4. Comprueba que el lado más largo está frente al ángulo más grande.
+
+Si el lado conocido es $b$ y se busca $a$, el tercer paso es
+
+$$
+\begin{aligned}
+\frac{a}{\operatorname{sen} A} &= \frac{b}{\operatorname{sen} B} \\[6pt]
+a &= \frac{b\operatorname{sen} A}{\operatorname{sen} B}
+\end{aligned}
+$$
+
+**El kayak, el primer día.** Pon la torre 1 en $A$, la torre 2 en $C$ y el kayak en $B$. Entonces $A = 38^\circ$, $C = 74^\circ$ y $b = 900$&nbsp;m, porque la playa entre las torres está frente al kayak.
+
+El tercer ángulo es
+
+$$
+B = 180^\circ - 38^\circ - 74^\circ = 68^\circ
+$$
+
+Se busca $a$, la distancia desde la torre 2, y $c$, la distancia desde la torre 1. Los resultados de la calculadora se redondean; aquí, a 4 cifras significativas.
+
+$$
+\begin{aligned}
+\frac{a}{\operatorname{sen} 38^\circ} &= \frac{900}{\operatorname{sen} 68^\circ} \\[6pt]
+a &= \frac{900\operatorname{sen} 38^\circ}{\operatorname{sen} 68^\circ} \approx 597.6
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{c}{\operatorname{sen} 74^\circ} &= \frac{900}{\operatorname{sen} 68^\circ} \\[6pt]
+c &= \frac{900\operatorname{sen} 74^\circ}{\operatorname{sen} 68^\circ} \approx 933.1
+\end{aligned}
+$$
+
+El kayak está a unos 597.6&nbsp;m de la torre 2 y a unos 933.1&nbsp;m de la torre 1. La comprobación: el ángulo más grande es $C$, de $74^\circ$, y el lado más largo es $c$.
+
+**¿Puede haber otro triángulo con esos datos?** No. Si los dos ángulos suman menos de $180^\circ$, el tercero y los dos lados salen de los datos sin elegir nada: hay un solo triángulo. Si suman $180^\circ$ o más, no hay ninguno.
+
+### Un lado frente a uno de los ángulos {#c2-laa}
+
+Ahora el lado conocido está frente a uno de los dos ángulos conocidos. La ley puede empezar enseguida, con el lado frente al otro ángulo. Para el tercer lado hace falta antes el tercer ángulo.
+
+**(1)** $A = 45^\circ$, $B = 60^\circ$ y $a = 8$&nbsp;cm. El lado con su ángulo opuesto es $a$ con $A$. El lado $b$ sale exacto:
+
+$$
+\begin{aligned}
+\frac{b}{\operatorname{sen} 60^\circ} &= \frac{8}{\operatorname{sen} 45^\circ} \\[6pt]
+b &= \frac{8\operatorname{sen} 60^\circ}{\operatorname{sen} 45^\circ} = \frac{8 \cdot \frac{\sqrt{3}}{2}}{\frac{\sqrt{2}}{2}} = \frac{8\sqrt{3}}{\sqrt{2}} = 4\sqrt{6} \approx 9.798
+\end{aligned}
+$$
+
+El tercer ángulo, y con él el tercer lado:
+
+$$
+\begin{aligned}
+C &= 180^\circ - 45^\circ - 60^\circ = 75^\circ \\[6pt]
+c &= \frac{8\operatorname{sen} 75^\circ}{\operatorname{sen} 45^\circ} \approx 10.93
+\end{aligned}
+$$
+
+Así, $b$ mide $4\sqrt{6}$&nbsp;cm, unos 9.798&nbsp;cm, y $c$ mide unos 10.93&nbsp;cm. El lado más largo, $c$, está frente al ángulo más grande, $C$.
+
+**(2) Con un ángulo obtuso.** $A = 112^\circ$, $C = 27^\circ$ y $c = 15$&nbsp;cm.
+
+![El triángulo de (2), a escala, con sus tres datos.](assets/l21_obtuso.svg){#fig-l21-obtuso width="100%" fig-alt="Un triángulo ABC con A abajo a la izquierda, B abajo a la derecha y C arriba, más a la izquierda que A. El ángulo A es obtuso, de 112 grados, y el ángulo C es de 27 grados. El lado de abajo, negro, mide 15 centímetros. El lado azul, de A a C, lleva la letra b. El lado rojo, de B a C, lleva la letra a y es el más largo."}
+
+El lado con su ángulo opuesto es $c$ con $C$. Que $A$ sea obtuso no cambia los pasos. Su seno es [el de su ángulo de referencia](l19_concept_funciones_trig_angulos.qmd#c2-evaluar), $68^\circ$, y es positivo.
+
+$$
+\begin{aligned}
+B &= 180^\circ - 112^\circ - 27^\circ = 41^\circ \\[6pt]
+a &= \frac{15\operatorname{sen} 112^\circ}{\operatorname{sen} 27^\circ} \approx 30.63 \\[6pt]
+b &= \frac{15\operatorname{sen} 41^\circ}{\operatorname{sen} 27^\circ} \approx 21.68
+\end{aligned}
+$$
+
+El lado $a$ mide unos 30.63&nbsp;cm y el lado $b$, unos 21.68&nbsp;cm. El más largo, $a$, está frente al ángulo obtuso.
+
+### Dos triángulos que comparten un lado {#c2-pena}
+
+En el [Ejercicio 15 de la L18](l18_exercises_trig_triangulo_rectangulo.qmd#ejercicio-15-avanzado), la cima de una peña en el mar se ve desde un punto de la playa con un ángulo de elevación de $40^\circ$. Desde otro punto, 50&nbsp;m más atrás en la misma línea, se ve con uno de $25^\circ$. Allí la altura salió de dos tangentes y una ecuación. Ahora sale sin ecuación.
+
+Llama $A$ al punto más lejano, $B$ al más cercano, $C$ a la cima y $D$ al pie de la altura $h$.
+
+![Los dos triángulos de la peña, con el lado $BC$ en común.](assets/l21_pena.svg){#fig-l21-pena width="100%" fig-alt="Sobre una línea horizontal están, de izquierda a derecha, los puntos A, B y D. Entre A y B hay 50 metros. La cima, C, está encima de D, y la altura h, entre D y C, es una línea gris de rayas que forma un ángulo recto con la horizontal. Desde A, una línea sube a C con un ángulo de 25 grados. Desde B, otra línea, roja y gruesa, sube a C con un ángulo de 40 grados. El triángulo ABC tiene el interior gris claro. El triángulo BDC está a su derecha y comparte con él el lado rojo."}
+
+- El triángulo $BDC$, el de la altura, es rectángulo y tiene un ángulo de $40^\circ$. Pero no se conoce ninguno de sus lados.
+- El triángulo $ABC$ tiene un ángulo de $25^\circ$ y un lado de 50&nbsp;m, y se puede hallar otro ángulo.
+- Los dos comparten el lado $BC$. Por eso se empieza con el triángulo $ABC$.
+
+El ángulo del triángulo $ABC$ en el punto más cercano no es la elevación. Es lo que le falta a la elevación para llegar a la línea recta:
+
+$$
+180^\circ - 40^\circ = 140^\circ
+$$
+
+El ángulo de ese triángulo en la cima es
+
+$$
+180^\circ - 25^\circ - 140^\circ = 15^\circ
+$$
+
+Los 50&nbsp;m están frente al ángulo de $15^\circ$, y $BC$ está frente al de $25^\circ$:
+
+$$
+\begin{aligned}
+\frac{BC}{\operatorname{sen} 25^\circ} &= \frac{50}{\operatorname{sen} 15^\circ} \\[6pt]
+BC &= \frac{50\operatorname{sen} 25^\circ}{\operatorname{sen} 15^\circ} \approx 81.64
+\end{aligned}
+$$
+
+Ahora el triángulo de la altura tiene su hipotenusa, $BC$. El lado común pasa a él como expresión, sin redondear:
+
+$$
+h = \frac{50\operatorname{sen} 25^\circ}{\operatorname{sen} 15^\circ} \cdot \operatorname{sen} 40^\circ \approx 52.48
+$$
+
+La cima está a unos 81.64&nbsp;m del punto más cercano, y la peña mide unos 52.48&nbsp;m de alto: la misma altura que en la L18.
+
+::: {.callout-tip title="Primero, el triángulo que tiene datos suficientes"}
+Si el triángulo del lado que buscas no tiene datos suficientes, resuelve primero otro que comparta con él un lado. Ese lado pasa al segundo triángulo sin redondear.
+:::
+
+## 3. Dos lados y un ángulo opuesto
+
+[]{#c3-dos}**El kayak, otro día.** La torre 1 mide otra vez $38^\circ$. La torre 2 solo sabe que el kayak está a 620&nbsp;m de ella. Las letras son las mismas: $A = 38^\circ$, $b = 900$&nbsp;m y $a = 620$&nbsp;m. Son dos lados y el ángulo opuesto a uno de ellos, LLA.
+
+Primero hay que hallar un ángulo. Por eso la ley va con los senos arriba:
+
+$$
+\begin{aligned}
+\frac{\operatorname{sen} B}{b} &= \frac{\operatorname{sen} A}{a} \\[6pt]
+\operatorname{sen} B &= \frac{b\operatorname{sen} A}{a}
+\end{aligned}
+$$
+
+La L20 mostró que [un seno entre 0 y 1 tiene dos ángulos](l20_concept_inversas_triangulo_rectangulo.qmd#c2-seno) entre $0^\circ$ y $180^\circ$. La calculadora da el agudo, y el otro es lo que a ese le falta para $180^\circ$:
+
+$$
+\begin{aligned}
+B_1 &= \operatorname{sen}^{-1}\left(\frac{b\operatorname{sen} A}{a}\right) \\[6pt]
+B_2 &= 180^\circ - B_1
+\end{aligned}
+$$
+
+Cada uno es un **candidato**: un valor de $B$ que el seno permite. Falta ver si cabe en un triángulo con $A$. Los pasos son:
+
+1. Halla $\operatorname{sen} B$, con los senos arriba.
+2. Si sale más de 1, no hay triángulo. Si sale 1, hay un solo candidato, $90^\circ$. Si sale menos de 1, hay dos candidatos, $B_1$ y $B_2$.
+3. Súmale a cada candidato el ángulo dado. Si la suma es de $180^\circ$ o más, ese candidato queda fuera.
+4. Con cada candidato que quede, halla $C$ y después $c$.
+
+![La playa, otro día: los datos y los dos puntos que los cumplen.](assets/l21_dos.svg){#fig-l21-dos width="100%" fig-alt="La playa, vista desde arriba, es una línea negra horizontal. El tramo entre la torre 1, a la izquierda, y la torre 2, a la derecha, es azul y mide 900 metros. De la torre 1 sale un rayo hacia el mar con un ángulo de 38 grados. Un arco gris con centro en la torre 2 corta el rayo en dos puntos, B1, el más lejano de la torre 1, y B2, el más cercano a ella. Dos lados rojos, de 620 metros cada uno, unen la torre 2 con esos puntos: el de B1 es una línea continua y el de B2 es una línea de rayas."}
+
+El kayak está en el rayo que sale de la torre 1, y también en el arco de 620&nbsp;m alrededor de la torre 2. El arco corta el rayo en dos puntos.
+
+**Los dos primeros pasos.** El seno de $B$ es
+
+$$
+\operatorname{sen} B = \frac{900\operatorname{sen} 38^\circ}{620} \approx 0.8937
+$$
+
+Es menos de 1, así que hay dos candidatos:
+
+$$
+\begin{aligned}
+B_1 &= \operatorname{sen}^{-1}\left(\frac{900\operatorname{sen} 38^\circ}{620}\right) \approx 63.34^\circ \\[6pt]
+B_2 &= 180^\circ - \operatorname{sen}^{-1}\left(\frac{900\operatorname{sen} 38^\circ}{620}\right) \approx 116.7^\circ
+\end{aligned}
+$$
+
+**El tercer paso.** Sumados con $38^\circ$, dan unos $101.3^\circ$ y unos $154.7^\circ$. Ninguno llega a $180^\circ$: los dos caben, y hay dos triángulos.
+
+**El cuarto paso.** Cada $B$ tiene su $C$ y su $c$. En el primer triángulo:
+
+$$
+\begin{aligned}
+C_1 &= 180^\circ - 38^\circ - B_1 \approx 78.66^\circ \\[6pt]
+c_1 &= \frac{620\operatorname{sen} 78.66^\circ}{\operatorname{sen} 38^\circ} \approx 987.4
+\end{aligned}
+$$
+
+En el segundo, $B_2$ entra sin redondear, desde la memoria de la calculadora. De ahí sale la última cifra de $C_2$:
+
+$$
+\begin{aligned}
+C_2 &= 180^\circ - 38^\circ - B_2 \approx 25.34^\circ \\[6pt]
+c_2 &= \frac{620\operatorname{sen} 25.34^\circ}{\operatorname{sen} 38^\circ} \approx 431.0
+\end{aligned}
+$$
+
+El kayak puede estar a unos 987.4&nbsp;m de la torre 1, o a unos 431.0&nbsp;m. Las medidas están bien en los dos lugares. Con ellas solas no se sabe en cuál está.
+
+Lo decide otro dato: ¿está el kayak más cerca de la torre 1 o de la torre 2? En el primer triángulo está más cerca de la torre 2, a 620&nbsp;m. En el segundo, está más cerca de la torre 1.
+
+Por eso, cuando los datos son dos lados y el ángulo opuesto a uno de ellos, se habla del **caso ambiguo**: los mismos datos pueden ser de dos triángulos.
+
+### Uno, o ninguno {#c3-uno}
+
+Los mismos pasos no siempre dejan dos triángulos. Deja fijos $A = 30^\circ$ y $b = 12$&nbsp;cm, y cambia el largo de $a$.
+
+**(1) $a = 16$&nbsp;cm.**
+
+$$
+\begin{aligned}
+\operatorname{sen} B &= \frac{12\operatorname{sen} 30^\circ}{16} = \frac{3}{8} \\[6pt]
+B_1 &= \operatorname{sen}^{-1}\left(\frac{3}{8}\right) \approx 22.02^\circ \\[6pt]
+B_2 &= 180^\circ - \operatorname{sen}^{-1}\left(\frac{3}{8}\right) \approx 158.0^\circ
+\end{aligned}
+$$
+
+Sumado con $30^\circ$, $B_2$ da unos $188.0^\circ$, más de $180^\circ$: queda fuera. $B_1$ sí cabe. Hay un solo triángulo:
+
+$$
+\begin{aligned}
+C_1 &= 180^\circ - 30^\circ - B_1 \approx 128.0^\circ \\[6pt]
+c_1 &= \frac{16\operatorname{sen} 128.0^\circ}{\operatorname{sen} 30^\circ} \approx 25.22
+\end{aligned}
+$$
+
+El lado $c$ mide unos 25.22&nbsp;cm.
+
+**(2) $a = 5$&nbsp;cm.**
+
+$$
+\operatorname{sen} B = \frac{12\operatorname{sen} 30^\circ}{5} = \frac{6}{5}
+$$
+
+Es más de 1, y ningún ángulo tiene ese seno. No hay triángulo: el lado $a$ es demasiado corto para cerrarlo.
+
+**(3) $a = 6$&nbsp;cm.**
+
+$$
+\operatorname{sen} B = \frac{12\operatorname{sen} 30^\circ}{6} = 1
+$$
+
+El único candidato es $B = 90^\circ$, porque $180^\circ - 90^\circ$ es otra vez $90^\circ$. Hay un triángulo, con el ángulo recto en $B$:
+
+$$
+\begin{aligned}
+C &= 180^\circ - 30^\circ - 90^\circ = 60^\circ \\[6pt]
+c &= \frac{6\operatorname{sen} 60^\circ}{\operatorname{sen} 30^\circ} = 6\sqrt{3} \approx 10.39
+\end{aligned}
+$$
+
+El lado $c$ mide $6\sqrt{3}$&nbsp;cm, unos 10.39&nbsp;cm.
+
+### Cuántos, antes de calcular {#c3-cuantos}
+
+¿Por qué a veces no hay ninguno, a veces uno y a veces dos? Un dibujo lo explica. Empieza con $A$ agudo. Traza el ángulo $A$, el lado $b$ hasta $C$, y un rayo desde $A$ para el lado $c$. El lado $a$ cuelga de $C$ y tiene que llegar al rayo.
+
+![El lado $a$ cuelga de $C$: cuatro largos, con $A$ y $b$ fijos.](assets/l21_cuantos.svg){#fig-l21-cuantos .figura-alta width="100%" fig-alt="Cuatro dibujos a la misma escala, en dos filas. En todos, del punto A salen un rayo negro horizontal y el lado b, azul, que sube hasta C con un ángulo de 30 grados. La altura h, gris y de rayas, baja de C al rayo. El lado a, rojo, sale de C, y un arco gris con centro en C muestra hasta dónde llega. Con a igual a 5 centímetros, el arco no toca el rayo: ninguno. Con a igual a 6, el lado a coincide con la altura y toca el rayo en un punto, B: uno. Con a igual a 6 raíz de 2, el arco corta el rayo en dos puntos, uno a cada lado de la altura, B1 y B2: dos. Con a igual a 16, llega al rayo en un solo punto, B, lejos a la derecha: uno."}
+
+El camino más corto de $C$ al rayo es la altura, $h = b\operatorname{sen} A$.
+
+- Si $a$ es más corto que $h$, no llega al rayo.
+- Si $a = h$, llega en un solo punto, en ángulo recto.
+- Si $a$ es más largo que $h$ pero más corto que $b$, llega al rayo a los dos lados del pie de la altura.
+- Si $a = b$, uno de esos dos puntos es el mismo $A$, que no forma triángulo. Si $a > b$, ese punto queda detrás de $A$, fuera del rayo. En los dos casos queda uno.
+
+::: {.callout-note title="Cuántos triángulos, con a, b y el ángulo A"}
+**Con $A$ agudo,** y la altura $h = b\operatorname{sen} A$:
+
+- ninguno, si $a < h$;
+- uno, con $B = 90^\circ$, si $a = h$;
+- dos, si $h < a < b$;
+- uno, si $a \geq b$.
+
+**Con $A$ recto u obtuso:**
+
+- uno, si $a > b$;
+- ninguno, si $a \leq b$.
+:::
+
+¿Por qué es distinto si $A$ no es agudo? Con $A$ recto, el pie de la altura es $A$. Con $A$ obtuso, está detrás de $A$. Así que $A$ es el punto del rayo más cercano a $C$, a la distancia $b$, y todos los demás están a más de $b$. Por eso el límite es $b$, no la altura.
+
+De los puntos de la recta a los que llega $a$, a lo más uno está en el rayo. Si $a > b$, ese punto da un triángulo. Si $a = b$, ese punto es el mismo $A$, que no forma triángulo. Si $a < b$, no hay ninguno en el rayo.
+
+**Los cuatro largos de la figura.** Con $A = 30^\circ$ y $b = 12$&nbsp;cm, la altura, en centímetros, es
+
+$$
+h = 12\operatorname{sen} 30^\circ = 6
+$$
+
+- $a = 5$ es menos que 6: ninguno.
+- $a = 6$ es la altura: uno.
+- $a = 6\sqrt{2}$, unos 8.485, está entre 6 y 12: dos.
+- $a = 16$ es más que 12: uno.
+
+El tercero es nuevo. Los pasos dicen lo mismo que el dibujo:
+
+$$
+\operatorname{sen} B = \frac{12\operatorname{sen} 30^\circ}{6\sqrt{2}} = \frac{1}{\sqrt{2}} = \frac{\sqrt{2}}{2}
+$$
+
+Los dos candidatos son $45^\circ$ y $135^\circ$. Sumados con $30^\circ$, ninguno llega a $180^\circ$: los dos quedan.
+
+## Para leer después {#leer-despues}
+
+### ¿Por qué el lado más largo está frente al ángulo más grande?
+
+Fue la comprobación de la [sección 2](#c2-ala). La ley de senos la explica.
+
+Supón que $A > B$. Por la ley, $a$ es mayor que $b$ si $\operatorname{sen} A$ es mayor que $\operatorname{sen} B$. Hay dos casos:
+
+- **$A$ es agudo o recto.** De $0^\circ$ a $90^\circ$ el seno crece. Como $A > B$, también $\operatorname{sen} A > \operatorname{sen} B$.
+- **$A$ es obtuso.** Su seno es el de $180^\circ - A$, que es agudo. Los tres ángulos suman $180^\circ$, así que $180^\circ - A$ es $B + C$, que es mayor que $B$. Entre ángulos agudos, el mayor tiene el seno mayor. Otra vez, $\operatorname{sen} A > \operatorname{sen} B$.
+
+En los dos casos, $a > b$. En el [triángulo obtuso de la sección 2](#c2-laa), $180^\circ - 112^\circ = 68^\circ$ y $B = 41^\circ$. Como 68 es mayor que 41, $a > b$.
+
+Si los ángulos son iguales, sus senos son iguales, y los lados también.
+
+**Y al revés: si $a > b$, entonces $A > B$.** Con $A = B$ los lados serían iguales, y con $A < B$ sería $a < b$.
+
+Esto explica algo del caso ambiguo. Un ángulo obtuso es siempre el más grande de su triángulo. Así que, para que $B$ sea obtuso, $b$ tiene que ser el lado más largo. Por eso, con $a \geq b$, el candidato obtuso siempre queda fuera.
+
+## Errores comunes {#errores-comunes}
+
+1. **Juntar un lado con un ángulo que no es su opuesto.** El primer día del kayak, es un error poner los 900&nbsp;m sobre el seno de $74^\circ$, el ángulo de la torre 2. Así $a$ sale de unos 576.4&nbsp;m. Lo correcto es 597.6&nbsp;m, redondeado, con los 900&nbsp;m sobre el seno de $68^\circ$. Lo que lo delata es el dibujo: la playa entre las torres está frente al kayak.
+
+2. **Creer que los lados van como los ángulos.** En el triángulo de $120^\circ$, $30^\circ$ y $30^\circ$, $A$ es 4 veces $B$. Es un error concluir que $a$ es 4 veces $b$, es decir, 24&nbsp;cm. Lo correcto es $6\sqrt{3}$&nbsp;cm. Lo que lo delata: $b$ y $c$ juntos miden 12&nbsp;cm, y un lado no puede ser más largo que los otros dos juntos.
+
+3. **Quedarse con el triángulo de la tecla.** El otro día del kayak, es un error responder solo que está a unos 987.4&nbsp;m de la torre 1. Falta la otra posibilidad, unos 431.0&nbsp;m. Lo que lo delata: el seno de $B$ salió menos de 1, y se probó un solo candidato.
+
+4. **Aceptar un candidato sin sumarlo.** Con $A = 30^\circ$, $b = 12$&nbsp;cm y $a = 16$&nbsp;cm, es un error dar un segundo triángulo con $B$ de unos $158.0^\circ$. Lo correcto es un solo triángulo. Lo que lo delata: para $C$ quedarían unos $-7.976^\circ$, y ningún ángulo de un triángulo es negativo.
+
+## Pregunta frecuente {#pregunta-frecuente}
+
+**¿Sirve la ley de senos en un triángulo rectángulo?** Sí, sirve en todo triángulo. Con el ángulo recto en $C$, $\operatorname{sen} C = 1$, y la ley dice
+
+$$
+\begin{aligned}
+\frac{a}{\operatorname{sen} A} &= c \\[6pt]
+\operatorname{sen} A &= \frac{a}{c}
+\end{aligned}
+$$
+
+Es el opuesto entre la hipotenusa, [la relación de la L18](l18_concept_trig_triangulo_rectangulo.qmd#c1-relaciones). El cociente común es la hipotenusa.
+
+En el [triángulo de 7, 24 y 25&nbsp;cm](#c1-ley), $\operatorname{sen} C = 1$ y $\operatorname{sen} A = \frac{7}{25}$. El cociente común es 25, la hipotenusa.
+
+Así que nada de la L18 se pierde. Si hay un ángulo recto, sus relaciones son más cortas. La ley de senos es para cuando no lo hay.
+
+## Ejercicios
+
+- En la [página de ejercicios](l21_exercises_ley_senos.qmd):
+    - [La ley de senos](l21_exercises_ley_senos.qmd#sec-ley) (Ejercicios 1 a 3): con qué datos se puede empezar, el doble de ángulo y el doble de lado, y la altura desde otro vértice.
+    - [Dos ángulos y un lado](l21_exercises_ley_senos.qmd#sec-dos-angulos) (Ejercicios 4 a 6): un lado, el triángulo completo, y un triángulo del que se da el perímetro.
+    - [Dos lados y un ángulo opuesto](l21_exercises_ley_senos.qmd#sec-dos-lados) (Ejercicios 7 a 10): cuántos triángulos hay, resolverlos todos, una barra y un riel, y los dos triángulos en una sola figura.
+    - [Situaciones](l21_exercises_ley_senos.qmd#sec-situaciones) (Ejercicios 11 a 14): una medida que falta, un letrero en un techo, un solar de cuatro lados, y hasta dónde hay señal.
+    - [Juicio](l21_exercises_ley_senos.qmd#sec-juicio) (Ejercicios 15 y 16): qué más hay que medir, y ocho afirmaciones.
+    - [Casos especiales y errores comunes](l21_exercises_ley_senos.qmd#sec-casos).
+- **Ejercicios del texto:** sección 6.5, impares 1-41.
+
+## Resumen
+
+| Idea | Fórmula | Cuidado |
+|---|---|---|
+| la altura desde $C$ | $b\operatorname{sen} A = a\operatorname{sen} B$ | también si $A$ o $B$ es obtuso |
+| ley de senos | ${\dfrac{a}{\operatorname{sen} A} = \dfrac{b}{\operatorname{sen} B} = \dfrac{c}{\operatorname{sen} C}}$ | lo que se busca va arriba |
+| con qué se empieza | ALA, LAA, LLA | con LAL o LLL, en general, no |
+| dos ángulos y un lado | $a = \dfrac{b\operatorname{sen} A}{\operatorname{sen} B}$ | primero, el tercer ángulo |
+| dos lados y un ángulo opuesto | $\operatorname{sen} B = \dfrac{b\operatorname{sen} A}{a}$ | dos candidatos si sale menos de 1: súmale $A$ a cada uno |
+| cuántos triángulos, con $A$ agudo | $a$ contra $h = b\operatorname{sen} A$ y contra $b$ | dos solo si $h < a < b$ |
+| dos triángulos con un lado en común | primero, el que tiene datos suficientes | el lado común no se redondea |
+
+## Ideas clave
+
+- Ley de senos: en todo triángulo $ABC$, $\frac{a}{\operatorname{sen} A} = \frac{b}{\operatorname{sen} B} = \frac{c}{\operatorname{sen} C}$. Si los datos son lados y ángulos, para empezar con ella hace falta un lado con su ángulo opuesto y un dato más: dos ángulos y un lado, o dos lados y el ángulo opuesto a uno de ellos. Con dos lados y el ángulo entre ellos, o con los tres lados, en general no se puede empezar. Con tres ángulos y ningún lado tampoco: no deciden el tamaño.
+
+- Con dos ángulos y un lado, el tercer ángulo es lo que falta para $180^\circ$, y cada lado sale de igualar su cociente con el del lado conocido. Si los dos ángulos suman menos de $180^\circ$, hay un solo triángulo.
+
+- Con $a$, $b$ y el ángulo $A$, si $A$ es agudo decide la altura $h = b\operatorname{sen} A$: no hay triángulo si $a < h$, hay uno si $a = h$, dos si $h < a < b$ y uno si $a \geq b$. Si $A$ es recto u obtuso, hay uno si $a > b$ y ninguno si $a \leq b$.
+
+- Para resolver con $a$, $b$ y el ángulo $A$, halla $\operatorname{sen} B = \frac{b\operatorname{sen} A}{a}$. Si sale menos de 1, hay dos candidatos, $B_1 = \operatorname{sen}^{-1}\left(\frac{b\operatorname{sen} A}{a}\right)$ y $B_2 = 180^\circ - B_1$. Queda el que, sumado con $A$, da menos de $180^\circ$. Si quedan los dos, hay dos triángulos, cada uno con su $C$ y su $c$.
+
+- Si el triángulo del lado que buscas no tiene datos suficientes, resuelve primero otro triángulo que comparta con él un lado. Ese lado pasa al segundo triángulo sin redondear.
+
+## Lecturas adicionales
+
+- **Texto del curso:** Stewart, Redlin y Watson, *Precálculo*, sexta edición, sección 6.5 (la ley de senos).

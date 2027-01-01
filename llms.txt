@@ -45,7 +45,7 @@
 - [L16 · Movimiento armónico](https://devomh.github.io/mate3172-2027/u03_trig_numeros_reales/l16_concept_movimiento_armonico.md)
 - [L16 · Ejercicios](https://devomh.github.io/mate3172-2027/u03_trig_numeros_reales/l16_exercises_movimiento_armonico.md)
 
-## Unidad IV — Funciones trigonométricas de ángulos (L17–L20)
+## Unidad IV — Funciones trigonométricas de ángulos (L17–L21)
 
 - [L17 · Medida angular](https://devomh.github.io/mate3172-2027/u04_trig_angulos/l17_concept_medida_angular.md)
 - [L17 · Ejercicios](https://devomh.github.io/mate3172-2027/u04_trig_angulos/l17_exercises_medida_angular.md)
@@ -55,3 +55,5 @@
 - [L19 · Ejercicios](https://devomh.github.io/mate3172-2027/u04_trig_angulos/l19_exercises_funciones_trig_angulos.md)
 - [L20 · Inversas y triángulos rectángulos](https://devomh.github.io/mate3172-2027/u04_trig_angulos/l20_concept_inversas_triangulo_rectangulo.md)
 - [L20 · Ejercicios](https://devomh.github.io/mate3172-2027/u04_trig_angulos/l20_exercises_inversas_triangulo_rectangulo.md)
+- [L21 · Ley de senos](https://devomh.github.io/mate3172-2027/u04_trig_angulos/l21_concept_ley_senos.md)
+- [L21 · Ejercicios](https://devomh.github.io/mate3172-2027/u04_trig_angulos/l21_exercises_ley_senos.md)

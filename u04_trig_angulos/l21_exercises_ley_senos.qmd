@@ -1,0 +1,1846 @@
+---
+title: "Ley de senos: ejercicios"
+unit: "D"
+lesson: 21
+type: exercises
+tags: [ley de senos, resolver un triángulo, caso ambiguo, altura de un triángulo, distancias que no se miden]
+difficulty: introductory
+---
+
+# Ley de senos: ejercicios
+
+> **Página de conceptos:** [Ley de senos](l21_concept_ley_senos.qmd). Léela primero.
+
+En un triángulo $ABC$, el lado $a$ está frente al ángulo $A$, $b$ frente a $B$ y $c$ frente a $C$. El ángulo $C$ es recto solo donde se dice.
+
+Un resultado se da exacto si se pide sin calculadora. Con la calculadora, en modo de grados, se da con varias cifras significativas: aquí, 4.
+Las cuentas siguen con la expresión, o con el valor completo en la memoria de la calculadora, no con el redondeado. Intenta cada ejercicio antes
+de abrir la solución.
+
+## La ley de senos {#sec-ley}
+
+Practica aquí la [sección 1 de la página de conceptos](l21_concept_ley_senos.qmd#c1-ley). El Ejercicio 2 necesita también la
+[sección 3 de la página de conceptos](l21_concept_ley_senos.qmd#c3-dos).
+
+Los casos se nombran con las letras de ángulo y lado; aquí la A es de "ángulo", no del vértice $A$:
+
+- **ALA** (ángulo, lado, ángulo): dos ángulos y el lado entre ellos;
+- **LAA** (lado, ángulo, ángulo): dos ángulos y un lado opuesto a uno de ellos;
+- **LLA** (lado, lado, ángulo): dos lados y el ángulo opuesto a uno de ellos;
+- **LAL** (lado, ángulo, lado): dos lados y el ángulo entre ellos;
+- **LLL** (lado, lado, lado): los tres lados.
+
+#### Ejercicio 1 (Básico)
+
+De un triángulo $ABC$ se conocen los datos de cada parte. Di qué caso es (ALA, LAA, LLA, LAL, LLL o tres ángulos) y si se puede empezar con la
+ley de senos. Si se puede, di con qué lado y qué ángulo opuesto. Si no, di qué falta. No resuelvas los triángulos.
+
+**(a)** $A = 40^\circ$, $B = 78^\circ$, $c = 10$&nbsp;cm
+
+**(b)** $a = 7$&nbsp;cm, $b = 9$&nbsp;cm, $C = 50^\circ$
+
+**(c)** $a = 6$&nbsp;cm, $b = 8$&nbsp;cm, $c = 11$&nbsp;cm
+
+**(d)** $B = 35^\circ$, $b = 9$&nbsp;cm, $c = 12$&nbsp;cm
+
+**(e)** $A = 50^\circ$, $B = 60^\circ$, $C = 70^\circ$
+
+**(f)** $A = 30^\circ$, $C = 108^\circ$, $a = 14$&nbsp;cm
+
+::: {.solucion}
+**Respuesta:** en (a), (d) y (f) se puede empezar con la ley de senos; en (b), (c) y (e), no.
+
+La ley necesita un lado con su ángulo opuesto. En cada parte se busca esa pareja.
+
+**(a)** ALA: sirve. El lado $c$ va con $C$, que sale de la suma de los ángulos:
+
+$$
+\begin{aligned}
+C &= 180^\circ - 40^\circ - 78^\circ \\
+&= 62^\circ
+\end{aligned}
+$$
+
+**(b)** LAL: no sirve para empezar. El ángulo $C$ está entre $a$ y $b$, que no son iguales, y su lado opuesto, $c$, no se conoce. Falta $c$, o uno
+de los otros dos ángulos. Escribir $\frac{a}{\operatorname{sen} C}$ no ayuda: $C$ no es el ángulo opuesto a $a$.
+
+**(c)** LLL: no sirve para empezar. No se conoce ningún ángulo. Falta uno.
+
+**(d)** LLA: sirve. El lado $b$ va con $B$.
+
+**(e)** Tres ángulos: no sirve. Falta un lado: hay triángulos de todos los tamaños con esos tres ángulos.
+
+**(f)** LAA: sirve. El lado $a$ va con $A$.
+
+Con los datos de (b) o de (c) se empieza con la ley de cosenos, que es la próxima lección.
+:::
+
+#### Ejercicio 2 (Intermedio)
+
+**(a)** En un triángulo, $A = 30^\circ$ y $B = 60^\circ$: $B$ es el doble de $A$. ¿Cuántas veces $a$ es $b$? No uses la calculadora.
+
+**(b)** En otro triángulo, $b$ es el doble de $a$, y $A = 20^\circ$. ¿Qué valores puede tener $B$?
+
+**(c)** ¿Puede $b$ ser el doble de $a$ si $A = 40^\circ$?
+
+**(d)** Si $b$ es el doble de $a$, ¿cuánto puede medir $A$, como máximo?
+
+::: {.solucion title="Pista"}
+En (b), escribe $\operatorname{sen} B$ con $\operatorname{sen} A$.
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** $b$ es $\sqrt{3}$ veces $a$, no 2 veces.
+
+**(b)** Unos $43.16^\circ$ o unos $136.8^\circ$.
+
+**(c)** No.
+
+**(d)** $30^\circ$.
+
+**(a)** La ley, con los lados en un cociente y los senos en el otro:
+
+$$
+\begin{aligned}
+\frac{b}{a} &= \frac{\operatorname{sen} 60^\circ}{\operatorname{sen} 30^\circ} \\[6pt]
+&= \frac{\sqrt{3}/2}{1/2} \\[6pt]
+&= \sqrt{3}
+\end{aligned}
+$$
+
+El ángulo es 2 veces el otro; el lado, $\sqrt{3}$ veces. Los lados van como los senos, no como los ángulos.
+
+**(b)** Ahora $\frac{b}{a} = 2$, y por eso $\operatorname{sen} B = 2\operatorname{sen} A$:
+
+$$
+\begin{aligned}
+\operatorname{sen} B &= 2\operatorname{sen} 20^\circ \approx 0.6840
+\end{aligned}
+$$
+
+El seno sale menor que 1, y hay dos candidatos:
+
+$$
+\begin{aligned}
+B_1 &= \operatorname{sen}^{-1}\left(2\operatorname{sen} 20^\circ\right) \approx 43.16^\circ \\[6pt]
+B_2 &= 180^\circ - \operatorname{sen}^{-1}\left(2\operatorname{sen} 20^\circ\right) \approx 136.8^\circ
+\end{aligned}
+$$
+
+Con los $20^\circ$ de $A$, cada uno suma menos de $180^\circ$: los dos sirven.
+
+**(c)** El seno de $B$ tendría que ser
+
+$$
+\begin{aligned}
+2\operatorname{sen} 40^\circ &\approx 1.286
+\end{aligned}
+$$
+
+Ningún seno pasa de 1: no hay un triángulo así.
+
+**(d)** Como $\operatorname{sen} B = 2\operatorname{sen} A$ y un seno no pasa de 1, $\operatorname{sen} A \leq \frac{1}{2}$. Además $A$ es agudo,
+porque está frente al más corto de los dos lados. Un ángulo agudo con seno $\frac{1}{2}$ o menos mide $30^\circ$ o menos. Con $A = 30^\circ$ el
+triángulo existe: $\operatorname{sen} B = 1$ y $B = 90^\circ$.
+:::
+
+::: {.error-comun}
+En (b), doblar el ángulo porque el lado es el doble:
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(2\operatorname{sen} 20^\circ\right) &= 2 \cdot 20^\circ && \text{Incorrecto: se dobla el seno, no el ángulo}
+\end{aligned}
+$$
+
+Primero se dobla el seno, y después se busca el ángulo:
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(2\operatorname{sen} 20^\circ\right) &\approx 43.16^\circ
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 3 (Avanzado)
+
+En un triángulo $ABC$, dibuja la altura que va de $A$ a la recta de $B$ y $C$.
+
+**(a)** Si $B$ y $C$ son agudos, escribe esa altura de dos maneras y demuestra que
+$\frac{b}{\operatorname{sen} B} = \frac{c}{\operatorname{sen} C}$.
+
+**(b)** ¿Qué cambia en el dibujo si $C$ es obtuso? Demuestra que la igualdad se cumple también.
+
+**(c)** ¿Y si $C$ es recto?
+
+**(d)** ¿Dice algo esta altura de $\frac{a}{\operatorname{sen} A}$? ¿Qué altura lo dice?
+
+::: {.solucion title="Pista"}
+En (b), mira el ángulo que está al lado de $C$, fuera del triángulo.
+:::
+
+::: {.solucion}
+**Respuesta:** la igualdad de (a) se cumple también en (b) y en (c). En (d), esta altura no dice nada de $\frac{a}{\operatorname{sen} A}$. La
+altura desde $C$ lo compara con el cociente de $b$, y la altura desde $B$, con el de $c$.
+
+![La altura desde $A$, con $C$ agudo en (a) y con $C$ obtuso en (b).](assets/l21_exercises_ej3.svg){#fig-l21-ej3 width="100%" fig-alt="Dos triángulos ABC, con A abajo a la izquierda, B abajo a la derecha y C arriba; el lado a es rojo, b azul y c negro. En los dos, la altura h sale de A, gris y de trazos, y llega con un ángulo recto a la recta de B y C, en el punto D. En (a), C es agudo y la altura cae sobre el lado a, dentro del triángulo. En (b), C es obtuso: la recta de B y C sigue más allá de C, de trazos, y la altura cae sobre esa parte, fuera del triángulo. El ángulo que queda allí entre el lado b y la recta está marcado 180 grados menos C."}
+
+Llama $h$ a la altura desde $A$, y $D$ al punto donde cae.
+
+**(a)** El punto $D$ está entre $B$ y $C$, y la altura forma dos triángulos rectángulos.
+
+- En $ABD$, la hipotenusa es $c$ y $h$ está frente a $B$. Por eso $h = c\operatorname{sen} B$.
+- En $ACD$, la hipotenusa es $b$ y $h$ está frente a $C$. Por eso $h = b\operatorname{sen} C$.
+
+Las dos expresiones son la misma altura:
+
+$$
+{b\operatorname{sen} C = c\operatorname{sen} B}
+$$
+
+Los senos de los ángulos de un triángulo no son 0. Se divide por $\operatorname{sen} B\operatorname{sen} C$:
+
+$$
+{\frac{b}{\operatorname{sen} B} = \frac{c}{\operatorname{sen} C}}
+$$
+
+**(b)** La altura cae fuera del triángulo, del lado de $C$. El triángulo rectángulo $ABD$ tiene todavía la hipotenusa $c$ y el ángulo $B$, y
+$h = c\operatorname{sen} B$. El triángulo rectángulo $ACD$ tiene la hipotenusa $b$, pero su ángulo en $C$ es el de afuera, $180^\circ - C$. Ese
+ángulo es el de referencia de $C$, y en el cuadrante II el seno es positivo:
+
+$$
+\begin{aligned}
+b\operatorname{sen}\left(180^\circ - C\right) &= b\operatorname{sen} C
+\end{aligned}
+$$
+
+Otra vez $h = b\operatorname{sen} C$, y la división de (a) da la igualdad.
+
+**(c)** Si $C$ es recto, la altura desde $A$ es el lado $b$: $h = b$. Como $\operatorname{sen} 90^\circ = 1$, también
+$h = b\operatorname{sen} C$. En el triángulo rectángulo $ABC$, con hipotenusa $c$, $h = c\operatorname{sen} B$. La igualdad se cumple.
+
+**(d)** No. En los dibujos de (a) y de (b), el lado $a$ está sobre la recta donde cae la altura, y no es lado de ninguno de los dos triángulos
+rectángulos. La altura desde $C$ compara $\frac{a}{\operatorname{sen} A}$ con $\frac{b}{\operatorname{sen} B}$, como en la
+[sección 1 de la página de conceptos](l21_concept_ley_senos.qmd#c1-altura). La altura desde $B$ lo compara con $\frac{c}{\operatorname{sen} C}$.
+:::
+
+::: {.error-comun}
+En (b), cambiar el signo porque $C$ es obtuso:
+
+$$
+\begin{aligned}
+b\operatorname{sen}\left(180^\circ - C\right) &= -b\operatorname{sen} C && \text{Incorrecto: el que cambia de signo es el coseno}
+\end{aligned}
+$$
+
+En el cuadrante II el seno es positivo, y una altura no es negativa:
+
+$$
+\begin{aligned}
+b\operatorname{sen}\left(180^\circ - C\right) &= b\operatorname{sen} C
+\end{aligned}
+$$
+:::
+
+## Dos ángulos y un lado {#sec-dos-angulos}
+
+Practica aquí la [sección 2 de la página de conceptos](l21_concept_ley_senos.qmd#c2-ala): un dibujo, el tercer ángulo, y después cada lado que
+falta, con lo que se busca arriba.
+
+#### Ejercicio 4 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+En el triángulo $ABC$, $A = 47^\circ$, $C = 71^\circ$ y $b = 18$&nbsp;cm. Halla el lado $a$ y el tercer ángulo.
+
+![Un triángulo, dos de sus ángulos y un lado.](assets/l21_exercises_ej4.svg){#fig-l21-ej4 width="100%" fig-alt="Un triángulo ABC, en negro, con A abajo a la izquierda, C abajo a la derecha y B arriba. El ángulo A mide 47 grados y el ángulo C, 71 grados. El lado de abajo, entre A y C, mide 18 centímetros. El lado entre B y C tiene un signo de pregunta."}
+
+::: {.guiado}
+Con letras, el lado $a$ es
+
+- $\frac{b\operatorname{sen} B}{\operatorname{sen} A}$
+
+  Los dos senos están cambiados de lugar. El lado que se busca, $a$, va con el seno de $A$, arriba.
+
+- [$\frac{b\operatorname{sen} A}{\operatorname{sen} B}$]{.correcta}
+
+- $\frac{b\operatorname{sen} A}{\operatorname{sen} C}$
+
+  El lado $b$ no está frente a $C$: va con el seno de $B$.
+
+y mide, en centímetros, [$\frac{18\operatorname{sen} 47^\circ}{\operatorname{sen} 62^\circ} \approx 14.91$]{.casilla}
+
+::: {.paso}
+El tercer ángulo, $B$, mide [$180^\circ - 47^\circ - 71^\circ = 62^\circ$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $a \approx 14.91$&nbsp;cm y $B = 62^\circ$.
+
+El lado que se conoce es $b$, y su ángulo opuesto es $B$. Sale de la suma:
+
+$$
+\begin{aligned}
+B &= 180^\circ - 47^\circ - 71^\circ \\
+&= 62^\circ
+\end{aligned}
+$$
+
+El cociente del lado que se busca es igual al de la pareja que se conoce:
+
+$$
+\begin{aligned}
+\frac{a}{\operatorname{sen} 47^\circ} &= \frac{18}{\operatorname{sen} 62^\circ} \\[6pt]
+a &= \frac{18\operatorname{sen} 47^\circ}{\operatorname{sen} 62^\circ} \approx 14.91
+\end{aligned}
+$$
+
+La comprobación: $47^\circ$ es menos que $62^\circ$, y 14.91&nbsp;cm es menos que 18&nbsp;cm. El más largo de estos dos lados está frente al más
+grande de los dos ángulos.
+:::
+
+::: {.error-comun}
+Poner el lado de 18&nbsp;cm con el ángulo de $71^\circ$, porque los dos son datos:
+
+$$
+\begin{aligned}
+a &= \frac{18\operatorname{sen} 47^\circ}{\operatorname{sen} 71^\circ} && \text{Incorrecto: } b \text{ va con } B \text{, no con } C
+\end{aligned}
+$$
+
+Así saldrían unos 13.92&nbsp;cm. Con el ángulo opuesto a $b$:
+
+$$
+\begin{aligned}
+a &= \frac{18\operatorname{sen} 47^\circ}{\operatorname{sen} 62^\circ} \approx 14.91
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+En el triángulo $ABC$, $B = 36^\circ$, $C = 81^\circ$ y $b = 23$&nbsp;cm. Halla el lado $a$ y el tercer ángulo.
+
+![Otro triángulo, dos de sus ángulos y un lado.](assets/l21_exercises_ej4_v2.svg){#fig-l21-ej4-v2 width="100%" fig-alt="Un triángulo ABC, en negro, con A arriba a la izquierda, B arriba a la derecha y C abajo. El ángulo B mide 36 grados y el ángulo C, 81 grados. El lado entre A y C mide 23 centímetros. El lado entre B y C tiene un signo de pregunta."}
+
+::: {.guiado}
+Con letras, el lado $a$ es
+
+- [$\frac{b\operatorname{sen} A}{\operatorname{sen} B}$]{.correcta}
+
+- $\frac{b\operatorname{sen} A}{\operatorname{sen} C}$
+
+  El lado $b$ no está frente a $C$: va con el seno de $B$.
+
+- $\frac{b\operatorname{sen} B}{\operatorname{sen} A}$
+
+  Los dos senos están cambiados de lugar. El lado que se busca, $a$, va con el seno de $A$, arriba.
+
+y mide, en centímetros, [$\frac{23\operatorname{sen} 63^\circ}{\operatorname{sen} 36^\circ} \approx 34.87$]{.casilla}
+
+::: {.paso}
+El tercer ángulo, $A$, mide [$180^\circ - 36^\circ - 81^\circ = 63^\circ$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $a \approx 34.87$&nbsp;cm y $A = 63^\circ$.
+
+La pareja que se conoce es $b$ con $B$. Falta el ángulo opuesto al lado que se busca:
+
+$$
+\begin{aligned}
+A &= 180^\circ - 36^\circ - 81^\circ \\
+&= 63^\circ
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{a}{\operatorname{sen} 63^\circ} &= \frac{23}{\operatorname{sen} 36^\circ} \\[6pt]
+a &= \frac{23\operatorname{sen} 63^\circ}{\operatorname{sen} 36^\circ} \approx 34.87
+\end{aligned}
+$$
+
+La comprobación: $63^\circ$ es más que $36^\circ$, y 34.87&nbsp;cm es más que 23&nbsp;cm.
+:::
+::::
+
+:::: {.variante}
+En el triángulo $ABC$, $A = 25^\circ$, $B = 118^\circ$ y $c = 40$&nbsp;cm. Halla el lado $b$ y el tercer ángulo.
+
+![Un triángulo con un ángulo obtuso, dos de sus ángulos y un lado.](assets/l21_exercises_ej4_v3.svg){#fig-l21-ej4-v3 width="100%" fig-alt="Un triángulo ABC, en negro, con A a la izquierda, B arriba y C abajo a la derecha. El ángulo A mide 25 grados y el ángulo B, 118 grados. El lado entre A y B mide 40 centímetros. El lado entre A y C tiene un signo de pregunta."}
+
+::: {.guiado}
+Con letras, el lado $b$ es
+
+- $\frac{c\operatorname{sen} C}{\operatorname{sen} B}$
+
+  Los dos senos están cambiados de lugar. El lado que se busca, $b$, va con el seno de $B$, arriba.
+
+- $\frac{c\operatorname{sen} B}{\operatorname{sen} A}$
+
+  El lado $c$ no está frente a $A$: va con el seno de $C$.
+
+- [$\frac{c\operatorname{sen} B}{\operatorname{sen} C}$]{.correcta}
+
+y mide, en centímetros, [$\frac{40\operatorname{sen} 118^\circ}{\operatorname{sen} 37^\circ} \approx 58.69$]{.casilla}
+
+::: {.paso}
+El tercer ángulo, $C$, mide [$180^\circ - 25^\circ - 118^\circ = 37^\circ$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $b \approx 58.69$&nbsp;cm y $C = 37^\circ$.
+
+El lado que se conoce es $c$, y su ángulo opuesto es $C$:
+
+$$
+\begin{aligned}
+C &= 180^\circ - 25^\circ - 118^\circ \\
+&= 37^\circ
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{b}{\operatorname{sen} 118^\circ} &= \frac{40}{\operatorname{sen} 37^\circ} \\[6pt]
+b &= \frac{40\operatorname{sen} 118^\circ}{\operatorname{sen} 37^\circ} \approx 58.69
+\end{aligned}
+$$
+
+La comprobación: $118^\circ$ es más que $37^\circ$, y 58.69&nbsp;cm es más que 40&nbsp;cm.
+:::
+::::
+:::::
+
+#### Ejercicio 5 (Intermedio)
+
+Resuelve el triángulo $ABC$, si lo hay. En (a), halla $b$ sin calculadora.
+
+**(a)** $A = 30^\circ$, $B = 45^\circ$, $a = 9$&nbsp;cm
+
+**(b)** $A = 83^\circ$, $C = 41^\circ$, $b = 6.4$&nbsp;cm
+
+**(c)** $B = 126^\circ$, $C = 19^\circ$, $c = 30$&nbsp;cm
+
+**(d)** $A = 97^\circ$, $B = 85^\circ$, $c = 12$&nbsp;cm
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** $C = 105^\circ$, $b = 9\sqrt{2} \approx 12.73$&nbsp;cm y $c \approx 17.39$&nbsp;cm.
+
+**(b)** $B = 56^\circ$, $a \approx 7.662$&nbsp;cm y $c \approx 5.065$&nbsp;cm.
+
+**(c)** $A = 35^\circ$, $a \approx 52.85$&nbsp;cm y $b \approx 74.55$&nbsp;cm.
+
+**(d)** No hay triángulo.
+
+**(a)** El tercer ángulo, y después cada lado con la pareja de $a$ y $A$:
+
+$$
+\begin{aligned}
+C &= 180^\circ - 30^\circ - 45^\circ \\
+&= 105^\circ \\[6pt]
+b &= \frac{9\operatorname{sen} 45^\circ}{\operatorname{sen} 30^\circ} \\[6pt]
+&= \frac{9\left(\sqrt{2}/2\right)}{1/2} \\[6pt]
+&= 9\sqrt{2} \\
+&\approx 12.73 \\[6pt]
+c &= \frac{9\operatorname{sen} 105^\circ}{\operatorname{sen} 30^\circ} \approx 17.39
+\end{aligned}
+$$
+
+La comprobación: el lado más largo, $c$, está frente al ángulo más grande, $C$.
+
+**(b)** El lado está entre los dos ángulos, y su pareja es el tercero:
+
+$$
+\begin{aligned}
+B &= 180^\circ - 83^\circ - 41^\circ \\
+&= 56^\circ \\[6pt]
+a &= \frac{6.4\operatorname{sen} 83^\circ}{\operatorname{sen} 56^\circ} \approx 7.662 \\[6pt]
+c &= \frac{6.4\operatorname{sen} 41^\circ}{\operatorname{sen} 56^\circ} \approx 5.065
+\end{aligned}
+$$
+
+**(c)** La pareja es $c$ con $C$:
+
+$$
+\begin{aligned}
+A &= 180^\circ - 126^\circ - 19^\circ \\
+&= 35^\circ \\[6pt]
+a &= \frac{30\operatorname{sen} 35^\circ}{\operatorname{sen} 19^\circ} \approx 52.85 \\[6pt]
+b &= \frac{30\operatorname{sen} 126^\circ}{\operatorname{sen} 19^\circ} \approx 74.55
+\end{aligned}
+$$
+
+**(d)** Los dos ángulos ya pasan de $180^\circ$, y no queda nada para $C$:
+
+$$
+\begin{aligned}
+97^\circ + 85^\circ &= 182^\circ
+\end{aligned}
+$$
+
+Quien usa la ley sin mirar antes la suma busca los lados de un triángulo que no existe.
+:::
+
+#### Ejercicio 6 (Avanzado)
+
+Los ángulos de un triángulo miden $A = 40^\circ$, $B = 60^\circ$ y $C = 80^\circ$, y su perímetro, 50&nbsp;cm. No se conoce ningún lado.
+
+**(a)** Sea $k$ el cociente común de la ley de senos. Escribe $a$, $b$ y $c$ con $k$.
+
+**(b)** Halla $k$ y los tres lados.
+
+**(c)** Sin calculadora, halla $k$ y los tres lados de otro triángulo, con ángulos de $30^\circ$, $30^\circ$ y $120^\circ$ y perímetro de 14&nbsp;cm.
+
+**(d)** ¿Por qué bastan tres ángulos y el perímetro, si los tres ángulos solos no bastan?
+
+::: {.solucion title="Pista"}
+En (b), suma las tres expresiones de (a).
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** $a = k\operatorname{sen} 40^\circ$, $b = k\operatorname{sen} 60^\circ$ y $c = k\operatorname{sen} 80^\circ$.
+
+**(b)** $k \approx 20.05$&nbsp;cm, $a \approx 12.89$&nbsp;cm, $b \approx 17.36$&nbsp;cm y $c \approx 19.75$&nbsp;cm.
+
+**(c)** $k = 28\left(2 - \sqrt{3}\right)$&nbsp;cm. Los dos lados iguales miden $14\left(2 - \sqrt{3}\right)$&nbsp;cm, y el otro,
+$14\left(2\sqrt{3} - 3\right)$&nbsp;cm.
+
+**(d)** Los ángulos deciden la forma, y el perímetro, el tamaño.
+
+**(a)** Cada lado dividido por el seno de su ángulo opuesto da $k$. Por eso cada lado es $k$ por ese seno.
+
+**(b)** Los tres lados suman 50&nbsp;cm:
+
+$$
+\begin{aligned}
+k\left(\operatorname{sen} 40^\circ + \operatorname{sen} 60^\circ + \operatorname{sen} 80^\circ\right) &= 50 \\
+k &= \frac{50}{\operatorname{sen} 40^\circ + \operatorname{sen} 60^\circ + \operatorname{sen} 80^\circ} \approx 20.05
+\end{aligned}
+$$
+
+Cada lado es ese cociente, sin redondear, por su seno:
+
+$$
+\begin{aligned}
+a &= \frac{50\operatorname{sen} 40^\circ}{\operatorname{sen} 40^\circ + \operatorname{sen} 60^\circ + \operatorname{sen} 80^\circ} \approx 12.89 \\[14pt]
+b &= \frac{50\operatorname{sen} 60^\circ}{\operatorname{sen} 40^\circ + \operatorname{sen} 60^\circ + \operatorname{sen} 80^\circ} \approx 17.36 \\[14pt]
+c &=\frac{50\operatorname{sen} 80^\circ}{\operatorname{sen} 40^\circ + \operatorname{sen} 60^\circ + \operatorname{sen} 80^\circ} \approx 19.75
+\end{aligned}
+$$
+
+**(c)** Los senos son $\frac{1}{2}$, $\frac{1}{2}$ y $\frac{\sqrt{3}}{2}$:
+
+$$
+\begin{aligned}
+k\left(\frac{1}{2} + \frac{1}{2} + \frac{\sqrt{3}}{2}\right) &= 14 \\[6pt]
+k &= \frac{28}{2 + \sqrt{3}} \\[12pt]
+k &= 28\left(2 - \sqrt{3}\right) && \text{se multiplica arriba y abajo por } 2 - \sqrt{3}
+\end{aligned}
+$$
+
+Cada lado de los iguales es la mitad de $k$:
+
+$$
+\begin{aligned}
+28\left(2 - \sqrt{3}\right) \cdot \frac{1}{2} &= 14\left(2 - \sqrt{3}\right)
+\end{aligned}
+$$
+
+El otro lado:
+
+$$
+\begin{aligned}
+28\left(2 - \sqrt{3}\right) \cdot \frac{\sqrt{3}}{2} &= 14\sqrt{3}\left(2 - \sqrt{3}\right) \\
+&= 14\left(2\sqrt{3} - 3\right)
+\end{aligned}
+$$
+
+**(d)** Los triángulos con los mismos tres ángulos son semejantes: tienen la misma forma y cualquier tamaño. De todos ellos, uno solo tiene el
+perímetro dado.
+:::
+
+::: {.error-comun}
+En (b), repartir el perímetro como se reparten los ángulos:
+
+$$
+\begin{aligned}
+\frac{50\operatorname{sen} 40^\circ}{\operatorname{sen} 40^\circ + \operatorname{sen} 60^\circ + \operatorname{sen} 80^\circ} &= \frac{50 \cdot 40}{180} && \text{Incorrecto: los lados van como los senos}
+\end{aligned}
+$$
+
+Así $a$ mediría unos 11.11&nbsp;cm. Con los senos:
+
+$$
+\begin{aligned}
+\frac{50\operatorname{sen} 40^\circ}{\operatorname{sen} 40^\circ + \operatorname{sen} 60^\circ + \operatorname{sen} 80^\circ} &\approx 12.89
+\end{aligned}
+$$
+:::
+
+## Dos lados y un ángulo opuesto {#sec-dos-lados}
+
+Practica aquí la [sección 3 de la página de conceptos](l21_concept_ley_senos.qmd#c3-dos). El seno del ángulo que se busca da los candidatos, y la
+suma con el ángulo dado decide cuáles se quedan.
+
+#### Ejercicio 7 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+¿Cuántos triángulos $ABC$ tienen $A = 41^\circ$, $a = 13$&nbsp;cm y $b = 17$&nbsp;cm?
+
+::: {.guiado}
+Con esos datos hay
+
+- ninguno
+
+  Para que no haya ninguno, $a$ tiene que ser más corto que la altura desde $C$. Compara.
+
+- uno
+
+  La tecla de $\operatorname{sen}^{-1}$ da un solo ángulo, el agudo. Falta probar el otro, $180^\circ$ menos ese.
+
+- [dos]{.correcta}
+
+::: {.paso}
+La altura desde $C$, $b\operatorname{sen} A$, mide, en centímetros, [$17\operatorname{sen} 41^\circ \approx 11.15$]{.casilla}
+:::
+
+::: {.paso}
+El seno de $B$ es [$\frac{17\operatorname{sen} 41^\circ}{13} \approx 0.8579$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** dos.
+
+El ángulo $A$ es agudo. Se compara $a$ con la altura desde $C$ y con $b$:
+
+$$
+\begin{aligned}
+17\operatorname{sen} 41^\circ &\approx 11.15
+\end{aligned}
+$$
+
+El lado $a$, de 13&nbsp;cm, es más largo que la altura y más corto que $b$: hay dos triángulos. Los ángulos lo confirman:
+
+$$
+\begin{aligned}
+\operatorname{sen} B &= \frac{17\operatorname{sen} 41^\circ}{13} \approx 0.8579 \\[6pt]
+B_1 &= \operatorname{sen}^{-1}\left(\frac{17\operatorname{sen} 41^\circ}{13}\right) \approx 59.08^\circ \\[6pt]
+B_2 &= 180^\circ - \operatorname{sen}^{-1}\left(\frac{17\operatorname{sen} 41^\circ}{13}\right) \approx 120.9^\circ
+\end{aligned}
+$$
+
+El candidato más grande, sumado con $A$:
+
+$$
+\begin{aligned}
+41^\circ + 180^\circ - \operatorname{sen}^{-1}\left(\frac{17\operatorname{sen} 41^\circ}{13}\right) &\approx 161.9^\circ
+\end{aligned}
+$$
+
+Es menos de $180^\circ$, y por eso el otro candidato, más pequeño, también cabe.
+:::
+::::
+
+:::: {.variante}
+¿Cuántos triángulos $ABC$ tienen $A = 56^\circ$, $a = 8$&nbsp;cm y $b = 11$&nbsp;cm?
+
+::: {.guiado}
+Con esos datos hay
+
+- [ninguno]{.correcta}
+
+- uno
+
+  Con $A$ agudo, hay uno si $a$ es igual a la altura desde $C$, o si $a$ es igual a $b$ o más largo. Compara.
+
+- dos
+
+  Para que haya dos, $a$ tiene que ser más largo que la altura desde $C$. Compara.
+
+::: {.paso}
+La altura desde $C$, $b\operatorname{sen} A$, mide, en centímetros, [$11\operatorname{sen} 56^\circ \approx 9.119$]{.casilla}
+:::
+
+::: {.paso}
+El seno de $B$ tendría que ser [$\frac{11\operatorname{sen} 56^\circ}{8} \approx 1.140$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** ninguno.
+
+La altura desde $C$:
+
+$$
+\begin{aligned}
+11\operatorname{sen} 56^\circ &\approx 9.119
+\end{aligned}
+$$
+
+El lado $a$, de 8&nbsp;cm, es más corto que la altura: no llega a la recta. El seno lo confirma, porque pasa de 1:
+
+$$
+\begin{aligned}
+\operatorname{sen} B &= \frac{11\operatorname{sen} 56^\circ}{8} \approx 1.140
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+¿Cuántos triángulos $ABC$ tienen $A = 35^\circ$, $a = 20$&nbsp;cm y $b = 14$&nbsp;cm?
+
+::: {.guiado}
+Con esos datos hay
+
+- ninguno
+
+  Para que no haya ninguno, $a$ tiene que ser más corto que la altura desde $C$. Compara.
+
+- [uno]{.correcta}
+
+- dos
+
+  Hay dos candidatos, pero cada uno tiene que caber con $A$. Suma el obtuso con $35^\circ$.
+
+::: {.paso}
+La altura desde $C$, $b\operatorname{sen} A$, mide, en centímetros, [$14\operatorname{sen} 35^\circ \approx 8.030$]{.casilla}
+:::
+
+::: {.paso}
+El seno de $B$ es [$\frac{14\operatorname{sen} 35^\circ}{20} \approx 0.4015$]{.casilla}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** uno.
+
+La altura desde $C$:
+
+$$
+\begin{aligned}
+14\operatorname{sen} 35^\circ &\approx 8.030
+\end{aligned}
+$$
+
+El lado $a$, de 20&nbsp;cm, es más largo que la altura y también más largo que $b$: hay un solo triángulo. Los ángulos lo confirman:
+
+$$
+\begin{aligned}
+\operatorname{sen} B &= \frac{14\operatorname{sen} 35^\circ}{20} \approx 0.4015 \\[6pt]
+B_1 &= \operatorname{sen}^{-1}\left(\frac{14\operatorname{sen} 35^\circ}{20}\right) \approx 23.67^\circ \\[6pt]
+B_2 &= 180^\circ - \operatorname{sen}^{-1}\left(\frac{14\operatorname{sen} 35^\circ}{20}\right) \approx 156.3^\circ
+\end{aligned}
+$$
+
+El candidato obtuso, sumado con $A$, pasa de $180^\circ$ y queda fuera:
+
+$$
+\begin{aligned}
+35^\circ + 180^\circ - \operatorname{sen}^{-1}\left(\frac{14\operatorname{sen} 35^\circ}{20}\right) &\approx 191.3^\circ
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 8 (Intermedio)
+
+Resuelve todos los triángulos $ABC$ que tengan los datos de cada parte. Fíjate en las letras: el ángulo dado no siempre es $A$. Haz (d) sin
+calculadora.
+
+**(a)** $A = 33^\circ$, $a = 10$&nbsp;cm, $b = 15$&nbsp;cm
+
+**(b)** $C = 72^\circ$, $c = 25$&nbsp;cm, $b = 18$&nbsp;cm
+
+**(c)** $B = 115^\circ$, $b = 22$&nbsp;cm, $a = 23$&nbsp;cm
+
+**(d)** $A = 60^\circ$, $a = 8\sqrt{3}$&nbsp;cm, $b = 16$&nbsp;cm
+
+**(e)** $B = 104^\circ$, $b = 31$&nbsp;cm, $c = 12$&nbsp;cm
+
+::: {.solucion title="Pista"}
+Primero, cuántos triángulos hay. ¿Cuál es el ángulo dado, y cuál es su lado opuesto?
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** Dos. En el primero, $B_1 \approx 54.78^\circ$, $C_1 \approx 92.22^\circ$ y $c_1 \approx 18.35$&nbsp;cm. En el segundo,
+$B_2 \approx 125.2^\circ$, $C_2 \approx 21.78^\circ$ y $c_2 \approx 6.813$&nbsp;cm.
+
+**(b)** Uno: $B \approx 43.22^\circ$, $A \approx 64.78^\circ$ y $a \approx 23.78$&nbsp;cm.
+
+**(c)** Ninguno.
+
+**(d)** Uno: $B = 90^\circ$, $C = 30^\circ$ y $c = 8$&nbsp;cm.
+
+**(e)** Uno: $C \approx 22.06^\circ$, $A \approx 53.94^\circ$ y $a \approx 25.83$&nbsp;cm.
+
+**(a)** El seno de $B$ es $\frac{15\operatorname{sen} 33^\circ}{10}$, menor que 1. Los dos candidatos:
+
+$$
+\begin{aligned}
+B_1 &= \operatorname{sen}^{-1}\left(\frac{15\operatorname{sen} 33^\circ}{10}\right) \approx 54.78^\circ \\[6pt]
+B_2 &= 180^\circ - \operatorname{sen}^{-1}\left(\frac{15\operatorname{sen} 33^\circ}{10}\right) \approx 125.2^\circ
+\end{aligned}
+$$
+
+Con los $33^\circ$ de $A$, los dos suman menos de $180^\circ$: hay dos triángulos. El primero:
+
+$$
+\begin{aligned}
+C_1 &= 180^\circ - 33^\circ - B_1 \approx 92.22^\circ \\[6pt]
+c_1 &= \frac{10\operatorname{sen} 92.22^\circ}{\operatorname{sen} 33^\circ} \approx 18.35
+\end{aligned}
+$$
+
+En el segundo, $B_2$ entra sin redondear, desde la memoria de la calculadora. De ahí sale la última cifra de $C_2$:
+
+$$
+\begin{aligned}
+C_2 &= 180^\circ - 33^\circ - B_2 \approx 21.78^\circ \\[6pt]
+c_2 &= \frac{10\operatorname{sen} 21.78^\circ}{\operatorname{sen} 33^\circ} \approx 6.813
+\end{aligned}
+$$
+
+**(b)** El ángulo dado es $C$, y se busca primero $B$:
+
+$$
+\begin{aligned}
+B &= \operatorname{sen}^{-1}\left(\frac{18\operatorname{sen} 72^\circ}{25}\right) \approx 43.22^\circ
+\end{aligned}
+$$
+
+El candidato obtuso mide unos $136.8^\circ$, y con $C$ suma unos $208.8^\circ$: queda fuera. Hay un solo triángulo:
+
+$$
+\begin{aligned}
+A &= 180^\circ - 72^\circ - B \approx 64.78^\circ \\[6pt]
+a &= \frac{25\operatorname{sen} 64.78^\circ}{\operatorname{sen} 72^\circ} \approx 23.78
+\end{aligned}
+$$
+
+**(c)** El ángulo dado es $B$, y se busca primero $A$:
+
+$$
+\begin{aligned}
+\operatorname{sen} A &= \frac{23\operatorname{sen} 115^\circ}{22} \approx 0.9475
+\end{aligned}
+$$
+
+Que el seno salga menor que 1 no basta. Falta la suma. El candidato agudo mide unos $71.35^\circ$, y con $B$:
+
+$$
+\begin{aligned}
+115^\circ + \operatorname{sen}^{-1}\left(\frac{23\operatorname{sen} 115^\circ}{22}\right) &\approx 186.4^\circ
+\end{aligned}
+$$
+
+Pasa de $180^\circ$, y el obtuso suma todavía más: no hay triángulo. Se podía ver sin calcular: el ángulo dado es obtuso, y su lado opuesto es más
+corto que el otro ([sección 3 de la página de conceptos](l21_concept_ley_senos.qmd#c3-cuantos)).
+
+**(d)** El seno de $B$:
+
+$$
+\begin{aligned}
+\operatorname{sen} B &= \frac{16\operatorname{sen} 60^\circ}{8\sqrt{3}} \\[12pt]
+&= \frac{16\left(\sqrt{3}/2\right)}{8\sqrt{3}} \\[12pt]
+&= 1
+\end{aligned}
+$$
+
+Hay un solo candidato, $B = 90^\circ$, y cabe. Entonces $C = 30^\circ$:
+
+$$
+\begin{aligned}
+c &= \frac{8\sqrt{3}\operatorname{sen} 30^\circ}{\operatorname{sen} 60^\circ} \\[6pt]
+&= \frac{8\sqrt{3}\left(1/2\right)}{\sqrt{3}/2} \\[6pt]
+&= 8
+\end{aligned}
+$$
+
+**(e)** El ángulo dado, $B$, es obtuso. El ángulo $C$ tiene que ser agudo, y hay un solo candidato:
+
+$$
+\begin{aligned}
+C &= \operatorname{sen}^{-1}\left(\frac{12\operatorname{sen} 104^\circ}{31}\right) \approx 22.06^\circ \\[6pt]
+A &= 180^\circ - 104^\circ - C \approx 53.94^\circ \\[6pt]
+a &= \frac{31\operatorname{sen} 53.94^\circ}{\operatorname{sen} 104^\circ} \approx 25.83
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 9 (Intermedio)
+
+Un riel recto y horizontal empieza en un punto $A$. Desde $A$ sube una barra fija de 80&nbsp;cm, que forma un ángulo de $35^\circ$ con el riel. Desde
+su extremo de arriba, $C$, tiene que bajar una segunda barra hasta un punto del riel que no sea $A$. Hay barras de 40, 54, 66 y 90&nbsp;cm.
+
+![La barra fija y el riel.](assets/l21_exercises_ej9.svg){#fig-l21-ej9 width="100%" fig-alt="Dibujo en negro. Un riel horizontal empieza a la izquierda, en el punto A, y a la derecha sigue con trazos. Desde A sube hacia la derecha una barra recta de 80 centímetros, que forma un ángulo de 35 grados con el riel. Su extremo de arriba es el punto C."}
+
+**(a)** Si el riel no tiene fin, ¿en cuántos puntos se puede fijar cada una de las cuatro barras?
+
+**(b)** De todos los largos posibles, ¿cuáles tienen exactamente dos puntos?
+
+**(c)** ¿A qué distancia de $A$ está cada punto donde se puede fijar la barra de 54&nbsp;cm?
+
+**(d)** El riel mide 80&nbsp;cm desde $A$. ¿En cuántos puntos se puede fijar ahora cada barra? ¿Qué barras no dejan duda sobre el lugar?
+
+::: {.solucion title="Pista"}
+En (a), la segunda barra es el lado $a$ del triángulo.
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** La de 40&nbsp;cm, en ninguno; la de 54 y la de 66&nbsp;cm, en dos; la de 90&nbsp;cm, en uno.
+
+**(b)** Los largos de más de $80\operatorname{sen} 35^\circ$&nbsp;cm, unos 45.89&nbsp;cm, y de menos de 80&nbsp;cm.
+
+**(c)** A unos 94.00&nbsp;cm y a unos 37.06&nbsp;cm.
+
+**(d)** La de 40&nbsp;cm, en ninguno; la de 54 y la de 66&nbsp;cm, en uno; la de 90&nbsp;cm, en ninguno. La de 54 y la de 66&nbsp;cm no dejan duda.
+
+Sea $B$ el punto donde se fija la segunda barra. En el triángulo $ABC$ se conocen $A = 35^\circ$, $b = 80$&nbsp;cm y el lado $a$, que es la segunda
+barra: dos lados y el ángulo opuesto a uno de ellos.
+
+**(a)** La altura de $C$ sobre el riel:
+
+$$
+\begin{aligned}
+80\operatorname{sen} 35^\circ &\approx 45.89
+\end{aligned}
+$$
+
+La barra de 40&nbsp;cm es más corta que la altura y no llega. Las de 54 y 66&nbsp;cm son más largas que la altura y más cortas que $b$: cada una
+llega a dos puntos. La de 90&nbsp;cm es más larga que $b$: llega a uno.
+
+**(b)** Hay dos puntos si $a$ está entre la altura y $b$, sin contar los extremos. Una barra del largo de la altura llega a un solo punto, y una de
+80&nbsp;cm llega a $A$, que no vale, y a otro.
+
+**(c)** El ángulo en cada punto:
+
+$$
+\begin{aligned}
+B_1 &= \operatorname{sen}^{-1}\left(\frac{80\operatorname{sen} 35^\circ}{54}\right) \approx 58.18^\circ \\[6pt]
+B_2 &= 180^\circ - \operatorname{sen}^{-1}\left(\frac{80\operatorname{sen} 35^\circ}{54}\right) \approx 121.8^\circ
+\end{aligned}
+$$
+
+Después, el ángulo $C$ y la distancia $c$ en cada triángulo:
+
+$$
+\begin{aligned}
+C_1 &= 180^\circ - 35^\circ - B_1 \approx 86.82^\circ \\[6pt]
+c_1 &= \frac{54\operatorname{sen} 86.82^\circ}{\operatorname{sen} 35^\circ} \approx 94.00 \\[18pt]
+C_2 &= 180^\circ - 35^\circ - B_2 \approx 23.18^\circ \\[6pt]
+c_2 &= \frac{54\operatorname{sen} 23.18^\circ}{\operatorname{sen} 35^\circ} \approx 37.06
+\end{aligned}
+$$
+
+**(d)** Los pasos de (c), con los otros largos, dan las demás distancias. Con la de 66&nbsp;cm, $B_1 \approx 44.05^\circ$ y
+$B_2 \approx 136.0^\circ$, y los dos caben en un triángulo con $A$. Con la de 90&nbsp;cm, $B_1 \approx 30.65^\circ$; el candidato obtuso, sumado con $35^\circ$, pasa de
+$180^\circ$ y queda fuera. Un punto cuenta si está a 80&nbsp;cm de $A$ o menos:
+
+| Barra (cm) | Distancias desde $A$ (cm) | Puntos en el riel |
+|:--|:--|:--|
+| 40 | ninguna | 0 |
+| 54 | 94.00 y 37.06 | 1 |
+| 66 | 113.0 y 18.09 | 1 |
+| 90 | 143.0 | 0 |
+
+Las respuestas de (a) ya no valen, porque el riel se acaba: un punto más allá de su extremo no cuenta. Las barras de 54 y de 66&nbsp;cm tienen un
+solo lugar cada una.
+:::
+
+#### Ejercicio 10 (Avanzado)
+
+En un caso ambiguo con dos triángulos, $A$ es agudo y $b\operatorname{sen} A < a < b$. Dibuja los dos sobre el mismo ángulo $A$ y el mismo lado $b$,
+con $B_1$ y $B_2$ en un mismo rayo que sale de $A$. Aquí $B_1$ y $B_2$ nombran también los dos puntos.
+
+**(a)** ¿Qué clase de triángulo es el que tiene sus vértices en $C$, $B_1$ y $B_2$? Úsalo para explicar por qué los ángulos $B_1$ y $B_2$ suman
+$180^\circ$.
+
+**(b)** Demuestra que $c_1 + c_2 = 2b\cos A$.
+
+**(c)** Compruébalo con las dos distancias desde la torre 1 de la [sección 3 de la página de conceptos](l21_concept_ley_senos.qmd#c3-dos). Allí
+$A = 38^\circ$ y $b = 900$&nbsp;m.
+
+**(d)** ¿Qué dice la igualdad si $a$ es igual a la altura desde $C$?
+
+::: {.solucion title="Pista"}
+En (b), mide desde el pie de la altura.
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** Es isósceles.
+
+**(b)** Los dos puntos están a la misma distancia del pie de la altura, uno a cada lado.
+
+**(c)** La suma de las dos distancias y $2b\cos A$ dan, redondeadas, 1418&nbsp;m.
+
+**(d)** Los dos triángulos son uno solo, rectángulo, y $c = b\cos A$.
+
+![Los dos triángulos sobre el mismo ángulo y el mismo lado $b$.](assets/l21_exercises_ej10.svg){#fig-l21-ej10 width="100%" fig-alt="Una recta horizontal sale de A hacia la derecha. El lado b, azul, sube desde A hasta C. De C bajan dos lados rojos, los dos de largo a, hasta los puntos B2, más cerca de A, y B1, más lejos. La altura h, gris y de trazos, baja de C al punto F, a mitad de camino entre B2 y B1, con un ángulo recto. Los pedazos de B2 a F y de F a B1 están marcados con la misma letra, p."}
+
+**(a)** Los lados $CB_1$ y $CB_2$ miden $a$ los dos: el triángulo $CB_1B_2$ es isósceles, y sus ángulos en $B_1$ y en $B_2$ son iguales. El de
+$B_1$ es también el ángulo $B_1$ del triángulo $AB_1C$. En el punto $B_2$, el ángulo del isósceles y el del triángulo $AB_2C$ forman juntos un
+ángulo llano. Por eso los ángulos $B_1$ y $B_2$ suman $180^\circ$.
+
+**(b)** Sea $F$ el pie de la altura $h$ que va de $C$ a la recta. En el triángulo rectángulo $AFC$, con hipotenusa $b$, $AF = b\cos A$.
+
+Los triángulos $CFB_1$ y $CFB_2$ son rectángulos, con hipotenusa $a$ y un cateto $h$. Por Pitágoras, el otro cateto de los dos mide
+$\sqrt{a^2 - h^2}$. Llámalo $p$.
+
+Como $a < b$, $p$ es más corto que $AF$, que es $\sqrt{b^2 - h^2}$. Por eso los dos puntos quedan del mismo lado de $A$ que $F$, uno a cada lado
+de $F$:
+
+$$
+{c_1 = AF + p \qquad c_2 = AF - p}
+$$
+
+Al sumar, $p$ se cancela:
+
+$$
+\begin{aligned}
+\left(b\cos A + p\right) + \left(b\cos A - p\right) &= 2b\cos A
+\end{aligned}
+$$
+
+**(c)** Las distancias son 987.4 y 431.0&nbsp;m:
+
+$$
+\begin{aligned}
+987.4 + 431.0 &\approx 1418
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+2 \cdot 900\cos 38^\circ &\approx 1418
+\end{aligned}
+$$
+
+**(d)** Si $a = h$, entonces $p = 0$ y los dos puntos son $F$: $c_1 = c_2 = b\cos A$. Es la relación del coseno en el triángulo rectángulo $AFC$,
+de la [sección 1 de la L18](l18_concept_trig_triangulo_rectangulo.qmd#c1-relaciones).
+:::
+
+::: {.error-comun}
+En (b), tomar la diferencia $c_1 - c_2$ por el lado $a$. Con el kayak, $a = 620$&nbsp;m:
+
+$$
+\begin{aligned}
+987.4 - 431.0 &= 620 && \text{Incorrecto: la diferencia no es el lado } a
+\end{aligned}
+$$
+
+La diferencia es la base del triángulo isósceles, de $B_2$ a $B_1$:
+
+$$
+\begin{aligned}
+\left(b\cos A + p\right) - \left(b\cos A - p\right) &= 2p
+\end{aligned}
+$$
+:::
+
+## Situaciones {#sec-situaciones}
+
+Practica aquí la [sección 2 de la página de conceptos](l21_concept_ley_senos.qmd#c2-pena), sobre todo su final: una distancia que no se mide, con un
+triángulo o con dos que comparten un lado. El Ejercicio 14 necesita también la
+[sección 3 de la página de conceptos](l21_concept_ley_senos.qmd#c3-dos).
+
+#### Ejercicio 11 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+En un parque llano hay una chorrera. Su escalera, la chorrera y el suelo forman un triángulo. Por dentro, la escalera forma un ángulo de
+$68^\circ$ con el suelo, y la chorrera, uno de $34^\circ$. Los pies de las dos están a 5.2&nbsp;m uno del otro. ¿Cuánto mide la chorrera?
+
+![La escalera, la chorrera y el suelo.](assets/l21_exercises_ej11.svg){#fig-l21-ej11 width="100%" fig-alt="Dibujo en negro de un triángulo sobre el suelo, que es horizontal. A la izquierda sube la escalera, con un ángulo de 68 grados con el suelo. A la derecha baja la chorrera, con un ángulo de 34 grados con el suelo y un signo de pregunta. Entre los pies de las dos hay 5.2 metros."}
+
+::: {.guiado}
+La chorrera mide, en metros, [$\frac{5.2\operatorname{sen} 68^\circ}{\operatorname{sen} 78^\circ} \approx 4.929$]{.casilla}
+
+::: {.paso}
+El tercer ángulo del triángulo mide [$180^\circ - 68^\circ - 34^\circ = 78^\circ$]{.casilla}
+:::
+
+::: {.paso}
+El lado que se conoce está frente al ángulo que hay
+
+- [entre la escalera y la chorrera]{.correcta}
+
+- entre la chorrera y el suelo
+
+  Ese ángulo está en un extremo del lado que se conoce. Frente a él está la escalera.
+
+- entre la escalera y el suelo
+
+  Ese ángulo está en un extremo del lado que se conoce. Frente a él está la chorrera.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $x \approx 4.929$&nbsp;m, el largo de la chorrera.
+
+El lado que se conoce va de un pie al otro. Frente a él está el ángulo de arriba, entre la escalera y la chorrera:
+
+$$
+\begin{aligned}
+180^\circ - 68^\circ - 34^\circ &= 78^\circ
+\end{aligned}
+$$
+
+Sea $x$ el largo de la chorrera, en metros. Frente a ella está el ángulo de la escalera con el suelo, de $68^\circ$:
+
+$$
+\begin{aligned}
+\frac{x}{\operatorname{sen} 68^\circ} &= \frac{5.2}{\operatorname{sen} 78^\circ} \\[6pt]
+x &= \frac{5.2\operatorname{sen} 68^\circ}{\operatorname{sen} 78^\circ} \approx 4.929
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Usar el seno del ángulo que la chorrera forma con el suelo:
+
+$$
+\begin{aligned}
+x &= \frac{5.2\operatorname{sen} 34^\circ}{\operatorname{sen} 78^\circ} && \text{Incorrecto: ese ángulo no está frente a la chorrera}
+\end{aligned}
+$$
+
+Así salen unos 2.973&nbsp;m, que es el largo de la escalera. La chorrera está frente al ángulo de $68^\circ$:
+
+$$
+\begin{aligned}
+x &= \frac{5.2\operatorname{sen} 68^\circ}{\operatorname{sen} 78^\circ} \approx 4.929
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Una lámpara cuelga de dos cuerdas rectas, amarradas a una viga horizontal. Las dos cuerdas y la viga forman un triángulo. Por dentro, la primera
+cuerda forma un ángulo de $50^\circ$ con la viga, y la segunda, uno de $62^\circ$. Los dos nudos de la viga están a 3.5&nbsp;m uno del otro. ¿Cuánto mide la segunda cuerda?
+
+![La viga, las dos cuerdas y la lámpara.](assets/l21_exercises_ej11_v2.svg){#fig-l21-ej11-v2 width="100%" fig-alt="Dibujo en negro. Una viga horizontal está arriba. De dos puntos de la viga, separados 3.5 metros, bajan dos cuerdas que se juntan en una lámpara. La primera cuerda, a la izquierda, forma 50 grados con la viga. La segunda, a la derecha, forma 62 grados con la viga y tiene un signo de pregunta."}
+
+::: {.guiado}
+La segunda cuerda mide, en metros, [$\frac{3.5\operatorname{sen} 50^\circ}{\operatorname{sen} 68^\circ} \approx 2.892$]{.casilla}
+
+::: {.paso}
+El tercer ángulo del triángulo mide [$180^\circ - 50^\circ - 62^\circ = 68^\circ$]{.casilla}
+:::
+
+::: {.paso}
+El lado que se conoce está frente al ángulo que hay
+
+- entre la segunda cuerda y la viga
+
+  Ese ángulo está en un extremo del lado que se conoce. Frente a él está la primera cuerda.
+
+- entre la primera cuerda y la viga
+
+  Ese ángulo está en un extremo del lado que se conoce. Frente a él está la segunda cuerda.
+
+- [entre las dos cuerdas]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $x \approx 2.892$&nbsp;m, el largo de la segunda cuerda.
+
+El lado que se conoce va de un nudo al otro. Frente a él está el ángulo de la lámpara, entre las dos cuerdas:
+
+$$
+\begin{aligned}
+180^\circ - 50^\circ - 62^\circ &= 68^\circ
+\end{aligned}
+$$
+
+Sea $x$ el largo de la segunda cuerda, en metros. Frente a ella está el ángulo de la primera con la viga, de $50^\circ$:
+
+$$
+\begin{aligned}
+\frac{x}{\operatorname{sen} 50^\circ} &= \frac{3.5}{\operatorname{sen} 68^\circ} \\[6pt]
+x &= \frac{3.5\operatorname{sen} 50^\circ}{\operatorname{sen} 68^\circ} \approx 2.892
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Un solar llano tiene forma de triángulo. Su frente mide 24&nbsp;m. En el primer extremo del frente, el ángulo del solar es de $105^\circ$; en el
+segundo, de $33^\circ$. ¿Cuánto mide el lado que sale del segundo extremo?
+
+![El solar y su frente.](assets/l21_exercises_ej11_v3.svg){#fig-l21-ej11-v3 width="100%" fig-alt="Un triángulo en negro. El lado de abajo, horizontal, es el frente y mide 24 metros. En su primer extremo, a la izquierda, el ángulo es de 105 grados; en el segundo, a la derecha, de 33 grados. El lado que sale del segundo extremo tiene un signo de pregunta."}
+
+::: {.guiado}
+El lado que sale del segundo extremo mide, en metros,
+[$\frac{24\operatorname{sen} 105^\circ}{\operatorname{sen} 42^\circ} \approx 34.65$]{.casilla}
+
+::: {.paso}
+El tercer ángulo del triángulo mide [$180^\circ - 105^\circ - 33^\circ = 42^\circ$]{.casilla}
+:::
+
+::: {.paso}
+El lado que se conoce está frente al ángulo que hay
+
+- entre el frente y el lado que sale del segundo extremo
+
+  Ese ángulo está en un extremo del frente. El lado opuesto a él es el que sale del primer extremo.
+
+- [entre los dos lados que salen del frente]{.correcta}
+
+- entre el frente y el lado que sale del primer extremo
+
+  Ese ángulo está en un extremo del frente. El lado opuesto a él es el que sale del segundo extremo.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $x \approx 34.65$&nbsp;m, el largo del lado que sale del segundo extremo.
+
+El lado que se conoce es el frente. El ángulo opuesto a él es el que forman los otros dos lados:
+
+$$
+\begin{aligned}
+180^\circ - 105^\circ - 33^\circ &= 42^\circ
+\end{aligned}
+$$
+
+Sea $x$ el largo del lado que sale del segundo extremo, en metros. Frente a él está el ángulo del primer extremo, de $105^\circ$:
+
+$$
+\begin{aligned}
+\frac{x}{\operatorname{sen} 105^\circ} &= \frac{24}{\operatorname{sen} 42^\circ} \\[6pt]
+x &= \frac{24\operatorname{sen} 105^\circ}{\operatorname{sen} 42^\circ} \approx 34.65
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 12 (Intermedio)
+
+Un letrero vertical está en el borde de una azotea plana. Desde un punto $P$ de la calle, el pie del letrero está a 48&nbsp;m en línea recta. El
+ángulo de elevación del pie es de $28^\circ$, y el del extremo de arriba, de $36^\circ$.
+
+![El punto $P$, el edificio y el letrero.](assets/l21_exercises_ej12.svg){#fig-l21-ej12 width="100%" fig-alt="Dibujo en negro. A la izquierda está el punto P, con una horizontal de trazos que llega a un edificio. En el borde de la azotea hay un letrero vertical. De P salen dos líneas rectas: una al pie del letrero, de 48 metros y con una elevación de 28 grados, y otra a su extremo de arriba, con una elevación de 36 grados. Los dos ángulos se miden desde la horizontal."}
+
+**(a)** Halla los tres ángulos del triángulo que forman $P$, el pie y el extremo de arriba del letrero.
+
+**(b)** ¿Cuánto mide el letrero?
+
+**(c)** ¿A qué distancia de $P$ está su extremo de arriba?
+
+**(d)** Comprueba (b) solo con triángulos rectángulos.
+
+::: {.solucion title="Pista"}
+En (a), prolonga el letrero hacia abajo hasta la horizontal de $P$.
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** $8^\circ$ en $P$, $54^\circ$ en el extremo de arriba y $118^\circ$ en el pie.
+
+**(b)** Unos 8.257&nbsp;m.
+
+**(c)** Unos 52.39&nbsp;m.
+
+**(d)** Sale lo mismo que en (b).
+
+**(a)** En $P$, el ángulo es la diferencia de las dos elevaciones. Los $36^\circ$ no son el ángulo en $P$ de este triángulo: bajan hasta la
+horizontal, no hasta el pie del letrero.
+
+$$
+\begin{aligned}
+36^\circ - 28^\circ &= 8^\circ
+\end{aligned}
+$$
+
+La vertical del letrero, prolongada, forma un triángulo rectángulo con la horizontal y la línea al extremo de arriba. Allí arriba, el ángulo es lo
+que le falta a la elevación para $90^\circ$:
+
+$$
+\begin{aligned}
+90^\circ - 36^\circ &= 54^\circ
+\end{aligned}
+$$
+
+El ángulo del pie sale de la suma:
+
+$$
+\begin{aligned}
+180^\circ - 8^\circ - 54^\circ &= 118^\circ
+\end{aligned}
+$$
+
+**(b)** Los 48&nbsp;m están frente al ángulo de arriba, de $54^\circ$. El letrero está frente al ángulo de $P$. Sea $x$ su largo, en metros:
+
+$$
+\begin{aligned}
+x &= \frac{48\operatorname{sen} 8^\circ}{\operatorname{sen} 54^\circ} \approx 8.257
+\end{aligned}
+$$
+
+**(c)** La distancia $d$, en metros, está frente al ángulo del pie:
+
+$$
+\begin{aligned}
+d &= \frac{48\operatorname{sen} 118^\circ}{\operatorname{sen} 54^\circ} \approx 52.39
+\end{aligned}
+$$
+
+**(d)** La distancia horizontal de $P$ al edificio es $48\cos 28^\circ$. La altura del extremo de arriba es esa distancia por
+$\tan 36^\circ$, y la del pie, $48\operatorname{sen} 28^\circ$. El letrero es la diferencia:
+
+$$
+\begin{aligned}
+48\cos 28^\circ \cdot \tan 36^\circ - 48\operatorname{sen} 28^\circ &\approx 8.257
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 13 (Intermedio)
+
+Un solar llano tiene las esquinas $A$, $B$, $C$ y $D$, en ese orden. Un camino recto va de $A$ a $C$. El lado $AB$ mide 32&nbsp;m. El ángulo entre
+$AB$ y el camino es de $49^\circ$; el de la esquina $B$, de $76^\circ$; el que hay entre el camino y $AD$, de $38^\circ$; y el de la esquina $D$,
+de $97^\circ$.
+
+![El solar y el camino de $A$ a $C$.](assets/l21_exercises_ej13.svg){#fig-l21-ej13 width="100%" fig-alt="Un solar de cuatro lados, en negro, con A abajo a la izquierda, B abajo a la derecha, C arriba a la derecha y D arriba a la izquierda. Una línea de trazos, el camino, va de A a C. El lado AB mide 32 metros. En A, el ángulo entre AB y el camino es de 49 grados, y el ángulo entre el camino y AD, de 38. El ángulo de la esquina B es de 76 grados y el de la esquina D, de 97."}
+
+**(a)** Halla el largo del camino, $AC$.
+
+**(b)** Halla los otros tres lados del solar.
+
+**(c)** ¿Cuántos metros de verja hacen falta para rodearlo?
+
+**(d)** Halla su área.
+
+::: {.solucion title="Pista"}
+En (a), ¿cuál de los dos triángulos tiene un lado conocido?
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** Unos 37.90&nbsp;m.
+
+**(b)** $CD \approx 23.51$&nbsp;m, $AD \approx 27.00$&nbsp;m y $BC \approx 29.48$&nbsp;m.
+
+**(c)** Unos 112.0&nbsp;m.
+
+**(d)** Unos 772.8 metros cuadrados.
+
+**(a)** El triángulo $ABC$ tiene dos ángulos y un lado. Su ángulo en $C$:
+
+$$
+\begin{aligned}
+180^\circ - 49^\circ - 76^\circ &= 55^\circ
+\end{aligned}
+$$
+
+El camino está frente a la esquina $B$, y el lado de 32&nbsp;m, frente a ese ángulo de $55^\circ$:
+
+$$
+\begin{aligned}
+AC &= \frac{32\operatorname{sen} 76^\circ}{\operatorname{sen} 55^\circ} \approx 37.90
+\end{aligned}
+$$
+
+**(b)** El camino es también un lado del triángulo $ACD$, y está frente a la esquina $D$. El ángulo de ese triángulo en $C$:
+
+$$
+\begin{aligned}
+180^\circ - 38^\circ - 97^\circ &= 45^\circ
+\end{aligned}
+$$
+
+El camino sigue en las cuentas con su expresión, sin redondear:
+
+$$
+\begin{aligned}
+CD &= \frac{32\operatorname{sen} 76^\circ}{\operatorname{sen} 55^\circ} \cdot \frac{\operatorname{sen} 38^\circ}{\operatorname{sen} 97^\circ} \approx 23.51
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+AD &= \frac{32\operatorname{sen} 76^\circ}{\operatorname{sen} 55^\circ} \cdot \frac{\operatorname{sen} 45^\circ}{\operatorname{sen} 97^\circ} \approx 27.00
+\end{aligned}
+$$
+
+El tercer lado es del primer triángulo:
+
+$$
+\begin{aligned}
+BC &= \frac{32\operatorname{sen} 49^\circ}{\operatorname{sen} 55^\circ} \approx 29.48
+\end{aligned}
+$$
+
+**(c)** La verja rodea los cuatro lados; el camino no cuenta:
+
+$$
+\begin{aligned}
+32 + 29.48 + 23.51 + 27.00 &\approx 112.0
+\end{aligned}
+$$
+
+**(d)** En cada triángulo se conocen dos lados y el ángulo entre ellos, en $A$. Su área es la mitad del producto de esos lados por el seno del
+ángulo ([sección 4 de la L19](l19_concept_funciones_trig_angulos.qmd#c4-area)). En $ABC$, con $AB$ y el camino:
+
+$$
+\begin{aligned}
+\frac{1}{2} \cdot 32 \cdot \frac{32\operatorname{sen} 76^\circ}{\operatorname{sen} 55^\circ} \cdot \operatorname{sen} 49^\circ &\approx 457.7
+\end{aligned}
+$$
+
+En $ACD$, con el camino y $AD$. El camino aparece dos veces, porque $AD$ también se escribe con él:
+
+$$
+\begin{aligned}
+\frac{1}{2}\left(\frac{32\operatorname{sen} 76^\circ}{\operatorname{sen} 55^\circ}\right)^2 \cdot \frac{\operatorname{sen} 45^\circ}{\operatorname{sen} 97^\circ} \cdot \operatorname{sen} 38^\circ &\approx 315.1
+\end{aligned}
+$$
+
+El solar entero, en metros cuadrados:
+
+$$
+\begin{aligned}
+457.7 + 315.1 &\approx 772.8
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (b), seguir con el camino redondeado a 38&nbsp;m:
+
+$$
+\begin{aligned}
+\frac{32\operatorname{sen} 76^\circ}{\operatorname{sen} 55^\circ} \cdot \frac{\operatorname{sen} 38^\circ}{\operatorname{sen} 97^\circ} &= \frac{38\operatorname{sen} 38^\circ}{\operatorname{sen} 97^\circ} && \text{Incorrecto: el camino no mide 38 m exactos}
+\end{aligned}
+$$
+
+Así $CD$ sale de unos 23.57&nbsp;m. Con la expresión completa:
+
+$$
+\begin{aligned}
+\frac{32\operatorname{sen} 76^\circ}{\operatorname{sen} 55^\circ} \cdot \frac{\operatorname{sen} 38^\circ}{\operatorname{sen} 97^\circ} &\approx 23.51
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 14 (Avanzado)
+
+Un barco sale de un puerto en línea recta, a 25&nbsp;km por hora. En una isla, a 70&nbsp;km del puerto, hay una antena. La línea del puerto a la
+antena forma un ángulo de $28^\circ$ con el camino del barco. La señal de la antena alcanza 40&nbsp;km.
+
+![El puerto, la antena y el camino del barco.](assets/l21_exercises_ej14.svg){#fig-l21-ej14 width="100%" fig-alt="Dibujo en negro. A la izquierda está el puerto, el punto A. De él sale hacia la derecha una flecha horizontal, el camino del barco. Una línea de trazos de 70 kilómetros sube del puerto a la antena, el punto C. El ángulo entre las dos líneas es de 28 grados."}
+
+**(a)** ¿A cuántos kilómetros del puerto empieza a haber señal en el barco, y a cuántos termina?
+
+**(b)** ¿Durante cuántos kilómetros hay señal, y durante cuánto tiempo?
+
+**(c)** Otro barco sale con un ángulo de $40^\circ$ en lugar de $28^\circ$. ¿Tendrá señal?
+
+**(d)** ¿Con qué ángulos entre el camino y la línea a la antena hay señal durante más de un instante?
+
+**(e)** Si la antena, en el mismo lugar, alcanza 75&nbsp;km, ¿qué cambia para el primer barco?
+
+::: {.solucion title="Pista"}
+En (a), en los dos extremos de la señal el barco está a 40&nbsp;km de la antena.
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** Empieza a unos 39.00&nbsp;km del puerto y termina a unos 84.61&nbsp;km.
+
+**(b)** Durante unos 45.61&nbsp;km, que son unas 1.824&nbsp;horas.
+
+**(c)** No.
+
+**(d)** Con los ángulos de menos de $\operatorname{sen}^{-1}\left(\frac{4}{7}\right)$, unos $34.85^\circ$.
+
+**(e)** Hay señal desde el puerto, y termina a unos 129.2&nbsp;km.
+
+**(a)** Sea $B$ un punto del camino a 40&nbsp;km de la antena. En el triángulo $ABC$ se conocen $A = 28^\circ$, $b = 70$&nbsp;km y $a = 40$&nbsp;km:
+
+$$
+\begin{aligned}
+\operatorname{sen} B &= \frac{70\operatorname{sen} 28^\circ}{40} \approx 0.8216 \\[6pt]
+B_1 &= \operatorname{sen}^{-1}\left(\frac{70\operatorname{sen} 28^\circ}{40}\right) \approx 55.24^\circ \\[6pt]
+B_2 &= 180^\circ - \operatorname{sen}^{-1}\left(\frac{70\operatorname{sen} 28^\circ}{40}\right) \approx 124.8^\circ
+\end{aligned}
+$$
+
+Con $28^\circ$, los dos suman menos de $180^\circ$. Aquí no se descarta ninguno de los dos triángulos: son dos momentos del mismo viaje. El punto más
+lejano es el de $B_1$:
+
+$$
+\begin{aligned}
+C_1 &= 180^\circ - 28^\circ - B_1 \approx 96.76^\circ \\[6pt]
+c_1 &= \frac{40\operatorname{sen} 96.76^\circ}{\operatorname{sen} 28^\circ} \approx 84.61
+\end{aligned}
+$$
+
+El más cercano, donde empieza la señal, es el de $B_2$:
+
+$$
+\begin{aligned}
+C_2 &= 180^\circ - 28^\circ - B_2 \approx 27.24^\circ \\[6pt]
+c_2 &= \frac{40\operatorname{sen} 27.24^\circ}{\operatorname{sen} 28^\circ} \approx 39.00
+\end{aligned}
+$$
+
+**(b)** La señal dura de un punto al otro. El tiempo es la distancia dividida por la rapidez:
+
+$$
+\begin{aligned}
+84.61 - 39.00 &\approx 45.61
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{45.61}{25} &\approx 1.824
+\end{aligned}
+$$
+
+**(c)** El seno de $B$ tendría que ser
+
+$$
+\begin{aligned}
+\frac{70\operatorname{sen} 40^\circ}{40} &\approx 1.125
+\end{aligned}
+$$
+
+Pasa de 1: ningún punto del camino está a 40&nbsp;km de la antena. La altura desde $C$, que es la distancia más corta de la antena al camino, lo
+confirma:
+
+$$
+\begin{aligned}
+70\operatorname{sen} 40^\circ &\approx 45.00
+\end{aligned}
+$$
+
+Son más de 40&nbsp;km: la señal no llega.
+
+**(d)** La distancia más corta al camino tiene que ser menor que 40&nbsp;km. Con $A$ agudo, $70\operatorname{sen} A < 40$, es decir,
+$\operatorname{sen} A < \frac{4}{7}$. El ángulo del límite:
+
+$$
+\begin{aligned}
+\operatorname{sen}^{-1}\left(\frac{4}{7}\right) &\approx 34.85^\circ
+\end{aligned}
+$$
+
+Con ese ángulo exacto, el barco toca la señal en un solo punto, un instante. Con menos, la señal dura más. Con $90^\circ$ o más, el barco solo se
+aleja de la antena, y ya está a 70&nbsp;km cuando sale.
+
+**(e)** El puerto está a 70&nbsp;km de la antena, menos de 75: hay señal desde la salida. Ahora $a = 75$&nbsp;km es más largo que $b = 70$&nbsp;km, y
+hay un solo triángulo. Su ángulo $C$ es lo que queda al quitar de $180^\circ$ los $28^\circ$ y $B$:
+
+$$
+\begin{aligned}
+c &= \frac{75\operatorname{sen}\left(180^\circ - 28^\circ - \operatorname{sen}^{-1}\left(\frac{70\operatorname{sen} 28^\circ}{75}\right)\right)}{\operatorname{sen} 28^\circ} \approx 129.2
+\end{aligned}
+$$
+
+En el camino ya no hay un punto donde la señal empieza; solo uno donde termina.
+:::
+
+## Juicio {#sec-juicio}
+
+Aquí el cálculo no basta: hay que decidir, y decir por qué. Los dos ejercicios usan las tres secciones de la
+[página de conceptos](l21_concept_ley_senos.qmd).
+
+#### Ejercicio 15 (Avanzado)
+
+De un solar llano y triangular $ABC$ alguien anotó tres datos: $A = 44^\circ$, $AC = 60$&nbsp;m y $BC = 46$&nbsp;m.
+
+**(a)** Muestra que hay dos solares con esos datos, y resuelve los dos.
+
+**(b)** Se le pueden hacer cinco preguntas al dueño. ¿Cuáles, una vez contestadas, dejan un solo solar?
+
+**(1)** ¿El ángulo $B$ es agudo u obtuso?
+
+**(2)** ¿$AB$ es más largo que $AC$?
+
+**(3)** ¿El ángulo $C$ es agudo u obtuso?
+
+**(4)** ¿$AB$ mide más de 20&nbsp;m?
+
+**(5)** ¿El área es de más de 1000 metros cuadrados?
+
+**(c)** Con el mismo ángulo $A$ y el mismo lado $AC$, ¿con qué largos de $BC$ no haría falta ninguna pregunta, porque hay exactamente un solar?
+
+::: {.solucion title="Pista"}
+En (b), una pregunta decide si su respuesta no es la misma en los dos solares.
+:::
+
+::: {.solucion}
+**Respuesta:**
+
+**(a)** En el primero, $B_1 \approx 64.97^\circ$, $C_1 \approx 71.03^\circ$ y $AB \approx 62.62$&nbsp;m. En el segundo, $B_2 \approx 115.0^\circ$,
+$C_2 \approx 20.97^\circ$ y $AB \approx 23.70$&nbsp;m.
+
+**(b)** Deciden la (1), la (2) y la (5). No deciden la (3) ni la (4).
+
+**(c)** Con $BC = 60\operatorname{sen} 44^\circ$&nbsp;m, unos 41.68&nbsp;m, o con 60&nbsp;m o más.
+
+**(a)** Aquí $b = 60$&nbsp;m y $a = 46$&nbsp;m. La altura desde $C$:
+
+$$
+\begin{aligned}
+60\operatorname{sen} 44^\circ &\approx 41.68
+\end{aligned}
+$$
+
+El lado $BC$ es más largo que la altura y más corto que $AC$: hay dos solares. El primero:
+
+$$
+\begin{aligned}
+B_1 &= \operatorname{sen}^{-1}\left(\frac{60\operatorname{sen} 44^\circ}{46}\right) \approx 64.97^\circ \\[6pt]
+C_1 &= 180^\circ - 44^\circ - B_1 \approx 71.03^\circ \\[6pt]
+c_1 &= \frac{46\operatorname{sen} 71.03^\circ}{\operatorname{sen} 44^\circ} \approx 62.62
+\end{aligned}
+$$
+
+El segundo:
+
+$$
+\begin{aligned}
+B_2 &= 180^\circ - \operatorname{sen}^{-1}\left(\frac{60\operatorname{sen} 44^\circ}{46}\right) \approx 115.0^\circ \\[6pt]
+C_2 &= 180^\circ - 44^\circ - B_2 \approx 20.97^\circ \\[6pt]
+c_2 &= \frac{46\operatorname{sen} 20.97^\circ}{\operatorname{sen} 44^\circ} \approx 23.70
+\end{aligned}
+$$
+
+**(b)** Cada pregunta se contesta en los dos solares, y se mira si la respuesta cambia.
+
+**(1)** Decide. Un ángulo $B$ es agudo y el otro, obtuso.
+
+**(2)** Decide. En el primero, $AB$ es más largo que los 60&nbsp;m de $AC$; en el segundo, más corto.
+
+**(3)** No decide. El ángulo $C$ es agudo en los dos. No toda pregunta sobre un ángulo decide.
+
+**(4)** No decide. En los dos, $AB$ mide más de 20&nbsp;m.
+
+**(5)** Decide. Un área pasa de 1000 metros cuadrados y la otra no.
+
+Las dos áreas de (5) salen con los lados $AC$ y $BC$ y el ángulo $C$ entre ellos, sin redondear. En el primer solar:
+
+$$
+\begin{aligned}
+\frac{1}{2} \cdot 60 \cdot 46\operatorname{sen}\left(180^\circ - 44^\circ - \operatorname{sen}^{-1}\left(\frac{60\operatorname{sen} 44^\circ}{46}\right)\right) &\approx 1305
+\end{aligned}
+$$
+
+En el segundo, $C_2 = B_1 - 44^\circ$, porque $B_1$ y $B_2$ suman $180^\circ$:
+
+$$
+\begin{aligned}
+\frac{1}{2} \cdot 60 \cdot 46\operatorname{sen}\left(\operatorname{sen}^{-1}\left(\frac{60\operatorname{sen} 44^\circ}{46}\right) - 44^\circ\right) &\approx 493.8
+\end{aligned}
+$$
+
+**(c)** Hay un solo solar en dos casos. Si $BC$ es igual a la altura desde $C$, unos 41.68&nbsp;m, $B$ es recto. Si $BC$ mide 60&nbsp;m o más, el
+candidato obtuso no cabe con $A$. Entre los dos largos hay dos solares, y con menos que la altura no hay ninguno.
+:::
+
+#### Ejercicio 16 (Intermedio)
+
+¿Verdadera o falsa? Da la razón de cada una.
+
+**(1)** En todo triángulo, $\frac{\operatorname{sen} A}{\operatorname{sen} B} = \frac{a}{b}$.
+
+**(2)** Si en un triángulo $C = A + B$, entonces $c = a + b$.
+
+**(3)** Con los tres ángulos de un triángulo, la ley de senos da sus lados.
+
+**(4)** Si $\operatorname{sen} B$ sale menor que 1, con dos lados y el ángulo opuesto a uno de ellos, hay dos triángulos.
+
+**(5)** Si $A$ es obtuso, hay como máximo un triángulo con $a$, $b$ y $A$ dados.
+
+**(6)** Si $\operatorname{sen} A = \operatorname{sen} B$ en un triángulo, entonces $A = B$.
+
+**(7)** Hay triángulos con $A$ obtuso y $a = b$.
+
+**(8)** Si en un triángulo $a = b\operatorname{sen} A$, entonces el ángulo $B$ es recto.
+
+::: {.solucion}
+**Respuesta:** son verdaderas (1), (5), (6) y (8). Son falsas (2), (3), (4) y (7).
+
+**(1)** Verdadera. Es la ley, $\frac{a}{\operatorname{sen} A} = \frac{b}{\operatorname{sen} B}$, con sus términos en otro lugar.
+
+**(2)** Falsa. En ningún triángulo un lado es la suma de los otros dos. Por ejemplo, con $A = B = 45^\circ$ y $C = 90^\circ$, $c$ es $\sqrt{2}$ veces
+$a$:
+
+$$
+\begin{aligned}
+\frac{\operatorname{sen} 90^\circ}{\operatorname{sen} 45^\circ} &= \sqrt{2}
+\end{aligned}
+$$
+
+La suma $a + b$ es 2 veces $a$. Lo cierto es que, si $C = A + B$, entonces $C = 90^\circ$.
+
+**(3)** Falsa. Da solo la proporción entre los lados. Para el tamaño hace falta un largo.
+
+**(4)** Falsa. Con $A = 30^\circ$, $a = 16$&nbsp;cm y $b = 12$&nbsp;cm:
+
+$$
+\begin{aligned}
+\operatorname{sen} B &= \frac{12\operatorname{sen} 30^\circ}{16} \\[6pt]
+&= \frac{3}{8}
+\end{aligned}
+$$
+
+El seno es menor que 1, pero hay un solo triángulo: el candidato obtuso no cabe con $A$. Lo cierto es que hay dos candidatos, y falta sumar cada uno
+con el ángulo dado.
+
+**(5)** Verdadera. Si $A$ es obtuso, $B$ tiene que ser agudo: queda un solo candidato.
+
+**(6)** Verdadera. Dos ángulos distintos entre $0^\circ$ y $180^\circ$ con el mismo seno suman $180^\circ$, y no quedaría nada para $C$. Decir
+"falsa, porque hay dos ángulos con el mismo seno" olvida que esos dos no caben en un triángulo.
+
+**(7)** Falsa. Si $a = b$, entonces $B = A$, y un triángulo no tiene dos ángulos obtusos. Con $a = b$, los dos ángulos son agudos.
+
+**(8)** Verdadera. Por la ley, $\operatorname{sen} B = \frac{b\operatorname{sen} A}{a}$. Si $a = b\operatorname{sen} A$, ese cociente es 1, y
+$B = 90^\circ$.
+:::
+
+## Casos especiales y errores comunes {#sec-casos}
+
+Cuatro errores que no están en la [lista de la página de conceptos](l21_concept_ley_senos.qmd#errores-comunes).
+
+::: {.error-comun}
+**El seno, redondeado muy pronto.** Con $A = 72^\circ$, $a = 20$&nbsp;cm y $b = 21$&nbsp;cm, el seno de $B$ está muy cerca de 1. Con dos decimales es
+1.00:
+
+$$
+\begin{aligned}
+\frac{21\operatorname{sen} 72^\circ}{20} &= 1 && \text{Incorrecto: es un poco menos}
+\end{aligned}
+$$
+
+Así $B$ mediría $90^\circ$, y habría un solo triángulo, rectángulo. Con 4 cifras:
+
+$$
+\begin{aligned}
+\frac{21\operatorname{sen} 72^\circ}{20} &\approx 0.9986
+\end{aligned}
+$$
+
+Hay dos candidatos, y los dos caben con $72^\circ$:
+
+$$
+\begin{aligned}
+B_1 &= \operatorname{sen}^{-1}\left(\frac{21\operatorname{sen} 72^\circ}{20}\right) \approx 86.98^\circ \\[6pt]
+B_2 &= 180^\circ - \operatorname{sen}^{-1}\left(\frac{21\operatorname{sen} 72^\circ}{20}\right) \approx 93.02^\circ
+\end{aligned}
+$$
+
+Son dos triángulos, y ninguno es rectángulo. El seno se deja sin redondear hasta aplicar $\operatorname{sen}^{-1}$.
+:::
+
+::: {.error-comun}
+**La elevación, tomada por un ángulo del triángulo.** Dos puntos del suelo están en línea con un árbol, a 30&nbsp;m uno del otro. La elevación de la
+punta del árbol es de $22^\circ$ desde el más lejano y de $51^\circ$ desde el más cercano. Se busca la distancia $x$, en metros, del más cercano a la
+punta. Quien pone los $51^\circ$ dentro del triángulo de los dos puntos y la punta escribe, para el ángulo de arriba,
+
+$$
+\begin{aligned}
+180^\circ - 22^\circ - 51^\circ && \text{Incorrecto: los } 51^\circ \text{ quedan fuera}
+\end{aligned}
+$$
+
+Le salen $107^\circ$ y una distancia de unos 11.75&nbsp;m. En el punto más cercano, el ángulo del triángulo es el que está al lado de la elevación:
+
+$$
+\begin{aligned}
+180^\circ - 51^\circ &= 129^\circ
+\end{aligned}
+$$
+
+Con él salen el ángulo de arriba y la distancia:
+
+$$
+\begin{aligned}
+180^\circ - 22^\circ - 129^\circ &= 29^\circ
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+x &= \frac{30\operatorname{sen} 22^\circ}{\operatorname{sen} 29^\circ} \approx 23.18
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**El tercer ángulo, con la tecla y no con la suma.** En un triángulo se midieron $A = 30^\circ$, $B = 20^\circ$, $a = 14$&nbsp;cm y
+$c = 21.45$&nbsp;cm. Por la ley, el seno de $C$ es $\frac{c\operatorname{sen} A}{a}$:
+
+$$
+\begin{aligned}
+\frac{21.45\operatorname{sen} 30^\circ}{14} &\approx 0.7661
+\end{aligned}
+$$
+
+La tecla da unos $50^\circ$, y quien se queda con ese ángulo escribe
+
+$$
+\begin{aligned}
+C &= \operatorname{sen}^{-1}\left(\frac{21.45\operatorname{sen} 30^\circ}{14}\right) && \text{Incorrecto: la tecla da el agudo}
+\end{aligned}
+$$
+
+Los tres ángulos sumarían unos $100^\circ$, no $180^\circ$. La tecla de $\operatorname{sen}^{-1}$ nunca da un ángulo obtuso. La suma de los ángulos
+no necesita la tecla, y decide:
+
+$$
+\begin{aligned}
+C &= 180^\circ - 30^\circ - 20^\circ \\
+&= 130^\circ
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Una razón al revés.** Con $A = 20^\circ$, $B = 35^\circ$ y $a = 9$&nbsp;cm se busca $b$. Quien escribe
+$\frac{b}{a} = \frac{\operatorname{sen} A}{\operatorname{sen} B}$ tiene los lados en un orden y los senos en el otro:
+
+$$
+\begin{aligned}
+b &= \frac{9\operatorname{sen} 20^\circ}{\operatorname{sen} 35^\circ} && \text{Incorrecto: los dos senos están cambiados}
+\end{aligned}
+$$
+
+Así saldrían unos 5.367&nbsp;cm: el ángulo más grande de los dos tendría el lado más corto. La razón es
+$\frac{b}{a} = \frac{\operatorname{sen} B}{\operatorname{sen} A}$:
+
+$$
+\begin{aligned}
+b &= \frac{9\operatorname{sen} 35^\circ}{\operatorname{sen} 20^\circ} \approx 15.09
+\end{aligned}
+$$
+:::
