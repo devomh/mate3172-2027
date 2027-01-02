@@ -1,0 +1,2170 @@
+---
+title: "Ecuaciones trigonométricas: ejercicios"
+unit: "E"
+lesson: 26
+type: exercises
+tags: [ecuación trigonométrica, ecuación básica, familia de soluciones, tipo cuadrático, factor común, múltiplo del ángulo]
+difficulty: introductory
+---
+
+# Ecuaciones trigonométricas: ejercicios
+
+> **Página de conceptos:** [Ecuaciones trigonométricas](l26_concept_ecuaciones_trig.qmd). Léela primero.
+
+En esta página, *la tabla* son los valores exactos de $\frac{\pi}{6}$, $\frac{\pi}{4}$ y $\frac{\pi}{3}$, los de los ejes, y los de los ángulos que tienen a
+uno de aquellos tres como [ángulo de referencia](../u04_trig_angulos/l19_concept_funciones_trig_angulos.qmd#c2-referencia). *La primera vuelta* es
+$[0, 2\pi)$. Una *familia* son los ángulos que un ángulo inicial da con cada entero $k$.
+
+Los ángulos van en radianes; pon así la calculadora. Un resultado con la calculadora se da con varias cifras significativas: aquí, 4. Intenta cada
+ejercicio antes de abrir la solución.
+
+## Ecuaciones básicas {#sec-basicas}
+
+Practica aquí la [sección 1 de la página de conceptos](l26_concept_ecuaciones_trig.qmd#c1-basica): las soluciones de la primera vuelta y, de ellas, todas
+las demás.
+
+#### Ejercicio 1 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Halla todas las soluciones de $2\operatorname{sen} \theta + \sqrt{3} = 0$, y las de $[0, 2\pi)$. Escribe la menor de estas también con la calculadora,
+con 4 cifras significativas.
+
+::: {.guiado}
+La menor de las soluciones de $[0, 2\pi)$ es [$\theta \approx 4.189$]{.casilla}
+
+::: {.paso}
+Con el seno solo en un lado, la ecuación es
+
+- $\operatorname{sen} \theta = \frac{\sqrt{3}}{2}$
+
+  Se perdió el signo: $\sqrt{3}$ está sumado, y pasa al otro lado restando.
+
+- [$\operatorname{sen} \theta = -\frac{\sqrt{3}}{2}$]{.correcta}
+
+- $\operatorname{sen} \theta = -\sqrt{3}$
+
+  Falta dividir entre el $2$ que multiplica al seno.
+:::
+
+::: {.paso}
+Por el signo del seno, las soluciones están en los cuadrantes
+
+- II y III
+
+  Ahí es negativo el coseno. Esta ecuación habla del seno.
+
+- I y II
+
+  Ahí el seno es positivo, y el de esta ecuación es negativo.
+
+- [III y IV]{.correcta}
+:::
+
+::: {.paso}
+Las soluciones de la primera vuelta son
+
+- [$\theta = \frac{4\pi}{3} \text{ o } \theta = \frac{5\pi}{3}$]{.correcta}
+
+- $\theta = \frac{\pi}{3} \text{ o } \theta = \frac{2\pi}{3}$
+
+  Se perdió el signo: el seno de estos dos ángulos es $\frac{\sqrt{3}}{2}$.
+
+- $\theta = \frac{7\pi}{6} \text{ o } \theta = \frac{11\pi}{6}$
+
+  Su ángulo de referencia es $\frac{\pi}{6}$, y su seno, $-\frac{1}{2}$.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\theta = \frac{4\pi}{3} + 2k\pi \text{ o } \theta = \frac{5\pi}{3} + 2k\pi$, con $k$ entero; en $[0, 2\pi)$,
+$\theta = \frac{4\pi}{3} \text{ o } \theta = \frac{5\pi}{3}$; la menor, $\theta \approx 4.189$
+
+$$
+\begin{aligned}
+2\operatorname{sen} \theta + \sqrt{3} &= 0 \\
+\operatorname{sen} \theta &= -\frac{\sqrt{3}}{2} && \text{se despeja} \\[6pt]
+\theta &= \frac{4\pi}{3} + 2k\pi \;\text{ o }\;\theta = \frac{5\pi}{3} + 2k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+**De dónde salen los ángulos.** El número sin el signo, $\frac{\sqrt{3}}{2}$, es el seno de $\frac{\pi}{3}$: ese es el ángulo de referencia. El seno es
+negativo en los cuadrantes III y IV. En el III, el ángulo es $\pi + \frac{\pi}{3} = \frac{4\pi}{3}$; en el IV, $2\pi - \frac{\pi}{3} = \frac{5\pi}{3}$. Cada
+vuelta más, o cada vuelta menos, termina en el mismo punto: por eso se suma $2k\pi$.
+
+**La primera vuelta.** Son los dos ángulos iniciales, los de $k = 0$:
+
+$$
+\begin{aligned}
+\theta &= \frac{4\pi}{3} \;\text{ o }\;\theta = \frac{5\pi}{3} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+**Con la calculadora.** La menor es
+
+$$
+\begin{aligned}
+\frac{4\pi}{3} &\approx 4.189
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Quedarse con el ángulo que da la inversa:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= -\frac{\sqrt{3}}{2} \\[6pt]
+\theta &= -\frac{\pi}{3} + 2k\pi && \text{Incorrecto: falta una familia}
+\end{aligned}
+$$
+
+La inversa da $-\frac{\pi}{3}$, que no está en la primera vuelta; con una vuelta más es $\frac{5\pi}{3}$. Falta el otro punto con ese seno, el del cuadrante III.
+Lo correcto:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= -\frac{\sqrt{3}}{2} \\[6pt]
+\theta &= \frac{4\pi}{3} + 2k\pi \;\text{ o }\;\theta = \frac{5\pi}{3} + 2k\pi && k \text{ entero}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Halla todas las soluciones de $5\cos \theta = 3\cos \theta + 1$, y las de $[0, 2\pi)$. Escribe la menor de estas también con la calculadora, con 4 cifras
+significativas.
+
+::: {.guiado}
+La menor de las soluciones de $[0, 2\pi)$ es [$\theta \approx 1.047$]{.casilla}
+
+::: {.paso}
+Con el coseno solo en un lado, la ecuación es
+
+- $\cos \theta = \frac{1}{8}$
+
+  Los dos términos con el coseno se sumaron. El de la derecha pasa al otro lado restando.
+
+- $\cos \theta = 2$
+
+  La división está al revés: $2\cos \theta = 1$ se divide entre $2$.
+
+- [$\cos \theta = \frac{1}{2}$]{.correcta}
+:::
+
+::: {.paso}
+Por el signo del coseno, las soluciones están en los cuadrantes
+
+- [I y IV]{.correcta}
+
+- I y II
+
+  En el II el coseno es negativo, y el de esta ecuación es positivo.
+
+- II y III
+
+  Ahí el coseno es negativo, y el de esta ecuación es positivo.
+:::
+
+::: {.paso}
+Las soluciones de la primera vuelta son
+
+- $\theta = \frac{\pi}{3} \text{ o } \theta = \frac{2\pi}{3}$
+
+  Esa es la simetría del seno. El coseno de $\frac{2\pi}{3}$ es $-\frac{1}{2}$.
+
+- [$\theta = \frac{\pi}{3} \text{ o } \theta = \frac{5\pi}{3}$]{.correcta}
+
+- $\theta = \frac{\pi}{6} \text{ o } \theta = \frac{11\pi}{6}$
+
+  Su ángulo de referencia es $\frac{\pi}{6}$, y su coseno, $\frac{\sqrt{3}}{2}$.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\theta = \frac{\pi}{3} + 2k\pi \text{ o } \theta = \frac{5\pi}{3} + 2k\pi$, con $k$ entero; en $[0, 2\pi)$,
+$\theta = \frac{\pi}{3} \text{ o } \theta = \frac{5\pi}{3}$; la menor, $\theta \approx 1.047$
+
+$$
+\begin{aligned}
+5\cos \theta &= 3\cos \theta + 1 \\
+\cos \theta &= \frac{1}{2} && \text{se despeja} \\[6pt]
+\theta &= \frac{\pi}{3} + 2k\pi \;\text{ o }\;\theta = \frac{5\pi}{3} + 2k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+**De dónde salen los ángulos.** El ángulo de referencia es $\frac{\pi}{3}$, y el coseno es positivo en los cuadrantes I y IV. En el I, el ángulo es
+$\frac{\pi}{3}$; en el IV, $2\pi - \frac{\pi}{3} = \frac{5\pi}{3}$.
+
+**La primera vuelta,** con $k = 0$:
+
+$$
+\begin{aligned}
+\theta &= \frac{\pi}{3} \;\text{ o }\;\theta = \frac{5\pi}{3} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+**Con la calculadora.** La menor es
+
+$$
+\begin{aligned}
+\frac{\pi}{3} &\approx 1.047
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Halla todas las soluciones de $4\operatorname{sen} \theta = 3\sqrt{2} - 2\operatorname{sen} \theta$, y las de $[0, 2\pi)$. Escribe la menor de estas
+también con la calculadora, con 4 cifras significativas.
+
+::: {.guiado}
+La menor de las soluciones de $[0, 2\pi)$ es [$\theta \approx 0.7854$]{.casilla}
+
+::: {.paso}
+Con el seno solo en un lado, la ecuación es
+
+- [$\operatorname{sen} \theta = \frac{\sqrt{2}}{2}$]{.correcta}
+
+- $\operatorname{sen} \theta = \frac{3\sqrt{2}}{2}$
+
+  Los dos términos con el seno se restaron. El de la derecha está restado, y pasa al otro lado sumando.
+
+- $\operatorname{sen} \theta = -\frac{\sqrt{2}}{2}$
+
+  El signo está cambiado: en $6\operatorname{sen} \theta = 3\sqrt{2}$, los dos números son positivos.
+:::
+
+::: {.paso}
+Por el signo del seno, las soluciones están en los cuadrantes
+
+- I y IV
+
+  En el IV el seno es negativo, y el de esta ecuación es positivo.
+
+- [I y II]{.correcta}
+
+- III y IV
+
+  Ahí el seno es negativo, y el de esta ecuación es positivo.
+:::
+
+::: {.paso}
+Las soluciones de la primera vuelta son
+
+- $\theta = \frac{\pi}{4} \text{ o } \theta = \frac{7\pi}{4}$
+
+  Esa es la simetría del coseno. El seno de $\frac{7\pi}{4}$ es $-\frac{\sqrt{2}}{2}$.
+
+- $\theta = \frac{\pi}{4} \text{ o } \theta = \frac{5\pi}{4}$
+
+  Están a media vuelta, como las de la tangente. El seno de $\frac{5\pi}{4}$ es $-\frac{\sqrt{2}}{2}$.
+
+- [$\theta = \frac{\pi}{4} \text{ o } \theta = \frac{3\pi}{4}$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\theta = \frac{\pi}{4} + 2k\pi \text{ o } \theta = \frac{3\pi}{4} + 2k\pi$, con $k$ entero; en $[0, 2\pi)$,
+$\theta = \frac{\pi}{4} \text{ o } \theta = \frac{3\pi}{4}$; la menor, $\theta \approx 0.7854$
+
+$$
+\begin{aligned}
+4\operatorname{sen} \theta &= 3\sqrt{2} - 2\operatorname{sen} \theta \\
+\operatorname{sen} \theta &= \frac{\sqrt{2}}{2} && \text{se despeja} \\[6pt]
+\theta &= \frac{\pi}{4} + 2k\pi \;\text{ o }\;\theta = \frac{3\pi}{4} + 2k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+**De dónde salen los ángulos.** El ángulo de referencia es $\frac{\pi}{4}$, y el seno es positivo en los cuadrantes I y II. En el I, el ángulo es
+$\frac{\pi}{4}$; en el II, $\pi - \frac{\pi}{4} = \frac{3\pi}{4}$.
+
+**La primera vuelta,** con $k = 0$:
+
+$$
+\begin{aligned}
+\theta &= \frac{\pi}{4} \;\text{ o }\;\theta = \frac{3\pi}{4} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+**Con la calculadora.** La menor es
+
+$$
+\begin{aligned}
+\frac{\pi}{4} &\approx 0.7854
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 2 (Básico)
+
+Resuelve cada ecuación, y da sus soluciones en $[0, 2\pi)$.
+
+**(a)** $\tan \theta - \sqrt{3} = 0$
+
+**(b)** $5\operatorname{sen} \theta + 7 = 2$
+
+**(c)** $3\cos \theta - 4 = 5\cos \theta - 4$
+
+**(d)** $3\cos \theta + 7 = 2$
+
+::: {.solucion}
+**Respuesta:** (a)&nbsp;$\theta = \frac{\pi}{3} + k\pi$, con $k$ entero; en $[0, 2\pi)$, $\theta = \frac{\pi}{3} \text{ o } \theta = \frac{4\pi}{3}$
+
+(b)&nbsp;$\theta = \frac{3\pi}{2} + 2k\pi$, con $k$ entero; en $[0, 2\pi)$, $\theta = \frac{3\pi}{2}$
+
+(c)&nbsp;$\theta = \frac{\pi}{2} + k\pi$, con $k$ entero; en $[0, 2\pi)$, $\theta = \frac{\pi}{2} \text{ o } \theta = \frac{3\pi}{2}$
+
+(d)&nbsp;no tiene solución
+
+**(a)** Una solución es $\frac{\pi}{3}$, de la tabla. La tangente repite sus valores cada media vuelta: se suma $k\pi$.
+
+$$
+\begin{aligned}
+\tan \theta - \sqrt{3} &= 0 \\
+\tan \theta &= \sqrt{3} && \text{se despeja} \\
+\theta &= \frac{\pi}{3} + k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+En la primera vuelta caen los de $k = 0$ y $k = 1$:
+
+$$
+\begin{aligned}
+\theta &= \frac{\pi}{3} \;\text{ o }\;\theta = \frac{4\pi}{3} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+**(b)** El seno vale $-1$ en un solo punto de la circunferencia, el más bajo:
+
+$$
+\begin{aligned}
+5\operatorname{sen} \theta + 7 &= 2 \\
+\operatorname{sen} \theta &= -1 && \text{se despeja} \\
+\theta &= \frac{3\pi}{2} + 2k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+En la primera vuelta hay una:
+
+$$
+\begin{aligned}
+\theta &= \frac{3\pi}{2} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+**(c)** El $-4$ está en los dos lados y se va. Queda el coseno igual a $0$, en los dos puntos del eje $y$. Están a media vuelta uno del otro, y basta una familia:
+
+$$
+\begin{aligned}
+3\cos \theta - 4 &= 5\cos \theta - 4 \\
+\cos \theta &= 0 && \text{se despeja} \\
+\theta &= \frac{\pi}{2} + k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+Las de la primera vuelta:
+
+$$
+\begin{aligned}
+\theta &= \frac{\pi}{2} \;\text{ o }\;\theta = \frac{3\pi}{2} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+**(d)** Al despejar queda
+
+$$
+\begin{aligned}
+3\cos \theta + 7 &= 2 \\
+\cos \theta &= -\frac{5}{3} && \text{se despeja}
+\end{aligned}
+$$
+
+No tiene solución: $-\frac{5}{3}$ es menor que $-1$, y un coseno no baja de $-1$.
+:::
+
+::: {.error-comun}
+En (a), sumar la vuelta entera a un solo ángulo:
+
+$$
+\begin{aligned}
+\tan \theta &= \sqrt{3} \\
+\theta &= \frac{\pi}{3} + 2k\pi && \text{Incorrecto: faltan los del cuadrante III}
+\end{aligned}
+$$
+
+La tangente también es $\sqrt{3}$ en $\frac{4\pi}{3}$, a media vuelta. Lo correcto es $\theta = \frac{\pi}{3} + k\pi$, con $k$ entero.
+:::
+
+#### Ejercicio 3 (Intermedio)
+
+**(a)** Sin resolver, di cuántas soluciones tiene cada una en $[0, 2\pi)$:
+
+1. $\operatorname{sen} \theta = 0.99$
+2. $\cos \theta = -1$
+3. $\tan \theta = 1000$
+4. $\operatorname{sen} \theta = 1.01$
+5. $\cos \theta = 0$
+
+**(b)** Explica con la circunferencia unitaria tu respuesta para la primera y para la cuarta.
+
+**(c)** El número $2.5$ es una solución de una ecuación $\operatorname{sen} \theta = c$. Sin hallar $c$, da tres soluciones más, una de ellas en la primera
+vuelta. ¿Por qué hay infinitas?
+
+**(d)** ¿Cuántas soluciones tiene $\operatorname{sen} 2\theta = 2\operatorname{sen} \theta \cos \theta$ en $[0, 2\pi)$? ¿Cómo se llama, entonces?
+
+::: {.solucion}
+**Respuesta:** (a)&nbsp;en orden: $2$, $1$, $2$, $0$, $2$
+
+(b)&nbsp;la recta horizontal a la altura $0.99$ corta la circunferencia en dos puntos, y la que está a la altura $1.01$ no la corta
+
+(c)&nbsp;por ejemplo, $0.6416$, $-3.783$ y $8.783$, redondeadas; cada vuelta más da otra
+
+(d)&nbsp;todos los ángulos del intervalo: es una identidad
+
+**(a)** El seno y el coseno llegan a cada número entre $-1$ y $1$, sin contar los extremos, en dos puntos de la circunferencia. Al extremo $-1$ llegan en uno solo. A
+$1.01$ no llegan. Entre dos asíntotas seguidas, la tangente siempre sube y toma cada valor una sola vez, $1000$ también, y eso se repite cada media vuelta: dos en una vuelta.
+
+**(b)** El seno de un ángulo es la altura de su punto en la circunferencia unitaria. El punto más alto tiene altura $1$. Una recta horizontal un poco más baja, a $0.99$,
+corta la circunferencia en dos puntos, uno a cada lado del eje $y$. Una recta un poco más alta, a $1.01$, pasa por encima.
+
+**(c)** El punto con la misma altura al otro lado del eje $y$ es el de $\pi - 2.5$:
+
+$$
+\begin{aligned}
+\pi - 2.5 &\approx 0.6416
+\end{aligned}
+$$
+
+Está en la primera vuelta. Las otras dos salen del mismo punto que $2.5$. Una vuelta menos:
+
+$$
+\begin{aligned}
+2.5 - 2\pi &\approx -3.783
+\end{aligned}
+$$
+
+Y una vuelta más:
+
+$$
+\begin{aligned}
+2.5 + 2\pi &\approx 8.783
+\end{aligned}
+$$
+
+Con cada vuelta más se vuelve al mismo punto, y el seno es el mismo. Como siempre se puede dar otra vuelta, hay infinitas soluciones.
+
+**(d)** Es la [fórmula del seno del doble](l25_concept_angulo_doble_mitad.qmd#c1-seno), y se cumple para todo ángulo. Una igualdad así es una identidad. Una
+ecuación, en cambio, se cumple para unos ángulos y no para otros, o para ninguno.
+:::
+
+::: {.error-comun}
+Pensar que $\tan \theta = 1000$ no tiene solución. Los límites $-1$ y $1$ son del seno y del coseno.
+[Al lado de $\frac{\pi}{2}$](../u03_trig_numeros_reales/l14_concept_mas_graficas_trig.qmd#c1-tangente) la tangente pasa de $1000$ y de cualquier otro número.
+:::
+
+#### Ejercicio 4 (Intermedio)
+
+Resuelve. Da todas las soluciones, exactas y redondeadas a 4 cifras significativas.
+
+**(a)** $\cos \theta = -0.7$
+
+**(b)** $5\operatorname{sen} \theta - 1 = 1$
+
+**(c)** $2\tan \theta + 9 = 4$
+
+::: {.solucion title="Pista"}
+El ángulo de referencia sale del número sin su signo.
+:::
+
+::: {.solucion}
+**Respuesta:** (a)&nbsp;$\theta = \pi - \cos^{-1}\left(0.7\right) + 2k\pi \text{ o } \theta = \pi + \cos^{-1}\left(0.7\right) + 2k\pi$, con $k$ entero;
+redondeadas, $\theta \approx 2.346 + 2k\pi \text{ o } \theta \approx 3.937 + 2k\pi$
+
+(b)&nbsp;$\theta = \operatorname{sen}^{-1}\left(0.4\right) + 2k\pi \text{ o } \theta = \pi - \operatorname{sen}^{-1}\left(0.4\right) + 2k\pi$, con $k$ entero;
+redondeadas, $\theta \approx 0.4115 + 2k\pi \text{ o } \theta \approx 2.730 + 2k\pi$
+
+(c)&nbsp;$\theta = \pi - \tan^{-1}\left(2.5\right) + k\pi$, con $k$ entero; redondeada, $\theta \approx 1.951 + k\pi$
+
+**(a)** El ángulo de referencia es $\cos^{-1}\left(0.7\right) \approx 0.7954$. El coseno es negativo en los cuadrantes II y III: el ángulo se resta de $\pi$ y se
+suma a $\pi$.
+
+$$
+\begin{aligned}
+\cos \theta &= -0.7 \\
+\theta &= \pi - \cos^{-1}\left(0.7\right) + 2k\pi \;\text{ o }\;\theta = \pi + \cos^{-1}\left(0.7\right) + 2k\pi && k \text{ entero} \\
+\theta &\approx 2.346 + 2k\pi \;\text{ o }\;\theta \approx 3.937 + 2k\pi
+\end{aligned}
+$$
+
+**(b)** El ángulo de referencia es $\operatorname{sen}^{-1}\left(0.4\right) \approx 0.4115$. El seno es positivo en los cuadrantes I y II:
+
+$$
+\begin{aligned}
+5\operatorname{sen} \theta - 1 &= 1 \\
+\operatorname{sen} \theta &= 0.4 && \text{se despeja} \\
+\theta &= \operatorname{sen}^{-1}\left(0.4\right) + 2k\pi \;\text{ o }\;\theta = \pi - \operatorname{sen}^{-1}\left(0.4\right) + 2k\pi && k \text{ entero} \\
+\theta &\approx 0.4115 + 2k\pi \;\text{ o }\;\theta \approx 2.730 + 2k\pi
+\end{aligned}
+$$
+
+**(c)** El ángulo de referencia es $\tan^{-1}\left(2.5\right) \approx 1.190$. La tangente es negativa en los cuadrantes II y IV, que están a media vuelta: con el ángulo
+del II basta.
+
+$$
+\begin{aligned}
+2\tan \theta + 9 &= 4 \\
+\tan \theta &= -2.5 && \text{se despeja} \\
+\theta &= \pi - \tan^{-1}\left(2.5\right) + k\pi && k \text{ entero} \\
+\theta &\approx 1.951 + k\pi
+\end{aligned}
+$$
+
+La calculadora, con el número negativo, da $\tan^{-1}\left(-2.5\right) \approx -1.190$. También sirve: con $k\pi$ da la misma familia, y su ángulo de $k = 1$ es
+el $1.951$ de arriba.
+:::
+
+::: {.error-comun}
+En (a), tomar como segunda solución $2\pi - \cos^{-1}\left(0.7\right)$:
+
+$$
+\begin{aligned}
+\cos \theta &= -0.7 \\
+\theta &= 2\pi - \cos^{-1}\left(0.7\right) + 2k\pi && \text{Incorrecto: cuadrante IV}
+\end{aligned}
+$$
+
+En el cuadrante IV el coseno es positivo. La segunda está en el III: $\pi + \cos^{-1}\left(0.7\right)$.
+:::
+
+#### Ejercicio 5 (Intermedio)
+
+**(a)** Halla las soluciones de $\tan \theta = -\sqrt{3}$ en $[-2\pi, 2\pi]$, con el $k$ de cada una.
+
+**(b)** Halla las soluciones de $\operatorname{sen} \theta = \frac{1}{2}$ en $[4\pi, 6\pi)$.
+
+**(c)** ¿Cuántas soluciones tiene la ecuación de (b) en las primeras $100$ vueltas, desde $0$? ¿Por qué no hace falta escribirlas?
+
+::: {.solucion}
+**Respuesta:** (a)&nbsp;$\theta = -\frac{4\pi}{3}$ con $k = -2$, $\theta = -\frac{\pi}{3}$ con $k = -1$, $\theta = \frac{2\pi}{3}$ con $k = 0$ y
+$\theta = \frac{5\pi}{3}$ con $k = 1$
+
+(b)&nbsp;$\frac{25\pi}{6}$ y $\frac{29\pi}{6}$
+
+(c)&nbsp;$200$: hay dos en cada vuelta
+
+**(a)** El ángulo de referencia es $\frac{\pi}{3}$. El del cuadrante II es $\pi - \frac{\pi}{3} = \frac{2\pi}{3}$:
+
+$$
+\begin{aligned}
+\tan \theta &= -\sqrt{3} \\
+\theta &= \frac{2\pi}{3} + k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+Ahora se prueban valores de $k$, también negativos:
+
+| $k$ | $-2$ | $-1$ | $0$ | $1$ |
+|:---:|:---:|:---:|:---:|:---:|
+| $\theta$ | $-\frac{4\pi}{3}$ | $-\frac{\pi}{3}$ | $\frac{2\pi}{3}$ | $\frac{5\pi}{3}$ |
+
+Con $k = -3$ el ángulo es menor que $-2\pi$, y con $k = 2$ es mayor que $2\pi$: no hay más.
+
+**(b)** En la primera vuelta, las soluciones son $\frac{\pi}{6}$ y $\frac{5\pi}{6}$. El intervalo $[4\pi, 6\pi)$ empieza después de dos vueltas enteras: $k = 2$ en las dos
+familias, es decir, se suma $4\pi$.
+
+$$
+\begin{aligned}
+\frac{\pi}{6} + 4\pi &= \frac{25\pi}{6}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{5\pi}{6} + 4\pi &= \frac{29\pi}{6}
+\end{aligned}
+$$
+
+**(c)** Las $100$ vueltas van de $0$ a $200\pi$, sin contar el final. Cada una pasa por los mismos dos puntos de altura $\frac{1}{2}$: hay $2$ soluciones por vuelta, y
+$2 \cdot 100 = 200$. No hace falta escribirlas, porque cada vuelta repite la primera.
+:::
+
+::: {.error-comun}
+En (a), usar solo $k = 0$ y $k = 1$. Así salen $\frac{2\pi}{3}$ y $\frac{5\pi}{3}$, y faltan las dos negativas: el intervalo $[-2\pi, 2\pi]$ tiene una mitad negativa,
+y $k$ es cualquier entero.
+:::
+
+## Llevarla a una básica {#sec-llevar}
+
+Practica aquí la [sección 2 de la página de conceptos](l26_concept_ecuaciones_trig.qmd#c2-despejar): el álgebra de
+[la L05](../u01_exponenciales_logaritmos/l05_concept_ecuaciones_exp_log.qmd#c2-cuadratica) lleva la ecuación a una o más ecuaciones básicas.
+
+#### Ejercicio 6 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Halla todas las soluciones de $2\cos^2 \theta + 5\cos \theta + 2 = 0$, y las de $[0, 2\pi)$. Escribe la menor de estas también con la calculadora, con 4 cifras
+significativas.
+
+::: {.guiado}
+La menor de las soluciones de $[0, 2\pi)$ es [$\theta \approx 2.094$]{.casilla}
+
+::: {.paso}
+Con $u = \cos \theta$, la ecuación es $2u^2 + 5u + 2 = 0$. Factorizada, es
+
+- [$\left(2u + 1\right)\left(u + 2\right) = 0$]{.correcta}
+
+- $\left(2u - 1\right)\left(u - 2\right) = 0$
+
+  Los signos están cambiados: el término del medio sale $-5u$.
+
+- $\left(2u + 2\right)\left(u + 1\right) = 0$
+
+  Los extremos salen bien, pero el término del medio sale $4u$.
+:::
+
+::: {.paso}
+¿Qué valor de $u$ no da ningún ángulo?
+
+- $u = -\frac{1}{2}$
+
+  Está entre $-1$ y $1$: es el coseno de dos ángulos de la primera vuelta.
+
+- ninguno
+
+  Compara los dos valores con $-1$ y $1$. Uno de ellos no puede ser un coseno.
+
+- [$u = -2$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\theta = \frac{2\pi}{3} + 2k\pi \text{ o } \theta = \frac{4\pi}{3} + 2k\pi$, con $k$ entero; en $[0, 2\pi)$,
+$\theta = \frac{2\pi}{3} \text{ o } \theta = \frac{4\pi}{3}$; la menor, $\theta \approx 2.094$
+
+**Los valores de $u$.** Un término tiene el coseno al cuadrado, y otro, el coseno: la ecuación es de tipo cuadrático en $\cos \theta$.
+
+$$
+\begin{aligned}
+2\cos^2 \theta + 5\cos \theta + 2 &= 0 \\
+2u^2 + 5u + 2 &= 0 && \text{con } u = \cos \theta \\
+\left(2u + 1\right)\left(u + 2\right) &= 0 && \text{se factoriza} \\
+u &= -\frac{1}{2} \;\text{ o }\;u = -2 && \text{un factor es 0}
+\end{aligned}
+$$
+
+**De vuelta a $\theta$.** El valor $u = -2$ no da ningún ángulo: un coseno no baja de $-1$. Queda una ecuación básica. Su ángulo de referencia es $\frac{\pi}{3}$, y el
+coseno es negativo en los cuadrantes II y III:
+
+$$
+\begin{aligned}
+\cos \theta &= -\frac{1}{2} \\[6pt]
+\theta &= \frac{2\pi}{3} + 2k\pi \;\text{ o }\;\theta = \frac{4\pi}{3} + 2k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+**La primera vuelta,** con $k = 0$:
+
+$$
+\begin{aligned}
+\theta &= \frac{2\pi}{3} \;\text{ o }\;\theta = \frac{4\pi}{3} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+**Con la calculadora.** La menor es
+
+$$
+\begin{aligned}
+\frac{2\pi}{3} &\approx 2.094
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Terminar en los valores de $u$, $-\frac{1}{2}$ y $-2$, y darlos como respuesta. Son cosenos, no ángulos. Falta volver a $\theta$: resolver
+$\cos \theta = -\frac{1}{2}$, y decir por qué $\cos \theta = -2$ no tiene solución.
+:::
+::::
+
+:::: {.variante}
+Halla todas las soluciones de $2\operatorname{sen}^2 \theta + 5\operatorname{sen} \theta - 3 = 0$, y las de $[0, 2\pi)$. Escribe la menor de estas también con la
+calculadora, con 4 cifras significativas.
+
+::: {.guiado}
+La menor de las soluciones de $[0, 2\pi)$ es [$\theta \approx 0.5236$]{.casilla}
+
+::: {.paso}
+Con $u = \operatorname{sen} \theta$, la ecuación es $2u^2 + 5u - 3 = 0$. Factorizada, es
+
+- $\left(2u + 1\right)\left(u - 3\right) = 0$
+
+  Los signos están cambiados: el término del medio sale $-5u$.
+
+- [$\left(2u - 1\right)\left(u + 3\right) = 0$]{.correcta}
+
+- $\left(2u - 3\right)\left(u + 1\right) = 0$
+
+  Los extremos salen bien, pero el término del medio sale $-u$.
+:::
+
+::: {.paso}
+¿Qué valor de $u$ no da ningún ángulo?
+
+- [$u = -3$]{.correcta}
+
+- $u = \frac{1}{2}$
+
+  Está entre $-1$ y $1$: es el seno de dos ángulos de la primera vuelta.
+
+- ninguno
+
+  Compara los dos valores con $-1$ y $1$. Uno de ellos no puede ser un seno.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\theta = \frac{\pi}{6} + 2k\pi \text{ o } \theta = \frac{5\pi}{6} + 2k\pi$, con $k$ entero; en $[0, 2\pi)$,
+$\theta = \frac{\pi}{6} \text{ o } \theta = \frac{5\pi}{6}$; la menor, $\theta \approx 0.5236$
+
+**Los valores de $u$.**
+
+$$
+\begin{aligned}
+2\operatorname{sen}^2 \theta + 5\operatorname{sen} \theta - 3 &= 0 \\
+2u^2 + 5u - 3 &= 0 && \text{con } u = \operatorname{sen} \theta \\
+\left(2u - 1\right)\left(u + 3\right) &= 0 && \text{se factoriza} \\
+u &= \frac{1}{2} \;\text{ o }\;u = -3 && \text{un factor es 0}
+\end{aligned}
+$$
+
+**De vuelta a $\theta$.** El valor $u = -3$ no da ningún ángulo: un seno no baja de $-1$. Queda una ecuación básica. Su ángulo de referencia es $\frac{\pi}{6}$, y el seno
+es positivo en los cuadrantes I y II:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= \frac{1}{2} \\[6pt]
+\theta &= \frac{\pi}{6} + 2k\pi \;\text{ o }\;\theta = \frac{5\pi}{6} + 2k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+**La primera vuelta,** con $k = 0$:
+
+$$
+\begin{aligned}
+\theta &= \frac{\pi}{6} \;\text{ o }\;\theta = \frac{5\pi}{6} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+**Con la calculadora.** La menor es
+
+$$
+\begin{aligned}
+\frac{\pi}{6} &\approx 0.5236
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Halla todas las soluciones de $2\cos^2 \theta - 9\cos \theta + 4 = 0$, y las de $[0, 2\pi)$. Escribe la menor de estas también con la calculadora, con 4 cifras
+significativas.
+
+::: {.guiado}
+La menor de las soluciones de $[0, 2\pi)$ es [$\theta \approx 1.047$]{.casilla}
+
+::: {.paso}
+Con $u = \cos \theta$, la ecuación es $2u^2 - 9u + 4 = 0$. Factorizada, es
+
+- $\left(2u + 1\right)\left(u + 4\right) = 0$
+
+  Los signos están cambiados: el término del medio sale $9u$.
+
+- $\left(2u - 4\right)\left(u - 1\right) = 0$
+
+  Los extremos salen bien, pero el término del medio sale $-6u$.
+
+- [$\left(2u - 1\right)\left(u - 4\right) = 0$]{.correcta}
+:::
+
+::: {.paso}
+¿Qué valor de $u$ no da ningún ángulo?
+
+- $u = \frac{1}{2}$
+
+  Está entre $-1$ y $1$: es el coseno de dos ángulos de la primera vuelta.
+
+- [$u = 4$]{.correcta}
+
+- ninguno
+
+  Compara los dos valores con $-1$ y $1$. Uno de ellos no puede ser un coseno.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\theta = \frac{\pi}{3} + 2k\pi \text{ o } \theta = \frac{5\pi}{3} + 2k\pi$, con $k$ entero; en $[0, 2\pi)$,
+$\theta = \frac{\pi}{3} \text{ o } \theta = \frac{5\pi}{3}$; la menor, $\theta \approx 1.047$
+
+**Los valores de $u$.**
+
+$$
+\begin{aligned}
+2\cos^2 \theta - 9\cos \theta + 4 &= 0 \\
+2u^2 - 9u + 4 &= 0 && \text{con } u = \cos \theta \\
+\left(2u - 1\right)\left(u - 4\right) &= 0 && \text{se factoriza} \\
+u &= \frac{1}{2} \;\text{ o }\;u = 4 && \text{un factor es 0}
+\end{aligned}
+$$
+
+**De vuelta a $\theta$.** El valor $u = 4$ no da ningún ángulo: un coseno no pasa de $1$. Queda una ecuación básica. Su ángulo de referencia es $\frac{\pi}{3}$, y el
+coseno es positivo en los cuadrantes I y IV:
+
+$$
+\begin{aligned}
+\cos \theta &= \frac{1}{2} \\[6pt]
+\theta &= \frac{\pi}{3} + 2k\pi \;\text{ o }\;\theta = \frac{5\pi}{3} + 2k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+**La primera vuelta,** con $k = 0$:
+
+$$
+\begin{aligned}
+\theta &= \frac{\pi}{3} \;\text{ o }\;\theta = \frac{5\pi}{3} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+**Con la calculadora.** La menor es
+
+$$
+\begin{aligned}
+\frac{\pi}{3} &\approx 1.047
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 7 (Intermedio)
+
+Resuelve. En (b) y en (c), redondea lo que no tenga valor exacto en la tabla.
+
+**(a)** $2\operatorname{sen}^2 \theta = 1$. Escribe todas las soluciones con una sola familia, y da las de $[0, 2\pi)$.
+
+**(b)** $\tan^2 \theta - \tan \theta = 6$
+
+**(c)** $6\operatorname{sen}^2 \theta + \operatorname{sen} \theta - 1 = 0$
+
+::: {.solucion title="Pista"}
+En (b), ¿hay algún valor que la tangente no pueda tener?
+:::
+
+::: {.solucion}
+**Respuesta:** (a)&nbsp;$\theta = \frac{\pi}{4} + \frac{k\pi}{2}$, con $k$ entero;
+
+en $[0, 2\pi)$, $\theta = \frac{\pi}{4} \text{ o } \theta = \frac{3\pi}{4} \text{ o } \theta = \frac{5\pi}{4} \text{ o } \theta = \frac{7\pi}{4}$
+
+(b)&nbsp;$\theta = \tan^{-1}\left(3\right) + k\pi \text{ o } \theta = \pi - \tan^{-1}\left(2\right) + k\pi$, con $k$ entero; redondeadas,
+$\theta \approx 1.249 + k\pi \text{ o } \theta \approx 2.034 + k\pi$
+
+(c)&nbsp;$\theta = \operatorname{sen}^{-1}\left(\frac{1}{3}\right) + 2k\pi \text{ o } \theta = \pi - \operatorname{sen}^{-1}\left(\frac{1}{3}\right) + 2k\pi \text{ o } \theta = \frac{7\pi}{6} + 2k\pi \text{ o } \theta = \frac{11\pi}{6} + 2k\pi$,
+con $k$ entero; redondeadas las dos primeras familias, $\theta \approx 0.3398 + 2k\pi \text{ o } \theta \approx 2.802 + 2k\pi$
+
+**(a)** No hay un término con el seno sin cuadrado: no hace falta factorizar. El seno al cuadrado es $\frac{1}{2}$, y la raíz cuadrada da dos ecuaciones.
+
+$$
+\begin{aligned}
+2\operatorname{sen}^2 \theta &= 1 \\
+\operatorname{sen} \theta &= \frac{\sqrt{2}}{2} \;\text{ o }\;\operatorname{sen} \theta = -\frac{\sqrt{2}}{2} && \text{raíz cuadrada} \\[6pt]
+\theta &= \frac{\pi}{4} + \frac{k\pi}{2} && k \text{ entero}
+\end{aligned}
+$$
+
+El primer seno da $\frac{\pi}{4}$ y $\frac{3\pi}{4}$; el segundo, $\frac{5\pi}{4}$ y $\frac{7\pi}{4}$. Cada uno está a un cuarto de vuelta, $\frac{\pi}{2}$, del anterior, y del
+último al primero de la vuelta siguiente hay otro cuarto. Por eso basta una familia.
+
+$$
+\begin{aligned}
+\theta &= \frac{\pi}{4} \;\text{ o }\;\theta = \frac{3\pi}{4} \;\text{ o }\;\theta = \frac{5\pi}{4} \;\text{ o }\;\theta = \frac{7\pi}{4} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+**(b)** Con todo a un lado, es de tipo cuadrático en $\tan \theta$. Los dos valores sirven, porque la tangente toma todos los valores.
+
+$$
+\begin{aligned}
+\tan^2 \theta - \tan \theta &= 6 \\
+\tan^2 \theta - \tan \theta - 6 &= 0 && \text{todo a un lado} \\
+\left(\tan \theta - 3\right)\left(\tan \theta + 2\right) &= 0 && \text{se factoriza} \\
+\tan \theta &= 3 \;\text{ o }\;\tan \theta = -2 && \text{un factor es 0} \\
+\theta &= \tan^{-1}\left(3\right) + k\pi \;\text{ o }\;\theta = \pi - \tan^{-1}\left(2\right) + k\pi && k \text{ entero} \\
+\theta &\approx 1.249 + k\pi \;\text{ o }\;\theta \approx 2.034 + k\pi
+\end{aligned}
+$$
+
+**(c)** Los dos valores están entre $-1$ y $1$, y los dos sirven:
+
+$$
+\begin{aligned}
+6\operatorname{sen}^2 \theta + \operatorname{sen} \theta - 1 &= 0 \\
+\left(3\operatorname{sen} \theta - 1\right)\left(2\operatorname{sen} \theta + 1\right) &= 0 && \text{se factoriza} \\
+\operatorname{sen} \theta &= \frac{1}{3} \;\text{ o }\;\operatorname{sen} \theta = -\frac{1}{2} && \text{un factor es 0}
+\end{aligned}
+$$
+
+El primero no está en la tabla. Es positivo: cuadrantes I y II.
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= \frac{1}{3} \\[6pt]
+\theta &= \operatorname{sen}^{-1}\left(\frac{1}{3}\right) + 2k\pi \;\text{ o }\;\theta = \pi - \operatorname{sen}^{-1}\left(\frac{1}{3}\right) + 2k\pi && k \text{ entero} \\[6pt]
+\theta &\approx 0.3398 + 2k\pi \;\text{ o }\;\theta \approx 2.802 + 2k\pi
+\end{aligned}
+$$
+
+El segundo sí está en la tabla. Es negativo: cuadrantes III y IV.
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= -\frac{1}{2} \\[6pt]
+\theta &= \frac{7\pi}{6} + 2k\pi \;\text{ o }\;\theta = \frac{11\pi}{6} + 2k\pi && k \text{ entero}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (b), descartar $\tan \theta = 3$ porque $3$ es mayor que $1$. Ese límite es del seno y del coseno. La tangente puede valer $3$, y de ahí sale una de las dos familias.
+:::
+
+#### Ejercicio 8 (Intermedio)
+
+Resuelve cada ecuación, y da sus soluciones en $[0, 2\pi)$.
+
+**(a)** $\sqrt{2}\operatorname{sen} \theta \cos \theta + \operatorname{sen} \theta = 0$
+
+**(b)** $\sqrt{3}\tan \theta \operatorname{sen} \theta = \operatorname{sen} \theta$
+
+**(c)** $\operatorname{sen} \theta = \sqrt{3}\cos \theta$. Aquí se pueden dividir los dos lados entre $\cos \theta$. ¿Por qué no se pierde nada?
+
+::: {.solucion title="Pista"}
+En (c), ¿qué función es $\frac{\operatorname{sen} \theta}{\cos \theta}$?
+:::
+
+::: {.solucion}
+**Respuesta:** (a)&nbsp;$\theta = k\pi \text{ o } \theta = \frac{3\pi}{4} + 2k\pi \text{ o } \theta = \frac{5\pi}{4} + 2k\pi$, con $k$ entero;
+
+en $[0, 2\pi)$, $\theta = 0 \text{ o } \theta = \frac{3\pi}{4} \text{ o } \theta = \pi \text{ o } \theta = \frac{5\pi}{4}$
+
+(b)&nbsp;$\theta = k\pi \text{ o } \theta = \frac{\pi}{6} + k\pi$, con $k$ entero;
+
+en $[0, 2\pi)$, $\theta = 0 \text{ o } \theta = \frac{\pi}{6} \text{ o } \theta = \pi \text{ o } \theta = \frac{7\pi}{6}$
+
+(c)&nbsp;$\theta = \frac{\pi}{3} + k\pi$, con $k$ entero; en $[0, 2\pi)$, $\theta = \frac{\pi}{3} \text{ o } \theta = \frac{4\pi}{3}$; los
+ángulos en que el divisor es cero no son soluciones
+
+**(a)** El factor común es $\operatorname{sen} \theta$:
+
+$$
+\begin{aligned}
+\sqrt{2}\operatorname{sen} \theta \cos \theta + \operatorname{sen} \theta &= 0 \\
+\left(\sqrt{2}\cos \theta + 1\right)\operatorname{sen} \theta &= 0 && \text{se factoriza} \\
+\operatorname{sen} \theta &= 0 \;\text{ o }\;\cos \theta = -\frac{\sqrt{2}}{2} && \text{un factor es 0} \\[6pt]
+\theta &= k\pi \;\text{ o }\;\theta = \frac{3\pi}{4} + 2k\pi \;\text{ o }\;\theta = \frac{5\pi}{4} + 2k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+En la primera vuelta:
+
+$$
+\begin{aligned}
+\theta &= 0 \;\text{ o }\;\theta = \frac{3\pi}{4} \;\text{ o }\;\theta = \pi \;\text{ o }\;\theta = \frac{5\pi}{4} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+**(b)** El seno está en los dos lados. Todo pasa a un lado y se saca el factor, sin dividir:
+
+$$
+\begin{aligned}
+\sqrt{3}\tan \theta \operatorname{sen} \theta &= \operatorname{sen} \theta \\
+\sqrt{3}\tan \theta \operatorname{sen} \theta - \operatorname{sen} \theta &= 0 && \text{todo a un lado} \\
+\left(\sqrt{3}\tan \theta - 1\right)\operatorname{sen} \theta &= 0 && \text{se factoriza} \\
+\operatorname{sen} \theta &= 0 \;\text{ o }\;\tan \theta = \frac{\sqrt{3}}{3} && \text{un factor es 0} \\[6pt]
+\theta &= k\pi \;\text{ o }\;\theta = \frac{\pi}{6} + k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+La tangente está definida en todos esos ángulos, y ninguno se rechaza. En la primera vuelta:
+
+$$
+\begin{aligned}
+\theta &= 0 \;\text{ o }\;\theta = \frac{\pi}{6} \;\text{ o }\;\theta = \pi \;\text{ o }\;\theta = \frac{7\pi}{6} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+**(c)** El cociente del seno entre el coseno es la tangente:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= \sqrt{3}\cos \theta \\
+\tan \theta &= \sqrt{3} && \text{se divide entre } \cos \theta \\
+\theta &= \frac{\pi}{3} + k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+La división podría perder los ángulos en que $\cos \theta = 0$. Pero ahí el seno es $1$ o $-1$: el lado izquierdo no es $0$ y el derecho sí. Esos ángulos no son soluciones, y
+la división no pierde ninguna. En la primera vuelta:
+
+$$
+\begin{aligned}
+\theta &= \frac{\pi}{3} \;\text{ o }\;\theta = \frac{4\pi}{3} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (b), dividir los dos lados entre $\operatorname{sen} \theta$:
+
+$$
+\begin{aligned}
+\sqrt{3}\tan \theta \operatorname{sen} \theta &= \operatorname{sen} \theta \\
+\sqrt{3}\tan \theta &= 1 && \text{Incorrecto: el seno puede ser 0}
+\end{aligned}
+$$
+
+Se pierde la familia $\theta = k\pi$, donde el seno es $0$ y los dos lados son $0$. En (c) el divisor también puede ser $0$, pero nunca en una solución. Ante la duda, saca el
+factor.
+:::
+
+#### Ejercicio 9 (Avanzado)
+
+Resuelve (a) y (b). En cada una, di qué candidatos se rechazan y por qué.
+
+**(a)** $\left(\cot \theta - \sqrt{3}\right)\operatorname{sen} \theta = 0$
+
+**(b)** $\dfrac{\operatorname{sen} \theta}{1 + \cos \theta} = 0$
+
+**(c)** ¿Cuántas soluciones tiene $\cos^2 \theta = a$ en $[0, 2\pi)$, según el número $a$?
+
+::: {.solucion title="Pista"}
+En (b), una fracción es $0$ cuando su numerador es $0$ y su denominador no lo es.
+:::
+
+::: {.solucion}
+**Respuesta:** (a)&nbsp;$\theta = \frac{\pi}{6} + k\pi$, con $k$ entero; se rechazan los candidatos en que la cotangente no está definida
+
+(b)&nbsp;$\theta = 2k\pi$, con $k$ entero; se rechazan los candidatos en que el denominador es cero
+
+(c)&nbsp;$4$ si $0 < a < 1$; $2$ si $a = 0$ o si $a = 1$; ninguna si $a < 0$ o si $a > 1$
+
+**(a)** El factor $\operatorname{sen} \theta$ es $0$ en $\theta = k\pi$. Esos candidatos se rechazan: la cotangente es $\frac{\cos \theta}{\operatorname{sen} \theta}$, y no está
+definida donde el seno es $0$. Queda el otro factor:
+
+$$
+\begin{aligned}
+\left(\cot \theta - \sqrt{3}\right)\operatorname{sen} \theta &= 0 \\
+\cot \theta &= \sqrt{3} && \text{se rechaza } \operatorname{sen} \theta = 0 \\
+\tan \theta &= \frac{\sqrt{3}}{3} && \text{recíprocos} \\[6pt]
+\theta &= \frac{\pi}{6} + k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+En la primera vuelta:
+
+$$
+\begin{aligned}
+\theta &= \frac{\pi}{6} \;\text{ o }\;\theta = \frac{7\pi}{6} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+**(b)** El numerador es $0$ en los candidatos $\theta = k\pi$. El denominador es $0$ donde $\cos \theta = -1$, es decir, en $\theta = \pi + 2k\pi$: esos se rechazan, porque
+ahí la fracción no está definida. Quedan los otros:
+
+$$
+\begin{aligned}
+\frac{\operatorname{sen} \theta}{1 + \cos \theta} &= 0 \\[6pt]
+\theta &= 2k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+En la primera vuelta:
+
+$$
+\begin{aligned}
+\theta &= 0 && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+**(c)** La raíz cuadrada da los valores del coseno, y cada valor da su número de soluciones:
+
+| El número $a$ | El coseno | En $[0, 2\pi)$ |
+|:---:|:---|:---:|
+| $a < 0$ | ninguno: un cuadrado no es negativo | ninguna |
+| $a = 0$ | $0$ | $2$ |
+| $0 < a < 1$ | $\sqrt{a}$ o $-\sqrt{a}$ | $4$ |
+| $a = 1$ | $1$ o $-1$ | $2$ |
+| $a > 1$ | ninguno: pasaría de $1$ o bajaría de $-1$ | ninguna |
+
+Si $0 < a < 1$, los dos valores del coseno son distintos de $0$, de $1$ y de $-1$, y cada uno da dos soluciones. Si $a = 1$, cada uno da una.
+:::
+
+::: {.error-comun}
+En (a), conservar $\theta = k\pi$ porque hace $0$ un factor. Para que un producto sea $0$, el otro factor tiene que existir. En $\theta = 0$, por ejemplo, la cotangente no está
+definida, y el lado izquierdo tampoco.
+:::
+
+## Primero, una identidad {#sec-identidad}
+
+Practica aquí la [sección 3 de la página de conceptos](l26_concept_ecuaciones_trig.qmd#c3-pitagorica): si hay dos funciones, o $\theta$ y $2\theta$, una identidad puede dejar
+la ecuación como las de antes.
+
+#### Ejercicio 10 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Halla todas las soluciones de $2\operatorname{sen}^2 \theta = 3 + 3\cos \theta$, y las de $[0, 2\pi)$. Escribe la menor solución positiva también con la calculadora, con
+4 cifras significativas.
+
+::: {.guiado}
+La menor solución positiva es [$\theta \approx 2.094$]{.casilla}
+
+::: {.paso}
+Con una sola función y todo a un lado, la ecuación es
+
+- $2\cos^2 \theta - 3\cos \theta + 1 = 0$
+
+  El signo del término del medio está cambiado.
+
+- $2\cos^2 \theta + 3\cos \theta + 5 = 0$
+
+  El $2$ de la izquierda se sumó al $3$. Al pasar al otro lado, se resta.
+
+- [$2\cos^2 \theta + 3\cos \theta + 1 = 0$]{.correcta}
+:::
+
+::: {.paso}
+Las dos ecuaciones básicas son
+
+- [$\cos \theta = -\frac{1}{2} \text{ o } \cos \theta = -1$]{.correcta}
+
+- $\cos \theta = \frac{1}{2} \text{ o } \cos \theta = 1$
+
+  Los dos signos están cambiados: en cada factor, el número está sumado.
+
+- $\cos \theta = -\frac{1}{2} \text{ o } \cos \theta = 1$
+
+  Un signo está cambiado: $\cos \theta + 1 = 0$ no da $1$.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\theta = \frac{2\pi}{3} + 2k\pi \text{ o } \theta = \frac{4\pi}{3} + 2k\pi \text{ o } \theta = \pi + 2k\pi$, con $k$ entero;
+
+en $[0, 2\pi)$, $\theta = \frac{2\pi}{3} \text{ o } \theta = \pi \text{ o } \theta = \frac{4\pi}{3}$; la menor positiva, $\theta \approx 2.094$
+
+**Una sola función.** El coseno está sin cuadrado. Por eso se cambia el seno: $\operatorname{sen}^2 \theta = 1 - \cos^2 \theta$, la
+[identidad pitagórica](l23_concept_identidades_trig.qmd#c1-lista). Así queda una ecuación de tipo cuadrático en $\cos \theta$.
+
+$$
+\begin{aligned}
+2\operatorname{sen}^2 \theta &= 3 + 3\cos \theta \\
+2\left(1 - \cos^2 \theta\right) &= 3 + 3\cos \theta && \text{pitagórica} \\
+2 - 2\cos^2 \theta &= 3 + 3\cos \theta && \text{se distribuye el 2} \\
+2\cos^2 \theta + 3\cos \theta + 1 &= 0 && \text{todo a un lado} \\
+\left(2\cos \theta + 1\right)\left(\cos \theta + 1\right) &= 0 && \text{se factoriza} \\
+\cos \theta &= -\frac{1}{2} \;\text{ o }\;\cos \theta = -1 && \text{un factor es 0}
+\end{aligned}
+$$
+
+El coseno $-\frac{1}{2}$ da dos ángulos en cada vuelta; el coseno $-1$, uno:
+
+$$
+\begin{aligned}
+\cos \theta &= -\frac{1}{2} \;\text{ o }\;\cos \theta = -1 \\[6pt]
+\theta &= \frac{2\pi}{3} + 2k\pi \;\text{ o }\;\theta = \frac{4\pi}{3} + 2k\pi \;\text{ o }\;\theta = \pi + 2k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+**La primera vuelta,** en orden:
+
+$$
+\begin{aligned}
+\theta &= \frac{2\pi}{3} \;\text{ o }\;\theta = \pi \;\text{ o }\;\theta = \frac{4\pi}{3} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+**Con la calculadora.** La menor positiva es
+
+$$
+\begin{aligned}
+\frac{2\pi}{3} &\approx 2.094
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Cambiar $2\operatorname{sen}^2 \theta$ sin paréntesis:
+
+$$
+\begin{aligned}
+2\operatorname{sen}^2 \theta &= 1 - 2\cos^2 \theta && \text{Incorrecto: el 2 multiplica a todo}
+\end{aligned}
+$$
+
+El $2$ multiplica al paréntesis entero, también al $1$:
+
+$$
+\begin{aligned}
+2\left(1 - \cos^2 \theta\right) &= 2 - 2\cos^2 \theta
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Halla todas las soluciones de $2\cos^2 \theta = 3 + 3\operatorname{sen} \theta$, y las de $[0, 2\pi)$. Escribe la menor solución positiva también con la calculadora, con
+4 cifras significativas.
+
+::: {.guiado}
+La menor solución positiva es [$\theta \approx 3.665$]{.casilla}
+
+::: {.paso}
+Con una sola función y todo a un lado, la ecuación es
+
+- [$2\operatorname{sen}^2 \theta + 3\operatorname{sen} \theta + 1 = 0$]{.correcta}
+
+- $2\operatorname{sen}^2 \theta - 3\operatorname{sen} \theta + 1 = 0$
+
+  El signo del término del medio está cambiado.
+
+- $2\operatorname{sen}^2 \theta + 3\operatorname{sen} \theta + 5 = 0$
+
+  El $2$ de la izquierda se sumó al $3$. Al pasar al otro lado, se resta.
+:::
+
+::: {.paso}
+Las dos ecuaciones básicas son
+
+- $\operatorname{sen} \theta = \frac{1}{2} \text{ o } \operatorname{sen} \theta = 1$
+
+  Los dos signos están cambiados: en cada factor, el número está sumado.
+
+- [$\operatorname{sen} \theta = -\frac{1}{2} \text{ o } \operatorname{sen} \theta = -1$]{.correcta}
+
+- $\operatorname{sen} \theta = \frac{1}{2} \text{ o } \operatorname{sen} \theta = -1$
+
+  Un signo está cambiado: $2\operatorname{sen} \theta + 1 = 0$ no da $\frac{1}{2}$.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\theta = \frac{7\pi}{6} + 2k\pi \text{ o } \theta = \frac{11\pi}{6} + 2k\pi \text{ o } \theta = \frac{3\pi}{2} + 2k\pi$, con $k$ entero;
+
+en $[0, 2\pi)$, $\theta = \frac{7\pi}{6} \text{ o } \theta = \frac{3\pi}{2} \text{ o } \theta = \frac{11\pi}{6}$; la menor positiva, $\theta \approx 3.665$
+
+**Una sola función.** El seno está sin cuadrado. Por eso se cambia el coseno: $\cos^2 \theta = 1 - \operatorname{sen}^2 \theta$.
+
+$$
+\begin{aligned}
+2\cos^2 \theta &= 3 + 3\operatorname{sen} \theta \\
+2\left(1 - \operatorname{sen}^2 \theta\right) &= 3 + 3\operatorname{sen} \theta && \text{pitagórica} \\
+2 - 2\operatorname{sen}^2 \theta &= 3 + 3\operatorname{sen} \theta && \text{se distribuye el 2} \\
+2\operatorname{sen}^2 \theta + 3\operatorname{sen} \theta + 1 &= 0 && \text{todo a un lado} \\
+\left(2\operatorname{sen} \theta + 1\right)\left(\operatorname{sen} \theta + 1\right) &= 0 && \text{se factoriza} \\
+\operatorname{sen} \theta &= -\frac{1}{2} \;\text{ o }\;\operatorname{sen} \theta = -1 && \text{un factor es 0}
+\end{aligned}
+$$
+
+El seno $-\frac{1}{2}$ da dos ángulos en cada vuelta; el seno $-1$, uno:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= -\frac{1}{2} \;\text{ o }\;\operatorname{sen} \theta = -1 \\[6pt]
+\theta &= \frac{7\pi}{6} + 2k\pi \;\text{ o }\;\theta = \frac{11\pi}{6} + 2k\pi \;\text{ o }\;\theta = \frac{3\pi}{2} + 2k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+**La primera vuelta,** en orden:
+
+$$
+\begin{aligned}
+\theta &= \frac{7\pi}{6} \;\text{ o }\;\theta = \frac{3\pi}{2} \;\text{ o }\;\theta = \frac{11\pi}{6} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+**Con la calculadora.** La menor positiva es
+
+$$
+\begin{aligned}
+\frac{7\pi}{6} &\approx 3.665
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Halla todas las soluciones de $2\operatorname{sen}^2 \theta = 3 - 3\cos \theta$, y las de $[0, 2\pi)$. Escribe la menor solución positiva también con la calculadora, con
+4 cifras significativas.
+
+::: {.guiado}
+La menor solución positiva es [$\theta \approx 1.047$]{.casilla}
+
+::: {.paso}
+Con una sola función y todo a un lado, la ecuación es
+
+- $2\cos^2 \theta + 3\cos \theta + 1 = 0$
+
+  El signo del término del medio está cambiado.
+
+- [$2\cos^2 \theta - 3\cos \theta + 1 = 0$]{.correcta}
+
+- $2\cos^2 \theta - 3\cos \theta + 5 = 0$
+
+  El $2$ de la izquierda se sumó al $3$. Al pasar al otro lado, se resta.
+:::
+
+::: {.paso}
+Las dos ecuaciones básicas son
+
+- $\cos \theta = -\frac{1}{2} \text{ o } \cos \theta = -1$
+
+  Los dos signos están cambiados: en cada factor, el número está restado.
+
+- $\cos \theta = \frac{1}{2} \text{ o } \cos \theta = -1$
+
+  Un signo está cambiado: $\cos \theta - 1 = 0$ no da $-1$.
+
+- [$\cos \theta = \frac{1}{2} \text{ o } \cos \theta = 1$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\theta = \frac{\pi}{3} + 2k\pi \text{ o } \theta = \frac{5\pi}{3} + 2k\pi \text{ o } \theta = 2k\pi$, con $k$ entero;
+
+en $[0, 2\pi)$, $\theta = 0 \text{ o } \theta = \frac{\pi}{3} \text{ o } \theta = \frac{5\pi}{3}$; la menor positiva, $\theta \approx 1.047$
+
+**Una sola función.** El coseno está sin cuadrado. Por eso se cambia el seno: $\operatorname{sen}^2 \theta = 1 - \cos^2 \theta$.
+
+$$
+\begin{aligned}
+2\operatorname{sen}^2 \theta &= 3 - 3\cos \theta \\
+2\left(1 - \cos^2 \theta\right) &= 3 - 3\cos \theta && \text{pitagórica} \\
+2 - 2\cos^2 \theta &= 3 - 3\cos \theta && \text{se distribuye el 2} \\
+2\cos^2 \theta - 3\cos \theta + 1 &= 0 && \text{todo a un lado} \\
+\left(2\cos \theta - 1\right)\left(\cos \theta - 1\right) &= 0 && \text{se factoriza} \\
+\cos \theta &= \frac{1}{2} \;\text{ o }\;\cos \theta = 1 && \text{un factor es 0}
+\end{aligned}
+$$
+
+El coseno $\frac{1}{2}$ da dos ángulos en cada vuelta; el coseno $1$, uno:
+
+$$
+\begin{aligned}
+\cos \theta &= \frac{1}{2} \;\text{ o }\;\cos \theta = 1 \\[6pt]
+\theta &= \frac{\pi}{3} + 2k\pi \;\text{ o }\;\theta = \frac{5\pi}{3} + 2k\pi \;\text{ o }\;\theta = 2k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+**La primera vuelta,** en orden:
+
+$$
+\begin{aligned}
+\theta &= 0 \;\text{ o }\;\theta = \frac{\pi}{3} \;\text{ o }\;\theta = \frac{5\pi}{3} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+**Con la calculadora.** La menor positiva es
+
+$$
+\begin{aligned}
+\frac{\pi}{3} &\approx 1.047
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 11 (Intermedio)
+
+Resuelve cada ecuación, y da sus soluciones en $[0, 2\pi)$.
+
+**(a)** $\operatorname{sen} 2\theta = \sqrt{3}\cos \theta$
+
+**(b)** $\cos 2\theta = 1 - \operatorname{sen} \theta$
+
+**(c)** $\operatorname{sen} 2\theta = 2\operatorname{sen} \theta$. La L25 mostró que no es una identidad. ¿La cumplen, entonces, algunos ángulos o ninguno? ¿Cuántos?
+
+**(d)** $\sec^2 \theta = 1 + \sqrt{3}\tan \theta$
+
+::: {.solucion title="Pista"}
+En (b), ¿qué forma de $\cos 2\theta$ tiene solo el seno? En (d), ¿qué es $\sec^2 \theta$, con la tangente?
+:::
+
+::: {.solucion}
+**Respuesta:** (a)&nbsp;$\theta = \frac{\pi}{2} + k\pi \text{ o } \theta = \frac{\pi}{3} + 2k\pi \text{ o } \theta = \frac{2\pi}{3} + 2k\pi$, con $k$ entero;
+
+en $[0, 2\pi)$, $\theta = \frac{\pi}{3} \text{ o } \theta = \frac{\pi}{2} \text{ o } \theta = \frac{2\pi}{3} \text{ o } \theta = \frac{3\pi}{2}$
+
+(b)&nbsp;$\theta = k\pi \text{ o } \theta = \frac{\pi}{6} + 2k\pi \text{ o } \theta = \frac{5\pi}{6} + 2k\pi$, con $k$ entero;
+
+en $[0, 2\pi)$, $\theta = 0 \text{ o } \theta = \frac{\pi}{6} \text{ o } \theta = \frac{5\pi}{6} \text{ o } \theta = \pi$
+
+(c)&nbsp;$\theta = k\pi$, con $k$ entero; en $[0, 2\pi)$, $\theta = 0 \text{ o } \theta = \pi$; la cumplen infinitos ángulos, pero no todos
+
+(d)&nbsp;$\theta = k\pi \text{ o } \theta = \frac{\pi}{3} + k\pi$, con $k$ entero;
+
+en $[0, 2\pi)$, $\theta = 0 \text{ o } \theta = \frac{\pi}{3} \text{ o } \theta = \pi \text{ o } \theta = \frac{4\pi}{3}$
+
+**(a)** Con el [seno del doble](l25_concept_angulo_doble_mitad.qmd#c1-seno), los dos lados tienen el factor $\cos \theta$:
+
+$$
+\begin{aligned}
+\operatorname{sen} 2\theta &= \sqrt{3}\cos \theta \\
+2\operatorname{sen} \theta \cos \theta - \sqrt{3}\cos \theta &= 0 && \text{seno del doble} \\
+\left(2\operatorname{sen} \theta - \sqrt{3}\right)\cos \theta &= 0 && \text{se factoriza} \\
+\cos \theta &= 0 \;\text{ o }\;\operatorname{sen} \theta = \frac{\sqrt{3}}{2} && \text{un factor es 0} \\[6pt]
+\theta &= \frac{\pi}{2} + k\pi \;\text{ o }\;\theta = \frac{\pi}{3} + 2k\pi \;\text{ o }\;\theta = \frac{2\pi}{3} + 2k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+En la primera vuelta, en orden:
+
+$$
+\begin{aligned}
+\theta &= \frac{\pi}{3} \;\text{ o }\;\theta = \frac{\pi}{2} \;\text{ o }\;\theta = \frac{2\pi}{3} \;\text{ o }\;\theta = \frac{3\pi}{2} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+**(b)** De las tres [formas del coseno del doble](l25_concept_angulo_doble_mitad.qmd#c1-coseno), la que tiene solo el seno es $1 - 2\operatorname{sen}^2 \theta$. El $1$ está
+en los dos lados y se va.
+
+$$
+\begin{aligned}
+\cos 2\theta &= 1 - \operatorname{sen} \theta \\
+1 - 2\operatorname{sen}^2 \theta &= 1 - \operatorname{sen} \theta && \text{coseno del doble} \\
+\left(2\operatorname{sen} \theta - 1\right)\operatorname{sen} \theta &= 0 && \text{se factoriza} \\
+\operatorname{sen} \theta &= 0 \;\text{ o }\;\operatorname{sen} \theta = \frac{1}{2} && \text{un factor es 0} \\[6pt]
+\theta &= k\pi \;\text{ o }\;\theta = \frac{\pi}{6} + 2k\pi \;\text{ o }\;\theta = \frac{5\pi}{6} + 2k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+En la primera vuelta:
+
+$$
+\begin{aligned}
+\theta &= 0 \;\text{ o }\;\theta = \frac{\pi}{6} \;\text{ o }\;\theta = \frac{5\pi}{6} \;\text{ o }\;\theta = \pi && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+**(c)** Otra vez el seno del doble:
+
+$$
+\begin{aligned}
+\operatorname{sen} 2\theta &= 2\operatorname{sen} \theta \\
+2\operatorname{sen} \theta \cos \theta - 2\operatorname{sen} \theta &= 0 && \text{seno del doble} \\
+2\left(\cos \theta - 1\right)\operatorname{sen} \theta &= 0 && \text{se factoriza} \\
+\operatorname{sen} \theta &= 0 \;\text{ o }\;\cos \theta = 1 && \text{un factor es 0} \\
+\theta &= k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+El coseno es $1$ en $\theta = 2k\pi$, y ahí el seno ya es $0$: esos ángulos están en la familia $\theta = k\pi$, y basta una. En la primera vuelta:
+
+$$
+\begin{aligned}
+\theta &= 0 \;\text{ o }\;\theta = \pi && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+No la cumplen todos los ángulos, sino los de una familia: son infinitos, pero no todos. Es una ecuación, no una identidad.
+
+**(d)** La identidad pitagórica de la secante y la tangente deja una sola función. El $1$ se va.
+
+$$
+\begin{aligned}
+\sec^2 \theta &= 1 + \sqrt{3}\tan \theta \\
+1 + \tan^2 \theta &= 1 + \sqrt{3}\tan \theta && \text{pitagórica} \\
+\tan^2 \theta - \sqrt{3}\tan \theta &= 0 && \text{todo a un lado} \\
+\left(\tan \theta - \sqrt{3}\right)\tan \theta &= 0 && \text{se factoriza} \\
+\tan \theta &= 0 \;\text{ o }\;\tan \theta = \sqrt{3} && \text{un factor es 0} \\
+\theta &= k\pi \;\text{ o }\;\theta = \frac{\pi}{3} + k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+La tangente y la secante están definidas en todos esos ángulos: ninguno se rechaza. En la primera vuelta:
+
+$$
+\begin{aligned}
+\theta &= 0 \;\text{ o }\;\theta = \frac{\pi}{3} \;\text{ o }\;\theta = \pi \;\text{ o }\;\theta = \frac{4\pi}{3} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (a), leer $\operatorname{sen} 2\theta$ como $2\operatorname{sen} \theta$:
+
+$$
+\begin{aligned}
+\operatorname{sen} 2\theta &= \sqrt{3}\cos \theta \\
+2\operatorname{sen} \theta &= \sqrt{3}\cos \theta && \text{Incorrecto: el 2 está dentro del seno}
+\end{aligned}
+$$
+
+El $2$ multiplica al ángulo, no al seno. Lo correcto es $2\operatorname{sen} \theta \cos \theta = \sqrt{3}\cos \theta$.
+:::
+
+#### Ejercicio 12 (Avanzado)
+
+Las curvas $y = \cos 2\theta$ y $y = \operatorname{sen} \theta$ se encuentran varias veces en $[0, 2\pi)$.
+
+![Las dos curvas en una vuelta.](assets/l26_exercises_ej12.svg){#fig-l26-ej12 width="100%" fig-alt="Dos curvas en negro sobre unos ejes, desde el ángulo 0 hasta 2 pi, con marcas en pi y en 2 pi. La curva de trazo continuo es la del coseno de 2 theta, y la de trazo discontinuo, la del seno de theta. Cada una lleva su nombre. Los puntos en que se encuentran no están marcados."}
+
+**(a)** Halla esos ángulos, y la altura de cada punto.
+
+**(b)** En uno de los puntos las curvas se tocan y no se cruzan. ¿En cuál? ¿Cómo lo sabes?
+
+**(c)** Escribe todos los ángulos en que se encuentran, los de todas las vueltas, con una sola familia.
+
+::: {.solucion title="Pista"}
+En (b), ¿cuál es la menor altura que puede tener cada curva? En (c), ¿a qué distancia está cada ángulo del siguiente?
+:::
+
+::: {.solucion}
+**Respuesta:** (a)&nbsp;en $[0, 2\pi)$, $\theta = \frac{\pi}{6} \text{ o } \theta = \frac{5\pi}{6} \text{ o } \theta = \frac{3\pi}{2}$, a las alturas $\frac{1}{2}$, $\frac{1}{2}$ y
+$-1$, en ese orden
+
+(b)&nbsp;en el último
+
+(c)&nbsp;$\theta = \frac{\pi}{6} + \frac{2k\pi}{3}$, con $k$ entero
+
+**(a)** Las curvas se encuentran donde las dos alturas son iguales. La forma del coseno del doble que tiene solo el seno deja una ecuación de tipo cuadrático:
+
+$$
+\begin{aligned}
+\cos 2\theta &= \operatorname{sen} \theta \\
+1 - 2\operatorname{sen}^2 \theta &= \operatorname{sen} \theta && \text{coseno del doble} \\
+2\operatorname{sen}^2 \theta + \operatorname{sen} \theta - 1 &= 0 && \text{todo a un lado} \\
+\left(2\operatorname{sen} \theta - 1\right)\left(\operatorname{sen} \theta + 1\right) &= 0 && \text{se factoriza} \\
+\operatorname{sen} \theta &= \frac{1}{2} \;\text{ o }\;\operatorname{sen} \theta = -1 && \text{un factor es 0}
+\end{aligned}
+$$
+
+El seno $\frac{1}{2}$ da dos ángulos en cada vuelta; el seno $-1$, uno:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= \frac{1}{2} \;\text{ o }\;\operatorname{sen} \theta = -1 \\[6pt]
+\theta &= \frac{\pi}{6} + 2k\pi \;\text{ o }\;\theta = \frac{5\pi}{6} + 2k\pi \;\text{ o }\;\theta = \frac{3\pi}{2} + 2k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+En la primera vuelta:
+
+$$
+\begin{aligned}
+\theta &= \frac{\pi}{6} \;\text{ o }\;\theta = \frac{5\pi}{6} \;\text{ o }\;\theta = \frac{3\pi}{2} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+La altura de cada punto es su seno: $\frac{1}{2}$ en los dos primeros y $-1$ en el último.
+
+**(b)** En $\theta = \frac{3\pi}{2}$. Las dos curvas están ahí a la altura $-1$, y ninguna baja de $-1$. Falta ver cuál va arriba a cada lado. Con $u = \operatorname{sen} \theta$, la
+altura de la primera menos la de la segunda es
+
+$$
+\begin{aligned}
+1 - 2u^2 - u &= \left(1 - 2u\right)\left(u + 1\right)
+\end{aligned}
+$$
+
+Al lado de $\frac{3\pi}{2}$, a la izquierda y a la derecha, el seno es un poco mayor que $-1$: está entre $-1$ y $\frac{1}{2}$, y los dos factores son positivos. La curva de
+$\cos 2\theta$ queda por encima de la otra en los dos lados: se tocan y no se cruzan. En los otros dos puntos, $1 - 2u$ cambia de signo y las curvas se cruzan.
+
+**(c)** De $\frac{\pi}{6}$ a $\frac{5\pi}{6}$ hay $\frac{2\pi}{3}$. De $\frac{5\pi}{6}$ a $\frac{3\pi}{2}$, también, y de $\frac{3\pi}{2}$ al primero de la vuelta siguiente,
+$\frac{13\pi}{6}$, también. Los ángulos van de $\frac{2\pi}{3}$ en $\frac{2\pi}{3}$:
+
+$$
+\begin{aligned}
+\cos 2\theta &= \operatorname{sen} \theta \\
+\theta &= \frac{\pi}{6} + \frac{2k\pi}{3} && k \text{ entero}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (a), dar como respuesta $\frac{1}{2}$ y $-1$. Son los valores del seno, es decir, las alturas de los puntos. Los ángulos salen de las dos ecuaciones básicas,
+$\operatorname{sen} \theta = \frac{1}{2}$ y $\operatorname{sen} \theta = -1$.
+:::
+
+## Un múltiplo del ángulo {#sec-multiplo}
+
+Practica aquí la [sección 4 de la página de conceptos](l26_concept_ecuaciones_trig.qmd#c4-multiplo): primero las familias del múltiplo, y después la división, que también
+alcanza al término con $k$.
+
+#### Ejercicio 13 (Básico)
+
+Resuelve (a) y (b), y da las soluciones de $[0, 2\pi)$.
+
+**(a)** $2\operatorname{sen} 2\theta = \sqrt{2}$
+
+**(b)** $\tan 2\theta = \sqrt{3}$
+
+**(c)** Sin resolver, ¿cuántas soluciones tiene en $[0, 2\pi)$ la ecuación $\cos 5\theta = 0.2$? ¿Y la ecuación $\operatorname{sen} 4\theta = 1$?
+
+::: {.solucion}
+**Respuesta:** (a)&nbsp;$\theta = \frac{\pi}{8} + k\pi \text{ o } \theta = \frac{3\pi}{8} + k\pi$, con $k$ entero;
+
+en $[0, 2\pi)$, $\theta = \frac{\pi}{8} \text{ o } \theta = \frac{3\pi}{8} \text{ o } \theta = \frac{9\pi}{8} \text{ o } \theta = \frac{11\pi}{8}$
+
+(b)&nbsp;$\theta = \frac{\pi}{6} + \frac{k\pi}{2}$, con $k$ entero;
+
+en $[0, 2\pi)$, $\theta = \frac{\pi}{6} \text{ o } \theta = \frac{2\pi}{3} \text{ o } \theta = \frac{7\pi}{6} \text{ o } \theta = \frac{5\pi}{3}$
+
+(c)&nbsp;$10$ la primera y $4$ la segunda
+
+**(a)** La ecuación básica es la de $2\theta$. Primero se escriben todas las familias de $2\theta$, y después se divide todo entre $2$:
+
+$$
+\begin{aligned}
+2\operatorname{sen} 2\theta &= \sqrt{2} \\
+\operatorname{sen} 2\theta &= \frac{\sqrt{2}}{2} && \text{se despeja} \\[6pt]
+2\theta &= \frac{\pi}{4} + 2k\pi \;\text{ o }\;2\theta = \frac{3\pi}{4} + 2k\pi && k \text{ entero} \\[6pt]
+\theta &= \frac{\pi}{8} + k\pi \;\text{ o }\;\theta = \frac{3\pi}{8} + k\pi && \text{se divide entre 2}
+\end{aligned}
+$$
+
+Con $k = 0$ y $k = 1$ salen las de la primera vuelta:
+
+$$
+\begin{aligned}
+\theta &= \frac{\pi}{8} \;\text{ o }\;\theta = \frac{3\pi}{8} \;\text{ o }\;\theta = \frac{9\pi}{8} \;\text{ o }\;\theta = \frac{11\pi}{8} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+**(b)** La tangente da una familia, con $k\pi$:
+
+$$
+\begin{aligned}
+\tan 2\theta &= \sqrt{3} \\
+2\theta &= \frac{\pi}{3} + k\pi && k \text{ entero} \\[6pt]
+\theta &= \frac{\pi}{6} + \frac{k\pi}{2} && \text{se divide entre 2}
+\end{aligned}
+$$
+
+En la primera vuelta, con $k$ de $0$ a $3$:
+
+$$
+\begin{aligned}
+\theta &= \frac{\pi}{6} \;\text{ o }\;\theta = \frac{2\pi}{3} \;\text{ o }\;\theta = \frac{7\pi}{6} \;\text{ o }\;\theta = \frac{5\pi}{3} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+**(c)** Mientras $\theta$ da una vuelta, $5\theta$ da cinco. En cada una, el coseno vale $0.2$ dos veces: $5 \cdot 2 = 10$. Del mismo modo, $4\theta$ da cuatro vueltas, y en cada
+una el seno vale $1$ una vez: $4 \cdot 1 = 4$.
+:::
+
+::: {.error-comun}
+En (a), dividir el ángulo inicial y no la vuelta:
+
+$$
+\begin{aligned}
+2\theta &= \frac{\pi}{4} + 2k\pi \\[6pt]
+\theta &= \frac{\pi}{8} + 2k\pi && \text{Incorrecto: falta dividir la vuelta}
+\end{aligned}
+$$
+
+Así falta $\frac{9\pi}{8}$, por ejemplo. Se divide todo el lado derecho: $\theta = \frac{\pi}{8} + k\pi$.
+:::
+
+#### Ejercicio 14 (Intermedio)
+
+**(a)** Resuelve $2\operatorname{sen} \frac{\theta}{2} = \sqrt{3}$. ¿Cuántas soluciones tiene en la primera vuelta, $[0, 2\pi)$? ¿Y en la segunda, $[2\pi, 4\pi)$?
+
+**(b)** Resuelve $3\cos 2\theta = -2$. Da las soluciones exactas y redondeadas, y las cuatro de la primera vuelta, redondeadas.
+
+::: {.solucion title="Pista"}
+En (a), ¿qué hace $\frac{\theta}{2}$ mientras $\theta$ da una vuelta?
+:::
+
+::: {.solucion}
+**Respuesta:** (a)&nbsp;$\theta = \frac{2\pi}{3} + 4k\pi \text{ o } \theta = \frac{4\pi}{3} + 4k\pi$, con $k$ entero; dos en la primera vuelta y ninguna en la segunda
+
+(b)&nbsp;$\theta = \frac{\pi}{2} - \frac{1}{2}\cos^{-1}\left(\frac{2}{3}\right) + k\pi \text{ o } \theta = \frac{\pi}{2} + \frac{1}{2}\cos^{-1}\left(\frac{2}{3}\right) + k\pi$, con $k$
+entero; redondeadas, $\theta \approx 1.150 + k\pi \text{ o } \theta \approx 1.991 + k\pi$; en la primera vuelta, $1.150$, $1.991$, $4.292$ y $5.133$
+
+**(a)** Las familias son las de $\frac{\theta}{2}$. Para dejar $\theta$ solo se multiplica todo por $2$, y la vuelta también: $4k\pi$.
+
+$$
+\begin{aligned}
+2\operatorname{sen} \frac{\theta}{2} &= \sqrt{3} \\[6pt]
+\operatorname{sen} \frac{\theta}{2} &= \frac{\sqrt{3}}{2} && \text{se despeja} \\[6pt]
+\frac{\theta}{2} &= \frac{\pi}{3} + 2k\pi \;\text{ o }\;\frac{\theta}{2} = \frac{2\pi}{3} + 2k\pi && k \text{ entero} \\[6pt]
+\theta &= \frac{2\pi}{3} + 4k\pi \;\text{ o }\;\theta = \frac{4\pi}{3} + 4k\pi && \text{se multiplica por 2}
+\end{aligned}
+$$
+
+En la primera vuelta hay $2$, las de $k = 0$:
+
+$$
+\begin{aligned}
+\theta &= \frac{2\pi}{3} \;\text{ o }\;\theta = \frac{4\pi}{3} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+En la segunda hay $0$. Mientras $\theta$ da la segunda vuelta, $\frac{\theta}{2}$ va de $\pi$ a $2\pi$, y ahí el seno no es positivo. Las familias repiten cada $4\pi$, dos vueltas
+de $\theta$.
+
+**(b)** El ángulo de referencia de $2\theta$ es $\cos^{-1}\left(\frac{2}{3}\right)$, y el coseno es negativo: cuadrantes II y III.
+
+$$
+\begin{aligned}
+3\cos 2\theta &= -2 \\
+\cos 2\theta &= -\frac{2}{3} && \text{se despeja} \\[6pt]
+2\theta &= \pi - \cos^{-1}\left(\frac{2}{3}\right) + 2k\pi \;\text{ o }\;2\theta = \pi + \cos^{-1}\left(\frac{2}{3}\right) + 2k\pi && k \text{ entero} \\[6pt]
+2\theta &\approx 2.301 + 2k\pi \;\text{ o }\;2\theta \approx 3.983 + 2k\pi
+\end{aligned}
+$$
+
+Ahora se divide todo entre $2$, desde las familias exactas:
+
+$$
+\begin{aligned}
+\cos 2\theta &= -\frac{2}{3} \\[6pt]
+\theta &= \frac{\pi}{2} - \frac{1}{2}\cos^{-1}\left(\frac{2}{3}\right) + k\pi \;\text{ o }\;\theta = \frac{\pi}{2} + \frac{1}{2}\cos^{-1}\left(\frac{2}{3}\right) + k\pi && k \text{ entero} \\[6pt]
+\theta &\approx 1.150 + k\pi \;\text{ o }\;\theta \approx 1.991 + k\pi
+\end{aligned}
+$$
+
+Con $k = 0$ salen $1.150$ y $1.991$. Con $k = 1$, es decir, $\pi$ más, salen $4.292$ y $5.133$.
+:::
+
+::: {.error-comun}
+En (a), multiplicar por $2$ el ángulo inicial y sumar después $2k\pi$. Sobran ángulos: $\frac{2\pi}{3} + 2\pi = \frac{8\pi}{3}$ no es solución, porque su mitad es
+$\frac{4\pi}{3}$, del cuadrante III, donde el seno es negativo. Lo correcto es multiplicar todo el lado derecho: $\theta = \frac{2\pi}{3} + 4k\pi$.
+:::
+
+#### Ejercicio 15 (Intermedio)
+
+El chorro de una fuente sube y baja. Su altura, en metros, a los $t$ segundos es
+
+$$
+y = 3 - 2\cos \frac{\pi}{10}t
+$$
+
+**(a)** ¿En qué momentos está el chorro a $4.5$&nbsp;m? Dalos todos, con $k$ entero.
+
+**(b)** ¿Cuáles de esos momentos están en el primer minuto, los primeros $60$&nbsp;segundos?
+
+**(c)** Una fotógrafa necesita el chorro a $4.5$&nbsp;m o más. ¿Cuántos segundos tiene cada vez? ¿Y en todo el minuto?
+
+**(d)** Alguien pregunta cuándo llega el chorro a $5.5$&nbsp;m. ¿Qué le respondes?
+
+::: {.solucion title="Pista"}
+En (a), deja solo el coseno: es negativo, cuadrantes II y III.
+:::
+
+::: {.solucion}
+**Respuesta:** (a)&nbsp;$t = 10 - \frac{10}{\pi}\cos^{-1}\left(0.75\right) + 20k \text{ o } t = 10 + \frac{10}{\pi}\cos^{-1}\left(0.75\right) + 20k$, con $k$ entero; redondeados,
+$t \approx 7.699 + 20k \text{ o } t \approx 12.30 + 20k$, y sirven los de $k \geq 0$
+
+(b)&nbsp;a los $7.699$, $12.30$, $27.70$, $32.30$, $47.70$ y $52.30$&nbsp;segundos
+
+(c)&nbsp;unos $4.601$&nbsp;segundos cada vez, y unos $13.80$ en el minuto
+
+(d)&nbsp;nunca: la altura mayor es $5$&nbsp;m
+
+**(a)** Primero, el coseno solo:
+
+$$
+\begin{aligned}
+3 - 2\cos \frac{\pi}{10}t &= 4.5 \\[6pt]
+\cos \frac{\pi}{10}t &= -0.75 && \text{se despeja}
+\end{aligned}
+$$
+
+El ángulo de referencia es $\cos^{-1}\left(0.75\right)$. Las familias de $\frac{\pi}{10}t$ se multiplican por $\frac{10}{\pi}$ enteras, y la vuelta pasa a ser
+$2k\pi \cdot \frac{10}{\pi} = 20k$:
+
+$$
+\begin{aligned}
+\cos \frac{\pi}{10}t &= -0.75 \\[6pt]
+\frac{\pi}{10}t &= \pi - \cos^{-1}\left(0.75\right) + 2k\pi \;\text{ o }\;\frac{\pi}{10}t = \pi + \cos^{-1}\left(0.75\right) + 2k\pi && k \text{ entero} \\[6pt]
+t &= 10 - \frac{10}{\pi}\cos^{-1}\left(0.75\right) + 20k \;\text{ o }\;t = 10 + \frac{10}{\pi}\cos^{-1}\left(0.75\right) + 20k \\[6pt]
+t &\approx 7.699 + 20k \;\text{ o }\;t \approx 12.30 + 20k
+\end{aligned}
+$$
+
+El tiempo empieza en $0$: sirven los momentos de $k \geq 0$.
+
+**(b)** El movimiento se repite cada $20$&nbsp;segundos, y en el minuto caben tres períodos. Con $k$ igual a $0$, $1$ y $2$ salen seis momentos: $7.699$, $12.30$, $27.70$, $32.30$,
+$47.70$ y $52.30$&nbsp;segundos.
+
+**(c)** En $t = 0$ el chorro está en su punto más bajo. En cada período, pasa por los $4.5$&nbsp;m subiendo en el primer momento y bajando en el segundo. Entre los dos está a esa
+altura o más arriba. El tiempo es la diferencia de los dos momentos:
+
+$$
+\begin{aligned}
+\left(10 + \frac{10}{\pi}\cos^{-1}\left(0.75\right)\right) - \left(10 - \frac{10}{\pi}\cos^{-1}\left(0.75\right)\right) &= \frac{20}{\pi}\cos^{-1}\left(0.75\right) \\[6pt]
+&\approx 4.601
+\end{aligned}
+$$
+
+En el minuto hay tres períodos:
+
+$$
+\begin{aligned}
+3 \cdot \frac{20}{\pi}\cos^{-1}\left(0.75\right) &\approx 13.80
+\end{aligned}
+$$
+
+**(d)** Nunca. El coseno no baja de $-1$, y entonces la altura no pasa de $3 + 2 = 5$&nbsp;m. Para llegar a $5.5$&nbsp;m, el coseno tendría que ser menor que $-1$.
+:::
+
+::: {.error-comun}
+En (a), dejar $2k\pi$ sin multiplicarlo por $\frac{10}{\pi}$:
+
+$$
+\begin{aligned}
+\cos \frac{\pi}{10}t &= -0.75 \\[6pt]
+t &\approx 7.699 + 2k\pi \;\text{ o }\;t \approx 12.30 + 2k\pi && \text{Incorrecto: falta multiplicar la vuelta}
+\end{aligned}
+$$
+
+El chorro no se repite cada $2\pi$&nbsp;segundos, unos $6$, sino cada $20$. El término con $k$ es $20k$.
+:::
+
+## Juicio {#sec-juicio}
+
+Aquí decides tú: si a un trabajo le faltan o le sobran soluciones, y si lo que dice alguien es cierto. Te ayudan las cuatro
+secciones de la página de conceptos: la [sección 1](l26_concept_ecuaciones_trig.qmd#c1-cuantas), cuántas hay; la
+[sección 2](l26_concept_ecuaciones_trig.qmd#c2-factor), lo que se pierde y lo que se rechaza; la [sección 3](l26_concept_ecuaciones_trig.qmd#c3-doble), $\theta$ y $2\theta$; y la
+[sección 4](l26_concept_ecuaciones_trig.qmd#c4-multiplo), los múltiplos.
+
+#### Ejercicio 16 (Intermedio)
+
+Estos son cuatro trabajos terminados, con $k$ entero. En cada uno, ¿faltan soluciones, sobran, o está bien? Si hay un error, di en qué paso está y corrígelo.
+
+**(a)** El primero escribe estas tres líneas:
+
+$$2\cos^2 \theta = \cos \theta$$
+
+$$2\cos \theta = 1$$
+
+$$\theta = \frac{\pi}{3} + 2k\pi \;\text{ o }\;\theta = \frac{5\pi}{3} + 2k\pi$$
+
+**(b)** El segundo, estas:
+
+$$2\cos 2\theta = \sqrt{3}$$
+
+$$2\theta = \frac{\pi}{6} \;\text{ o }\;2\theta = \frac{11\pi}{6}$$
+
+$$\theta = \frac{\pi}{12} + 2k\pi \;\text{ o }\;\theta = \frac{11\pi}{12} + 2k\pi$$
+
+**(c)** Ana y Luis resuelven $\tan^2 \theta = 1$. Ana responde $\theta = \frac{\pi}{4} + \frac{k\pi}{2}$. Luis responde
+$\theta = \frac{\pi}{4} + k\pi \text{ o } \theta = \frac{3\pi}{4} + k\pi$. ¿Quién tiene razón?
+
+**(d)** El último dice que $\tan \theta \cos \theta$ es $\operatorname{sen} \theta$, y por eso escribe:
+
+$$\tan \theta \cos \theta = 1$$
+
+$$\operatorname{sen} \theta = 1$$
+
+$$\theta = \frac{\pi}{2} + 2k\pi$$
+
+::: {.solucion}
+**Respuesta:** (a)&nbsp;faltan: de la primera línea a la segunda dividió entre el coseno
+
+(b)&nbsp;faltan: en la segunda línea no sumó la vuelta, y la sumó después de dividir
+
+(c)&nbsp;los dos
+
+(d)&nbsp;sobran todas: de la primera línea a la segunda no miró dónde está definida la tangente, y la ecuación no tiene solución
+
+**(a)** De la primera línea a la segunda se dividió entre $\cos \theta$, que puede ser $0$. Lo correcto es sacar el factor:
+
+$$
+\begin{aligned}
+2\cos^2 \theta &= \cos \theta \\
+\left(2\cos \theta - 1\right)\cos \theta &= 0 && \text{se factoriza} \\
+\cos \theta &= 0 \;\text{ o }\;\cos \theta = \frac{1}{2} && \text{un factor es 0} \\[6pt]
+\theta &= \frac{\pi}{2} + k\pi \;\text{ o }\;\theta = \frac{\pi}{3} + 2k\pi \;\text{ o }\;\theta = \frac{5\pi}{3} + 2k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+Falta la primera familia, $\theta = \frac{\pi}{2} + k\pi$.
+
+**(b)** El error está en la segunda línea: falta la vuelta. Se suma a $2\theta$, antes de dividir, y así también se divide:
+
+$$
+\begin{aligned}
+2\cos 2\theta &= \sqrt{3} \\
+2\theta &= \frac{\pi}{6} + 2k\pi \;\text{ o }\;2\theta = \frac{11\pi}{6} + 2k\pi && k \text{ entero} \\[6pt]
+\theta &= \frac{\pi}{12} + k\pi \;\text{ o }\;\theta = \frac{11\pi}{12} + k\pi && \text{se divide entre 2}
+\end{aligned}
+$$
+
+En la primera vuelta hay cuatro, y el trabajo da dos:
+
+$$
+\begin{aligned}
+\theta &= \frac{\pi}{12} \;\text{ o }\;\theta = \frac{11\pi}{12} \;\text{ o }\;\theta = \frac{13\pi}{12} \;\text{ o }\;\theta = \frac{23\pi}{12} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+Le faltan $\frac{13\pi}{12}$ y $\frac{23\pi}{12}$, y los de todas las vueltas que salen de ellos.
+
+**(c)** Los dos. En la primera vuelta, las dos respuestas dan $\frac{\pi}{4}$, $\frac{3\pi}{4}$, $\frac{5\pi}{4}$ y $\frac{7\pi}{4}$. Después las dos repiten esos cuatro puntos en
+cada vuelta: son los mismos ángulos, escritos de dos maneras.
+
+**(d)** El error está de la primera línea a la segunda. La igualdad $\tan \theta \cos \theta = \operatorname{sen} \theta$ se cumple donde la tangente está definida. En los ángulos $\theta = \frac{\pi}{2} + 2k\pi$ el coseno es $0$, y
+la tangente no está definida: todos esos candidatos se rechazan. El seno no vale $1$ en ningún otro ángulo. La ecuación no tiene solución.
+:::
+
+::: {.error-comun}
+En (c), decir que Ana está mal porque tiene una sola familia. El número de familias no es el número de soluciones: la de Ana repite cada cuarto de vuelta, y las de Luis, cada media
+vuelta. Para comparar dos respuestas que se repiten en cada vuelta, como estas, escribe los ángulos que cada una da en la primera vuelta.
+:::
+
+#### Ejercicio 17 (Avanzado)
+
+Un canalón se hace con una lámina larga de $60$&nbsp;cm de ancho. El ancho se divide en tres partes iguales, de $20$&nbsp;cm, y las dos de los lados se levantan un ángulo $\theta$ desde la
+horizontal.
+
+![La sección del canalón.](assets/l26_exercises_ej17.svg){#fig-l26-ej17 width="100%" fig-alt="La sección de un canalón, en negro, abierta por arriba. Tiene una base horizontal y dos lados inclinados que suben hacia afuera desde los extremos de la base. Cada una de las tres partes lleva la medida 20 centímetros. Una línea discontinua prolonga la base hacia los dos lados. A cada lado, el ángulo entre esa línea y el lado inclinado lleva la letra theta."}
+
+El área de la sección, en centímetros cuadrados, es
+
+$$
+A = 400\left(1 + \cos \theta\right)\operatorname{sen} \theta
+$$
+
+Con cálculo se halla que el área es la mayor en un ángulo que cumple la ecuación $\cos \theta + \cos 2\theta = 0$.
+
+**(a)** Resuelve la ecuación, y da sus soluciones en $[0, 2\pi)$.
+
+**(b)** ¿Cuál de ellas puede ser el ángulo del canalón? ¿Por qué no las otras?
+
+**(c)** ¿Qué área tiene la sección con ese ángulo?
+
+**(d)** Un plomero dice: "derechos hacia arriba, los lados son más altos y cabe más agua". ¿Tiene razón? ¿En qué por ciento difieren las dos áreas, si la de (c) es el $100\%$?
+
+::: {.solucion title="Pista"}
+En (a), usa la forma de $\cos 2\theta$ que tiene solo el coseno.
+:::
+
+::: {.solucion}
+**Respuesta:** (a)&nbsp;$\theta = \frac{\pi}{3} + 2k\pi \text{ o } \theta = \frac{5\pi}{3} + 2k\pi \text{ o } \theta = \pi + 2k\pi$, con $k$ entero;
+
+en $[0, 2\pi)$, $\theta = \frac{\pi}{3} \text{ o } \theta = \pi \text{ o } \theta = \frac{5\pi}{3}$
+
+(b)&nbsp;$\frac{\pi}{3}$, es decir, $60^\circ$
+
+(c)&nbsp;$300\sqrt{3} \approx 519.6$&nbsp;centímetros cuadrados
+
+(d)&nbsp;no: a su canalón le falta un $23.02\%$ del área de (c)
+
+**(a)** Con $\cos 2\theta = 2\cos^2 \theta - 1$ queda una ecuación de tipo cuadrático en el coseno:
+
+$$
+\begin{aligned}
+\cos \theta + \cos 2\theta &= 0 \\
+\cos \theta + 2\cos^2 \theta - 1 &= 0 && \text{coseno del doble} \\
+\left(2\cos \theta - 1\right)\left(\cos \theta + 1\right) &= 0 && \text{se factoriza} \\
+\cos \theta &= \frac{1}{2} \;\text{ o }\;\cos \theta = -1 && \text{un factor es 0}
+\end{aligned}
+$$
+
+El coseno $\frac{1}{2}$ da dos ángulos en cada vuelta; el coseno $-1$, uno:
+
+$$
+\begin{aligned}
+\cos \theta &= \frac{1}{2} \;\text{ o }\;\cos \theta = -1 \\[6pt]
+\theta &= \frac{\pi}{3} + 2k\pi \;\text{ o }\;\theta = \frac{5\pi}{3} + 2k\pi \;\text{ o }\;\theta = \pi + 2k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+En la primera vuelta, en orden:
+
+$$
+\begin{aligned}
+\theta &= \frac{\pi}{3} \;\text{ o }\;\theta = \pi \;\text{ o }\;\theta = \frac{5\pi}{3} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+**(b)** Sirve $\frac{\pi}{3}$, que son $60^\circ$: los lados suben. En $\pi$, la lámina queda doblada, plana sobre sí misma, y el área es $0$. En $\frac{5\pi}{3}$, los lados
+quedarían por debajo de la base, y eso no es un canalón.
+
+**(c)** Con $\theta = \frac{\pi}{3}$ en la fórmula del área:
+
+$$
+\begin{aligned}
+400\left(1 + \cos \frac{\pi}{3}\right)\operatorname{sen} \frac{\pi}{3} &= 400 \cdot \frac{3}{2} \cdot \frac{\sqrt{3}}{2} \\[6pt]
+&= 300\sqrt{3} \\
+&\approx 519.6
+\end{aligned}
+$$
+
+Son unos $519.6$&nbsp;centímetros cuadrados.
+
+**(d)** Derechos hacia arriba es $90^\circ$, o $\frac{\pi}{2}$:
+
+$$
+\begin{aligned}
+400\left(1 + \cos \frac{\pi}{2}\right)\operatorname{sen} \frac{\pi}{2} &= 400 \cdot 1 \cdot 1 \\[6pt]
+&= 400
+\end{aligned}
+$$
+
+No tiene razón. Sus lados son más altos, pero su canalón es más estrecho por arriba, y el área es menor: $400$&nbsp;centímetros cuadrados. La parte del área de (c) que le falta, en por ciento, es
+
+$$
+\begin{aligned}
+\frac{300\sqrt{3} - 400}{300\sqrt{3}} \cdot 100 &\approx 23.02
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (b), responder con las tres soluciones. La ecuación no sabe qué es un canalón: da todos los ángulos que la cumplen. Cuál sirve lo decide la situación, y hay que mirar cada
+uno en el dibujo.
+:::
+
+#### Ejercicio 18 (Intermedio)
+
+¿Verdadero o falso? Da la razón de cada respuesta.
+
+1. Si $\operatorname{sen} \theta = c$ tiene una solución, tiene infinitas.
+
+2. Si $-1 \leq c \leq 1$, $\operatorname{sen} \theta = c$ tiene dos soluciones en $[0, 2\pi)$.
+
+3. $\tan \theta = c$ tiene soluciones para todo número $c$.
+
+4. Para todo número $c$, $\cos 3\theta = c$ tiene en $[0, 2\pi)$ tres veces las soluciones que tiene $\cos \theta = c$.
+
+5. $\theta = \frac{\pi}{3} + k\pi$ y $\theta = \frac{4\pi}{3} + 2k\pi$, con $k$ entero, son los mismos ángulos.
+
+6. Si $\operatorname{sen} \theta \cos \theta = \cos \theta$ se divide entre $\cos \theta$, se pierden soluciones.
+
+7. $\operatorname{sen} 2\theta = 1$ y $\operatorname{sen} \theta = \frac{1}{2}$ tienen las mismas soluciones.
+
+8. $\operatorname{sen}^2 \theta = \frac{1}{4}$ tiene dos soluciones en $[0, 2\pi)$.
+
+::: {.solucion}
+**Respuesta:** en orden: V, F, V, V, F, V, F, F
+
+1. **Verdadero.** Una vuelta más termina en el mismo punto y tiene el mismo seno. Se puede repetir sin fin.
+
+2. **Falso.** Con $c = 1$ hay una sola, $\frac{\pi}{2}$. Con $c = -1$, también una. La afirmación es cierta si $-1 < c < 1$.
+
+3. **Verdadero.** La tangente toma todos los valores.
+
+4. **Verdadero.** Mientras $\theta$ da una vuelta, $3\theta$ da tres, y en cada una el coseno vale $c$ las mismas veces. Si $\cos \theta = c$ no tiene solución, la otra tampoco: tres
+   veces ninguna es ninguna.
+
+5. **Falso.** El ángulo $\frac{\pi}{3}$ está en la primera familia y no en la segunda. La segunda solo tiene los ángulos de la primera que salen con un $k$ impar.
+
+6. **Verdadero.** Queda $\operatorname{sen} \theta = 1$, con las soluciones $\theta = \frac{\pi}{2} + 2k\pi$. Se pierde la familia $\theta = \frac{3\pi}{2} + 2k\pi$: ahí el coseno es
+   $0$, y los dos lados de la ecuación son $0$.
+
+7. **Falso.** El ángulo $\frac{\pi}{4}$ cumple la primera y no la segunda. El ángulo $\frac{\pi}{6}$ cumple la segunda y no la primera. El $2$ que multiplica al ángulo no se puede pasar
+   al otro lado.
+
+8. **Falso.** El seno puede ser $\frac{1}{2}$ o $-\frac{1}{2}$, y cada valor da dos: son $4$.
+:::
+
+::: {.error-comun}
+En la afirmación 4, dudar cuando $c = 1$. La ecuación $\cos \theta = 1$ tiene una solución en la primera vuelta, y $\cos 3\theta = 1$ tiene tres: $0$, $\frac{2\pi}{3}$ y
+$\frac{4\pi}{3}$. La cuenta también sale.
+:::
+
+## Casos especiales y errores comunes {#sec-casos}
+
+Cuatro errores que no están en la [lista de la página de conceptos](l26_concept_ecuaciones_trig.qmd#errores-comunes).
+
+::: {.error-comun}
+**Usar con el coseno la simetría del seno.** La primera solución está bien, y la segunda se busca con $\pi - \theta$:
+
+$$
+\begin{aligned}
+\cos \theta &= -\frac{1}{2} \\[6pt]
+\theta &= \frac{2\pi}{3} + 2k\pi \;\text{ o }\;\theta = \frac{\pi}{3} + 2k\pi && \text{Incorrecto: esa simetría es del seno}
+\end{aligned}
+$$
+
+Los ángulos $\theta$ y $\pi - \theta$ tienen el mismo seno. Sus cosenos son opuestos: el de $\frac{\pi}{3}$ es $\frac{1}{2}$. Con el coseno, la segunda es $2\pi - \theta$:
+
+$$
+\begin{aligned}
+\cos \theta &= -\frac{1}{2} \\[6pt]
+\theta &= \frac{2\pi}{3} + 2k\pi \;\text{ o }\;\theta = \frac{4\pi}{3} + 2k\pi && k \text{ entero}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Usar con la tangente la vuelta del seno.**
+
+$$
+\begin{aligned}
+\tan \theta &= 1 \\
+\theta &= \frac{\pi}{4} + 2k\pi && \text{Incorrecto: falta la mitad}
+\end{aligned}
+$$
+
+La tangente repite cada media vuelta. También es $1$ en $\frac{5\pi}{4}$, que no está en esa familia. Lo correcto:
+
+$$
+\begin{aligned}
+\tan \theta &= 1 \\
+\theta &= \frac{\pi}{4} + k\pi && k \text{ entero}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Tener la calculadora en grados.** En $\operatorname{sen} \theta = 0.8$, la pantalla muestra $53.13$:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= 0.8 \\
+\theta &\approx 53.13 + 2k\pi && \text{Incorrecto: son grados}
+\end{aligned}
+$$
+
+El $53.13$ son grados y $2k\pi$ son radianes: no se suman. Con la calculadora en radianes, la pantalla muestra $0.9273$. Con esa solución, y con $\pi$ menos ella, salen las dos familias:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= 0.8 \\
+\theta &\approx 0.9273 + 2k\pi \;\text{ o }\;\theta \approx 2.214 + 2k\pi && k \text{ entero}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Igualar cada factor a un número que no es $0$.**
+
+$$
+\begin{aligned}
+\left(\operatorname{sen} \theta - 1\right)\operatorname{sen} \theta &= \frac{1}{2} \\[6pt]
+\operatorname{sen} \theta &= \frac{1}{2} \;\text{ o }\;\operatorname{sen} \theta - 1 = \frac{1}{2} && \text{Incorrecto: el producto no es 0}
+\end{aligned}
+$$
+
+Compruébalo: si el seno es $\frac{1}{2}$, el lado izquierdo es $-\frac{1}{2} \cdot \frac{1}{2} = -0.25$, no $\frac{1}{2}$. Un producto igual a $0$ dice que uno de sus factores es $0$.
+Un producto igual a otro número no dice cuánto vale cada factor.
+
+Lo correcto es multiplicar, pasar todo a un lado y usar la fórmula cuadrática. Esta da dos valores. Uno, $\frac{1 + \sqrt{3}}{2}$, es mayor que $1$ y no da ningún ángulo.
+El otro, aproximadamente $-0.3660$, sí sirve:
+
+$$
+\begin{aligned}
+\left(\operatorname{sen} \theta - 1\right)\operatorname{sen} \theta &= \frac{1}{2} \\[6pt]
+2\operatorname{sen}^2 \theta - 2\operatorname{sen} \theta - 1 &= 0 && \text{todo a un lado} \\
+\operatorname{sen} \theta &= \frac{1 - \sqrt{3}}{2} && \text{fórmula cuadrática}
+\end{aligned}
+$$
+
+Queda una ecuación básica, con el número negativo: sus ángulos están en los cuadrantes III y IV.
+:::

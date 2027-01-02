@@ -60,7 +60,7 @@
 - [L22 · Ley de cosenos](https://devomh.github.io/mate3172-2027/u04_trig_angulos/l22_concept_ley_cosenos.md)
 - [L22 · Ejercicios](https://devomh.github.io/mate3172-2027/u04_trig_angulos/l22_exercises_ley_cosenos.md)
 
-## Unidad V — Identidades trigonométricas (L23–L25)
+## Unidad V — Identidades trigonométricas (L23–L26)
 
 - [L23 · Identidades trigonométricas](https://devomh.github.io/mate3172-2027/u05_identidades/l23_concept_identidades_trig.md)
 - [L23 · Ejercicios](https://devomh.github.io/mate3172-2027/u05_identidades/l23_exercises_identidades_trig.md)
@@ -68,3 +68,5 @@
 - [L24 · Ejercicios](https://devomh.github.io/mate3172-2027/u05_identidades/l24_exercises_adicion_sustraccion.md)
 - [L25 · Ángulo doble y semiángulo](https://devomh.github.io/mate3172-2027/u05_identidades/l25_concept_angulo_doble_mitad.md)
 - [L25 · Ejercicios](https://devomh.github.io/mate3172-2027/u05_identidades/l25_exercises_angulo_doble_mitad.md)
+- [L26 · Ecuaciones trigonométricas](https://devomh.github.io/mate3172-2027/u05_identidades/l26_concept_ecuaciones_trig.md)
+- [L26 · Ejercicios](https://devomh.github.io/mate3172-2027/u05_identidades/l26_exercises_ecuaciones_trig.md)

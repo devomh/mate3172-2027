@@ -1,0 +1,551 @@
+---
+title: "Ecuaciones trigonométricas"
+unit: "E"
+lesson: 26
+type: concept
+tags: [ecuación trigonométrica, ecuación básica, familia de soluciones, ecuación de tipo cuadrático, factor común, múltiplo del ángulo]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Objetivos de aprendizaje
+
+Al terminar esta lección podrás:
+
+- **Explicar** (a) por qué una ecuación con una solución tiene infinitas; (b) cuántas soluciones tienen $\operatorname{sen} \theta = c$, $\cos \theta = c$ y $\tan \theta = c$ en una vuelta, según $c$; (c) en qué se distingue una ecuación de una identidad. *(Comprender)*
+- **Resolver** una ecuación básica (a) con valores exactos; (b) con la calculadora; (c) y dar sus soluciones en un intervalo. *(Aplicar)*
+- **Resolver** una ecuación que el álgebra lleva a ecuaciones básicas: (a) de tipo cuadrático; (b) con un factor común. *(Aplicar)*
+- **Resolver** una ecuación que pide antes una identidad: (a) una pitagórica; (b) una del ángulo doble. *(Aplicar)*
+- **Resolver** una ecuación con un múltiplo del ángulo: (a) todas sus soluciones y las de una vuelta; (b) los momentos en que una situación llega a un valor. *(Aplicar)*
+- **Juzgar** (a) si a una solución terminada le faltan o le sobran soluciones, y en qué paso; (b) si una afirmación sobre las soluciones de una ecuación es cierta, y qué solución sirve en una situación. *(Evaluar)*
+
+> **Dónde encaja:** La [L25](l25_concept_angulo_doble_mitad.qmd) terminó las identidades, que se cumplen para todo ángulo en que sus
+> dos lados están definidos. Ahora la igualdad la cumplen solo algunos ángulos, y hay que hallarlos todos.
+
+> **Práctica:** [Ejercicios resueltos](l26_exercises_ecuaciones_trig.qmd)
+
+> **En clase y después.** La clase recorre Por qué importa y las secciones de la 1 a la 4. Lo
+> marcado **Para leer después** amplía la lección. Los errores comunes, la pregunta frecuente y los
+> ejercicios son para repasar.
+
+## Por qué importa {#por-que-importa}
+
+**La cueva.** El mar entra en una cueva de la costa, y Marta prepara la visita de un grupo. En la boca de la cueva, $t$ horas después de medianoche, el agua tiene esta profundidad, en metros:
+
+$$
+y = 1.2 + 0.8\cos \frac{\pi}{6}t
+$$
+
+La profundidad mayor es de 2&nbsp;m, y la menor, de 0.4&nbsp;m. El período es de 12 horas, y a medianoche el agua está en lo más alto. Se puede entrar mientras la profundidad sea de 0.8&nbsp;m o menos. ¿A qué horas del día, de las 24, puede entrar el grupo?
+
+Marta iguala la profundidad al límite, 0.8, despeja $t$ y escribe en la calculadora:
+
+$$
+\frac{6}{\pi}\cos^{-1}\left(-0.5\right) = 4
+$$
+
+Las cuatro de la madrugada. A esa hora nadie visita una cueva. ¿Es ese el único momento? Y desde ese momento, ¿hasta cuándo se puede estar dentro?
+
+La inversa dio una solución, y la pregunta es por todas.
+
+## 1. Todas las soluciones
+
+[]{#c1-basica}**Una vuelta, y después todas.** Una **ecuación trigonométrica** es una ecuación con funciones trigonométricas de la incógnita. Resolverla es hallar todos los ángulos que la cumplen.
+
+No es lo mismo que una identidad. La igualdad $\operatorname{sen}^2 \theta + \cos^2 \theta = 1$ la cumplen todos los ángulos: una identidad se cumple para todo ángulo en que sus dos lados están definidos. Una ecuación la cumplen solo algunos ángulos, o ninguno.
+
+Una **ecuación básica** es una función de $\theta$ igual a un número $c$. Con el seno o el coseno se resuelve en dos pasos.
+
+1. **La primera vuelta.** Halla las soluciones que están en $[0, 2\pi)$, con el ángulo de referencia y el signo, o leyendo los ejes.
+2. **Todas las vueltas.** A cada una súmale $2k\pi$, con $k$ entero.
+
+Cada solución de la primera vuelta da así una **familia** de soluciones: los ángulos que salen de ella con todos los enteros $k$. Si las soluciones de la primera vuelta son $\theta_1$ y $\theta_2$, todas las soluciones son estas, con $k$ entero:
+
+$$
+\theta = \theta_1 + 2k\pi \;\text{ o }\;\theta = \theta_2 + 2k\pi
+$$
+
+Si en la primera vuelta hay una sola, hay una sola familia.
+
+¿Por qué no hay otras? Todo ángulo es uno de la primera vuelta más un número entero de vueltas. Y una vuelta después [el lado terminal es el mismo](../u04_trig_angulos/l17_concept_medida_angular.qmd#c2-coterminal) (L17), así que el seno y el coseno son los mismos.
+
+**Un ejemplo.** Resuelve $\operatorname{sen} \theta = -\frac{1}{2}$.
+
+El seno de $\frac{\pi}{6}$ es $\frac{1}{2}$. Entonces el [ángulo de referencia](../u04_trig_angulos/l19_concept_funciones_trig_angulos.qmd#c2-referencia) (L19) de las soluciones es $\frac{\pi}{6}$. El seno es negativo en los cuadrantes III y IV. En III el ángulo es $\pi + \frac{\pi}{6} = \frac{7\pi}{6}$, y en IV, $2\pi - \frac{\pi}{6} = \frac{11\pi}{6}$. Esa es la primera vuelta:
+
+$$
+\begin{aligned}
+\theta &= \frac{7\pi}{6} \;\text{ o }\;\theta = \frac{11\pi}{6} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+![Los dos puntos de la circunferencia a la altura $-\frac{1}{2}$.](assets/l26_circulo.svg){#fig-l26-circulo width="100%" fig-alt="La circunferencia unitaria con sus ejes. Una recta horizontal a trazos, de altura menos un medio, la corta en dos puntos. El punto azul está en el cuadrante III, y su lado terminal marca el ángulo siete pi sextos. El punto rojo está en el cuadrante IV, y su lado terminal marca el ángulo once pi sextos."}
+
+El seno es la altura del punto. A la altura $-\frac{1}{2}$ la circunferencia tiene dos puntos, y cada uno da un ángulo de la primera vuelta. Después se suman las vueltas:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= -\frac{1}{2} \\[6pt]
+\theta &= \frac{7\pi}{6} + 2k\pi \;\text{ o }\;\theta = \frac{11\pi}{6} + 2k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+En grados son las mismas familias: $\theta = 210^\circ + 360^\circ k$ o $\theta = 330^\circ + 360^\circ k$.
+
+![La gráfica del seno y la recta $y = -\frac{1}{2}$, con las soluciones de las dos familias.](assets/l26_seno.svg){#fig-l26-seno width="100%" fig-alt="La curva de y igual a seno de theta, desde menos pi hasta cuatro pi, y una recta horizontal a trazos de altura menos un medio. La primera vuelta, de cero a dos pi, está sombreada. La recta corta la curva en seis puntos: tres azules, de una familia, y tres rojos, de la otra. En la zona sombreada hay uno azul y uno rojo."}
+
+En la zona sombreada, la primera vuelta, hay un punto azul y uno rojo. Cada punto se repite una vuelta antes y una vuelta después.
+
+**Las soluciones en un intervalo.** Se dan valores enteros a $k$, uno por uno, también negativos, y se guardan los ángulos que caen en el intervalo. La figura muestra el intervalo $[-\pi, 4\pi]$:
+
+| $k$ | $\frac{7\pi}{6} + 2k\pi$ | $\frac{11\pi}{6} + 2k\pi$ |
+|:---:|:---:|:---:|
+| $-1$ | $-\frac{5\pi}{6}$ | $-\frac{\pi}{6}$ |
+| 0 | $\frac{7\pi}{6}$ | $\frac{11\pi}{6}$ |
+| 1 | $\frac{19\pi}{6}$ | $\frac{23\pi}{6}$ |
+
+Los seis caen en el intervalo. Con $k = -2$ y con $k = 2$, las dos familias ya están fuera.
+
+¿Y la inversa? $\operatorname{sen}^{-1}\left(-\frac{1}{2}\right) = -\frac{\pi}{6}$. Es uno de los seis, y no está en la primera vuelta.
+
+**Con el coseno** los pasos son los mismos. En $\cos \theta = \frac{\sqrt{2}}{2}$ el ángulo de referencia es $\frac{\pi}{4}$, y el coseno es positivo en I y IV:
+
+$$
+\begin{aligned}
+\cos \theta &= \frac{\sqrt{2}}{2} \\[6pt]
+\theta &= \frac{\pi}{4} + 2k\pi \;\text{ o }\;\theta = \frac{7\pi}{4} + 2k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+En la primera vuelta:
+
+$$
+\begin{aligned}
+\theta &= \frac{\pi}{4} \;\text{ o }\;\theta = \frac{7\pi}{4} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+### ¿Cuántas hay en una vuelta? {#c1-cuantas}
+
+El seno es una altura en la circunferencia unitaria. Una recta horizontal la corta en dos puntos, la toca en uno o no la toca.
+
+![Tres rectas horizontales y la circunferencia unitaria.](assets/l26_cuantas.svg){#fig-l26-cuantas width="100%" fig-alt="La circunferencia unitaria con sus ejes y tres rectas horizontales. La recta azul, de altura 0.6, corta la circunferencia en dos puntos. La recta roja, de altura 1, la toca en un punto, el más alto. La recta gris, de altura 1.4, pasa por encima y no la toca."}
+
+Con el coseno pasa lo mismo, con una recta vertical. En $[0, 2\pi)$, $\operatorname{sen} \theta = c$ y $\cos \theta = c$ tienen:
+
+- **dos soluciones** si $-1 < c < 1$;
+- **una** si $c$ es 1 o $-1$;
+- **ninguna** si $c > 1$ o $c < -1$.
+
+La tangente no es una coordenada, sino el cociente de las dos. Entre dos asíntotas seguidas siempre sube, y toma cada valor una sola vez. Eso [se repite cada $\pi$](../u03_trig_numeros_reales/l14_concept_mas_graficas_trig.qmd#c1-periodo) (L14), dos veces en una vuelta. Por eso $\tan \theta = c$ tiene en una vuelta dos soluciones para cualquier $c$, a media vuelta una de la otra.
+
+| Ecuación | Soluciones en una vuelta |
+|:---|:---:|
+| $\operatorname{sen} \theta = 0.6$ | 2 |
+| $\operatorname{sen} \theta = 1$ | 1 |
+| $\operatorname{sen} \theta = 1.4$ | 0 |
+| $\cos \theta = 0.6$ | 2 |
+| $\cos \theta = -1$ | 1 |
+| $\cos \theta = 1.4$ | 0 |
+| $\tan \theta = 0.6$ | 2 |
+| $\tan \theta = 50$ | 2 |
+
+Cuando el seno o el coseno es 1, $-1$ o 0, el punto está en un eje y no hay ángulo de referencia. Se leen los ejes, con $k$ entero:
+
+| Ecuación | Puntos | Soluciones |
+|:---|:---|:---|
+| $\operatorname{sen} \theta = 1$ | $(0, 1)$ | $\theta = \frac{\pi}{2} + 2k\pi$ |
+| $\operatorname{sen} \theta = -1$ | $(0, -1)$ | $\theta = \frac{3\pi}{2} + 2k\pi$ |
+| $\cos \theta = 1$ | $(1, 0)$ | $\theta = 2k\pi$ |
+| $\cos \theta = -1$ | $(-1, 0)$ | $\theta = \pi + 2k\pi$ |
+| $\operatorname{sen} \theta = 0$ | $(1, 0)$ y $(-1, 0)$ | $\theta = k\pi$ |
+| $\cos \theta = 0$ | $(0, 1)$ y $(0, -1)$ | $\theta = \frac{\pi}{2} + k\pi$ |
+
+En las dos últimas filas hay dos familias a media vuelta una de la otra. Se escriben como una sola, con $k\pi$.
+
+### La tangente repite antes {#c1-tangente}
+
+El [período de la tangente](../u03_trig_numeros_reales/l14_concept_mas_graficas_trig.qmd#c1-periodo) es $\pi$ (L14). Media vuelta después las dos coordenadas del punto cambian de signo, y su cociente es el mismo. Por eso basta una solución, $\theta_1$, y se le suma $k\pi$, con $k$ entero:
+
+$$
+\theta = \theta_1 + k\pi
+$$
+
+**Un ejemplo.** En $\tan \theta = -1$ el ángulo de referencia es $\frac{\pi}{4}$, y la tangente es negativa en II. Allí el ángulo es $\pi - \frac{\pi}{4} = \frac{3\pi}{4}$:
+
+$$
+\begin{aligned}
+\tan \theta &= -1 \\
+\theta &= \frac{3\pi}{4} + k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+Con $k = 0$ y $k = 1$ salen las de la primera vuelta, una en II y otra en IV:
+
+$$
+\begin{aligned}
+\theta &= \frac{3\pi}{4} \;\text{ o }\;\theta = \frac{7\pi}{4} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+Dos familias con $2k\pi$ dirían lo mismo con más palabras.
+
+### Si el valor no está en la tabla {#c1-calculadora}
+
+Primero, [la calculadora en modo de radianes](../u03_trig_numeros_reales/l15_concept_funciones_trig_inversas.qmd#c2-calculadora) (L15). La inversa de $|c|$ es el ángulo de referencia de las soluciones, si las hay y no están en un eje. El signo de $c$ dice los cuadrantes. La inversa sola da un ángulo, no todos.
+
+**Con el seno.** En $\operatorname{sen} \theta = -0.35$ el ángulo de referencia es $\operatorname{sen}^{-1}\left(0.35\right) \approx 0.3576$. (Los resultados de la calculadora se redondean; aquí, a 4 cifras significativas.) El seno es negativo en III y IV:
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta &= -0.35 \\
+\theta &= \pi + \operatorname{sen}^{-1}\left(0.35\right) + 2k\pi \;\text{ o }\;\theta = 2\pi - \operatorname{sen}^{-1}\left(0.35\right) + 2k\pi && k \text{ entero} \\
+\theta &\approx 3.499 + 2k\pi \;\text{ o }\;\theta \approx 5.926 + 2k\pi && \text{con la calculadora}
+\end{aligned}
+$$
+
+¿Y si escribes la inversa de $-0.35$? La calculadora da $-0.3576$. También es una solución, pero está fuera de la primera vuelta. Con el número positivo, los pasos son los de $\operatorname{sen} \theta = -\frac{1}{2}$.
+
+**Con la tangente** basta una familia. En $\tan \theta = 4$ la tangente es positiva, y el ángulo de referencia ya es una solución, en I:
+
+$$
+\begin{aligned}
+\tan \theta &= 4 \\
+\theta &= \tan^{-1}\left(4\right) + k\pi && k \text{ entero} \\
+\theta &\approx 1.326 + k\pi && \text{con la calculadora}
+\end{aligned}
+$$
+
+## 2. Llevarla a una ecuación básica
+
+[]{#c2-despejar}**Dejar sola la función.** Si la ecuación no es básica, se resuelve como siempre hasta que una función de $\theta$ queda sola. A veces queda sola al cuadrado, igual a un número. Entonces hay dos raíces cuadradas si el número es positivo, una si es 0 y ninguna si es negativo. Cada raíz deja una ecuación básica.
+
+**Un ejemplo.** Resuelve $4\cos^2 \theta = 1$.
+
+$$
+\begin{aligned}
+4\cos^2 \theta &= 1 \\
+\cos^2 \theta &= \frac{1}{4} && \text{se despeja} \\[6pt]
+\cos \theta &= \frac{1}{2} \;\text{ o }\;\cos \theta = -\frac{1}{2} && \text{dos raíces}
+\end{aligned}
+$$
+
+El ángulo de referencia es $\frac{\pi}{3}$ en las dos. El coseno es $\frac{1}{2}$ en I y IV, y $-\frac{1}{2}$ en II y III. Son cuatro familias, y después se juntan de dos en dos:
+
+$$
+\begin{aligned}
+\theta &= \frac{\pi}{3} + 2k\pi \;\text{ o }\;\theta = \frac{5\pi}{3} + 2k\pi \;\text{ o }\;\theta = \frac{2\pi}{3} + 2k\pi \;\text{ o }\;\theta = \frac{4\pi}{3} + 2k\pi && k \text{ entero} \\[6pt]
+\theta &= \frac{\pi}{3} + k\pi \;\text{ o }\;\theta = \frac{2\pi}{3} + k\pi && \text{se juntan}
+\end{aligned}
+$$
+
+¿Por qué se juntan? Los ángulos $\frac{\pi}{3}$ y $\frac{4\pi}{3}$ están a media vuelta uno del otro, y también $\frac{2\pi}{3}$ y $\frac{5\pi}{3}$. Cada pareja es una familia con $k\pi$. En la primera vuelta:
+
+$$
+\begin{aligned}
+\theta &= \frac{\pi}{3} \;\text{ o }\;\theta = \frac{2\pi}{3} \;\text{ o }\;\theta = \frac{4\pi}{3} \;\text{ o }\;\theta = \frac{5\pi}{3} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+### De tipo cuadrático {#c2-cuadratica}
+
+Hay ecuaciones con el cuadrado de una función y también la función sin cuadrado. Son [de tipo cuadrático](../u01_exponenciales_logaritmos/l05_concept_ecuaciones_exp_log.qmd#c2-cuadratica), como en la L05: se escribe $u$ en lugar de la función y se resuelve la cuadrática. Cada valor de $u$ deja una ecuación básica.
+
+En la L05 una potencia nunca era 0 ni negativa. Aquí los límites son otros: un seno o un coseno va de $-1$ a 1. Si la función es una de esas dos, un valor de $u$ mayor que 1 o menor que $-1$ no da ningún ángulo.
+
+**Un ejemplo.** La incógnita auxiliar es $u = \operatorname{sen} \theta$:
+
+$$
+\begin{aligned}
+2\operatorname{sen}^2 \theta - 3\operatorname{sen} \theta - 2 &= 0 \\
+2u^2 - 3u - 2 &= 0 && \text{con } u = \operatorname{sen} \theta \\
+\left(2u + 1\right)\left(u - 2\right) &= 0 && \text{se factoriza} \\
+u &= -\frac{1}{2} \;\text{ o }\;u = 2 && \text{un factor es 0}
+\end{aligned}
+$$
+
+El seno nunca es 2: ese valor no da ningún ángulo. Queda el otro, $\operatorname{sen} \theta = -\frac{1}{2}$, que [ya está resuelto](#c1-basica). Sus dos familias son todas las soluciones de esta ecuación:
+
+$$
+\begin{aligned}
+\theta &= \frac{7\pi}{6} + 2k\pi \;\text{ o }\;\theta = \frac{11\pi}{6} + 2k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+### Un factor común {#c2-factor}
+
+Si una misma función está en todos los términos, es un [factor común](../u01_exponenciales_logaritmos/l05_concept_ecuaciones_exp_log.qmd#c2-factor), como en la L05. Se pasa todo a un lado, se saca el factor y se iguala a 0 cada factor.
+
+$$
+\begin{aligned}
+2\operatorname{sen} \theta \cos \theta &= \sqrt{3}\operatorname{sen} \theta \\
+2\operatorname{sen} \theta \cos \theta - \sqrt{3}\operatorname{sen} \theta &= 0 && \text{todo a un lado} \\
+\left(2\cos \theta - \sqrt{3}\right)\operatorname{sen} \theta &= 0 && \text{se saca el factor} \\
+\operatorname{sen} \theta &= 0 \;\text{ o }\;\cos \theta = \frac{\sqrt{3}}{2} && \text{un factor es 0} \\[6pt]
+\theta &= k\pi \;\text{ o }\;\theta = \frac{\pi}{6} + 2k\pi \;\text{ o }\;\theta = \frac{11\pi}{6} + 2k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+La primera familia se lee en los ejes. Las otras dos tienen ángulo de referencia $\frac{\pi}{6}$, en I y IV. En la primera vuelta:
+
+$$
+\begin{aligned}
+\theta &= 0 \;\text{ o }\;\theta = \frac{\pi}{6} \;\text{ o }\;\theta = \pi \;\text{ o }\;\theta = \frac{11\pi}{6} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+¿Y si divides los dos lados entre $\operatorname{sen} \theta$? Queda solo $2\cos \theta = \sqrt{3}$. De la primera vuelta se pierden dos ángulos, $0$ y $\pi$: allí el seno es 0, y los dos lados de la ecuación son 0. Con ellos se pierde toda la familia $\theta = k\pi$.
+
+::: {.callout-important title="No dividas entre una función que puede ser 0"}
+Se pierden los ángulos en que esa función es 0, si cumplen la ecuación. Pasa todo a un lado y saca el factor.
+:::
+
+### Un factor que no da solución {#c2-candidato}
+
+Igualar a 0 cada factor da candidatos. Un candidato se rechaza si en él alguna función de la ecuación original no está definida, o un denominador es 0. No es solución, aunque anule un factor. Es como con [los logaritmos de la L05](../u01_exponenciales_logaritmos/l05_concept_ecuaciones_exp_log.qmd#c3-extrana): un candidato se comprueba en la ecuación original.
+
+$$
+\begin{aligned}
+\cos \theta \tan \theta &= \cos \theta \\
+\left(\tan \theta - 1\right)\cos \theta &= 0 && \text{todo a un lado; factor común} \\
+\tan \theta &= 1 && \text{se rechaza } \cos \theta = 0 \\
+\theta &= \frac{\pi}{4} + k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+La segunda fila tiene también el factor $\cos \theta$. Sus candidatos son $\theta = \frac{\pi}{2} + k\pi$. En esos ángulos la tangente no está definida, y la ecuación original no dice nada. Se rechazan, y queda solo $\tan \theta = 1$. En la primera vuelta:
+
+$$
+\begin{aligned}
+\theta &= \frac{\pi}{4} \;\text{ o }\;\theta = \frac{5\pi}{4} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+## 3. Primero, una identidad
+
+[]{#c3-pitagorica}**Dos funciones.** A veces hay dos funciones, o dos ángulos, $\theta$ y $2\theta$, que no se separan con un factor. Entonces se usa primero una identidad. Deja una sola función de un solo ángulo, o un producto igualado a 0.
+
+Si una función está al cuadrado y la otra no, la [identidad pitagórica](l23_concept_identidades_trig.qmd#c1-lista) (L23) cambia el cuadrado. Queda una ecuación de tipo cuadrático en una sola función. En este ejemplo, $\cos^2 \theta$ se cambia por $1 - \operatorname{sen}^2 \theta$:
+
+$$
+\begin{aligned}
+2\cos^2 \theta + 3\operatorname{sen} \theta &= 3 \\
+2\left(1 - \operatorname{sen}^2 \theta\right) + 3\operatorname{sen} \theta &= 3 && \text{pitagórica} \\
+2 - 2\operatorname{sen}^2 \theta + 3\operatorname{sen} \theta &= 3 && \text{se distribuye} \\
+2\operatorname{sen}^2 \theta - 3\operatorname{sen} \theta + 1 &= 0 && \text{todo a un lado} \\
+\left(2\operatorname{sen} \theta - 1\right)\left(\operatorname{sen} \theta - 1\right) &= 0 && \text{se factoriza} \\
+\operatorname{sen} \theta &= \frac{1}{2} \;\text{ o }\;\operatorname{sen} \theta = 1 && \text{un factor es 0} \\[6pt]
+\theta &= \frac{\pi}{6} + 2k\pi \;\text{ o }\;\theta = \frac{5\pi}{6} + 2k\pi \;\text{ o }\;\theta = \frac{\pi}{2} + 2k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+Aquí sirven los dos valores. El primero da dos familias, en I y II, y el seno igual a 1 da una. En la primera vuelta:
+
+$$
+\begin{aligned}
+\theta &= \frac{\pi}{6} \;\text{ o }\;\theta = \frac{\pi}{2} \;\text{ o }\;\theta = \frac{5\pi}{6} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+### Dos ángulos {#c3-doble}
+
+En $\cos 2\theta = \cos \theta$ hay una sola función, pero de dos ángulos, y el 2 no se saca del coseno. De [las tres formas de $\cos 2\theta$](l25_concept_angulo_doble_mitad.qmd#c1-coseno) (L25) sirve la que tiene solo el coseno:
+
+$$
+\begin{aligned}
+\cos 2\theta &= \cos \theta \\
+2\cos^2 \theta - 1 &= \cos \theta && \text{coseno del doble} \\
+2\cos^2 \theta - \cos \theta - 1 &= 0 && \text{todo a un lado} \\
+\left(2\cos \theta + 1\right)\left(\cos \theta - 1\right) &= 0 && \text{se factoriza} \\
+\cos \theta &= -\frac{1}{2} \;\text{ o }\;\cos \theta = 1 && \text{un factor es 0} \\[6pt]
+\theta &= \frac{2\pi}{3} + 2k\pi \;\text{ o }\;\theta = \frac{4\pi}{3} + 2k\pi \;\text{ o }\;\theta = 2k\pi && k \text{ entero}
+\end{aligned}
+$$
+
+En la primera vuelta:
+
+$$
+\begin{aligned}
+\theta &= 0 \;\text{ o }\;\theta = \frac{2\pi}{3} \;\text{ o }\;\theta = \frac{4\pi}{3} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+Son tres ángulos, a un tercio de vuelta cada uno del siguiente. Una sola familia lo dice todo:
+
+$$
+\begin{aligned}
+\theta &= \frac{2k\pi}{3} && k \text{ entero}
+\end{aligned}
+$$
+
+Una comprobación: el doble de $\frac{2\pi}{3}$ es $\frac{4\pi}{3}$, y el coseno de los dos ángulos es $-\frac{1}{2}$.
+
+![Las gráficas de $y = \cos 2\theta$ y $y = \cos \theta$ en la primera vuelta.](assets/l26_dobles.svg){#fig-l26-dobles width="100%" fig-alt="Dos curvas de cero a dos pi: y igual a coseno de dos theta, roja, y y igual a coseno de theta, azul. Se encuentran en tres puntos negros: en cero, a la altura 1, y en dos pi tercios y cuatro pi tercios, a la altura menos un medio. En dos pi se encuentran otra vez, en un punto abierto."}
+
+Las soluciones son los ángulos en que las dos curvas se encuentran. En $2\pi$ se encuentran otra vez, y el punto está abierto: la primera vuelta termina antes.
+
+**Con un seno.** En $\operatorname{sen} 2\theta = \sqrt{3}\operatorname{sen} \theta$, la [fórmula del seno del doble](l25_concept_angulo_doble_mitad.qmd#c1-seno) (L25) cambia el lado izquierdo por $2\operatorname{sen} \theta \cos \theta$. Queda la ecuación de [Un factor común](#c2-factor), que ya está resuelta.
+
+## 4. Un múltiplo del ángulo
+
+[]{#c4-multiplo}**Tres veces más puntos.** Mientras $\theta$ da una vuelta, $3\theta$ da tres. Por eso $3\theta$ pasa más veces por cada punto.
+
+En $\operatorname{sen} m\theta = c$, con $m$ natural, la incógnita de la ecuación básica es $m\theta$. Se hallan todas las familias de $m\theta$, con su $2k\pi$. Al final se divide todo entre $m$, también las vueltas. En $[0, 2\pi)$ hay $m$ veces tantas soluciones como con $\theta$. Con el coseno es igual, y con la tangente, con $k\pi$.
+
+**Un ejemplo.** Resuelve $2\cos 3\theta = \sqrt{2}$. El coseno de $3\theta$ es el de una ecuación que [ya está resuelta](#c1-basica):
+
+$$
+\begin{aligned}
+2\cos 3\theta &= \sqrt{2} \\
+\cos 3\theta &= \frac{\sqrt{2}}{2} && \text{se despeja} \\[6pt]
+3\theta &= \frac{\pi}{4} + 2k\pi \;\text{ o }\;3\theta = \frac{7\pi}{4} + 2k\pi && k \text{ entero} \\[6pt]
+\theta &= \frac{\pi}{12} + \frac{2k\pi}{3} \;\text{ o }\;\theta = \frac{7\pi}{12} + \frac{2k\pi}{3} && \text{se divide entre 3}
+\end{aligned}
+$$
+
+La vuelta también se dividió: cada familia avanza un tercio de vuelta. Con tres valores de $k$ sale la primera vuelta:
+
+| $k$ | $\frac{\pi}{12} + \frac{2k\pi}{3}$ | $\frac{7\pi}{12} + \frac{2k\pi}{3}$ |
+|:---:|:---:|:---:|
+| 0 | $\frac{\pi}{12}$ | $\frac{7\pi}{12}$ |
+| 1 | $\frac{3\pi}{4}$ | $\frac{5\pi}{4}$ |
+| 2 | $\frac{17\pi}{12}$ | $\frac{23\pi}{12}$ |
+
+Con $k = 3$ cada familia vuelve a su primer ángulo, una vuelta después. En orden:
+
+$$
+\begin{aligned}
+\theta &= \frac{\pi}{12} \;\text{ o }\;\theta = \frac{7\pi}{12} \;\text{ o }\;\theta = \frac{3\pi}{4} \;\text{ o }\;\theta = \frac{5\pi}{4} \;\text{ o }\;\theta = \frac{17\pi}{12} \;\text{ o }\;\theta = \frac{23\pi}{12} && \text{en } [0, 2\pi)
+\end{aligned}
+$$
+
+En una vuelta, $\cos \theta = \frac{\sqrt{2}}{2}$ tiene 2 soluciones, y $\cos 3\theta = \frac{\sqrt{2}}{2}$ tiene 6, que es 3 veces 2.
+
+![Las seis soluciones de la primera vuelta, en la circunferencia unitaria.](assets/l26_triple.svg){#fig-l26-triple width="100%" fig-alt="La circunferencia unitaria con seis puntos. Los tres azules, en pi doceavos, tres pi cuartos y diecisiete pi doceavos, son los vértices de un triángulo azul de lados iguales. Los tres rojos, en siete pi doceavos, cinco pi cuartos y veintitrés pi doceavos, son los vértices de un triángulo rojo de lados iguales."}
+
+Cada familia son tres puntos separados por un tercio de vuelta, los vértices de un triángulo equilátero.
+
+::: {.callout-important title="Divide también las vueltas"}
+Suma $2k\pi$ antes de dividir. Si primero divides y después sumas $2k\pi$, pierdes soluciones.
+:::
+
+### De vuelta a la cueva {#c4-situacion}
+
+Si un modelo periódico llega a un valor, llega otra vez cada período. En la L15 se hallaban [uno o dos de esos momentos](../u03_trig_numeros_reales/l15_concept_funciones_trig_inversas.qmd#c4-otro); ahora, todos. Se resuelve con $k$ entero, y la situación decide qué valores de $k$ sirven.
+
+La profundidad llega al límite cuando es 0.8:
+
+$$
+\begin{aligned}
+1.2 + 0.8\cos \frac{\pi}{6}t &= 0.8 \\[6pt]
+0.8\cos \frac{\pi}{6}t &= -0.4 && \text{se resta 1.2} \\[6pt]
+\cos \frac{\pi}{6}t &= -\frac{1}{2} && \text{se divide entre 0.8} \\[6pt]
+\frac{\pi}{6}t &= \frac{2\pi}{3} + 2k\pi \;\text{ o }\;\frac{\pi}{6}t = \frac{4\pi}{3} + 2k\pi && k \text{ entero} \\[6pt]
+t &= 4 + 12k \;\text{ o }\;t = 8 + 12k && \text{se multiplica por } \frac{6}{\pi}
+\end{aligned}
+$$
+
+En el último paso se multiplica todo por $\frac{6}{\pi}$, también $2k\pi$. Queda $12k$: una vuelta son 12 horas, el período.
+
+El día tiene 24 horas, así que sirven $k = 0$ y $k = 1$. Los momentos son las horas 4, 8, 16 y 20.
+
+![La profundidad del agua en la boca de la cueva durante un día.](assets/l26_cueva.svg){#fig-l26-cueva width="100%" fig-alt="La curva de la profundidad, en metros, durante las 24 horas de un día. Empieza en 2 metros, baja a 0.4 a las 6 horas, sube a 2 a las 12 y repite. Una recta horizontal a trazos marca el límite, 0.8 metros. La curva la cruza en cuatro puntos, a las 4, 8, 16 y 20 horas. Están sombreados los intervalos de 4 a 8 y de 16 a 20, donde la curva queda por debajo de la recta."}
+
+A medianoche el agua está alta. Baja hasta el límite a la hora 4 y sube otra vez hasta él a la hora 8. Un período después pasa lo mismo. Entonces se puede estar dentro entre las horas 4 y 8, y entre las horas 16 y 20, que son las 4 de la tarde y las 8 de la noche.
+
+La calculadora de Marta dio solo el primer momento. El grupo entra a las 4 de la tarde, y a las 8 de la noche ya está fuera.
+
+## Para leer después {#leer-despues}
+
+### Dos ángulos con el mismo coseno
+
+Dos ángulos $A$ y $B$ tienen el mismo coseno cuando sus puntos de la circunferencia unitaria están uno encima del otro, o son el mismo punto. Los puntos de $B$ y de $-B$ son simétricos respecto al eje $x$. Por eso $\cos A = \cos B$ equivale a esto, con $k$ entero:
+
+$$
+A = B + 2k\pi \;\text{ o }\;A = -B + 2k\pi
+$$
+
+Tienen el mismo seno cuando sus puntos están uno al lado del otro, o son el mismo. Los puntos de $B$ y de $\pi - B$ son simétricos respecto al eje $y$. Por eso $\operatorname{sen} A = \operatorname{sen} B$ equivale a:
+
+$$
+A = B + 2k\pi \;\text{ o }\;A = \pi - B + 2k\pi
+$$
+
+Así, una ecuación de la forma $\cos A = \cos B$ no necesita una identidad. En esta, $A$ es $4\theta$ y $B$ es $\theta$:
+
+$$
+\begin{aligned}
+\cos 4\theta &= \cos \theta \\
+4\theta &= \theta + 2k\pi \;\text{ o }\;4\theta = -\theta + 2k\pi && k \text{ entero} \\
+3\theta &= 2k\pi \;\text{ o }\;5\theta = 2k\pi && \theta \text{ a un lado} \\
+\theta &= \frac{2k\pi}{3} \;\text{ o }\;\theta = \frac{2k\pi}{5} && \text{se divide entre 3 y entre 5}
+\end{aligned}
+$$
+
+En la primera vuelta hay tres ángulos de una familia y cinco de la otra. El 0 está en las dos, así que son 7 soluciones. Con identidades saldría una ecuación con una cuarta potencia.
+
+También sale así $\cos 2\theta = \cos \theta$, la ecuación de [Dos ángulos](#c3-doble). El principio da $2\theta = \theta + 2k\pi \text{ o } 2\theta = -\theta + 2k\pi$. De la primera sale $\theta = 2k\pi$, y de la segunda, $\theta = \frac{2k\pi}{3}$, que tiene dentro a la primera.
+
+## Errores comunes {#errores-comunes}
+
+1. **Dar solo lo que da la inversa.** En $\cos \theta = \frac{1}{2}$ la inversa da $\frac{\pi}{3}$, y es un error responder solo $\theta = \frac{\pi}{3} + 2k\pi$. Falta la solución del cuadrante IV. Lo correcto es $\theta = \frac{\pi}{3} + 2k\pi \text{ o } \theta = \frac{5\pi}{3} + 2k\pi$, con $k$ entero.
+
+2. **Dividir entre el seno.** En $\operatorname{sen}^2 \theta = \operatorname{sen} \theta$ es un error dividir y dejar solo $\operatorname{sen} \theta = 1$. Se pierden los ángulos en que el seno es 0. Lo correcto es pasar todo a un lado y sacar el factor: $\operatorname{sen} \theta = 0 \text{ o } \operatorname{sen} \theta = 1$. Las soluciones son $\theta = k\pi \text{ o } \theta = \frac{\pi}{2} + 2k\pi$, con $k$ entero.
+
+3. **No dividir las vueltas.** En $\operatorname{sen} 2\theta = 1$ está bien escribir $2\theta = \frac{\pi}{2} + 2k\pi$. Es un error pasar de ahí a $\theta = \frac{\pi}{4} + 2k\pi$: falta la mitad de las soluciones. Lo correcto es $\theta = \frac{\pi}{4} + k\pi$, con $k$ entero, porque $2k\pi$ también se divide entre 2.
+
+4. **Meter en el ángulo el número de delante.** En $2\cos 2\theta = 1$ es un error escribir $\cos 4\theta = 1$. El 2 de delante multiplica el coseno, no el ángulo. Lo correcto es $\cos 2\theta = \frac{1}{2}$. Las soluciones son $\theta = \frac{\pi}{6} + k\pi \text{ o } \theta = \frac{5\pi}{6} + k\pi$, con $k$ entero.
+
+## Pregunta frecuente {#pregunta-frecuente}
+
+**Mi respuesta se ve distinta. ¿Está mal?** No necesariamente: un mismo conjunto de ángulos se puede escribir de muchas maneras. Estas son tres respuestas para $\tan \theta = -\frac{\sqrt{3}}{3}$, con $k$ entero:
+
+- $\theta = -\frac{\pi}{6} + k\pi$
+
+- $\theta = \frac{5\pi}{6} + k\pi$
+
+- $\theta = \frac{5\pi}{6} + 2k\pi \text{ o } \theta = \frac{11\pi}{6} + 2k\pi$
+
+Para comparar dos respuestas, escribe los ángulos que da cada una en la primera vuelta. Aquí las tres dan $\frac{5\pi}{6}$ y $\frac{11\pi}{6}$: son la misma respuesta.
+
+La comparación sirve si en las dos respuestas las familias se repiten cada $2\pi$, o cada $2\pi$ dividido entre un número natural, como $\pi$ o $\frac{2\pi}{3}$. Con una familia en $4k\pi$ la primera vuelta no basta. En las demás respuestas de estas páginas, el ángulo inicial de cada familia, el de $k = 0$, se toma en la primera vuelta.
+
+## Ejercicios
+
+- En la [página de ejercicios](l26_exercises_ecuaciones_trig.qmd):
+    - [Ecuaciones básicas](l26_exercises_ecuaciones_trig.qmd#sec-basicas) (Ejercicios 1 a 5): todas las soluciones, cuántas hay, la calculadora y un intervalo.
+    - [Llevarla a una básica](l26_exercises_ecuaciones_trig.qmd#sec-llevar) (Ejercicios 6 a 9): tipo cuadrático, factor común y candidatos.
+    - [Primero, una identidad](l26_exercises_ecuaciones_trig.qmd#sec-identidad) (Ejercicios 10 a 12): dos funciones, dos ángulos y dos curvas que se encuentran.
+    - [Un múltiplo del ángulo](l26_exercises_ecuaciones_trig.qmd#sec-multiplo) (Ejercicios 13 a 15): múltiplos, la mitad y el doble, y el chorro de una fuente.
+    - [Juicio](l26_exercises_ecuaciones_trig.qmd#sec-juicio) (Ejercicios 16 a 18): soluciones que faltan o sobran, un canalón y ocho afirmaciones.
+    - [Casos especiales y errores comunes](l26_exercises_ecuaciones_trig.qmd#sec-casos).
+- **Ejercicios del texto:** sección 7.4, impares 1-55; sección 7.5, impares 1-11 y 17-25.
+
+## Resumen
+
+En todas las filas, $k$ es entero.
+
+| Si la ecuación es... | Qué haces | Cuidado |
+|---|---|---|
+| $\operatorname{sen} \theta = c$ o $\cos \theta = c$ | soluciones de la primera vuelta, más $2k\pi$ | dos, una o ninguna, según $c$ |
+| $\tan \theta = c$ | una solución, más $k\pi$ | siempre tiene |
+| de tipo cuadrático | $u$ en lugar de la función; una ecuación básica por cada valor | un seno o un coseno no pasa de 1 ni baja de $-1$ |
+| con un factor común | todo a un lado, y cada factor igual a 0 | no dividas; comprueba que la ecuación esté definida |
+| con dos funciones, o con $\theta$ y $2\theta$, que no se separan con un factor | una identidad | el 2 de $2\theta$ no se saca |
+| con $m\theta$ | las familias de $m\theta$, y se divide todo entre $m$ | también se divide $2k\pi$ |
+
+## Ideas clave
+
+- Si una ecuación básica tiene una solución, tiene infinitas, porque la función se repite. En $[0, 2\pi)$, $\operatorname{sen} \theta = c$ y $\cos \theta = c$ tienen dos si $-1 < c < 1$, una si $c$ es 1 o $-1$, y ninguna en los demás casos. $\tan \theta = c$ siempre tiene dos.
+
+- La inversa da un solo ángulo. Con el seno o el coseno, el ángulo de referencia y el signo, o los ejes si $c$ es 0, 1 o $-1$, dan todos los de la primera vuelta; después se suma $2k\pi$, con $k$ entero. Con la tangente basta una solución, y se suma $k\pi$.
+
+- En una ecuación de tipo cuadrático, cada valor de $u$ deja una ecuación básica. Si $u$ es un seno o un coseno, un valor mayor que 1 o menor que $-1$ se descarta.
+
+- Si hay dos funciones, o $\theta$ y $2\theta$, que no se separan con un factor, usa primero una identidad. Si sale un factor común, iguala a 0 cada factor: no dividas entre una función que puede ser 0.
+
+- En $\operatorname{sen} 3\theta = c$, suma $2k\pi$ (con la tangente, $k\pi$) a los valores de $3\theta$ y divide todo entre 3, también las vueltas: $\frac{2k\pi}{3}$. En $[0, 2\pi)$ hay tres veces tantas soluciones como en $\operatorname{sen} \theta = c$.
+
+## Lecturas adicionales
+
+- **Texto del curso:** Stewart, Redlin y Watson, *Precálculo*, sexta edición, secciones 7.4 (ecuaciones trigonométricas básicas) y 7.5 (más ecuaciones trigonométricas).

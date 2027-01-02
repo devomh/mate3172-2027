@@ -100,7 +100,7 @@ website:
         href: u04_trig_angulos/l22_concept_ley_cosenos.qmd
       - text: <span class="nav-lnum">L22 · </span>Ejercicios
         href: u04_trig_angulos/l22_exercises_ley_cosenos.qmd
-    - section: Unidad V — Identidades trigonométricas (L23–L25)
+    - section: Unidad V — Identidades trigonométricas (L23–L26)
       contents:
       - text: L23 · Identidades trigonométricas
         href: u05_identidades/l23_concept_identidades_trig.qmd
@@ -114,3 +114,7 @@ website:
         href: u05_identidades/l25_concept_angulo_doble_mitad.qmd
       - text: <span class="nav-lnum">L25 · </span>Ejercicios
         href: u05_identidades/l25_exercises_angulo_doble_mitad.qmd
+      - text: L26 · Ecuaciones trigonométricas
+        href: u05_identidades/l26_concept_ecuaciones_trig.qmd
+      - text: <span class="nav-lnum">L26 · </span>Ejercicios
+        href: u05_identidades/l26_exercises_ecuaciones_trig.qmd
