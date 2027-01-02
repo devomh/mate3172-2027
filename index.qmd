@@ -17,7 +17,7 @@ Cada número y cada figura de estas páginas se verificó con código antes de p
 ## Empieza aquí
 
 Cada lección tiene dos páginas: una de conceptos, con ejemplos resueltos, y una de ejercicios.
-Comienza por la primera lección de la Unidad A, las funciones exponenciales.
+Comienza por la primera lección de la Unidad I, las [funciones exponenciales](u01_exponenciales_logaritmos/l01_concept_funciones_exponenciales.qmd).
 :::
 
 ## Cómo funciona el curso
@@ -29,17 +29,19 @@ Comienza por la primera lección de la Unidad A, las funciones exponenciales.
   Intenta cada ejercicio antes de abrir su solución.
 - **Las pruebas cortas de repaso** en Moodle acompañan las lecciones y repasan sus ideas
   principales.
+- **El [mapa del curso](mapa.qmd)** muestra qué necesitas para entender cada concepto. Si un
+  ejercicio no te sale, búscalo ahí: te dice qué repasar primero.
 
 ## Contenido del curso
 
 | Unidad | Qué harás |
 |---|---|
-| A. Funciones exponenciales y logarítmicas | Graficar funciones exponenciales y logarítmicas; usar las leyes de los logaritmos; resolver ecuaciones exponenciales y logarítmicas; modelar crecimiento, decaimiento e interés compuesto |
-| B. Sucesiones y series | Hallar términos de sucesiones; usar la notación de suma; sucesiones aritméticas y geométricas y sus sumas; desarrollar binomios con el teorema del binomio |
-| C. Funciones trigonométricas de números reales | El círculo unitario; las funciones trigonométricas y sus gráficas (amplitud, periodo y desfase); las funciones trigonométricas inversas; el movimiento armónico |
-| D. Funciones trigonométricas de ángulos | Medir ángulos en grados y radianes; resolver triángulos rectángulos; resolver triángulos con las leyes de senos y de cosenos |
-| E. Identidades trigonométricas | Verificar identidades; usar las fórmulas de adición, del ángulo doble y del ángulo medio; resolver ecuaciones trigonométricas |
-| F. Forma polar de números complejos | Escribir números complejos en forma polar; multiplicarlos y dividirlos; calcular potencias y raíces con el teorema de De Moivre |
+| [I. Funciones exponenciales y logarítmicas](u01_exponenciales_logaritmos/l01_concept_funciones_exponenciales.qmd) | Graficar funciones exponenciales y logarítmicas; usar las leyes de los logaritmos; resolver ecuaciones exponenciales y logarítmicas; modelar crecimiento, decaimiento e interés compuesto |
+| [II. Sucesiones y series](u02_sucesiones_series/l07_concept_sucesiones_sumatoria.qmd) | Hallar términos de sucesiones; usar la notación de suma; sucesiones aritméticas y geométricas y sus sumas; desarrollar binomios con el teorema del binomio |
+| [III. Funciones trigonométricas de números reales](u03_trig_numeros_reales/l11_concept_circulo_unitario.qmd) | El círculo unitario; las funciones trigonométricas y sus gráficas (amplitud, periodo y desfase); las funciones trigonométricas inversas; el movimiento armónico |
+| [IV. Funciones trigonométricas de ángulos](u04_trig_angulos/l17_concept_medida_angular.qmd) | Medir ángulos en grados y radianes; resolver triángulos rectángulos; resolver triángulos con las leyes de senos y de cosenos |
+| [V. Identidades trigonométricas](u05_identidades/l23_concept_identidades_trig.qmd) | Verificar identidades; usar las fórmulas de adición, del ángulo doble y del ángulo medio; resolver ecuaciones trigonométricas |
+| [VI. Forma polar de números complejos](u06_forma_polar/l27_concept_forma_polar_complejos.qmd) | Escribir números complejos en forma polar; multiplicarlos y dividirlos; calcular potencias y raíces con el teorema de De Moivre |
 
 ## Qué podrás hacer
 

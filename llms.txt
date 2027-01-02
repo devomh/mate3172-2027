@@ -3,6 +3,7 @@
 > Las páginas de este curso como texto Markdown, un archivo por página: el mismo contenido que las páginas HTML del sitio, sin la navegación.
 
 - [Inicio](https://devomh.github.io/mate3172-2027/index.md)
+- [Mapa del curso](https://devomh.github.io/mate3172-2027/mapa.md)
 
 ## Unidad I — Funciones exponenciales y logarítmicas (L01–L06)
 

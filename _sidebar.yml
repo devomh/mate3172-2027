@@ -124,3 +124,5 @@ website:
         href: u06_forma_polar/l27_concept_forma_polar_complejos.qmd
       - text: <span class="nav-lnum">L27 · </span>Ejercicios
         href: u06_forma_polar/l27_exercises_forma_polar_complejos.qmd
+    - text: Mapa del curso
+      href: mapa.qmd
