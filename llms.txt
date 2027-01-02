@@ -70,3 +70,8 @@
 - [L25 · Ejercicios](https://devomh.github.io/mate3172-2027/u05_identidades/l25_exercises_angulo_doble_mitad.md)
 - [L26 · Ecuaciones trigonométricas](https://devomh.github.io/mate3172-2027/u05_identidades/l26_concept_ecuaciones_trig.md)
 - [L26 · Ejercicios](https://devomh.github.io/mate3172-2027/u05_identidades/l26_exercises_ecuaciones_trig.md)
+
+## Unidad VI — Forma polar de números complejos (L27)
+
+- [L27 · Forma polar de complejos](https://devomh.github.io/mate3172-2027/u06_forma_polar/l27_concept_forma_polar_complejos.md)
+- [L27 · Ejercicios](https://devomh.github.io/mate3172-2027/u06_forma_polar/l27_exercises_forma_polar_complejos.md)

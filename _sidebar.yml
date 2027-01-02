@@ -118,3 +118,9 @@ website:
         href: u05_identidades/l26_concept_ecuaciones_trig.qmd
       - text: <span class="nav-lnum">L26 · </span>Ejercicios
         href: u05_identidades/l26_exercises_ecuaciones_trig.qmd
+    - section: Unidad VI — Forma polar de números complejos (L27)
+      contents:
+      - text: L27 · Forma polar de complejos
+        href: u06_forma_polar/l27_concept_forma_polar_complejos.qmd
+      - text: <span class="nav-lnum">L27 · </span>Ejercicios
+        href: u06_forma_polar/l27_exercises_forma_polar_complejos.qmd

@@ -1,0 +1,2369 @@
+---
+title: "Forma polar de números complejos: ejercicios"
+unit: "F"
+lesson: 27
+type: exercises
+tags: [número complejo, plano complejo, módulo, argumento, forma polar, teorema de De Moivre, raíces n-ésimas]
+difficulty: introductory
+---
+
+# Forma polar de números complejos: ejercicios
+
+> **Página de conceptos:** [Forma polar de números complejos](l27_concept_forma_polar_complejos.qmd). Léela primero.
+
+En esta página, el argumento de una respuesta se da en la primera vuelta: en $[0, 2\pi)$, o en $[0^\circ, 360^\circ)$ si va en grados. Un paso puede tener
+otro argumento del mismo número; *quitar vueltas* es cambiarlo por el de la primera vuelta. *La tabla* son los valores exactos de $\frac{\pi}{6}$,
+$\frac{\pi}{4}$ y $\frac{\pi}{3}$, los de los ejes, y los de los ángulos que tienen a uno de aquellos tres como
+[ángulo de referencia](../u04_trig_angulos/l19_concept_funciones_trig_angulos.qmd#c2-referencia).
+
+Los ángulos van en radianes, salvo que lleven el signo de grado: pon la calculadora en el modo que toca. Un resultado con la calculadora se da con varias
+cifras significativas: aquí, 4. Intenta cada ejercicio antes de abrir la solución.
+
+## El plano y la forma polar {#sec-polar}
+
+Practica aquí la [sección 1 de la página de conceptos](l27_concept_forma_polar_complejos.qmd#c1-plano): el punto de un número, su módulo, su argumento, y el
+paso de una forma a la otra.
+
+#### Ejercicio 1 (Básico)
+
+Sean $z_1 = 2 + 5i$, $z_2 = -5 + 3i$, $z_3 = -6i$ y $z_4 = 3$.
+
+**(a)** Dibuja los cuatro números en el plano complejo, y di en qué cuadrante o en qué eje está cada uno.
+
+**(b)** Halla los cuatro módulos. ¿Cuál de los números está más lejos del origen?
+
+**(c)** Dibuja $z_1 + z_2$. ¿Es su módulo la suma de los módulos de $z_1$ y $z_2$?
+
+::: {.solucion}
+**Respuesta:** (a) $z_1$ está en el cuadrante I; $z_2$, en el II; $z_3$, en el eje imaginario; $z_4$, en el eje real. (b) Los módulos son $\sqrt{29}$,
+$\sqrt{34}$, $6$ y $3$; el más lejano es $z_3$. (c) No: el módulo de la suma es $\sqrt{73} \approx 8.544$, y la suma de los módulos,
+$\sqrt{29} + \sqrt{34} \approx 11.22$.
+
+**(a)** La parte real dice cuánto ir a la derecha, y la parte imaginaria, cuánto subir. Los puntos son $(2, 5)$, $(-5, 3)$, $(0, -6)$ y $(3, 0)$.
+
+![Los cuatro números y la suma de los dos primeros.](assets/l27_exercises_ej1.svg){#fig-l27-ej1 width="100%" fig-alt="Un plano complejo, con el eje real horizontal y el eje imaginario vertical. El punto z1 está en 2, 5; z2, en menos 5, 3; z3, en 0, menos 6, sobre el eje imaginario; z4, en 3, 0, sobre el eje real. En azul, la suma de z1 y z2 está en menos 3, 8."}
+
+**(b)** El módulo es la distancia al origen:
+
+$$
+\begin{aligned}
+\left|2 + 5i\right| &= \sqrt{2^2 + 5^2} \\
+&= \sqrt{29}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\left|-5 + 3i\right| &= \sqrt{\left(-5\right)^2 + 3^2} \\
+&= \sqrt{34}
+\end{aligned}
+$$
+
+Los otros dos están en un eje, y su distancia se ve sin calcular:
+
+$$
+\begin{aligned}
+\left|-6i\right| &= 6 \\
+\left|3\right| &= 3
+\end{aligned}
+$$
+
+El mayor es $6$, porque $6^2 = 36$, y $36$ es mayor que $34$ y que $29$.
+
+**(c)** Se suma parte con parte, y después se halla el módulo:
+
+$$
+\begin{aligned}
+\left(2 + 5i\right) + \left(-5 + 3i\right) &= -3 + 8i
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\left|-3 + 8i\right| &= \sqrt{\left(-3\right)^2 + 8^2} \\
+&= \sqrt{73} \\
+&\approx 8.544
+\end{aligned}
+$$
+
+La suma de los módulos es otro número:
+
+$$
+\begin{aligned}
+\sqrt{29} + \sqrt{34} &\approx 11.22
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (b), dejar el signo en el módulo:
+
+$$
+\begin{aligned}
+\left|-6i\right| &= -6 && \text{Incorrecto: un módulo es una distancia}
+\end{aligned}
+$$
+
+El punto está $6$ unidades por debajo del origen, a una distancia $6$:
+
+$$
+\begin{aligned}
+\left|-6i\right| &= \sqrt{0^2 + \left(-6\right)^2} \\
+&= 6
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 2 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Escribe $-2 + 2i$ en forma polar, con el argumento en $[0, 2\pi)$. Da el argumento también con la calculadora, con 4 cifras significativas.
+
+::: {.guiado}
+El argumento es [$\theta \approx 2.356$]{.casilla}
+
+::: {.paso}
+El módulo es
+
+- $8$
+
+  Falta la raíz: $8$ es la suma de los cuadrados de las dos partes.
+
+- [$2\sqrt{2}$]{.correcta}
+
+- $4$
+
+  Se sumaron los dos catetos, $2$ y $2$. El módulo es la hipotenusa.
+:::
+
+::: {.paso}
+El argumento exacto es
+
+- $\frac{7\pi}{4}$
+
+  Es la tangente inversa de $-1$, con una vuelta más: un ángulo del cuadrante IV.
+
+- $\frac{\pi}{4}$
+
+  Es el ángulo de referencia. Falta llevarlo al cuadrante del punto.
+
+- [$\frac{3\pi}{4}$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $-2 + 2i = 2\sqrt{2}\left(\cos \frac{3\pi}{4} + i\operatorname{sen} \frac{3\pi}{4}\right)$, con $\theta = \frac{3\pi}{4} \approx 2.356$
+
+**El módulo.** Es la raíz de la suma de los cuadrados de las dos partes:
+
+$$
+\begin{aligned}
+\left|-2 + 2i\right| &= \sqrt{\left(-2\right)^2 + 2^2} \\
+&= \sqrt{8} \\
+&= 2\sqrt{2}
+\end{aligned}
+$$
+
+**El cuadrante.** El punto $(-2, 2)$ está a la izquierda del eje imaginario y por encima del eje real: cuadrante II.
+
+**El argumento.** Sin los signos, la tangente del ángulo de referencia es $\frac{2}{2} = 1$: ese ángulo es $\frac{\pi}{4}$. En el cuadrante II se resta de
+media vuelta:
+
+$$
+\begin{aligned}
+\theta &= \pi - \frac{\pi}{4} && \text{cuadrante II} \\[6pt]
+&= \frac{3\pi}{4} \\[6pt]
+&\approx 2.356
+\end{aligned}
+$$
+
+**La forma polar.** El módulo va delante, y el mismo ángulo, en las dos funciones:
+
+$$
+\begin{aligned}
+-2 + 2i &= 2\sqrt{2}\left(\cos \frac{3\pi}{4} + i\operatorname{sen} \frac{3\pi}{4}\right)
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Quedarse con el ángulo que da la calculadora para $\tan^{-1}\left(-1\right)$, que es $-\frac{\pi}{4}$:
+
+$$
+\begin{aligned}
+-2 + 2i &= 2\sqrt{2}\left(\cos\left(-\frac{\pi}{4}\right) + i\operatorname{sen}\left(-\frac{\pi}{4}\right)\right) && \text{Incorrecto: cuadrante IV}
+\end{aligned}
+$$
+
+El punto $(-2, 2)$ está en el cuadrante II, a media vuelta de ahí:
+
+$$
+\begin{aligned}
+\theta &= -\frac{\pi}{4} + \pi \\[6pt]
+&= \frac{3\pi}{4}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Escribe $-5 - 5\sqrt{3}\,i$ en forma polar, con el argumento en $[0, 2\pi)$. Da el argumento también con la calculadora, con 4 cifras significativas.
+
+::: {.guiado}
+El argumento es [$\theta \approx 4.189$]{.casilla}
+
+::: {.paso}
+El módulo es
+
+- [$10$]{.correcta}
+
+- $100$
+
+  Falta la raíz: $100$ es la suma de los cuadrados de las dos partes.
+
+- $5 + 5\sqrt{3}$
+
+  Se sumaron los dos catetos. El módulo es la hipotenusa.
+:::
+
+::: {.paso}
+El argumento exacto es
+
+- $\frac{\pi}{3}$
+
+  Es el ángulo de referencia. Falta llevarlo al cuadrante del punto.
+
+- [$\frac{4\pi}{3}$]{.correcta}
+
+- $\frac{2\pi}{3}$
+
+  Es un ángulo del cuadrante II. Aquí la parte imaginaria es negativa.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $-5 - 5\sqrt{3}\,i = 10\left(\cos \frac{4\pi}{3} + i\operatorname{sen} \frac{4\pi}{3}\right)$, con $\theta = \frac{4\pi}{3} \approx 4.189$
+
+**El módulo.**
+
+$$
+\begin{aligned}
+\left|-5 - 5\sqrt{3}\,i\right| &= \sqrt{\left(-5\right)^2 + \left(-5\sqrt{3}\right)^2} \\
+&= \sqrt{100} \\
+&= 10
+\end{aligned}
+$$
+
+**El argumento.** Las dos partes son negativas: cuadrante III. Sin los signos, la tangente del ángulo de referencia es $\frac{5\sqrt{3}}{5} = \sqrt{3}$: ese
+ángulo es $\frac{\pi}{3}$.
+
+$$
+\begin{aligned}
+\theta &= \pi + \frac{\pi}{3} && \text{cuadrante III} \\[6pt]
+&= \frac{4\pi}{3} \\[6pt]
+&\approx 4.189
+\end{aligned}
+$$
+
+**La forma polar.**
+
+$$
+\begin{aligned}
+-5 - 5\sqrt{3}\,i &= 10\left(\cos \frac{4\pi}{3} + i\operatorname{sen} \frac{4\pi}{3}\right)
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Escribe $6\sqrt{3} - 6i$ en forma polar, con el argumento en $[0, 2\pi)$. Da el argumento también con la calculadora, con 4 cifras significativas.
+
+::: {.guiado}
+El argumento es [$\theta \approx 5.760$]{.casilla}
+
+::: {.paso}
+El módulo es
+
+- $144$
+
+  Falta la raíz: $144$ es la suma de los cuadrados de las dos partes.
+
+- $6\sqrt{3} + 6$
+
+  Se sumaron los dos catetos. El módulo es la hipotenusa.
+
+- [$12$]{.correcta}
+:::
+
+::: {.paso}
+El argumento exacto es
+
+- [$\frac{11\pi}{6}$]{.correcta}
+
+- $\frac{\pi}{6}$
+
+  Es el ángulo de referencia. Falta llevarlo al cuadrante del punto.
+
+- $\frac{5\pi}{6}$
+
+  Es un ángulo del cuadrante II. Aquí la parte real es positiva.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $6\sqrt{3} - 6i = 12\left(\cos \frac{11\pi}{6} + i\operatorname{sen} \frac{11\pi}{6}\right)$, con $\theta = \frac{11\pi}{6} \approx 5.760$
+
+**El módulo.**
+
+$$
+\begin{aligned}
+\left|6\sqrt{3} - 6i\right| &= \sqrt{\left(6\sqrt{3}\right)^2 + \left(-6\right)^2} \\
+&= \sqrt{144} \\
+&= 12
+\end{aligned}
+$$
+
+**El argumento.** La parte real es positiva y la imaginaria es negativa: cuadrante IV. Sin los signos, la tangente del ángulo de referencia es
+$\frac{6}{6\sqrt{3}} = \frac{1}{\sqrt{3}}$: ese ángulo es $\frac{\pi}{6}$.
+
+$$
+\begin{aligned}
+\theta &= 2\pi - \frac{\pi}{6} && \text{cuadrante IV} \\[6pt]
+&= \frac{11\pi}{6} \\[6pt]
+&\approx 5.760
+\end{aligned}
+$$
+
+**La forma polar.**
+
+$$
+\begin{aligned}
+6\sqrt{3} - 6i &= 12\left(\cos \frac{11\pi}{6} + i\operatorname{sen} \frac{11\pi}{6}\right)
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 3 (Intermedio)
+
+Escribe en la forma $a + bi$:
+
+**(a)** $10\left(\cos \frac{5\pi}{6} + i\operatorname{sen} \frac{5\pi}{6}\right)$
+
+**(b)** $4\sqrt{2}\left(\cos \frac{7\pi}{4} + i\operatorname{sen} \frac{7\pi}{4}\right)$
+
+**(c)** $6\left(\cos 200^\circ + i\operatorname{sen} 200^\circ\right)$, con las dos partes redondeadas a 4 cifras significativas.
+
+**(d)** Estas dos expresiones no son formas polares: $-2\left(\cos \frac{\pi}{3} + i\operatorname{sen} \frac{\pi}{3}\right)$ y
+$5\left(\cos \frac{\pi}{6} - i\operatorname{sen} \frac{\pi}{6}\right)$. ¿Por qué? Escribe cada una en forma polar y en la forma $a + bi$.
+
+::: {.solucion title="Pista para (d)"}
+En la segunda, ¿qué ángulo tiene el mismo coseno que $\frac{\pi}{6}$ y el seno opuesto?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $-5\sqrt{3} + 5i$. (b) $4 - 4i$. (c) $-5.638 - 2.052i$, redondeado. (d) En la primera, el número de delante es negativo, y un módulo no lo
+es; en la segunda, entre los dos términos hay un menos, y va un más. En las dos formas pedidas son:
+
+$2\left(\cos \frac{4\pi}{3} + i\operatorname{sen} \frac{4\pi}{3}\right) = -1 - \sqrt{3}\,i$;
+$5\left(\cos \frac{11\pi}{6} + i\operatorname{sen} \frac{11\pi}{6}\right) = \frac{5\sqrt{3}}{2} - \frac{5}{2}i$.
+
+**(a)** Se ponen los valores de la tabla y se multiplica por el módulo. En el cuadrante II, el coseno es negativo:
+
+$$
+\begin{aligned}
+10\left(\cos \frac{5\pi}{6} + i\operatorname{sen} \frac{5\pi}{6}\right) &= 10\left(-\frac{\sqrt{3}}{2} + \frac{1}{2}i\right) \\[6pt]
+&= -5\sqrt{3} + 5i
+\end{aligned}
+$$
+
+**(b)** En el cuadrante IV, el seno es negativo:
+
+$$
+\begin{aligned}
+4\sqrt{2}\left(\cos \frac{7\pi}{4} + i\operatorname{sen} \frac{7\pi}{4}\right) &= 4\sqrt{2}\left(\frac{\sqrt{2}}{2} - \frac{\sqrt{2}}{2}\,i\right) \\[6pt]
+&= 4 - 4i
+\end{aligned}
+$$
+
+**(c)** El ángulo no está en la tabla. Con la calculadora en grados:
+
+$$
+\begin{aligned}
+6\left(\cos 200^\circ + i\operatorname{sen} 200^\circ\right) &\approx -5.638 - 2.052i
+\end{aligned}
+$$
+
+El ángulo $200^\circ$ está en el cuadrante III: las dos partes tienen que ser negativas, y lo son.
+
+**(d)** En la primera, el signo menos de delante es media vuelta: $-1 = \cos \pi + i\operatorname{sen} \pi$. El módulo es $2$, y el ángulo,
+$\frac{\pi}{3} + \pi = \frac{4\pi}{3}$:
+
+$$
+\begin{aligned}
+-2\left(\cos \frac{\pi}{3} + i\operatorname{sen} \frac{\pi}{3}\right) &= 2\left(\cos \frac{4\pi}{3} + i\operatorname{sen} \frac{4\pi}{3}\right) && \text{media vuelta más} \\[6pt]
+&= -1 - \sqrt{3}\,i
+\end{aligned}
+$$
+
+En la segunda, $-\operatorname{sen} \frac{\pi}{6}$ es el seno de $-\frac{\pi}{6}$, y el coseno de $-\frac{\pi}{6}$ es el mismo de $\frac{\pi}{6}$:
+
+$$
+\begin{aligned}
+5\left(\cos \frac{\pi}{6} - i\operatorname{sen} \frac{\pi}{6}\right) &= 5\left(\cos\left(-\frac{\pi}{6}\right) + i\operatorname{sen}\left(-\frac{\pi}{6}\right)\right) \\[6pt]
+&= 5\left(\cos \frac{11\pi}{6} + i\operatorname{sen} \frac{11\pi}{6}\right) && \text{una vuelta más} \\[6pt]
+&= \frac{5\sqrt{3}}{2} - \frac{5}{2}i
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (c), calcular con la calculadora en radianes. El signo de grado dice el modo: $200^\circ$ está en el cuadrante III, y su coseno es negativo. En radianes,
+la calculadora da para $\cos 200$ un número positivo, y el punto queda en otro cuadrante.
+:::
+
+#### Ejercicio 4 (Intermedio)
+
+Escribe cada número en forma polar, con el argumento en $[0, 2\pi)$. Si el argumento no está en la tabla, dalo exacto y redondeado a 4 cifras
+significativas.
+
+**(a)** $-9$
+
+**(b)** $-7i$
+
+**(c)** $-3 + 7i$
+
+**(d)** $12 - 5i$
+
+::: {.solucion title="Pista para (a) y (b)"}
+No calcules: dibuja el punto.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $9\left(\cos \pi + i\operatorname{sen} \pi\right)$. (b) $7\left(\cos \frac{3\pi}{2} + i\operatorname{sen} \frac{3\pi}{2}\right)$. (c)
+$\sqrt{58}\left(\cos \theta + i\operatorname{sen} \theta\right)$, con $\theta = \pi - \tan^{-1}\left(\frac{7}{3}\right) \approx 1.976$. (d)
+$13\left(\cos \theta + i\operatorname{sen} \theta\right)$, con $\theta = 2\pi - \tan^{-1}\left(\frac{5}{12}\right) \approx 5.888$.
+
+**(a), (b)** El punto de $-9$ está en el eje real, a la izquierda: media vuelta, a distancia $9$. El de $-7i$ está en el eje imaginario, abajo: tres cuartos
+de vuelta, a distancia $7$.
+
+$$
+\begin{aligned}
+-9 &= 9\left(\cos \pi + i\operatorname{sen} \pi\right) \\[6pt]
+-7i &= 7\left(\cos \frac{3\pi}{2} + i\operatorname{sen} \frac{3\pi}{2}\right)
+\end{aligned}
+$$
+
+**(c)** El módulo:
+
+$$
+\begin{aligned}
+\left|-3 + 7i\right| &= \sqrt{\left(-3\right)^2 + 7^2} \\
+&= \sqrt{58}
+\end{aligned}
+$$
+
+El punto $(-3, 7)$ está en el cuadrante II. Sin los signos, la tangente del ángulo de referencia es $\frac{7}{3}$, que no está en la tabla:
+
+$$
+\begin{aligned}
+\theta &= \pi - \tan^{-1}\left(\frac{7}{3}\right) && \text{cuadrante II} \\[6pt]
+&\approx 1.976
+\end{aligned}
+$$
+
+**(d)** El módulo:
+
+$$
+\begin{aligned}
+\left|12 - 5i\right| &= \sqrt{12^2 + \left(-5\right)^2} \\
+&= 13
+\end{aligned}
+$$
+
+El punto $(12, -5)$ está en el cuadrante IV:
+
+$$
+\begin{aligned}
+\theta &= 2\pi - \tan^{-1}\left(\frac{5}{12}\right) && \text{cuadrante IV} \\[6pt]
+&\approx 5.888
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (c), dar como argumento lo que sale de la calculadora con los signos puestos, $\tan^{-1}\left(-\frac{7}{3}\right) \approx -1.166$:
+
+$$
+\begin{aligned}
+-3 + 7i &= \sqrt{58}\left(\cos\left(-1.166\right) + i\operatorname{sen}\left(-1.166\right)\right) && \text{Incorrecto: cuadrante IV}
+\end{aligned}
+$$
+
+El punto está en el cuadrante II, a media vuelta de ese ángulo:
+
+$$
+\begin{aligned}
+\theta &= \tan^{-1}\left(-\frac{7}{3}\right) + \pi \\[6pt]
+&\approx 1.976
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 5 (Intermedio)
+
+**(a)** Dibuja en el plano complejo el conjunto de los números $z$ que cumplen cada condición: $|z| = 4$; $|z| \leq \frac{5}{2}$; $1 < |z| \leq 3$.
+
+**(b)** ¿Cuáles de estos números están en el tercer conjunto? $2 + 2i$, $-3i$, $i$, $-1 - 3i$, $-\frac{3}{2}$.
+
+**(c)** Un conjunto está formado por la circunferencia con centro en el origen que pasa por $-6 + 8i$, y por todo lo que queda fuera de ella. Escribe su
+condición.
+
+::: {.solucion}
+**Respuesta:** (a) La circunferencia de radio $4$; el disco de radio $\frac{5}{2}$, con su borde; el anillo entre los radios $1$ y $3$, sin el borde de adentro
+y con el de afuera. (b) Están $2 + 2i$, $-3i$ y $-\frac{3}{2}$; no están $i$ ni $-1 - 3i$. (c) $|z| \geq 10$.
+
+**(a)** $|z|$ es la distancia de $z$ al origen. Una distancia fija da una circunferencia; una distancia máxima, un disco; dos límites, un anillo. En la
+figura, un borde que pertenece al conjunto va en trazo continuo, y uno que no, en trazo discontinuo.
+
+![Los tres conjuntos: una circunferencia, un disco y un anillo.](assets/l27_exercises_ej5.svg){#fig-l27-ej5 width="100%" fig-alt="Tres planos complejos, uno al lado del otro. En el primero, una circunferencia de radio 4 con centro en el origen, sin sombrear. En el segundo, un disco sombreado de radio cinco medios, con el borde en trazo continuo. En el tercero, un anillo sombreado entre una circunferencia de radio 1, en trazo discontinuo, y otra de radio 3, en trazo continuo."}
+
+**(b)** Se compara el módulo de cada número con $1$ y con $3$:
+
+- $\left|2 + 2i\right| = 2\sqrt{2}$, aproximadamente $2.828$: sí está.
+- $\left|-3i\right| = 3$: sí está, porque el borde de afuera pertenece al conjunto.
+- $\left|i\right| = 1$: no está, porque el borde de adentro no pertenece.
+- $\left|-1 - 3i\right| = \sqrt{10}$: no está, porque $10$ es mayor que $3^2 = 9$.
+- $\left|-\frac{3}{2}\right| = \frac{3}{2}$: sí está.
+
+**(c)** El radio es el módulo del número que está en el borde:
+
+$$
+\begin{aligned}
+\left|-6 + 8i\right| &= \sqrt{\left(-6\right)^2 + 8^2} \\
+&= 10
+\end{aligned}
+$$
+
+Fuera de la circunferencia, la distancia al origen es mayor que $10$; en ella, es igual a $10$. Juntas: $|z| \geq 10$.
+:::
+
+::: {.error-comun}
+En (b), mirar el signo del número en vez de su distancia: dejar fuera a $-\frac{3}{2}$ porque "es menor que $1$". La condición habla de $|z|$, y ese número
+está a una distancia $\frac{3}{2}$ del origen.
+:::
+
+## Multiplicar y dividir {#sec-productos}
+
+Practica aquí la [sección 2 de la página de conceptos](l27_concept_forma_polar_complejos.qmd#c2-producto): el producto, el cociente, y lo que le hacen a un
+punto del plano.
+
+#### Ejercicio 6 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Sean $z_1 = 6\left(\cos \frac{3\pi}{4} + i\operatorname{sen} \frac{3\pi}{4}\right)$ y $z_2 = 2\left(\cos \frac{\pi}{6} + i\operatorname{sen} \frac{\pi}{6}\right)$.
+
+Halla $z_1z_2$ y $\dfrac{z_1}{z_2}$ en forma polar, con el argumento en $[0, 2\pi)$. Da el argumento del producto también con la calculadora, con 4 cifras
+significativas.
+
+::: {.guiado}
+El argumento de $z_1z_2$ es [$\theta \approx 2.880$]{.casilla}
+
+::: {.paso}
+El producto $z_1z_2$ es
+
+- $8\left(\cos \frac{11\pi}{12} + i\operatorname{sen} \frac{11\pi}{12}\right)$
+
+  Se sumaron los módulos. Los que se suman son los argumentos; los módulos se multiplican.
+
+- $12\left(\cos \frac{7\pi}{12} + i\operatorname{sen} \frac{7\pi}{12}\right)$
+
+  Se restaron los argumentos. Eso es lo que hace un cociente.
+
+- [$12\left(\cos \frac{11\pi}{12} + i\operatorname{sen} \frac{11\pi}{12}\right)$]{.correcta}
+:::
+
+::: {.paso}
+El cociente $\dfrac{z_1}{z_2}$ es
+
+- [$3\left(\cos \frac{7\pi}{12} + i\operatorname{sen} \frac{7\pi}{12}\right)$]{.correcta}
+
+- $\frac{1}{3}\left(\cos \frac{7\pi}{12} + i\operatorname{sen} \frac{7\pi}{12}\right)$
+
+  Los módulos se dividieron en el otro orden: el de $z_1$ va arriba.
+
+- $3\left(\cos \frac{17\pi}{12} + i\operatorname{sen} \frac{17\pi}{12}\right)$
+
+  Los argumentos se restaron en el otro orden: el de $z_1$ va primero.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $z_1z_2 = 12\left(\cos \frac{11\pi}{12} + i\operatorname{sen} \frac{11\pi}{12}\right)$, con argumento $\frac{11\pi}{12} \approx 2.880$.
+
+$\dfrac{z_1}{z_2} = 3\left(\cos \frac{7\pi}{12} + i\operatorname{sen} \frac{7\pi}{12}\right)$.
+
+**El producto.** Los módulos se multiplican y los argumentos se suman:
+
+$$
+\begin{aligned}
+z_1z_2 &= 6 \cdot 2\left(\cos\left(\frac{3\pi}{4} + \frac{\pi}{6}\right) + i\operatorname{sen}\left(\frac{3\pi}{4} + \frac{\pi}{6}\right)\right) \\[6pt]
+&= 12\left(\cos \frac{11\pi}{12} + i\operatorname{sen} \frac{11\pi}{12}\right)
+\end{aligned}
+$$
+
+Ese argumento ya está en la primera vuelta. Con la calculadora:
+
+$$
+\begin{aligned}
+\theta &= \frac{11\pi}{12} \\[6pt]
+&\approx 2.880
+\end{aligned}
+$$
+
+**El cociente.** Los módulos se dividen y los argumentos se restan, en el mismo orden:
+
+$$
+\begin{aligned}
+\frac{z_1}{z_2} &= \frac{6}{2}\left(\cos\left(\frac{3\pi}{4} - \frac{\pi}{6}\right) + i\operatorname{sen}\left(\frac{3\pi}{4} - \frac{\pi}{6}\right)\right) \\[6pt]
+&= 3\left(\cos \frac{7\pi}{12} + i\operatorname{sen} \frac{7\pi}{12}\right)
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Sumar los módulos porque los argumentos se suman:
+
+$$
+\begin{aligned}
+\left|z_1z_2\right| &= 6 + 2 && \text{Incorrecto: los módulos se multiplican}
+\end{aligned}
+$$
+
+Los dos módulos multiplican a los paréntesis, y salen como un producto: $6 \cdot 2 = 12$. Los que se suman son los ángulos.
+:::
+::::
+
+:::: {.variante}
+Sean $z_1 = 10\left(\cos \frac{5\pi}{3} + i\operatorname{sen} \frac{5\pi}{3}\right)$ y $z_2 = 5\left(\cos \frac{3\pi}{2} + i\operatorname{sen} \frac{3\pi}{2}\right)$.
+
+Halla $z_1z_2$ y $\dfrac{z_1}{z_2}$ en forma polar, con el argumento en $[0, 2\pi)$. Da el argumento del producto también con la calculadora, con 4 cifras
+significativas.
+
+::: {.guiado}
+El argumento de $z_1z_2$ es [$\theta \approx 3.665$]{.casilla}
+
+::: {.paso}
+El producto $z_1z_2$ es
+
+- $15\left(\cos \frac{7\pi}{6} + i\operatorname{sen} \frac{7\pi}{6}\right)$
+
+  Se sumaron los módulos. Los que se suman son los argumentos; los módulos se multiplican.
+
+- [$50\left(\cos \frac{7\pi}{6} + i\operatorname{sen} \frac{7\pi}{6}\right)$]{.correcta}
+
+- $50\left(\cos \frac{\pi}{6} + i\operatorname{sen} \frac{\pi}{6}\right)$
+
+  Se restaron los argumentos. Eso es lo que hace un cociente.
+:::
+
+::: {.paso}
+El cociente $\dfrac{z_1}{z_2}$ es
+
+- $\frac{1}{2}\left(\cos \frac{\pi}{6} + i\operatorname{sen} \frac{\pi}{6}\right)$
+
+  Los módulos se dividieron en el otro orden: el de $z_1$ va arriba.
+
+- $2\left(\cos \frac{11\pi}{6} + i\operatorname{sen} \frac{11\pi}{6}\right)$
+
+  Los argumentos se restaron en el otro orden: el de $z_1$ va primero.
+
+- [$2\left(\cos \frac{\pi}{6} + i\operatorname{sen} \frac{\pi}{6}\right)$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $z_1z_2 = 50\left(\cos \frac{7\pi}{6} + i\operatorname{sen} \frac{7\pi}{6}\right)$, con argumento $\frac{7\pi}{6} \approx 3.665$.
+
+$\dfrac{z_1}{z_2} = 2\left(\cos \frac{\pi}{6} + i\operatorname{sen} \frac{\pi}{6}\right)$.
+
+**El producto.** La suma de los argumentos pasa de una vuelta:
+
+$$
+\begin{aligned}
+z_1z_2 &= 10 \cdot 5\left(\cos\left(\frac{5\pi}{3} + \frac{3\pi}{2}\right) + i\operatorname{sen}\left(\frac{5\pi}{3} + \frac{3\pi}{2}\right)\right) \\[6pt]
+&= 50\left(\cos \frac{19\pi}{6} + i\operatorname{sen} \frac{19\pi}{6}\right) \\[6pt]
+&= 50\left(\cos \frac{7\pi}{6} + i\operatorname{sen} \frac{7\pi}{6}\right) && \text{una vuelta menos}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\theta &= \frac{7\pi}{6} \\[6pt]
+&\approx 3.665
+\end{aligned}
+$$
+
+**El cociente.**
+
+$$
+\begin{aligned}
+\frac{z_1}{z_2} &= \frac{10}{5}\left(\cos\left(\frac{5\pi}{3} - \frac{3\pi}{2}\right) + i\operatorname{sen}\left(\frac{5\pi}{3} - \frac{3\pi}{2}\right)\right) \\[6pt]
+&= 2\left(\cos \frac{\pi}{6} + i\operatorname{sen} \frac{\pi}{6}\right)
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Sean $z_1 = 4\left(\cos \frac{\pi}{4} + i\operatorname{sen} \frac{\pi}{4}\right)$ y $z_2 = 8\left(\cos \frac{5\pi}{6} + i\operatorname{sen} \frac{5\pi}{6}\right)$.
+
+Halla $z_1z_2$ y $\dfrac{z_1}{z_2}$ en forma polar, con el argumento en $[0, 2\pi)$. Da el argumento del producto también con la calculadora, con 4 cifras
+significativas.
+
+::: {.guiado}
+El argumento de $z_1z_2$ es [$\theta \approx 3.403$]{.casilla}
+
+::: {.paso}
+El producto $z_1z_2$ es
+
+- [$32\left(\cos \frac{13\pi}{12} + i\operatorname{sen} \frac{13\pi}{12}\right)$]{.correcta}
+
+- $12\left(\cos \frac{13\pi}{12} + i\operatorname{sen} \frac{13\pi}{12}\right)$
+
+  Se sumaron los módulos. Los que se suman son los argumentos; los módulos se multiplican.
+
+- $32\left(\cos \frac{17\pi}{12} + i\operatorname{sen} \frac{17\pi}{12}\right)$
+
+  Se restaron los argumentos. Eso es lo que hace un cociente.
+:::
+
+::: {.paso}
+El cociente $\dfrac{z_1}{z_2}$ es
+
+- $2\left(\cos \frac{17\pi}{12} + i\operatorname{sen} \frac{17\pi}{12}\right)$
+
+  Los módulos se dividieron en el otro orden: el de $z_1$ va arriba.
+
+- [$\frac{1}{2}\left(\cos \frac{17\pi}{12} + i\operatorname{sen} \frac{17\pi}{12}\right)$]{.correcta}
+
+- $\frac{1}{2}\left(\cos \frac{7\pi}{12} + i\operatorname{sen} \frac{7\pi}{12}\right)$
+
+  Los argumentos se restaron en el otro orden: el de $z_1$ va primero.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $z_1z_2 = 32\left(\cos \frac{13\pi}{12} + i\operatorname{sen} \frac{13\pi}{12}\right)$, con argumento $\frac{13\pi}{12} \approx 3.403$.
+
+$\dfrac{z_1}{z_2} = \frac{1}{2}\left(\cos \frac{17\pi}{12} + i\operatorname{sen} \frac{17\pi}{12}\right)$.
+
+**El producto.**
+
+$$
+\begin{aligned}
+z_1z_2 &= 4 \cdot 8\left(\cos\left(\frac{\pi}{4} + \frac{5\pi}{6}\right) + i\operatorname{sen}\left(\frac{\pi}{4} + \frac{5\pi}{6}\right)\right) \\[6pt]
+&= 32\left(\cos \frac{13\pi}{12} + i\operatorname{sen} \frac{13\pi}{12}\right)
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\theta &= \frac{13\pi}{12} \\[6pt]
+&\approx 3.403
+\end{aligned}
+$$
+
+**El cociente.** La resta de los argumentos da un ángulo negativo:
+
+$$
+\begin{aligned}
+\frac{z_1}{z_2} &= \frac{4}{8}\left(\cos\left(\frac{\pi}{4} - \frac{5\pi}{6}\right) + i\operatorname{sen}\left(\frac{\pi}{4} - \frac{5\pi}{6}\right)\right) \\[6pt]
+&= \frac{1}{2}\left(\cos\left(-\frac{7\pi}{12}\right) + i\operatorname{sen}\left(-\frac{7\pi}{12}\right)\right) \\[6pt]
+&= \frac{1}{2}\left(\cos \frac{17\pi}{12} + i\operatorname{sen} \frac{17\pi}{12}\right) && \text{una vuelta más}
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 7 (Intermedio)
+
+**(a)** Sean $z_1 = -3 + 3i$ y $z_2 = 1 + i$. Escríbelos en forma polar, halla $z_1z_2$ y $\dfrac{z_1}{z_2}$, y da los dos resultados en la forma $a + bi$.
+Después haz las dos operaciones en la forma $a + bi$ y compara.
+
+**(b)** Ahora, $z_1 = 4i$ y $z_2 = \sqrt{3} - i$. Calcula $z_1z_2$ y $\dfrac{z_1}{z_2}$ en forma polar, y da cada resultado también en la forma $a + bi$.
+
+**(c)** Con el $z_2$ de (b), halla $\dfrac{1}{z_2}$, en forma polar y en la forma $a + bi$.
+
+::: {.solucion title="Pista para (c)"}
+El número $1$ tiene módulo $1$ y argumento $0$.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $z_1z_2 = -6$ y $\dfrac{z_1}{z_2} = 3i$, por los dos caminos.
+
+En (b), el producto es $8\left(\cos \frac{\pi}{3} + i\operatorname{sen} \frac{\pi}{3}\right) = 4 + 4\sqrt{3}\,i$, y el cociente,
+$2\left(\cos \frac{2\pi}{3} + i\operatorname{sen} \frac{2\pi}{3}\right) = -1 + \sqrt{3}\,i$. (c)
+$\frac{1}{2}\left(\cos \frac{\pi}{6} + i\operatorname{sen} \frac{\pi}{6}\right) = \frac{\sqrt{3}}{4} + \frac{1}{4}i$.
+
+**(a), en forma polar.** El punto $(-3, 3)$ está en el cuadrante II, y $(1, 1)$, en el I; los dos tienen ángulo de referencia $\frac{\pi}{4}$:
+
+$$
+\begin{aligned}
+-3 + 3i &= 3\sqrt{2}\left(\cos \frac{3\pi}{4} + i\operatorname{sen} \frac{3\pi}{4}\right) \\[6pt]
+1 + i &= \sqrt{2}\left(\cos \frac{\pi}{4} + i\operatorname{sen} \frac{\pi}{4}\right)
+\end{aligned}
+$$
+
+Los módulos del producto y del cociente son $3\sqrt{2} \cdot \sqrt{2} = 6$ y $\frac{3\sqrt{2}}{\sqrt{2}} = 3$. Los argumentos son
+$\frac{3\pi}{4} + \frac{\pi}{4} = \pi$ y $\frac{3\pi}{4} - \frac{\pi}{4} = \frac{\pi}{2}$. El producto es
+
+$$
+\begin{aligned}
+6\left(\cos \pi + i\operatorname{sen} \pi\right) &= -6
+\end{aligned}
+$$
+
+y el cociente,
+
+$$
+\begin{aligned}
+3\left(\cos \frac{\pi}{2} + i\operatorname{sen} \frac{\pi}{2}\right) &= 3i
+\end{aligned}
+$$
+
+**(a), en la forma $a + bi$.** El producto se distribuye:
+
+$$
+\begin{aligned}
+\left(-3 + 3i\right)\left(1 + i\right) &= -3 - 3i + 3i + 3i^2 \\
+&= -6 && i^2 = -1
+\end{aligned}
+$$
+
+En el cociente se multiplica arriba y abajo por el conjugado del número de abajo:
+
+$$
+\begin{aligned}
+\frac{-3 + 3i}{1 + i} &= \frac{\left(-3 + 3i\right)\left(1 - i\right)}{\left(1 + i\right)\left(1 - i\right)} \\[6pt]
+&= \frac{6i}{2} \\[6pt]
+&= 3i
+\end{aligned}
+$$
+
+Son los mismos dos números.
+
+**(b)** El primero está en el eje imaginario; el segundo, en el cuadrante IV:
+
+$$
+\begin{aligned}
+4i &= 4\left(\cos \frac{\pi}{2} + i\operatorname{sen} \frac{\pi}{2}\right) \\[6pt]
+\sqrt{3} - i &= 2\left(\cos \frac{11\pi}{6} + i\operatorname{sen} \frac{11\pi}{6}\right)
+\end{aligned}
+$$
+
+La suma de los argumentos es $\frac{\pi}{2} + \frac{11\pi}{6} = \frac{7\pi}{3}$; con una vuelta menos, $\frac{\pi}{3}$:
+
+$$
+\begin{aligned}
+4i\left(\sqrt{3} - i\right) &= 8\left(\cos \frac{\pi}{3} + i\operatorname{sen} \frac{\pi}{3}\right) \\[6pt]
+&= 4 + 4\sqrt{3}\,i
+\end{aligned}
+$$
+
+La resta es $\frac{\pi}{2} - \frac{11\pi}{6} = -\frac{4\pi}{3}$; con una vuelta más, $\frac{2\pi}{3}$:
+
+$$
+\begin{aligned}
+\frac{4i}{\sqrt{3} - i} &= 2\left(\cos \frac{2\pi}{3} + i\operatorname{sen} \frac{2\pi}{3}\right) \\[12pt]
+&= -1 + \sqrt{3}\,i
+\end{aligned}
+$$
+
+**(c)** Es un cociente con $1$ arriba. El argumento es $0 - \frac{11\pi}{6} = -\frac{11\pi}{6}$; con una vuelta más, $\frac{\pi}{6}$:
+
+$$
+\begin{aligned}
+\frac{1}{\sqrt{3} - i} &= \frac{1}{2}\left(\cos \frac{\pi}{6} + i\operatorname{sen} \frac{\pi}{6}\right) \\[12pt]
+&= \frac{\sqrt{3}}{4} + \frac{1}{4}i
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (b), dejar el argumento del cociente en $-\frac{4\pi}{3}$ y leer su cuadrante como si fuera $\frac{4\pi}{3}$, en el III:
+
+$$
+\begin{aligned}
+2\left(\cos\left(-\frac{4\pi}{3}\right) + i\operatorname{sen}\left(-\frac{4\pi}{3}\right)\right) &= -1 - \sqrt{3}\,i && \text{Incorrecto: es el valor con } \frac{4\pi}{3}
+\end{aligned}
+$$
+
+Un ángulo negativo gira en el sentido de las manecillas. Antes de leer los valores, súmale la vuelta:
+
+$$
+\begin{aligned}
+-\frac{4\pi}{3} + 2\pi &= \frac{2\pi}{3}
+\end{aligned}
+$$
+
+Ese ángulo está en el cuadrante II.
+:::
+
+#### Ejercicio 8 (Intermedio)
+
+**(a)** ¿Por qué número hay que multiplicar para que todo punto gire $60^\circ$ en sentido contrario a las manecillas del reloj y quede a la misma
+distancia del origen? ¿Y para que gire $135^\circ$ en el sentido de las manecillas y quede $2$ veces más lejos? Da los dos en la forma $a + bi$.
+
+**(b)** Un cuadrado tiene su centro en el origen y un vértice en $3 + i$. Halla los otros tres sin usar un seno ni un coseno, y explica por qué funciona.
+
+**(c)** Un triángulo equilátero tiene su centro en el origen y un vértice en $2i$. Halla los otros dos.
+
+**(d)** ¿Qué le hace a un punto multiplicarlo por $-3$?
+
+::: {.solucion}
+**Respuesta:** (a) Por $\frac{1}{2} + \frac{\sqrt{3}}{2}\,i$, y por $-\sqrt{2} - \sqrt{2}\,i$. (b) $-1 + 3i$, $-3 - i$ y $1 - 3i$. (c)
+$-\sqrt{3} - i$ y $\sqrt{3} - i$. (d) Le da media vuelta y lo deja $3$ veces más lejos del origen.
+
+**(a)** El argumento del número es el giro, y su módulo, las veces que alarga. En el primero, el módulo es $1$:
+
+$$
+\begin{aligned}
+\cos 60^\circ + i\operatorname{sen} 60^\circ &= \frac{1}{2} + \frac{\sqrt{3}}{2}\,i
+\end{aligned}
+$$
+
+En el segundo, el giro es hacia atrás: $-135^\circ$, que con una vuelta más es $225^\circ$.
+
+$$
+\begin{aligned}
+2\left(\cos 225^\circ + i\operatorname{sen} 225^\circ\right) &= -\sqrt{2} - \sqrt{2}\,i
+\end{aligned}
+$$
+
+**(b)** De un vértice del cuadrado al siguiente hay un cuarto de vuelta, a la misma distancia del centro. El número que hace eso tiene módulo $1$ y argumento
+$\frac{\pi}{2}$: es $i$. Cada vértice por $i$ da el siguiente:
+
+$$
+\begin{aligned}
+i\left(3 + i\right) &= -1 + 3i \\
+i\left(-1 + 3i\right) &= -3 - i \\
+i\left(-3 - i\right) &= 1 - 3i
+\end{aligned}
+$$
+
+Una vez más por $i$, y se vuelve a $3 + i$.
+
+**(c)** De un vértice al siguiente hay un tercio de vuelta. Se multiplica dos veces por $\cos \frac{2\pi}{3} + i\operatorname{sen} \frac{2\pi}{3}$: el módulo
+sigue en $2$, y el argumento, que empieza en $\frac{\pi}{2}$, crece $\frac{2\pi}{3}$ cada vez. Los argumentos son
+$\frac{\pi}{2} + \frac{2\pi}{3} = \frac{7\pi}{6}$ y $\frac{7\pi}{6} + \frac{2\pi}{3} = \frac{11\pi}{6}$.
+
+$$
+\begin{aligned}
+2\left(\cos \frac{7\pi}{6} + i\operatorname{sen} \frac{7\pi}{6}\right) &= -\sqrt{3} - i \\[6pt]
+2\left(\cos \frac{11\pi}{6} + i\operatorname{sen} \frac{11\pi}{6}\right) &= \sqrt{3} - i
+\end{aligned}
+$$
+
+**(d)** El número $-3$ tiene módulo $3$ y argumento $\pi$. El punto gira media vuelta, y su distancia al origen queda multiplicada por $3$.
+:::
+
+::: {.error-comun}
+En (a), multiplicar por $60$ para girar $60^\circ$. Un número no hace girar por su tamaño, sino por su argumento: el de $60$ es $0$. Multiplicar por $60$ no
+gira el punto; lo aleja.
+:::
+
+#### Ejercicio 9 (Avanzado)
+
+La [página de conceptos](l27_concept_forma_polar_complejos.qmd#c2-cociente) halla el cociente deshaciendo un producto. Aquí lo obtienes por otro camino: con
+el conjugado.
+
+**(a)** Demuestra que $\left(\cos \theta + i\operatorname{sen} \theta\right)\left(\cos \theta - i\operatorname{sen} \theta\right) = 1$.
+
+**(b)** Con (a), demuestra que
+
+$$
+\begin{aligned}
+\frac{\cos \theta_1 + i\operatorname{sen} \theta_1}{\cos \theta_2 + i\operatorname{sen} \theta_2} &= \cos\left(\theta_1 - \theta_2\right) + i\operatorname{sen}\left(\theta_1 - \theta_2\right)
+\end{aligned}
+$$
+
+¿Qué dos fórmulas de la L24 hacen que los argumentos se resten?
+
+**(c)** ¿Para qué números $z \neq 0$ es $\dfrac{1}{z}$ el conjugado de $z$?
+
+::: {.solucion title="Pista para (b)"}
+Multiplica arriba y abajo por $\cos \theta_2 - i\operatorname{sen} \theta_2$.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) y (b) Las demostraciones van abajo; las dos fórmulas son la del coseno y la del seno de una diferencia. (c) Para los que
+están en la circunferencia unitaria.
+
+**(a)** Es una suma por una diferencia:
+
+$$
+\begin{aligned}
+\left(\cos \theta + i\operatorname{sen} \theta\right)\left(\cos \theta - i\operatorname{sen} \theta\right) &= \cos^2 \theta - i^2\operatorname{sen}^2 \theta && \text{suma por diferencia} \\
+&= \cos^2 \theta + \operatorname{sen}^2 \theta && i^2 = -1 \\
+&= 1 && \text{identidad pitagórica}
+\end{aligned}
+$$
+
+**(b)** Se multiplica arriba y abajo por el conjugado $\cos \theta_2 - i\operatorname{sen} \theta_2$. Por (a), abajo queda $1$. Dividir entre el número de
+abajo es, entonces, multiplicar por su conjugado:
+
+$$
+\begin{aligned}
+\frac{\cos \theta_1 + i\operatorname{sen} \theta_1}{\cos \theta_2 + i\operatorname{sen} \theta_2} &= \left(\cos \theta_1 + i\operatorname{sen} \theta_1\right)\left(\cos \theta_2 - i\operatorname{sen} \theta_2\right) && \text{por (a)}
+\end{aligned}
+$$
+
+Ahora se distribuye, con $-i^2 = 1$, y se juntan las partes. La parte real de ese producto es
+
+$$
+\begin{aligned}
+\cos \theta_1 \cos \theta_2 + \operatorname{sen} \theta_1 \operatorname{sen} \theta_2 &= \cos\left(\theta_1 - \theta_2\right) && \text{coseno de una diferencia}
+\end{aligned}
+$$
+
+y la parte imaginaria,
+
+$$
+\begin{aligned}
+\operatorname{sen} \theta_1 \cos \theta_2 - \cos \theta_1 \operatorname{sen} \theta_2 &= \operatorname{sen}\left(\theta_1 - \theta_2\right) && \text{seno de una diferencia}
+\end{aligned}
+$$
+
+El cociente es, por lo tanto, $\cos\left(\theta_1 - \theta_2\right) + i\operatorname{sen}\left(\theta_1 - \theta_2\right)$. Las dos fórmulas son las de la L24:
+[el coseno](../u05_identidades/l24_concept_adicion_sustraccion.qmd#c1-coseno) y
+[el seno](../u05_identidades/l24_concept_adicion_sustraccion.qmd#c1-seno) de una diferencia.
+
+**(c)** Que $\dfrac{1}{z}$ sea el conjugado de $z$ quiere decir que $z$ por su conjugado es $1$. Si $z = a + bi$, ese producto es
+
+$$
+\begin{aligned}
+\left(a + bi\right)\left(a - bi\right) &= a^2 - b^2i^2 \\
+&= a^2 + b^2 && i^2 = -1
+\end{aligned}
+$$
+
+que es $|z|^2$. Un módulo no es negativo, y por eso $|z|^2 = 1$ solo cuando $|z| = 1$: el punto está en la
+circunferencia unitaria.
+:::
+
+::: {.error-comun}
+En (b), perder el signo de $-i^2 = 1$. La parte real sale entonces con un menos:
+
+$$
+\begin{aligned}
+\cos \theta_1 \cos \theta_2 - \operatorname{sen} \theta_1 \operatorname{sen} \theta_2 &= \cos\left(\theta_1 - \theta_2\right) && \text{Incorrecto: se perdió un signo}
+\end{aligned}
+$$
+
+El lado izquierdo es el coseno de una suma. Los dos signos menos, el del conjugado y el de $i^2$, se cancelan, y el producto de los senos va sumando:
+
+$$
+\begin{aligned}
+\cos \theta_1 \cos \theta_2 + \operatorname{sen} \theta_1 \operatorname{sen} \theta_2 &= \cos\left(\theta_1 - \theta_2\right)
+\end{aligned}
+$$
+:::
+
+## Potencias {#sec-potencias}
+
+Practica aquí la [sección 3 de la página de conceptos](l27_concept_forma_polar_complejos.qmd#c3-moivre): el teorema de De Moivre, con exponentes positivos y
+negativos.
+
+#### Ejercicio 10 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Calcula $\left(\sqrt{3} - i\right)^4$ con el teorema de De Moivre, con el argumento del número en $[0, 2\pi)$, y da el resultado en la forma $a + bi$. Escribe
+primero el exponente por el argumento, con sus vueltas si las tiene, también con la calculadora, con 4 cifras significativas.
+
+::: {.guiado}
+Con el argumento del número en $[0, 2\pi)$, el exponente por el argumento es [$n\theta \approx 23.04$]{.casilla}
+
+::: {.paso}
+El módulo de la potencia es
+
+- [$16$]{.correcta}
+
+- $8$
+
+  Se multiplicó el módulo por el exponente. El módulo se eleva.
+
+- $2$
+
+  Es el módulo del número. Falta elevarlo a la $4$.
+:::
+
+::: {.paso}
+El argumento de la potencia, en $[0, 2\pi)$, es
+
+- $\frac{11\pi}{6}$
+
+  Es el argumento del número. Falta multiplicarlo por $4$.
+
+- [$\frac{4\pi}{3}$]{.correcta}
+
+- $\frac{11\pi}{24}$
+
+  Se dividió el argumento entre $4$. En una potencia se multiplica.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\left(\sqrt{3} - i\right)^4 = -8 - 8\sqrt{3}\,i$, con $n\theta = \frac{22\pi}{3} \approx 23.04$
+
+**La forma polar.** El módulo es $\sqrt{3 + 1} = 2$. El punto está en el cuadrante IV, con ángulo de referencia $\frac{\pi}{6}$:
+
+$$
+\begin{aligned}
+\sqrt{3} - i &= 2\left(\cos \frac{11\pi}{6} + i\operatorname{sen} \frac{11\pi}{6}\right)
+\end{aligned}
+$$
+
+**El exponente por el argumento.**
+
+$$
+\begin{aligned}
+n\theta &= 4 \cdot \frac{11\pi}{6} \\[6pt]
+&= \frac{22\pi}{3} \\[6pt]
+&\approx 23.04
+\end{aligned}
+$$
+
+**La potencia.** El módulo se eleva, el argumento se multiplica, y se quitan las vueltas:
+
+$$
+\begin{aligned}
+\left(\sqrt{3} - i\right)^4 &= 2^4\left(\cos\left(4 \cdot \frac{11\pi}{6}\right) + i\operatorname{sen}\left(4 \cdot \frac{11\pi}{6}\right)\right) && \text{De Moivre} \\[6pt]
+&= 16\left(\cos \frac{22\pi}{3} + i\operatorname{sen} \frac{22\pi}{3}\right) \\[6pt]
+&= 16\left(\cos \frac{4\pi}{3} + i\operatorname{sen} \frac{4\pi}{3}\right) && \text{tres vueltas menos} \\[6pt]
+&= -8 - 8\sqrt{3}\,i
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+Multiplicar también el módulo por el exponente:
+
+$$
+\begin{aligned}
+\left|\left(\sqrt{3} - i\right)^4\right| &= 2 \cdot 4 && \text{Incorrecto: el módulo se eleva}
+\end{aligned}
+$$
+
+La potencia es un producto de cuatro factores de módulo $2$:
+
+$$
+\begin{aligned}
+\left|\left(\sqrt{3} - i\right)^4\right| &= 2^4 \\
+&= 16
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Calcula $\left(2 + 2i\right)^5$ con el teorema de De Moivre, con el argumento del número en $[0, 2\pi)$, y da el resultado en la forma $a + bi$. Escribe
+primero el exponente por el argumento, con sus vueltas si las tiene, también con la calculadora, con 4 cifras significativas.
+
+::: {.guiado}
+Con el argumento del número en $[0, 2\pi)$, el exponente por el argumento es [$n\theta \approx 3.927$]{.casilla}
+
+::: {.paso}
+El módulo de la potencia es
+
+- $10\sqrt{2}$
+
+  Se multiplicó el módulo por el exponente. El módulo se eleva.
+
+- $2\sqrt{2}$
+
+  Es el módulo del número. Falta elevarlo a la $5$.
+
+- [$128\sqrt{2}$]{.correcta}
+:::
+
+::: {.paso}
+El argumento de la potencia, en $[0, 2\pi)$, es
+
+- [$\frac{5\pi}{4}$]{.correcta}
+
+- $\frac{\pi}{4}$
+
+  Es el argumento del número. Falta multiplicarlo por $5$.
+
+- $\frac{\pi}{20}$
+
+  Se dividió el argumento entre $5$. En una potencia se multiplica.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\left(2 + 2i\right)^5 = -128 - 128i$, con $n\theta = \frac{5\pi}{4} \approx 3.927$
+
+**La forma polar.** El módulo es $\sqrt{4 + 4} = 2\sqrt{2}$. El punto está en el cuadrante I:
+
+$$
+\begin{aligned}
+2 + 2i &= 2\sqrt{2}\left(\cos \frac{\pi}{4} + i\operatorname{sen} \frac{\pi}{4}\right)
+\end{aligned}
+$$
+
+**El exponente por el argumento.** No llega a una vuelta:
+
+$$
+\begin{aligned}
+n\theta &= 5 \cdot \frac{\pi}{4} \\[6pt]
+&= \frac{5\pi}{4} \\[6pt]
+&\approx 3.927
+\end{aligned}
+$$
+
+**La potencia.**
+
+$$
+\begin{aligned}
+\left(2 + 2i\right)^5 &= \left(2\sqrt{2}\right)^5\left(\cos\left(5 \cdot \frac{\pi}{4}\right) + i\operatorname{sen}\left(5 \cdot \frac{\pi}{4}\right)\right) && \text{De Moivre} \\[6pt]
+&= 128\sqrt{2}\left(\cos \frac{5\pi}{4} + i\operatorname{sen} \frac{5\pi}{4}\right) \\[6pt]
+&= -128 - 128i
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Calcula $\left(-1 + \sqrt{3}\,i\right)^5$ con el teorema de De Moivre, con el argumento del número en $[0, 2\pi)$, y da el resultado en la forma $a + bi$.
+Escribe primero el exponente por el argumento, con sus vueltas si las tiene, también con la calculadora, con 4 cifras significativas.
+
+::: {.guiado}
+Con el argumento del número en $[0, 2\pi)$, el exponente por el argumento es [$n\theta \approx 10.47$]{.casilla}
+
+::: {.paso}
+El módulo de la potencia es
+
+- $10$
+
+  Se multiplicó el módulo por el exponente. El módulo se eleva.
+
+- [$32$]{.correcta}
+
+- $2$
+
+  Es el módulo del número. Falta elevarlo a la $5$.
+:::
+
+::: {.paso}
+El argumento de la potencia, en $[0, 2\pi)$, es
+
+- $\frac{2\pi}{3}$
+
+  Es el argumento del número. Falta multiplicarlo por $5$.
+
+- $\frac{2\pi}{15}$
+
+  Se dividió el argumento entre $5$. En una potencia se multiplica.
+
+- [$\frac{4\pi}{3}$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** $\left(-1 + \sqrt{3}\,i\right)^5 = -16 - 16\sqrt{3}\,i$, con $n\theta = \frac{10\pi}{3} \approx 10.47$
+
+**La forma polar.** El módulo es $\sqrt{1 + 3} = 2$. El punto está en el cuadrante II, con ángulo de referencia $\frac{\pi}{3}$:
+
+$$
+\begin{aligned}
+-1 + \sqrt{3}\,i &= 2\left(\cos \frac{2\pi}{3} + i\operatorname{sen} \frac{2\pi}{3}\right)
+\end{aligned}
+$$
+
+**El exponente por el argumento.**
+
+$$
+\begin{aligned}
+n\theta &= 5 \cdot \frac{2\pi}{3} \\[6pt]
+&= \frac{10\pi}{3} \\[6pt]
+&\approx 10.47
+\end{aligned}
+$$
+
+**La potencia.**
+
+$$
+\begin{aligned}
+\left(-1 + \sqrt{3}\,i\right)^5 &= 2^5\left(\cos\left(5 \cdot \frac{2\pi}{3}\right) + i\operatorname{sen}\left(5 \cdot \frac{2\pi}{3}\right)\right) && \text{De Moivre} \\[6pt]
+&= 32\left(\cos \frac{10\pi}{3} + i\operatorname{sen} \frac{10\pi}{3}\right) \\[6pt]
+&= 32\left(\cos \frac{4\pi}{3} + i\operatorname{sen} \frac{4\pi}{3}\right) && \text{una vuelta menos} \\[6pt]
+&= -16 - 16\sqrt{3}\,i
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 11 (Intermedio)
+
+En (a) y (b), calcula la potencia y dala en la forma $a + bi$.
+
+**(a)** $\left(-2 - 2i\right)^{-3}$
+
+**(b)** $\left(\frac{\sqrt{3}}{2} - \frac{1}{2}i\right)^{100}$
+
+**(c)** ¿Para qué exponentes naturales es una potencia de $1 + \sqrt{3}\,i$ un número real? ¿Y un número real positivo?
+
+::: {.solucion title="Pista para (b)"}
+¿Cuántas vueltas enteras hay en $100 \cdot \frac{11\pi}{6}$?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $\frac{1}{32} + \frac{1}{32}i$. (b) $-\frac{1}{2} - \frac{\sqrt{3}}{2}\,i$. (c) Es real para los múltiplos de $3$, y positiva para los
+múltiplos de $6$.
+
+Las formas polares de los tres números son:
+
+$$
+\begin{aligned}
+-2 - 2i &= 2\sqrt{2}\left(\cos \frac{5\pi}{4} + i\operatorname{sen} \frac{5\pi}{4}\right) \\[6pt]
+\frac{\sqrt{3}}{2} - \frac{1}{2}i &= \cos \frac{11\pi}{6} + i\operatorname{sen} \frac{11\pi}{6} \\[6pt]
+1 + \sqrt{3}\,i &= 2\left(\cos \frac{\pi}{3} + i\operatorname{sen} \frac{\pi}{3}\right)
+\end{aligned}
+$$
+
+**(a)** El teorema vale también con un exponente negativo. El argumento sale negativo, y se le suman vueltas:
+
+$$
+\begin{aligned}
+\left(-2 - 2i\right)^{-3} &= \left(2\sqrt{2}\right)^{-3}\left(\cos\left(-\frac{15\pi}{4}\right) + i\operatorname{sen}\left(-\frac{15\pi}{4}\right)\right) && \text{De Moivre} \\[6pt]
+&= \frac{\sqrt{2}}{32}\left(\cos \frac{\pi}{4} + i\operatorname{sen} \frac{\pi}{4}\right) && \text{dos vueltas más} \\[6pt]
+&= \frac{1}{32} + \frac{1}{32}i
+\end{aligned}
+$$
+
+El módulo sale de $\left(2\sqrt{2}\right)^3 = 16\sqrt{2}$, y $\frac{1}{16\sqrt{2}} = \frac{\sqrt{2}}{32}$.
+
+**(b)** El módulo es $1$, y el de toda potencia también. Queda quitarle las vueltas al argumento:
+
+$$
+\begin{aligned}
+100 \cdot \frac{11\pi}{6} &= \frac{550\pi}{3} \\[6pt]
+&= \frac{4\pi}{3} + 91 \cdot 2\pi && \text{91 vueltas}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\left(\frac{\sqrt{3}}{2} - \frac{1}{2}i\right)^{100} &= \cos \frac{550\pi}{3} + i\operatorname{sen} \frac{550\pi}{3} && \text{De Moivre} \\[6pt]
+&= \cos \frac{4\pi}{3} + i\operatorname{sen} \frac{4\pi}{3} && \text{91 vueltas menos} \\[6pt]
+&= -\frac{1}{2} - \frac{\sqrt{3}}{2}\,i
+\end{aligned}
+$$
+
+**(c)** El argumento de la potencia de exponente $n$ es $\frac{n\pi}{3}$. Un número distinto de $0$ es real si su argumento es un número entero de medias
+vueltas: $\frac{n\pi}{3}$ es un múltiplo de $\pi$ cuando $n$ es múltiplo de $3$. Es real y positivo si son vueltas enteras: $\frac{n\pi}{3}$ es un múltiplo de
+$2\pi$ cuando $n$ es múltiplo de $6$. Las primeras de cada clase:
+
+$$
+\begin{aligned}
+\left(1 + \sqrt{3}\,i\right)^3 &= -8 \\
+\left(1 + \sqrt{3}\,i\right)^6 &= 64
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (a), pasar el signo del exponente al módulo:
+
+$$
+\begin{aligned}
+\left(2\sqrt{2}\right)^{-3} &= -\left(2\sqrt{2}\right)^3 && \text{Incorrecto: un módulo no es negativo}
+\end{aligned}
+$$
+
+Un exponente negativo pide el recíproco. Aquí el resultado es un número pequeño, no uno negativo:
+
+$$
+\begin{aligned}
+\left(2\sqrt{2}\right)^{-3} &= \frac{1}{\left(2\sqrt{2}\right)^3}
+\end{aligned}
+$$
+:::
+
+#### Ejercicio 12 (Intermedio)
+
+Un botón de un programa gira una foto alrededor de su centro, en sentido contrario a las manecillas del reloj, y la encoge. Con cada clic, la foto gira
+$45^\circ$ y todas sus longitudes quedan multiplicadas por $0.8$. Cada punto de la foto es un número complejo, con el centro de la foto como origen.
+
+**(a)** ¿Por qué número multiplica un clic? Una esquina está en $300 + 400i$: ¿dónde está después de dos clics?
+
+**(b)** Después de $8$ clics, ¿cómo se ve la foto?
+
+**(c)** ¿En qué clic son sus longitudes, por primera vez, menores que $0.1$ de las originales? ¿Cómo está girada entonces?
+
+**(d)** ¿Por qué número debe multiplicar un botón que deshace un clic?
+
+::: {.solucion}
+**Respuesta:** (a) Por $0.8\left(\cos 45^\circ + i\operatorname{sen} 45^\circ\right)$; la esquina está en $-256 + 192i$. (b) Derecha, y con
+$\left(0.8\right)^8 \approx 0.1678$ de su tamaño. (c) En el clic $11$; está girada $135^\circ$. (d)
+Por $1.25\left(\cos 315^\circ + i\operatorname{sen} 315^\circ\right)$.
+
+**(a)** El giro es el argumento, y lo que encoge, el módulo. Dos clics son el cuadrado de ese número:
+
+$$
+\begin{aligned}
+\left(0.8\left(\cos 45^\circ + i\operatorname{sen} 45^\circ\right)\right)^2 &= \left(0.8\right)^2\left(\cos 90^\circ + i\operatorname{sen} 90^\circ\right) && \text{De Moivre} \\
+&= 0.64i
+\end{aligned}
+$$
+
+Con él se multiplica la esquina:
+
+$$
+\begin{aligned}
+0.64i\left(300 + 400i\right) &= 192i + 256i^2 \\
+&= -256 + 192i && i^2 = -1
+\end{aligned}
+$$
+
+**(b)** El giro es $8 \cdot 45^\circ = 360^\circ$, una vuelta entera: la foto está derecha. Su tamaño es una parte del original:
+
+$$
+\begin{aligned}
+\left(0.8\right)^8 &\approx 0.1678
+\end{aligned}
+$$
+
+**(c)** Después de $n$ clics, las longitudes están multiplicadas por $\left(0.8\right)^n$. Se pide $\left(0.8\right)^n < 0.1$. De dos números
+positivos, el menor tiene el logaritmo menor, así que se puede tomar el logaritmo natural en los dos lados sin cambiar el sentido. Después
+[se baja el exponente](../u01_exponenciales_logaritmos/l05_concept_ecuaciones_exp_log.qmd#c1-bajar): $n \ln 0.8 < \ln 0.1$. El logaritmo de un
+número entre $0$ y $1$ es negativo, y dividir entre $\ln 0.8$ cambia el sentido de la desigualdad:
+
+$$
+n > \frac{\ln 0.1}{\ln 0.8} \approx 10.32
+$$
+
+El primer entero que cumple es $11$. Se comprueba con el clic anterior:
+
+$$
+\begin{aligned}
+\left(0.8\right)^{10} &\approx 0.1074 \\
+\left(0.8\right)^{11} &\approx 0.08590
+\end{aligned}
+$$
+
+El giro es $11 \cdot 45^\circ = 495^\circ$; con una vuelta menos, $135^\circ$.
+
+**(d)** Deshacer es dividir: el número es el recíproco. Su módulo es $\frac{1}{0.8} = 1.25$, y su argumento, $-45^\circ$, que con una vuelta más es $315^\circ$:
+
+$$
+\begin{aligned}
+\frac{1}{0.8\left(\cos 45^\circ + i\operatorname{sen} 45^\circ\right)} &= 1.25\left(\cos 315^\circ + i\operatorname{sen} 315^\circ\right)
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (b), multiplicar $0.8$ por $8$ para hallar el tamaño. Ese producto es mayor que $1$: la foto habría crecido. Cada clic multiplica lo que dejó el anterior, y
+ocho clics son ocho factores: $\left(0.8\right)^8$.
+:::
+
+#### Ejercicio 13 (Avanzado)
+
+Un cubo escrito de dos maneras da las fórmulas del ángulo triple.
+
+**(a)** Desarrolla $\left(\cos \theta + i\operatorname{sen} \theta\right)^3$ y agrupa su parte real y su parte imaginaria.
+
+**(b)** Escribe el mismo cubo con el teorema de De Moivre. ¿A qué son iguales $\cos 3\theta$ y $\operatorname{sen} 3\theta$?
+
+**(c)** Escribe la primera fórmula solo con cosenos, y la segunda, solo con senos.
+
+::: {.solucion title="Pista para (a)"}
+Los coeficientes de un cubo son 1, 3, 3 y 1.
+:::
+
+::: {.solucion title="Pista para (c)"}
+Usa la identidad pitagórica.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) La parte real es $\cos^3 \theta - 3\cos \theta \operatorname{sen}^2 \theta$, y la parte imaginaria,
+$3\cos^2 \theta \operatorname{sen} \theta - \operatorname{sen}^3 \theta$. (b) La parte real es $\cos 3\theta$, y la
+imaginaria, $\operatorname{sen} 3\theta$. (c) $\cos 3\theta = 4\cos^3 \theta - 3\cos \theta$ y $\operatorname{sen} 3\theta = 3\operatorname{sen} \theta - 4\operatorname{sen}^3 \theta$.
+
+**(a)** El [teorema del binomio](../u02_sucesiones_series/l10_concept_teorema_binomio.qmd#c3-teorema) da los cuatro términos:
+
+$$
+\begin{aligned}
+\left(\cos \theta + i\operatorname{sen} \theta\right)^3 &= \cos^3 \theta + 3i\cos^2 \theta \operatorname{sen} \theta + 3i^2\cos \theta \operatorname{sen}^2 \theta + i^3\operatorname{sen}^3 \theta \\
+&= \left(\cos^3 \theta - 3\cos \theta \operatorname{sen}^2 \theta\right) + i\left(3\cos^2 \theta \operatorname{sen} \theta - \operatorname{sen}^3 \theta\right)
+\end{aligned}
+$$
+
+En el segundo paso, $i^2 = -1$ y $i^3 = i^2 \cdot i = -i$.
+
+**(b)** Por De Moivre, con módulo $1$, el cubo es
+
+$$
+\begin{aligned}
+\left(\cos \theta + i\operatorname{sen} \theta\right)^3 &= \cos 3\theta + i\operatorname{sen} 3\theta
+\end{aligned}
+$$
+
+Es el mismo número que en (a). Dos números complejos iguales tienen la misma parte real y la misma parte imaginaria. La parte real es $\cos 3\theta$, y la
+imaginaria, $\operatorname{sen} 3\theta$.
+
+**(c)** En la primera se cambia $\operatorname{sen}^2 \theta$ por $1 - \cos^2 \theta$:
+
+$$
+\begin{aligned}
+\cos 3\theta &= \cos^3 \theta - 3\cos \theta \operatorname{sen}^2 \theta && \text{por (a) y (b)} \\
+&= \cos^3 \theta - 3\cos \theta\left(1 - \cos^2 \theta\right) && \text{pitagórica} \\
+&= 4\cos^3 \theta - 3\cos \theta
+\end{aligned}
+$$
+
+En la segunda, $\cos^2 \theta$ por $1 - \operatorname{sen}^2 \theta$:
+
+$$
+\begin{aligned}
+\operatorname{sen} 3\theta &= 3\cos^2 \theta \operatorname{sen} \theta - \operatorname{sen}^3 \theta && \text{por (a) y (b)} \\
+&= 3\left(1 - \operatorname{sen}^2 \theta\right)\operatorname{sen} \theta - \operatorname{sen}^3 \theta && \text{pitagórica} \\
+&= 3\operatorname{sen} \theta - 4\operatorname{sen}^3 \theta
+\end{aligned}
+$$
+
+Esta última es la [fórmula del seno del triple](../u05_identidades/l25_concept_angulo_doble_mitad.qmd#c5-triple) de la L25, que allí salió de tres
+fórmulas. Aquí las dos salen de un solo cubo.
+:::
+
+::: {.error-comun}
+En (a), escribir el último término con el signo equivocado:
+
+$$
+\begin{aligned}
+i^3 &= i && \text{Incorrecto: falta el signo}
+\end{aligned}
+$$
+
+Se separa un cuadrado:
+
+$$
+\begin{aligned}
+i^3 &= i^2 \cdot i \\
+&= -i
+\end{aligned}
+$$
+:::
+
+## Raíces n-ésimas {#sec-raices}
+
+Practica aquí la [sección 4 de la página de conceptos](l27_concept_forma_polar_complejos.qmd#c4-raices): hallar las $n$ raíces n-ésimas, y usar que están
+igualmente espaciadas.
+
+#### Ejercicio 14 (Básico)
+
+::::: {.variantes}
+:::: {.variante}
+Halla todas las raíces cúbicas de $-125i$, en la forma $a + bi$, con el argumento del número en $[0, 2\pi)$. Da el argumento de la raíz con $k = 1$ también con
+la calculadora, con 4 cifras significativas.
+
+::: {.guiado}
+Con el argumento del número en $[0, 2\pi)$ y $k = 1$, el argumento de la raíz es [$\varphi \approx 3.665$]{.casilla}
+
+::: {.paso}
+El módulo de cada raíz es
+
+- $\frac{125}{3}$
+
+  Se dividió entre $3$. Hace falta un número que elevado a la $3$ dé $125$.
+
+- [$5$]{.correcta}
+
+- $125$
+
+  Es el módulo de $-125i$. Falta sacarle la raíz cúbica.
+:::
+
+::: {.paso}
+El giro de una raíz a la siguiente es
+
+- [$\frac{2\pi}{3}$]{.correcta}
+
+- $2\pi$
+
+  Falta dividir la vuelta entre $3$: con una vuelta entera se llega a la misma raíz.
+
+- $\frac{\pi}{2}$
+
+  Es el argumento de la primera raíz, no el giro de una a otra.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** las tres raíces son $5i$, $-\frac{5\sqrt{3}}{2} - \frac{5}{2}i$ y $\frac{5\sqrt{3}}{2} - \frac{5}{2}i$; con $k = 1$, el argumento es
+$\frac{7\pi}{6} \approx 3.665$
+
+**La forma polar.** El punto está en el eje imaginario, abajo:
+
+$$
+\begin{aligned}
+-125i &= 125\left(\cos \frac{3\pi}{2} + i\operatorname{sen} \frac{3\pi}{2}\right)
+\end{aligned}
+$$
+
+**El módulo de las raíces.** El cubo de una raíz tiene que ser $-125i$. Por De Moivre, el cubo del módulo es $125$, y el módulo es $\sqrt[3]{125} = 5$.
+
+**Los argumentos.** El triple del argumento de una raíz, $3\varphi$, es un argumento de $-125i$: $\frac{3\pi}{2}$, o ese ángulo con unas vueltas más. Al dividir
+entre $3$ se dividen también las vueltas:
+
+$$
+\begin{aligned}
+3\varphi &= \frac{3\pi}{2} + 2k\pi \\[6pt]
+\varphi &= \frac{\pi}{2} + \frac{2k\pi}{3} && \text{se divide entre 3}
+\end{aligned}
+$$
+
+Con $k = 1$:
+
+$$
+\begin{aligned}
+\varphi &= \frac{\pi}{2} + \frac{2\pi}{3} \\[6pt]
+&= \frac{7\pi}{6} \\[6pt]
+&\approx 3.665
+\end{aligned}
+$$
+
+**Las raíces.** Con $k = 0$, $1$ y $2$:
+
+$$
+\begin{aligned}
+5\left(\cos \frac{\pi}{2} + i\operatorname{sen} \frac{\pi}{2}\right) &= 5i && k = 0 \\[6pt]
+5\left(\cos \frac{7\pi}{6} + i\operatorname{sen} \frac{7\pi}{6}\right) &= -\frac{5\sqrt{3}}{2} - \frac{5}{2}i && k = 1 \\[6pt]
+5\left(\cos \frac{11\pi}{6} + i\operatorname{sen} \frac{11\pi}{6}\right) &= \frac{5\sqrt{3}}{2} - \frac{5}{2}i && k = 2
+\end{aligned}
+$$
+
+Con $k = 3$ se ha dado la vuelta entera, y sale otra vez la primera.
+:::
+
+::: {.error-comun}
+Dividir el argumento entre $3$ y parar:
+
+$$
+\begin{aligned}
+\varphi &= \frac{\pi}{2} && \text{Incorrecto: da solo una de las tres raíces}
+\end{aligned}
+$$
+
+Ese ángulo da $5i$, que es una de las raíces, la de $k = 0$. Las otras dos salen de sumar las vueltas antes de dividir:
+
+$$
+\begin{aligned}
+\varphi &= \frac{\pi}{2} + \frac{2k\pi}{3}
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Halla todas las raíces cuartas de $-324$, en la forma $a + bi$, con el argumento del número en $[0, 2\pi)$. Da el argumento de la raíz con $k = 1$ también con la
+calculadora, con 4 cifras significativas.
+
+::: {.guiado}
+Con el argumento del número en $[0, 2\pi)$ y $k = 1$, el argumento de la raíz es [$\varphi \approx 2.356$]{.casilla}
+
+::: {.paso}
+El módulo de cada raíz es
+
+- [$3\sqrt{2}$]{.correcta}
+
+- $81$
+
+  Se dividió entre $4$. Hace falta un número que elevado a la $4$ dé $324$.
+
+- $18$
+
+  Es la raíz cuadrada de $324$. Se pide la raíz cuarta.
+:::
+
+::: {.paso}
+El giro de una raíz a la siguiente es
+
+- $2\pi$
+
+  Falta dividir la vuelta entre $4$: con una vuelta entera se llega a la misma raíz.
+
+- $\frac{\pi}{4}$
+
+  Es el argumento de la primera raíz, no el giro de una a otra.
+
+- [$\frac{\pi}{2}$]{.correcta}
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** las cuatro raíces son $3 + 3i$, $-3 + 3i$, $-3 - 3i$ y $3 - 3i$; con $k = 1$, el argumento es $\frac{3\pi}{4} \approx 2.356$
+
+**La forma polar.** El punto está en el eje real, a la izquierda:
+
+$$
+\begin{aligned}
+-324 &= 324\left(\cos \pi + i\operatorname{sen} \pi\right)
+\end{aligned}
+$$
+
+**El módulo de las raíces.** Es $\sqrt[4]{324}$, la raíz cuadrada de $18$: $3\sqrt{2}$.
+
+**Los argumentos.**
+
+$$
+\begin{aligned}
+4\varphi &= \pi + 2k\pi \\[6pt]
+\varphi &= \frac{\pi}{4} + \frac{k\pi}{2} && \text{se divide entre 4}
+\end{aligned}
+$$
+
+Con $k = 1$:
+
+$$
+\begin{aligned}
+\varphi &= \frac{\pi}{4} + \frac{\pi}{2} \\[6pt]
+&= \frac{3\pi}{4} \\[6pt]
+&\approx 2.356
+\end{aligned}
+$$
+
+**Las raíces.** Con $k = 0$, $1$, $2$ y $3$:
+
+$$
+\begin{aligned}
+3\sqrt{2}\left(\cos \frac{\pi}{4} + i\operatorname{sen} \frac{\pi}{4}\right) &= 3 + 3i && k = 0 \\[6pt]
+3\sqrt{2}\left(\cos \frac{3\pi}{4} + i\operatorname{sen} \frac{3\pi}{4}\right) &= -3 + 3i && k = 1 \\[6pt]
+3\sqrt{2}\left(\cos \frac{5\pi}{4} + i\operatorname{sen} \frac{5\pi}{4}\right) &= -3 - 3i && k = 2 \\[6pt]
+3\sqrt{2}\left(\cos \frac{7\pi}{4} + i\operatorname{sen} \frac{7\pi}{4}\right) &= 3 - 3i && k = 3
+\end{aligned}
+$$
+:::
+::::
+
+:::: {.variante}
+Halla todas las raíces cúbicas de $-216$, en la forma $a + bi$, con el argumento del número en $[0, 2\pi)$. Da el argumento de la raíz con $k = 1$ también con la
+calculadora, con 4 cifras significativas.
+
+::: {.guiado}
+Con el argumento del número en $[0, 2\pi)$ y $k = 1$, el argumento de la raíz es [$\varphi \approx 3.142$]{.casilla}
+
+::: {.paso}
+El módulo de cada raíz es
+
+- $72$
+
+  Se dividió entre $3$. Hace falta un número que elevado a la $3$ dé $216$.
+
+- $216$
+
+  Es el módulo de $-216$. Falta sacarle la raíz cúbica.
+
+- [$6$]{.correcta}
+:::
+
+::: {.paso}
+El giro de una raíz a la siguiente es
+
+- $2\pi$
+
+  Falta dividir la vuelta entre $3$: con una vuelta entera se llega a la misma raíz.
+
+- [$\frac{2\pi}{3}$]{.correcta}
+
+- $\frac{\pi}{3}$
+
+  Es el argumento de la primera raíz, no el giro de una a otra.
+:::
+:::
+
+::: {.solucion}
+**Respuesta:** las tres raíces son $3 + 3\sqrt{3}\,i$, $-6$ y $3 - 3\sqrt{3}\,i$; con $k = 1$, el argumento es $\pi \approx 3.142$
+
+**La forma polar.** El punto está en el eje real, a la izquierda:
+
+$$
+\begin{aligned}
+-216 &= 216\left(\cos \pi + i\operatorname{sen} \pi\right)
+\end{aligned}
+$$
+
+**El módulo de las raíces.** Es $\sqrt[3]{216} = 6$.
+
+**Los argumentos.**
+
+$$
+\begin{aligned}
+3\varphi &= \pi + 2k\pi \\[6pt]
+\varphi &= \frac{\pi}{3} + \frac{2k\pi}{3} && \text{se divide entre 3}
+\end{aligned}
+$$
+
+Con $k = 1$:
+
+$$
+\begin{aligned}
+\varphi &= \frac{\pi}{3} + \frac{2\pi}{3} \\[6pt]
+&= \pi \\
+&\approx 3.142
+\end{aligned}
+$$
+
+**Las raíces.** Con $k = 0$, $1$ y $2$:
+
+$$
+\begin{aligned}
+6\left(\cos \frac{\pi}{3} + i\operatorname{sen} \frac{\pi}{3}\right) &= 3 + 3\sqrt{3}\,i && k = 0 \\[6pt]
+6\left(\cos \pi + i\operatorname{sen} \pi\right) &= -6 && k = 1 \\[6pt]
+6\left(\cos \frac{5\pi}{3} + i\operatorname{sen} \frac{5\pi}{3}\right) &= 3 - 3\sqrt{3}\,i && k = 2
+\end{aligned}
+$$
+:::
+::::
+:::::
+
+#### Ejercicio 15 (Intermedio)
+
+Resuelve, y da todas las soluciones en la forma $a + bi$; las de (c), redondeadas a 4 cifras significativas.
+
+**(a)** $z^4 = 625$
+
+**(b)** $z^2 + 16i = 0$
+
+**(c)** $z^3 = 5 + 12i$
+
+**(d)** El número $2 + i$ es una raíz cuarta de otro número. ¿De cuál? Halla las otras tres raíces cuartas de ese número sin usar un seno ni un coseno.
+
+::: {.solucion title="Pista para (b)"}
+Primero deja $z^2$ solo en un lado.
+:::
+
+::: {.solucion title="Pista para (d)"}
+¿Qué giro hay de una raíz cuarta a la siguiente?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) Las cuatro soluciones son $5$, $5i$, $-5$ y $-5i$. (b) Las dos son $-2\sqrt{2} + 2\sqrt{2}\,i$ y $2\sqrt{2} - 2\sqrt{2}\,i$. (c)
+Las tres son, redondeadas, $2.173 + 0.8983i$, $-1.864 + 1.433i$ y $-0.3085 - 2.331i$. (d) De $-7 + 24i$; las otras tres son $-1 + 2i$, $-2 - i$ y
+$1 - 2i$.
+
+**(a)** Se piden las raíces cuartas de $625$, que tiene argumento $0$:
+
+$$
+\begin{aligned}
+625 &= 625\left(\cos 0 + i\operatorname{sen} 0\right)
+\end{aligned}
+$$
+
+El módulo de cada una es $\sqrt[4]{625} = 5$, y de una a la siguiente hay un cuarto de vuelta:
+
+$$
+\begin{aligned}
+5\left(\cos 0 + i\operatorname{sen} 0\right) &= 5 && k = 0 \\[6pt]
+5\left(\cos \frac{\pi}{2} + i\operatorname{sen} \frac{\pi}{2}\right) &= 5i && k = 1 \\[6pt]
+5\left(\cos \pi + i\operatorname{sen} \pi\right) &= -5 && k = 2 \\[6pt]
+5\left(\cos \frac{3\pi}{2} + i\operatorname{sen} \frac{3\pi}{2}\right) &= -5i && k = 3
+\end{aligned}
+$$
+
+**(b)** Con $z^2$ solo, la ecuación es $z^2 = -16i$: se piden las raíces cuadradas de $-16i$.
+
+$$
+\begin{aligned}
+-16i &= 16\left(\cos \frac{3\pi}{2} + i\operatorname{sen} \frac{3\pi}{2}\right)
+\end{aligned}
+$$
+
+El módulo de las dos es $4$. Los argumentos:
+
+$$
+\begin{aligned}
+2\varphi &= \frac{3\pi}{2} + 2k\pi \\[6pt]
+\varphi &= \frac{3\pi}{4} + k\pi && \text{se divide entre 2}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+4\left(\cos \frac{3\pi}{4} + i\operatorname{sen} \frac{3\pi}{4}\right) &= -2\sqrt{2} + 2\sqrt{2}\,i && k = 0 \\[6pt]
+4\left(\cos \frac{7\pi}{4} + i\operatorname{sen} \frac{7\pi}{4}\right) &= 2\sqrt{2} - 2\sqrt{2}\,i && k = 1
+\end{aligned}
+$$
+
+**(c)** El módulo de $5 + 12i$:
+
+$$
+\begin{aligned}
+\left|5 + 12i\right| &= \sqrt{5^2 + 12^2} \\
+&= 13
+\end{aligned}
+$$
+
+Está en el cuadrante I, y su argumento es
+
+$$
+\begin{aligned}
+\theta &= \tan^{-1}\left(\frac{12}{5}\right) \\[6pt]
+&\approx 1.176
+\end{aligned}
+$$
+
+El módulo de cada solución:
+
+$$
+\begin{aligned}
+\sqrt[3]{13} &\approx 2.351
+\end{aligned}
+$$
+
+Los argumentos son $\varphi = \frac{\theta}{3} + \frac{2k\pi}{3}$. Cada solución es $\sqrt[3]{13}\left(\cos \varphi + i\operatorname{sen} \varphi\right)$; se
+redondea solo al final:
+
+- con $k = 0$, $\varphi \approx 0.3920$, y la solución es $2.173 + 0.8983i$;
+- con $k = 1$, $\varphi \approx 2.486$, y la solución es $-1.864 + 1.433i$;
+- con $k = 2$, $\varphi \approx 4.581$, y la solución es $-0.3085 - 2.331i$.
+
+**(d)** El número es la cuarta potencia de $2 + i$: el cuadrado de su cuadrado.
+
+$$
+\begin{aligned}
+\left(2 + i\right)^2 &= 4 + 4i + i^2 \\
+&= 3 + 4i
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\left(2 + i\right)^4 &= \left(3 + 4i\right)^2 \\
+&= -7 + 24i
+\end{aligned}
+$$
+
+De una raíz cuarta a la siguiente hay un cuarto de vuelta, y multiplicar por $i$ es ese giro:
+
+$$
+\begin{aligned}
+i\left(2 + i\right) &= -1 + 2i \\
+i\left(-1 + 2i\right) &= -2 - i \\
+i\left(-2 - i\right) &= 1 - 2i
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+En (a), dar solo $5$ y $-5$. Esas son las soluciones reales. En el plano complejo, un número distinto de $0$ tiene cuatro raíces cuartas: faltan las dos que
+están en el eje imaginario.
+:::
+
+#### Ejercicio 16 (Avanzado)
+
+La diseñadora del programa del [Ejercicio 12](#ejercicio-12-intermedio) quiere otro botón: en $6$ clics, la foto debe quedar cabeza abajo (girada $180^\circ$) y
+con la mitad de su tamaño: todas sus longitudes, a la mitad.
+
+**(a)** Escribe la ecuación del número $w$ por el que multiplica un clic.
+
+**(b)** Halla todas sus soluciones, en forma polar y en grados, con el argumento del número en $[0^\circ, 360^\circ)$. ¿Cuántas son? ¿Qué da el valor siguiente de
+$k$, y por qué? ¿Por qué es siempre igual el giro de cada una a la siguiente?
+
+**(c)** La foto debe girar en sentido contrario a las manecillas del reloj, y lo menos posible en cada clic. ¿Qué solución sirve? ¿Y si debe girar en el
+sentido de las manecillas? ¿Qué se vería con la solución de $k = 1$?
+
+::: {.solucion title="Pista para (c)"}
+¿Cuál de los seis argumentos está más cerca de una vuelta entera?
+:::
+
+::: {.solucion}
+**Respuesta:** (a) $w^6 = -\frac{1}{2}$. (b) Son seis, todas de módulo $\sqrt[6]{\frac{1}{2}} \approx 0.8909$, con argumentos $30^\circ$, $90^\circ$, $150^\circ$,
+$210^\circ$, $270^\circ$ y $330^\circ$; con $k = 6$ sale otra vez la primera. (c) La de $30^\circ$; en el sentido de las manecillas, la de $330^\circ$; con la de
+$k = 1$, la foto daría una vuelta y media.
+
+**(a)** Seis clics multiplican por $w^6$. Ese número tiene que girar media vuelta y dejar la mitad del tamaño: su módulo es $\frac{1}{2}$, y la media vuelta es un
+signo menos.
+
+$$
+\begin{aligned}
+-\frac{1}{2} &= \frac{1}{2}\left(\cos 180^\circ + i\operatorname{sen} 180^\circ\right)
+\end{aligned}
+$$
+
+**(b)** Se piden las raíces sextas de $-\frac{1}{2}$. El módulo de cada una:
+
+$$
+\begin{aligned}
+\sqrt[6]{\frac{1}{2}} &\approx 0.8909
+\end{aligned}
+$$
+
+Los argumentos:
+
+$$
+\begin{aligned}
+6\varphi &= 180^\circ + 360^\circ k \\
+\varphi &= 30^\circ + 60^\circ k && \text{se divide entre 6}
+\end{aligned}
+$$
+
+Las soluciones son, entonces:
+
+- con $k = 0$, $\sqrt[6]{\frac{1}{2}}\left(\cos 30^\circ + i\operatorname{sen} 30^\circ\right)$;
+- con $k = 1$, $\sqrt[6]{\frac{1}{2}}\left(\cos 90^\circ + i\operatorname{sen} 90^\circ\right)$;
+- con $k = 2$, $\sqrt[6]{\frac{1}{2}}\left(\cos 150^\circ + i\operatorname{sen} 150^\circ\right)$;
+- con $k = 3$, $\sqrt[6]{\frac{1}{2}}\left(\cos 210^\circ + i\operatorname{sen} 210^\circ\right)$;
+- con $k = 4$, $\sqrt[6]{\frac{1}{2}}\left(\cos 270^\circ + i\operatorname{sen} 270^\circ\right)$;
+- con $k = 5$, $\sqrt[6]{\frac{1}{2}}\left(\cos 330^\circ + i\operatorname{sen} 330^\circ\right)$.
+
+Son seis. Con $k = 6$ el argumento es $390^\circ$: el de la primera, una vuelta después, y por eso el mismo número.
+
+El giro es siempre igual porque la vuelta que se suma también se divide. Al dividir entre $6$, cada vuelta queda en seis partes iguales, y cada valor de $k$ suma una:
+
+$$
+\begin{aligned}
+\frac{360^\circ}{6} &= 60^\circ
+\end{aligned}
+$$
+
+**(c)** Las seis dejan la foto igual al final; lo que cambia es el camino.
+
+- Con $k = 0$, cada clic gira $30^\circ$, y los seis, $180^\circ$. Es el menor de los seis giros en sentido contrario a las manecillas: esta es la que sirve.
+- Con $k = 5$, el argumento $330^\circ$ lleva al mismo lugar que $-30^\circ$: un giro de $30^\circ$ en el sentido de las manecillas. Los seis clics giran
+  $-180^\circ$. Esta sirve para el segundo caso.
+- Con $k = 1$, cada clic gira $90^\circ$, y los seis, $540^\circ$: la foto da una vuelta y media antes de quedar cabeza abajo.
+:::
+
+::: {.error-comun}
+En (b), sacar la raíz sin mirar el signo y ponerlo delante:
+
+$$
+\begin{aligned}
+\left(-\sqrt[6]{\frac{1}{2}}\right)^6 &= -\frac{1}{2} && \text{Incorrecto: un exponente par quita el signo}
+\end{aligned}
+$$
+
+La sexta potencia de ese número es positiva:
+
+$$
+\begin{aligned}
+\left(-\sqrt[6]{\frac{1}{2}}\right)^6 &= \frac{1}{2}
+\end{aligned}
+$$
+:::
+
+## Juicio {#sec-juicio}
+
+Estos ejercicios reúnen las cuatro secciones: juzgar un trabajo terminado, un acertijo y unas afirmaciones, cada vez con una razón.
+
+#### Ejercicio 17 (Intermedio)
+
+¿Está bien cada trabajo? Si no lo está, di en qué paso falla y corrígelo.
+
+**(a)** Ana escribe $-6 + 6i$ en forma polar, en tres pasos:
+
+1. $\tan \theta = -1$.
+2. $\theta = \tan^{-1}\left(-1\right) = -\frac{\pi}{4}$.
+3. La forma polar es $6\sqrt{2}\left(\cos\left(-\frac{\pi}{4}\right) + i\operatorname{sen}\left(-\frac{\pi}{4}\right)\right)$.
+
+**(b)** Luis calcula una potencia: "$\left(1 + i\right)^6 = 1^6 + i^6 = 1 - 1 = 0$".
+
+**(c)** Marta resuelve $w^3 = 1000$ y dice que tiene una sola solución, $10$.
+
+**(d)** José escribe $5i$ en forma polar y da $5\left(\cos\left(-\frac{3\pi}{2}\right) + i\operatorname{sen}\left(-\frac{3\pi}{2}\right)\right)$.
+
+::: {.solucion}
+**Respuesta:** (a) No: falla en el segundo paso; es $6\sqrt{2}\left(\cos \frac{3\pi}{4} + i\operatorname{sen} \frac{3\pi}{4}\right)$. (b) No: falla en el primer paso; es
+$-8i$. (c) No: $10$ es una solución, y faltan $-5 + 5\sqrt{3}\,i$ y $-5 - 5\sqrt{3}\,i$. (d) Sí.
+
+**(a)** La tangente es $-1$, pero la inversa da un ángulo del cuadrante IV, y el punto $(-6, 6)$ está en el II. Lo que Ana escribió es el número opuesto:
+
+$$
+\begin{aligned}
+6\sqrt{2}\left(\cos\left(-\frac{\pi}{4}\right) + i\operatorname{sen}\left(-\frac{\pi}{4}\right)\right) &= 6 - 6i
+\end{aligned}
+$$
+
+Con ángulo de referencia $\frac{\pi}{4}$ en el cuadrante II:
+
+$$
+\begin{aligned}
+-6 + 6i &= 6\sqrt{2}\left(\cos \frac{3\pi}{4} + i\operatorname{sen} \frac{3\pi}{4}\right)
+\end{aligned}
+$$
+
+**(b)** La potencia de una suma no es la suma de las potencias. El número $1 + i$ tiene módulo $\sqrt{2}$ y argumento $\frac{\pi}{4}$:
+
+$$
+\begin{aligned}
+\left(1 + i\right)^6 &= \left(\sqrt{2}\right)^6\left(\cos\left(6 \cdot \frac{\pi}{4}\right) + i\operatorname{sen}\left(6 \cdot \frac{\pi}{4}\right)\right) && \text{De Moivre} \\[6pt]
+&= 8\left(\cos \frac{3\pi}{2} + i\operatorname{sen} \frac{3\pi}{2}\right) \\[6pt]
+&= -8i
+\end{aligned}
+$$
+
+**(c)** Un número distinto de $0$ tiene tres raíces cúbicas. Las de $1000$ tienen módulo $10$, y un tercio de vuelta entre una y la siguiente:
+
+$$
+\begin{aligned}
+10\left(\cos 0 + i\operatorname{sen} 0\right) &= 10 && k = 0 \\[6pt]
+10\left(\cos \frac{2\pi}{3} + i\operatorname{sen} \frac{2\pi}{3}\right) &= -5 + 5\sqrt{3}\,i && k = 1 \\[6pt]
+10\left(\cos \frac{4\pi}{3} + i\operatorname{sen} \frac{4\pi}{3}\right) &= -5 - 5\sqrt{3}\,i && k = 2
+\end{aligned}
+$$
+
+**(d)** El módulo es positivo, el ángulo es el mismo en las dos funciones y el signo es un más: es una forma polar, y da $5i$.
+
+$$
+\begin{aligned}
+5\left(\cos\left(-\frac{3\pi}{2}\right) + i\operatorname{sen}\left(-\frac{3\pi}{2}\right)\right) &= 5\left(\cos \frac{\pi}{2} + i\operatorname{sen} \frac{\pi}{2}\right) && \text{una vuelta más} \\[6pt]
+&= 5i
+\end{aligned}
+$$
+
+Un argumento negativo no es un error: es otro argumento del mismo número, con una vuelta menos. Elegir el de $[0, 2\pi)$ es un acuerdo de esta página.
+:::
+
+#### Ejercicio 18 (Avanzado)
+
+Un acertijo clásico. El mapa de una isla dice:
+
+> Camina del pozo a la palma A, gira $90^\circ$ a la derecha y camina la misma distancia: clava una estaca. Vuelve al pozo, camina a la palma B, gira $90^\circ$ a la
+> izquierda y camina la misma distancia: clava otra. El cofre está a mitad de camino entre las dos estacas.
+
+Pon la isla en el plano complejo, en metros, con el eje real hacia el este y el eje imaginario hacia el norte. La palma A está en $-20$; la palma B, en $20$; el
+pozo, en $10 + 30i$.
+
+![El mapa: el pozo, las dos palmas y las dos estacas.](assets/l27_exercises_ej18.svg){#fig-l27-ej18 width="100%" fig-alt="Un mapa en negro, sin números. Abajo, las palmas A, a la izquierda, y B, a la derecha. El pozo está arriba, entre las dos. Del pozo sale una línea discontinua hasta A, y de A, en ángulo recto, otra de igual largo hasta una estaca, arriba a la izquierda. Del pozo sale otra línea discontinua hasta B, y de B, en ángulo recto, otra de igual largo hasta la segunda estaca, a la derecha."}
+
+**(a)** Halla las dos estacas y el cofre.
+
+**(b)** El pozo se secó, y nadie sabe dónde estaba. Llámalo $z$: ¿dónde están las estacas, y dónde está el cofre?
+
+**(c)** Un marinero dice: "sin el pozo, el tesoro está perdido". ¿Tiene razón?
+
+**(d)** Otra copia del mapa dice "a la izquierda" en las dos palmas. ¿Tendría razón el marinero con esa copia?
+
+::: {.solucion title="Pista para (a)"}
+El camino de $z$ a la palma A es el número $-20 - z$. Un giro de $90^\circ$ es un producto.
+:::
+
+::: {.solucion}
+**Respuesta:** (a) Las estacas están en $-50 + 30i$ y $50 + 10i$; el cofre, en $20i$. (b) Las estacas están en $-20 + 20i + iz$ y $20 + 20i - iz$; el cofre, en
+$20i$. (c) No: el cofre no depende del pozo. (d) Sí: el cofre estaría en $-iz$, que cambia con el pozo.
+
+**(a)** El camino de un punto a otro es una resta: el de llegada menos el de salida. Girar $90^\circ$ a la izquierda es multiplicar por $i$; a la derecha, por $-i$.
+
+La primera estaca. El camino del pozo a A:
+
+$$
+\begin{aligned}
+-20 - \left(10 + 30i\right) &= -30 - 30i
+\end{aligned}
+$$
+
+Girado a la derecha:
+
+$$
+\begin{aligned}
+-i\left(-30 - 30i\right) &= -30 + 30i
+\end{aligned}
+$$
+
+Ese camino empieza en A:
+
+$$
+\begin{aligned}
+-20 + \left(-30 + 30i\right) &= -50 + 30i
+\end{aligned}
+$$
+
+La segunda. El camino del pozo a B, girado a la izquierda, y desde B:
+
+$$
+\begin{aligned}
+i\left(20 - \left(10 + 30i\right)\right) &= 30 + 10i \\
+20 + \left(30 + 10i\right) &= 50 + 10i
+\end{aligned}
+$$
+
+El cofre, a mitad de camino:
+
+$$
+\begin{aligned}
+\frac{\left(-50 + 30i\right) + \left(50 + 10i\right)}{2} &= 20i
+\end{aligned}
+$$
+
+**(b)** Los mismos pasos, con $z$ en el lugar del pozo. Las dos estacas:
+
+$$
+\begin{aligned}
+-20 - i\left(-20 - z\right) &= -20 + 20i + iz \\
+20 + i\left(20 - z\right) &= 20 + 20i - iz
+\end{aligned}
+$$
+
+Al sumarlas, $iz$ y $-iz$ se cancelan:
+
+$$
+\begin{aligned}
+\frac{\left(-20 + 20i + iz\right) + \left(20 + 20i - iz\right)}{2} &= 20i
+\end{aligned}
+$$
+
+**(c)** No tiene razón. El pozo mueve las dos estacas, pero no su punto medio. Empieza en cualquier punto, sigue el mapa, y cavarás en el mismo lugar: $20$ metros
+al norte del punto medio entre las palmas.
+
+**(d)** Con esa copia, el camino a A también se multiplica por $i$:
+
+$$
+\begin{aligned}
+\frac{\left(-20 + i\left(-20 - z\right)\right) + \left(20 + i\left(20 - z\right)\right)}{2} &= -iz
+\end{aligned}
+$$
+
+Ahora $z$ no se cancela: dos pozos distintos dan dos cofres distintos. Con esa copia, el marinero tendría razón.
+:::
+
+::: {.error-comun}
+En (a), multiplicar por $-i$ la palma en vez del camino. Lo que gira es el camino, que es una resta. Multiplicar $-20$ por $-i$ gira la palma alrededor del origen, y
+el mapa no pide eso.
+:::
+
+#### Ejercicio 19 (Intermedio)
+
+¿Verdadero o falso? Cada afirmación habla de todos los números distintos de $0$. Da la razón.
+
+1. $|z_1 + z_2| = |z_1| + |z_2|$.
+2. $|z_1z_2| = |z_1||z_2|$.
+3. Si $a \neq 0$ y $\tan \theta = \frac{b}{a}$, entonces $\theta$ es un argumento de $a + bi$.
+4. $-z$ es $z$ girado media vuelta.
+5. Un argumento de $z_1$ más uno de $z_2$ es un argumento de $z_1z_2$. Aquí no cites la regla del producto: multiplica los dos números en forma polar y di qué dos fórmulas de la L24 usas.
+6. Para todo $n \geq 2$, una de las raíces n-ésimas de un número es real.
+7. Si $|z| = 1$, todas las potencias $z^n$, con $n$ natural, están en la circunferencia unitaria.
+8. Para todo $n \geq 2$, si $w$ es una raíz n-ésima de $z$, también lo es $-w$.
+
+::: {.solucion}
+**Respuesta:** F, V, F, V, V, F, V, F.
+
+**1. Falsa.** Con $1$ e $i$, el módulo de la suma es $\left|1 + i\right| = \sqrt{2}$, y la suma de los módulos es $2$. Es verdadera para dos números reales
+positivos, y de ahí viene la confusión; no lo es para todos. Lo que siempre se cumple es $|z_1 + z_2| \leq |z_1| + |z_2|$: para ir del
+origen a $z_1 + z_2$ pasando por $z_1$ se recorren $|z_1|$ y $|z_2|$, y el camino recto, $|z_1 + z_2|$, no puede ser más largo.
+
+**2. Verdadera.** Es la regla del producto: los módulos se multiplican.
+
+**3. Falsa.** El número $-1 - i$ tiene $\frac{b}{a} = 1$, y $\tan \frac{\pi}{4} = 1$, pero $\frac{\pi}{4}$ no es un argumento suyo.
+
+El punto está en el cuadrante III, y uno de sus argumentos es $\frac{5\pi}{4}$. La tangente no basta; decide el cuadrante.
+
+**4. Verdadera.** $-z$ es $-1$ por $z$, y $-1$ tiene módulo $1$ y argumento $\pi$: gira media vuelta y no cambia la distancia.
+
+**5. Verdadera.** Al multiplicar $r_1\left(\cos \theta_1 + i\operatorname{sen} \theta_1\right)$ por $r_2\left(\cos \theta_2 + i\operatorname{sen} \theta_2\right)$, la parte
+real es $r_1r_2$ por el coseno de la suma de los dos argumentos, y la parte imaginaria, $r_1r_2$ por su seno. Lo dan dos fórmulas de la L24: la del coseno de
+una suma y la del seno de una suma. Los pasos están en la [sección 2 de la página de conceptos](l27_concept_forma_polar_complejos.qmd#c2-producto).
+
+**6. Falsa.** Las dos raíces cuadradas de $i$ son $\frac{\sqrt{2}}{2} + \frac{\sqrt{2}}{2}\,i$ y $-\frac{\sqrt{2}}{2} - \frac{\sqrt{2}}{2}\,i$: ninguna es real.
+
+**7. Verdadera.** El módulo de $z^n$ es $|z|^n = 1^n = 1$.
+
+**8. Falsa.** El cubo de $2$ es $8$, y el de $-2$ es $-8$: $2$ es una raíz cúbica de $8$, y $-2$ no. La afirmación es verdadera si $n$ es par, porque entonces
+$\left(-w\right)^n = w^n$, y falsa si $n$ es impar.
+:::
+
+## Casos especiales y errores comunes {#sec-casos}
+
+**El número $0$.** Su módulo es $0$ y no tiene argumento: el punto está en el origen, y ningún ángulo lo señala. Por eso no tiene una forma polar con un ángulo propio,
+y su única raíz n-ésima es $0$.
+
+Los cuatro errores que siguen se añaden a los cuatro de la lista de errores comunes de la página de conceptos.
+
+::: {.error-comun}
+**La $i$ debajo de la raíz.** Se pide $\left|2 - 3i\right|$:
+
+$$
+\begin{aligned}
+\left|2 - 3i\right| &= \sqrt{2^2 + \left(-3i\right)^2} && \text{Incorrecto: la parte imaginaria es } {-3} \text{, sin } i \\
+&= \sqrt{4 - 9}
+\end{aligned}
+$$
+
+El cateto vertical mide $3$:
+
+$$
+\begin{aligned}
+\left|2 - 3i\right| &= \sqrt{2^2 + \left(-3\right)^2} \\
+&= \sqrt{13}
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Las vueltas sin dividir.** Se piden las raíces cúbicas de $27\left(\cos \frac{3\pi}{4} + i\operatorname{sen} \frac{3\pi}{4}\right)$. El error es dividir el ángulo entre
+$3$, y las vueltas no:
+
+$$
+\begin{aligned}
+\varphi &= \frac{\pi}{4} + 2k\pi && \text{Incorrecto: da siempre la misma raíz}
+\end{aligned}
+$$
+
+La vuelta también se divide entre $3$:
+
+$$
+\begin{aligned}
+\varphi &= \frac{\pi}{4} + \frac{2k\pi}{3}
+\end{aligned}
+$$
+
+Con $k = 0$, $1$ y $2$, los argumentos son $\frac{\pi}{4}$, $\frac{11\pi}{12}$ y $\frac{19\pi}{12}$: tres raíces distintas.
+:::
+
+::: {.error-comun}
+**La calculadora en el modo equivocado.** Se pide $3\left(\cos 2 + i\operatorname{sen} 2\right)$ en la forma $a + bi$. El ángulo no lleva el signo de grado: está en
+radianes. Con la calculadora en grados, la pantalla da otro número:
+
+$$
+\begin{aligned}
+3\left(\cos 2 + i\operatorname{sen} 2\right) &\approx 2.998 + 0.1047i && \text{Incorrecto: la calculadora está en grados}
+\end{aligned}
+$$
+
+Un ángulo de $2$ radianes está en el cuadrante II, y la parte real tiene que ser negativa. En radianes:
+
+$$
+\begin{aligned}
+3\left(\cos 2 + i\operatorname{sen} 2\right) &\approx -1.248 + 2.728i
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**Los módulos sumados en una suma.** Se pide el módulo de la suma de $8$ y $15i$:
+
+$$
+\begin{aligned}
+\left|8 + 15i\right| &= 8 + 15 && \text{Incorrecto: los módulos no se suman} \\
+&= 23
+\end{aligned}
+$$
+
+Los dos números son los catetos, y el módulo de la suma, la hipotenusa:
+
+$$
+\begin{aligned}
+\left|8 + 15i\right| &= \sqrt{8^2 + 15^2} \\
+&= 17
+\end{aligned}
+$$
+:::

@@ -1,0 +1,815 @@
+---
+title: "Forma polar de números complejos"
+unit: "F"
+lesson: 27
+type: concept
+tags: [número complejo, plano complejo, módulo, argumento, forma polar, teorema de De Moivre, raíces n-ésimas]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Objetivos de aprendizaje
+
+Al terminar esta lección podrás:
+
+- **Representar** en el plano complejo (a) un número, y hallar su módulo; (b) un conjunto dado por una condición sobre el módulo. *(Aplicar)*
+- **Cambiar** la forma de un número: (a) de $a + bi$ a forma polar con valores exactos; (b) lo mismo con la calculadora; (c) de forma polar a $a + bi$. *(Aplicar)*
+- **Calcular** en forma polar (a) un producto; (b) un cociente; (c) una potencia, con el teorema de De Moivre; (d) una potencia con exponente negativo. *(Aplicar)*
+- **Hallar** (a) las $n$ raíces n-ésimas de un número; (b) las soluciones de una ecuación que las pide. *(Aplicar)*
+- **Explicar** (a) por qué los argumentos se suman en un producto y se restan en un cociente; (b) qué le hace a un punto del plano multiplicar por un número; (c) por qué hay $n$ raíces n-ésimas, igualmente espaciadas. *(Comprender)*
+- **Juzgar** (a) un trabajo terminado, y en qué paso falla; (b) una afirmación sobre números complejos; (c) cuál de las raíces sirve en una situación. *(Evaluar)*
+
+> **Dónde encaja:** La [L26](../u05_identidades/l26_concept_ecuaciones_trig.qmd) halló todos los ángulos que cumplen una ecuación. Ahora
+> un ángulo y una distancia describen un número, y con los dos se multiplica, se divide y se hallan raíces.
+
+> **Práctica:** [Ejercicios resueltos](l27_exercises_forma_polar_complejos.qmd)
+
+> **En clase y después.** La clase recorre Por qué importa y las secciones de la 1 a la 4. Lo
+> marcado **Para leer después** amplía la lección. Los errores comunes, la pregunta frecuente y los
+> ejercicios son para repasar.
+
+## Por qué importa {#por-que-importa}
+
+**La nave.** En un juego, una nave empieza a 50 píxeles del centro de la pantalla, a la derecha. Cada toque de una tecla la gira $30^\circ$ alrededor del centro, en sentido contrario a las manecillas del reloj, y multiplica por 1.2 su distancia al centro. Estos son sus primeros lugares:
+
+| Toques | Distancia al centro, en píxeles | Ángulo girado |
+|---|---|---|
+| 1 | 60 | $30^\circ$ |
+| 2 | 72 | $60^\circ$ |
+| 3 | 86.4 | $90^\circ$ |
+
+![La nave al inicio y después de uno, dos y tres toques.](assets/l27_nave.svg){#fig-l27-nave width="100%" fig-alt="Un punto negro, el centro, y cuatro puntos azules unidos a él por segmentos. El primero, el inicio, está a la derecha del centro. Los otros tres son los lugares después de 1, 2 y 3 toques. De cada segmento al siguiente hay un giro marcado de 30 grados, y cada segmento es más largo que el anterior. El tercer toque deja la nave directamente encima del centro."}
+
+Quien programa el juego tiene tres preguntas:
+
+- ¿Dónde está la nave después de 12 toques? Se quiere saber sin ir toque por toque.
+- ¿Qué tecla la devuelve al lugar anterior?
+- ¿Qué tecla le haría dar una vuelta, en sentido contrario a las manecillas, en 12 toques, y la dejaría exactamente al doble de la distancia?
+
+Una sola clase de números contesta las tres. Cada uno de esos números es un punto del plano, y al multiplicar gira puntos.
+
+## 1. El plano complejo y la forma polar
+
+[]{#c1-plano}**Un número, un punto.** Un número complejo $a + bi$ tiene dos partes, y dos números reales ubican un punto en el plano. Por eso el número $a + bi$ se dibuja como el punto $(a, b)$. Su **parte real**, $a$, se mide en el **eje real**, el horizontal. Su **parte imaginaria**, $b$, se mide en el **eje imaginario**, el vertical. La parte imaginaria es un número real: en $-1 + 2i$ es 2, no $2i$. Ese plano es el **plano complejo**.
+
+Dos números complejos son iguales si tienen la misma parte real y la misma parte imaginaria: son el mismo punto. De las operaciones se usa aquí lo siguiente:
+
+- $i^2 = -1$.
+- Para sumar o restar, parte con parte.
+- Para multiplicar, cada parte por cada parte, y después $i^2$ se cambia por $-1$.
+- El **conjugado** de $a + bi$ es $a - bi$. El producto de los dos es $a^2 + b^2$, un número real.
+
+Por ejemplo, $4 + i$ es el punto $(4, 1)$ y $-1 + 2i$ es el punto $(-1, 2)$. Su suma:
+
+$$
+\begin{aligned}
+\left(4 + i\right) + \left(-1 + 2i\right) &= 3 + 3i && \text{parte con parte}
+\end{aligned}
+$$
+
+Y su producto:
+
+$$
+\begin{aligned}
+\left(4 + i\right)\left(-1 + 2i\right) &= -4 + 8i - i + 2i^2 && \text{cada parte por cada parte} \\
+&= -6 + 7i && i^2 = -1
+\end{aligned}
+$$
+
+Un número real, como $-3$, está en el eje real: es el punto $(-3, 0)$. Un número con parte real 0, como $-2i$, está en el eje imaginario: es el punto $(0, -2)$.
+
+![Cinco números en el plano complejo. El punto rojo es la suma de $4 + i$ y $-1 + 2i$.](assets/l27_plano.svg){#fig-l27-plano width="100%" fig-alt="El plano complejo, con el eje real horizontal y el eje imaginario vertical. Cuatro puntos azules: 4 más i, a la derecha y arriba; menos 1 más 2i, a la izquierda y arriba; menos 3, en el eje real; y menos 2i, en el eje imaginario. Un punto rojo, 3 más 3i, es la suma de los dos primeros. El origen, esos dos puntos y la suma son los vértices de un paralelogramo; los lados que llegan a la suma están a trazos."}
+
+La suma se ve: el origen, los dos números y su suma son los vértices de un paralelogramo. El producto todavía no se ve. De eso trata la sección 2.
+
+### El módulo: qué tan lejos {#c1-modulo}
+
+El **módulo** de un número complejo es su distancia al origen. Se escribe $|a + bi|$, y es la $r$ que en la [L19](../u04_trig_angulos/l19_concept_funciones_trig_angulos.qmd#c1-definicion) acompañaba a un punto del lado terminal:
+
+$$
+|a + bi| = \sqrt{a^2 + b^2}
+$$
+
+Los módulos de los dos números de arriba:
+
+$$
+\begin{aligned}
+\left|4 + i\right| &= \sqrt{4^2 + 1^2} \\
+&= \sqrt{17} \\
+&\approx 4.123
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\left|-1 + 2i\right| &= \sqrt{\left(-1\right)^2 + 2^2} \\
+&= \sqrt{5} \\
+&\approx 2.236
+\end{aligned}
+$$
+
+En esta página, lo que sale de la calculadora lleva 4 cifras significativas.
+
+La $i$ no entra en la raíz. En el segundo número, $b$ es 2, una coordenada. En el triángulo rectángulo que se forma con el eje real, los catetos miden $|a|$ y $|b|$, y el módulo es la hipotenusa.
+
+**Un conjunto dado por el módulo.** La condición $|z| = 2$ pide los números a distancia 2 del origen: son la circunferencia de radio 2 con centro en el origen. En general, si $c > 0$, los números con $|z| = c$ forman la circunferencia de radio $c$ con centro en el origen. Con $|z| = 1$ es la [circunferencia unitaria](../u03_trig_numeros_reales/l11_concept_circulo_unitario.qmd#c1-ecuacion) (L11). La condición $|z| \leq 2$ pide los números a distancia 2 o menos: la misma circunferencia y todo lo que está dentro.
+
+Tres números, con sus módulos:
+
+| Número | Módulo | $\lvert z \rvert = 2$ | $\lvert z \rvert \leq 2$ |
+|---|---|---|---|
+| $1 - \sqrt{3}\,i$ | 2 | sí | sí |
+| $1 + i$ | $\sqrt{2}$ | no | sí |
+| $-1 + 2i$ | $\sqrt{5}$ | no | no |
+
+![A la izquierda, los números con $|z| = 2$; a la derecha, los números con $|z| \leq 2$.](assets/l27_modulo.svg){#fig-l27-modulo width="100%" fig-alt="Dos planos complejos. En el de la izquierda está dibujada la circunferencia de radio 2 con centro en el origen. En el de la derecha, la misma circunferencia con su interior sombreado. En los dos aparecen tres puntos: 1 menos raíz de 3 por i, sobre la circunferencia; 1 más i, dentro; y menos 1 más 2i, fuera."}
+
+El primer número está en la circunferencia, el segundo está dentro y el tercero está fuera. Por eso los dos primeros cumplen $|z| \leq 2$.
+
+### La forma polar {#c1-polar}
+
+Un punto distinto del origen se puede ubicar también con una distancia y una dirección. La distancia es el módulo, $r$. La dirección la da un **argumento** de $z$: un ángulo $\theta$ en posición normal cuyo lado terminal pasa por $z$. De la L19 salen las dos partes del número, $a = r\cos \theta$ y $b = r\operatorname{sen} \theta$. Con ellas, $a + bi$ se escribe así:
+
+::: {.callout-note title="Forma polar"}
+Con $r = |z|$ y $\theta$ un argumento de $z$:
+
+$$
+z = r\left(\cos \theta + i\operatorname{sen} \theta\right)
+$$
+
+El módulo va delante y es positivo, el ángulo es el mismo en las dos funciones y el signo entre ellas es $+$.
+:::
+
+Algunos libros la llaman *forma trigonométrica*. 
+
+El número 0 queda aparte: tiene módulo 0 y ningún argumento.
+
+**Un ejemplo: $-2 + 2\sqrt{3}\,i$.** Primero, el módulo:
+
+$$
+\begin{aligned}
+\sqrt{\left(-2\right)^2 + \left(2\sqrt{3}\right)^2} &= \sqrt{16} \\
+&= 4
+\end{aligned}
+$$
+
+Después, el argumento. La parte real es negativa y la imaginaria es positiva: el punto está en el cuadrante II. La tangente de su ángulo de referencia es $\frac{|b|}{|a|}$, el cociente de las dos coordenadas sin su signo:
+
+$$
+\begin{aligned}
+\frac{2\sqrt{3}}{2} &= \sqrt{3}
+\end{aligned}
+$$
+
+El ángulo de referencia es, entonces, $\frac{\pi}{3}$. En el cuadrante II se le resta a $\pi$:
+
+$$
+\begin{aligned}
+\pi - \frac{\pi}{3} &= \frac{2\pi}{3}
+\end{aligned}
+$$
+
+Con el módulo y el argumento, la forma polar:
+
+$$
+\begin{aligned}
+-2 + 2\sqrt{3}\,i &= 4\left(\cos \frac{2\pi}{3} + i\operatorname{sen} \frac{2\pi}{3}\right)
+\end{aligned}
+$$
+
+Se comprueba de vuelta, con los valores de la tabla:
+
+$$
+\begin{aligned}
+4\left(\cos \frac{2\pi}{3} + i\operatorname{sen} \frac{2\pi}{3}\right) &= 4\left(-\frac{1}{2} + \frac{\sqrt{3}}{2}\,i\right) && \text{coseno y seno} \\[12pt]
+&= -2 + 2\sqrt{3}\,i && \text{se multiplica por 4}
+\end{aligned}
+$$
+
+![El número $-2 + 2\sqrt{3}\,i$, con su módulo $r$ y su argumento $\theta$.](assets/l27_polar.svg){#fig-l27-polar width="100%" fig-alt="El plano complejo con un punto azul en el cuadrante II, menos 2 más 2 raíz de 3 por i. Un segmento azul, marcado r, lo une al origen. Un arco con flecha, marcado theta, va del eje real positivo a ese segmento. Dos líneas a trazos van del punto a los ejes: a menos 2 en el real y a 2 raíz de 3 por i en el imaginario."}
+
+**Un número, muchos argumentos.** Una vuelta más, o una menos, termina en el mismo lado. Por eso $\frac{8\pi}{3}$ y $-\frac{4\pi}{3}$ también son argumentos de este número. Son [ángulos coterminales](../u04_trig_angulos/l17_concept_medida_angular.qmd#c2-coterminal) (L17). Si $z \neq 0$ y $\theta$ es un argumento de $z$, todos sus argumentos son $\theta + 2k\pi$, con $k$ entero. En esta página, el argumento de una respuesta se da en la primera vuelta, $[0, 2\pi)$, o $[0^\circ, 360^\circ)$ si está en grados.
+
+### El cuadrante decide {#c1-argumento}
+
+Si $a$ y $b$ no son 0, un argumento se halla en dos pasos. La tangente inversa de $\frac{|b|}{|a|}$ da el [ángulo de referencia](../u04_trig_angulos/l19_concept_funciones_trig_angulos.qmd#c2-referencia) (L19). El cuadrante del punto dice cómo usarlo. La igualdad $\tan \theta = \frac{b}{a}$ es cierta, pero no basta: $z$ y $-z$ tienen el mismo cociente y están en lados opuestos del origen.
+
+**(1) Un número y su opuesto.** Estos son los cocientes de $-7 - 7i$ y de $7 + 7i$:
+
+$$
+\begin{aligned}
+\frac{-7}{-7} &= \frac{7}{7} \\[6pt]
+&= 1
+\end{aligned}
+$$
+
+La tangente inversa de 1 es $\frac{\pi}{4}$. Es un argumento de $7 + 7i$, que está en el cuadrante I. A $-7 - 7i$ le falta media vuelta: está en el cuadrante III, y allí el ángulo de referencia se suma a $\pi$.
+
+$$
+\begin{aligned}
+\pi + \frac{\pi}{4} &= \frac{5\pi}{4}
+\end{aligned}
+$$
+
+Con su módulo se completa la forma polar:
+
+$$
+\begin{aligned}
+\sqrt{\left(-7\right)^2 + \left(-7\right)^2} &= \sqrt{98} \\
+&= 7\sqrt{2}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+-7 - 7i &= 7\sqrt{2}\left(\cos \frac{5\pi}{4} + i\operatorname{sen} \frac{5\pi}{4}\right)
+\end{aligned}
+$$
+
+![Dos números con el mismo cociente $\frac{b}{a}$ y distinto argumento.](assets/l27_argumento.svg){#fig-l27-argumento width="100%" fig-alt="El plano complejo con una recta a trazos que pasa por el origen y por dos puntos. El punto azul, 7 más 7i, está en el cuadrante I, y un arco azul desde el eje real marca pi cuartos. El punto rojo, menos 7 menos 7i, está en el cuadrante III, y un arco rojo desde el eje real marca cinco pi cuartos."}
+
+Los dos puntos están en la misma recta, y el cociente $\frac{b}{a}$ es la pendiente de esa recta. La pendiente no dice de qué lado del origen está el punto.
+
+**(2) En un eje, se lee.** Un número en un eje no tiene ángulo de referencia, y no hace falta. El punto $-4$ está a la izquierda del origen, a media vuelta; $-4i$ está debajo, a tres cuartos de vuelta:
+
+$$
+\begin{aligned}
+-4 &= 4\left(\cos \pi + i\operatorname{sen} \pi\right) \\[6pt]
+-4i &= 4\left(\cos \frac{3\pi}{2} + i\operatorname{sen} \frac{3\pi}{2}\right)
+\end{aligned}
+$$
+
+El módulo de los dos es 4, positivo. El signo menos está en la dirección.
+
+**(3) Con la calculadora, en radianes.** El número $-3 + 2i$ está en el cuadrante II. Su módulo:
+
+$$
+\begin{aligned}
+\sqrt{\left(-3\right)^2 + 2^2} &= \sqrt{13}
+\end{aligned}
+$$
+
+Su argumento, con el ángulo de referencia:
+
+$$
+\begin{aligned}
+\pi - \tan^{-1}\left(\frac{2}{3}\right) &\approx 2.554
+\end{aligned}
+$$
+
+La forma polar queda así:
+
+$$
+\begin{aligned}
+-3 + 2i &\approx \sqrt{13}\left(\cos 2.554 + i\operatorname{sen} 2.554\right)
+\end{aligned}
+$$
+
+Si se escribe $\tan^{-1}\left(-\frac{2}{3}\right)$, la calculadora da $-0.5880$, un ángulo del cuadrante IV. El punto está en el II.
+
+::: {.callout-important title="Mira el punto antes de usar la inversa"}
+La tangente inversa da un ángulo entre $-\frac{\pi}{2}$ y $\frac{\pi}{2}$: nunca uno del cuadrante II ni del III. Dibuja el número y decide el cuadrante primero.
+:::
+
+### De vuelta a la forma a + bi {#c1-regreso}
+
+Este camino es más corto: se buscan el coseno y el seno del argumento, y cada uno se multiplica por $r$. La forma $a + bi$ se llama también *forma rectangular*. 
+
+Con un ángulo de la tabla, el resultado es exacto:
+
+$$
+\begin{aligned}
+6\left(\cos \frac{5\pi}{3} + i\operatorname{sen} \frac{5\pi}{3}\right) &= 6\left(\frac{1}{2} - \frac{\sqrt{3}}{2}\,i\right) && \text{cuadrante IV} \\[12pt]
+&= 3 - 3\sqrt{3}\,i && \text{se multiplica por 6}
+\end{aligned}
+$$
+
+Con otro ángulo se usa la calculadora. Aquí el ángulo es 2, sin signo de grados, y la calculadora va en radianes:
+
+$$
+\begin{aligned}
+5\left(\cos 2 + i\operatorname{sen} 2\right) &\approx -2.081 + 4.546i
+\end{aligned}
+$$
+
+## 2. Multiplicar y dividir
+
+[]{#c2-producto}**Los módulos se multiplican, los argumentos se suman.** En forma polar, multiplicar dos números pide una multiplicación y una suma. Para ver por qué, se multiplican primero dos números de módulo 1:
+
+$$
+\begin{aligned}
+&\left(\cos \theta_1 + i\operatorname{sen} \theta_1\right)\left(\cos \theta_2 + i\operatorname{sen} \theta_2\right) \\
+&= \left(\cos \theta_1 \cos \theta_2 - \operatorname{sen} \theta_1 \operatorname{sen} \theta_2\right) + i\left(\operatorname{sen} \theta_1 \cos \theta_2 + \cos \theta_1 \operatorname{sen} \theta_2\right) \\
+&= \cos\left(\theta_1 + \theta_2\right) + i\operatorname{sen}\left(\theta_1 + \theta_2\right)
+\end{aligned}
+$$
+
+En el primer paso se multiplica cada parte por cada parte. El producto de los dos senos lleva $i^2$, que es $-1$: por eso entra restando en la parte real. En el segundo paso se reconocen dos fórmulas de la L24: la parte real es el [coseno de una suma](../u05_identidades/l24_concept_adicion_sustraccion.qmd#c1-coseno), y la imaginaria, el [seno de una suma](../u05_identidades/l24_concept_adicion_sustraccion.qmd#c1-seno).
+
+Si los números tienen módulos $r_1$ y $r_2$, esos dos factores se multiplican delante.
+
+::: {.callout-note title="Producto en forma polar"}
+Se multiplican los módulos y se suman los argumentos:
+
+$$
+z_1z_2 = r_1r_2\left(\cos\left(\theta_1 + \theta_2\right) + i\operatorname{sen}\left(\theta_1 + \theta_2\right)\right)
+$$
+:::
+
+**Un ejemplo.** Estos son dos números, en sus dos formas:
+
+$$
+\begin{aligned}
+2 + 2\sqrt{3}\,i &= 4\left(\cos \frac{\pi}{3} + i\operatorname{sen} \frac{\pi}{3}\right) \\[12pt]
+3\sqrt{3} - 3i &= 6\left(\cos \frac{11\pi}{6} + i\operatorname{sen} \frac{11\pi}{6}\right)
+\end{aligned}
+$$
+
+Los argumentos se suman:
+
+$$
+\begin{aligned}
+\frac{\pi}{3} + \frac{11\pi}{6} &= \frac{13\pi}{6} \\[6pt]
+&= \frac{\pi}{6} + 2\pi && \text{sobra una vuelta}
+\end{aligned}
+$$
+
+Y los módulos se multiplican:
+
+$$
+\begin{aligned}
+4 \cdot 6\left(\cos \frac{13\pi}{6} + i\operatorname{sen} \frac{13\pi}{6}\right) &= 24\left(\cos \frac{\pi}{6} + i\operatorname{sen} \frac{\pi}{6}\right) && \text{una vuelta menos} \\[6pt]
+&= 12\sqrt{3} + 12i
+\end{aligned}
+$$
+
+Se comprueba en la forma $a + bi$, multiplicando las partes:
+
+$$
+\begin{aligned}
+\left(2 + 2\sqrt{3}\,i\right)\left(3\sqrt{3} - 3i\right) &= 6\sqrt{3} - 6i + 18i - 6\sqrt{3}\,i^2 \\
+&= 12\sqrt{3} + 12i && i^2 = -1
+\end{aligned}
+$$
+
+### Multiplicar es girar y alargar {#c2-giro}
+
+La regla del producto dice qué le pasa a un punto. Sea $w = s\left(\cos \beta + i\operatorname{sen} \beta\right)$, con $s > 0$, el número por el que se multiplica. Al argumento del punto se le suma $\beta$: el punto gira un ángulo $\beta$ alrededor del origen. Su módulo se multiplica por $s$: el punto se aleja si $s$ es mayor que 1, y se acerca si es menor. El origen no se mueve, porque 0 por cualquier número es 0.
+
+**(1) Multiplicar por $i$.** Su forma polar:
+
+$$
+\begin{aligned}
+i &= \cos \frac{\pi}{2} + i\operatorname{sen} \frac{\pi}{2}
+\end{aligned}
+$$
+
+El módulo es 1 y el argumento es un cuarto de vuelta. Multiplicar por $i$ gira un cuarto de vuelta y no cambia la distancia. Con el punto $4 + i$:
+
+$$
+\begin{aligned}
+i\left(4 + i\right) &= 4i + i^2 \\
+&= -1 + 4i && i^2 = -1
+\end{aligned}
+$$
+
+![El punto $4 + i$, antes y después de multiplicar por $i$.](assets/l27_giro.svg){#fig-l27-giro width="100%" fig-alt="El plano complejo con dos segmentos iguales desde el origen: uno azul hasta 4 más i, en el cuadrante I, y uno rojo hasta menos 1 más 4i, en el cuadrante II. Entre los dos está marcado un ángulo recto. Una flecha curva, con las palabras por i, va del punto azul al rojo."}
+
+Los dos segmentos miden lo mismo y forman un ángulo recto. Multiplicar dos veces por $i$ es girar media vuelta, es decir, cambiar $z$ por $-z$: eso dice $i^2 = -1$.
+
+**(2) La nave.** Su lugar es un punto del plano complejo, con el origen en el centro de la pantalla. Al inicio está en 50, sobre el eje real. Un toque gira $30^\circ$ y multiplica la distancia por 1.2, así que es multiplicar por este número:
+
+$$
+1.2\left(\cos 30^\circ + i\operatorname{sen} 30^\circ\right)
+$$
+
+Después de un toque:
+
+$$
+\begin{aligned}
+50 \cdot 1.2\left(\cos 30^\circ + i\operatorname{sen} 30^\circ\right) &= 60\left(\cos 30^\circ + i\operatorname{sen} 30^\circ\right) \\
+&= 30\sqrt{3} + 30i \\
+&\approx 51.96 + 30i
+\end{aligned}
+$$
+
+Después del segundo:
+
+$$
+\begin{aligned}
+&60 \cdot 1.2\left(\cos\left(30^\circ + 30^\circ\right) + i\operatorname{sen}\left(30^\circ + 30^\circ\right)\right) \\
+&= 72\left(\cos 60^\circ + i\operatorname{sen} 60^\circ\right) \\
+&= 36 + 36\sqrt{3}\,i \\
+&\approx 36 + 62.35i
+\end{aligned}
+$$
+
+La nave está 36 píxeles a la derecha del centro y unos 62.35 por encima. La distancia y el ángulo son los de la tabla del principio: 72 píxeles y $60^\circ$.
+
+### Dividir es deshacer {#c2-cociente}
+
+Dividir entre $z_2$ pregunta qué número, multiplicado por $z_2$, da $z_1$. Multiplicar por $z_2$ multiplicó el módulo por $r_2$ y sumó $\theta_2$ al argumento. Para deshacerlo, se divide entre $r_2$ y se resta $\theta_2$.
+
+::: {.callout-note title="Cociente en forma polar"}
+Si $z_2 \neq 0$, se dividen los módulos y se restan los argumentos, en el mismo orden:
+
+$$
+\frac{z_1}{z_2} = \frac{r_1}{r_2}\left(\cos\left(\theta_1 - \theta_2\right) + i\operatorname{sen}\left(\theta_1 - \theta_2\right)\right)
+$$
+:::
+
+La prueba es multiplicar. El número de la derecha, por $z_2$, tiene módulo $\frac{r_1}{r_2} \cdot r_2 = r_1$ y argumento $\left(\theta_1 - \theta_2\right) + \theta_2 = \theta_1$: es $z_1$. El [Ejercicio 9 de la página de ejercicios](l27_exercises_forma_polar_complejos.qmd#ejercicio-9-avanzado) llega a la regla por otro camino, con el conjugado.
+
+**Un ejemplo,** con los dos números de antes: $2 + 2\sqrt{3}\,i$ entre $3\sqrt{3} - 3i$. Los argumentos se restan:
+
+$$
+\begin{aligned}
+\frac{\pi}{3} - \frac{11\pi}{6} &= -\frac{3\pi}{2} \\[6pt]
+&= \frac{\pi}{2} - 2\pi && \text{falta una vuelta}
+\end{aligned}
+$$
+
+Con una vuelta más, el argumento es $\frac{\pi}{2}$. Los módulos se dividen:
+
+$$
+\begin{aligned}
+\frac{2 + 2\sqrt{3}\,i}{3\sqrt{3} - 3i} &= \frac{4}{6}\left(\cos \frac{\pi}{2} + i\operatorname{sen} \frac{\pi}{2}\right) \\[12pt]
+&= \frac{2}{3}i
+\end{aligned}
+$$
+
+La primera comprobación es multiplicar por el divisor:
+
+$$
+\begin{aligned}
+\frac{2}{3}i\left(3\sqrt{3} - 3i\right) &= 2\sqrt{3}\,i - 2i^2 \\[6pt]
+&= 2 + 2\sqrt{3}\,i && i^2 = -1
+\end{aligned}
+$$
+
+La segunda es hacer la división en la forma $a + bi$, con el conjugado del divisor:
+
+$$
+\begin{aligned}
+\frac{2 + 2\sqrt{3}\,i}{3\sqrt{3} - 3i} &= \frac{\left(2 + 2\sqrt{3}\,i\right)\left(3\sqrt{3} + 3i\right)}{\left(3\sqrt{3} - 3i\right)\left(3\sqrt{3} + 3i\right)} && \text{por el conjugado} \\[12pt]
+&= \frac{6\sqrt{3} + 6i + 18i + 6\sqrt{3}\,i^2}{27 + 9} && \text{se distribuye} \\[12pt]
+&= \frac{24i}{36} && i^2 = -1 \\[6pt]
+&= \frac{2}{3}i
+\end{aligned}
+$$
+
+**La tecla que devuelve la nave.** Un toque multiplica por $1.2\left(\cos 30^\circ + i\operatorname{sen} 30^\circ\right)$. Lo deshace multiplicar por 1 dividido entre ese número. El 1 tiene módulo 1 y argumento $0^\circ$:
+
+$$
+\begin{aligned}
+\frac{1}{1.2\left(\cos 30^\circ + i\operatorname{sen} 30^\circ\right)} &= \frac{5}{6}\left(\cos\left(-30^\circ\right) + i\operatorname{sen}\left(-30^\circ\right)\right) \\[6pt]
+&= \frac{5}{6}\left(\cos 330^\circ + i\operatorname{sen} 330^\circ\right) && \text{una vuelta más}
+\end{aligned}
+$$
+
+La tecla gira $30^\circ$ en el sentido de las manecillas y divide la distancia entre 1.2, que es multiplicarla por $\frac{5}{6}$. En la primera vuelta, $-30^\circ$ es $330^\circ$. Queda contestada la segunda pregunta.
+
+## 3. Potencias
+
+[]{#c3-moivre}**El teorema de De Moivre.** Una potencia es un producto repetido, y la regla del producto dice qué hace cada factor. En $z^2 = z \cdot z$ el módulo es $r^2$ y el argumento es $2\theta$. Con un factor más, $z^3$ tiene módulo $r^3$ y argumento $3\theta$. Cada factor multiplica por $r$ una vez más y suma $\theta$ una vez más.
+
+::: {.callout-note title="Teorema de De Moivre"}
+Si $z = r\left(\cos \theta + i\operatorname{sen} \theta\right)$ y $n$ es natural:
+
+$$
+z^n = r^n\left(\cos n\theta + i\operatorname{sen} n\theta\right)
+$$
+:::
+
+**Un ejemplo: $\left(-1 + i\right)^6$.** Primero, la base en forma polar:
+
+$$
+\begin{aligned}
+-1 + i &= \sqrt{2}\left(\cos \frac{3\pi}{4} + i\operatorname{sen} \frac{3\pi}{4}\right)
+\end{aligned}
+$$
+
+Después, la potencia:
+
+$$
+\begin{aligned}
+\left(-1 + i\right)^6 &= \left(\sqrt{2}\right)^6\left(\cos\left(6 \cdot \frac{3\pi}{4}\right) + i\operatorname{sen}\left(6 \cdot \frac{3\pi}{4}\right)\right) && \text{De Moivre} \\[12pt]
+&= 8\left(\cos \frac{9\pi}{2} + i\operatorname{sen} \frac{9\pi}{2}\right) \\[6pt]
+&= 8\left(\cos \frac{\pi}{2} + i\operatorname{sen} \frac{\pi}{2}\right) && \text{dos vueltas menos} \\[6pt]
+&= 8i
+\end{aligned}
+$$
+
+El ángulo $\frac{9\pi}{2}$ es $\frac{\pi}{2} + 4\pi$: tiene dos vueltas de más, y se quitan.
+
+Se comprueba sin forma polar. El cuadrado de la base:
+
+$$
+\begin{aligned}
+\left(-1 + i\right)^2 &= 1 - 2i + i^2 \\
+&= -2i && i^2 = -1
+\end{aligned}
+$$
+
+La sexta potencia es el cubo de ese cuadrado:
+
+$$
+\begin{aligned}
+\left(-1 + i\right)^6 &= \left(-2i\right)^3 \\
+&= -8i^3 \\
+&= 8i && i^3 = -i
+\end{aligned}
+$$
+
+También serviría el [teorema del binomio](../u02_sucesiones_series/l10_concept_teorema_binomio.qmd#c3-teorema) (L10), con siete términos que después hay que juntar.
+
+### Un exponente negativo {#c3-negativo}
+
+Si $z \neq 0$, el teorema vale para todo exponente entero. Con $n = 0$ los dos lados son 1. Para un exponente negativo se empieza por $\dfrac{1}{z}$, que es un cociente. Arriba está $1 = \cos 0 + i\operatorname{sen} 0$, de módulo 1 y argumento 0.
+
+Entonces $\dfrac{1}{z}$ tiene módulo $\dfrac{1}{r}$ y argumento $-\theta$. Sus potencias son las potencias de $z$ con exponente negativo, y se hallan con el teorema, aplicado a $\dfrac{1}{z}$ con $n$ natural:
+
+$$
+\begin{aligned}
+z^{-n} &= \left(\frac{1}{z}\right)^n \\[6pt]
+z^{-n} &= r^{-n}\left(\cos\left(-n\theta\right) + i\operatorname{sen}\left(-n\theta\right)\right) && \text{De Moivre}
+\end{aligned}
+$$
+
+**Un ejemplo: $\left(\sqrt{3} + i\right)^{-3}$.** La base en forma polar:
+
+$$
+\begin{aligned}
+\sqrt{3} + i &= 2\left(\cos \frac{\pi}{6} + i\operatorname{sen} \frac{\pi}{6}\right)
+\end{aligned}
+$$
+
+El argumento se multiplica por $-3$, y queda $-\frac{\pi}{2}$:
+
+$$
+\begin{aligned}
+\left(\sqrt{3} + i\right)^{-3} &= 2^{-3}\left(\cos\left(-\frac{\pi}{2}\right) + i\operatorname{sen}\left(-\frac{\pi}{2}\right)\right) && \text{De Moivre} \\[6pt]
+&= -\frac{1}{8}i
+\end{aligned}
+$$
+
+Se comprueba con la potencia positiva. El cubo de $\sqrt{3} + i$ tiene módulo $2^3$ y argumento $\frac{\pi}{2}$: es $8i$. Por la potencia de exponente $-3$ tiene que dar 1:
+
+$$
+\begin{aligned}
+8i \cdot \left(-\frac{1}{8}i\right) &= -i^2 \\[6pt]
+&= 1
+\end{aligned}
+$$
+
+### Doce toques, una potencia {#c3-nave}
+
+Un toque de la tecla es un producto. Doce toques son doce productos por el mismo número: la nave se multiplica por su potencia 12. El argumento es $12 \cdot 30^\circ = 360^\circ$:
+
+$$
+\begin{aligned}
+\left(1.2\right)^{12}\left(\cos 360^\circ + i\operatorname{sen} 360^\circ\right) &= \left(1.2\right)^{12} && \text{una vuelta} \\
+&\approx 8.916
+\end{aligned}
+$$
+
+En los doce toques la nave gira $360^\circ$, una vuelta completa, y queda otra vez sobre el eje real. Su distancia se multiplica por 8.916, aproximadamente. Empezó a 50 píxeles, así que termina a unos 445.8 píxeles del centro, a la derecha. Ese número sale de la potencia sin redondear. Queda contestada la primera pregunta.
+
+![Los trece lugares de la nave, del inicio a los doce toques.](assets/l27_espiral.svg){#fig-l27-espiral width="100%" fig-alt="El plano complejo con trece puntos azules unidos en orden por segmentos. Forman una espiral que se abre en sentido contrario a las manecillas del reloj. Empieza en 50, en el eje real, da una vuelta alrededor del origen y termina otra vez en el eje real, en 445.8."}
+
+Los ángulos crecen por igual, $30^\circ$ cada vez. Las distancias no: cada una es la anterior por 1.2, y por eso la espiral se abre cada vez más.
+
+## 4. Raíces n-ésimas
+
+[]{#c4-raices}**Tres raíces cúbicas.** Una **raíz n-ésima** de $z$ es un número $w$ con $w^n = z$. Con $n = 3$ es una raíz cúbica. Para hallarla se lee el teorema de De Moivre al revés. Si $w$ tiene módulo $R$ y argumento $\varphi$, su cubo tiene módulo $R^3$ y argumento $3\varphi$. Ese cubo tiene que ser $z$. Dos números distintos de 0 son iguales cuando tienen el mismo módulo y sus argumentos difieren en vueltas completas, y solo entonces.
+
+**Las raíces cúbicas de $64i$.** Su forma polar:
+
+$$
+\begin{aligned}
+64i &= 64\left(\cos \frac{\pi}{2} + i\operatorname{sen} \frac{\pi}{2}\right)
+\end{aligned}
+$$
+
+El módulo de la raíz cumple $R^3 = 64$. Es un número positivo, así que $R = 4$. El argumento cumple, con $k$ entero:
+
+$$
+\begin{aligned}
+3\varphi &= \frac{\pi}{2} + 2k\pi && \text{iguales, salvo vueltas} \\[6pt]
+\varphi &= \frac{\pi}{6} + \frac{2k\pi}{3} && \text{se divide todo entre 3}
+\end{aligned}
+$$
+
+Las vueltas también se dividen, como en las [ecuaciones con un múltiplo del ángulo](../u05_identidades/l26_concept_ecuaciones_trig.qmd#c4-multiplo) (L26). De ahí salen varias raíces y no una sola:
+
+$$
+\begin{aligned}
+4\left(\cos \frac{\pi}{6} + i\operatorname{sen} \frac{\pi}{6}\right) &= 2\sqrt{3} + 2i && k = 0 \\[6pt]
+4\left(\cos \frac{5\pi}{6} + i\operatorname{sen} \frac{5\pi}{6}\right) &= -2\sqrt{3} + 2i && k = 1 \\[6pt]
+4\left(\cos \frac{3\pi}{2} + i\operatorname{sen} \frac{3\pi}{2}\right) &= -4i && k = 2
+\end{aligned}
+$$
+
+Con $k = 3$ el argumento es $\frac{13\pi}{6}$: es la primera raíz otra vez, una vuelta después. Hay tres raíces cúbicas. La tercera se comprueba en una línea:
+
+$$
+\begin{aligned}
+\left(-4i\right)^3 &= -64i^3 \\
+&= 64i && i^3 = -i
+\end{aligned}
+$$
+
+![Las tres raíces cúbicas de $64i$, con sus argumentos.](assets/l27_raices.svg){#fig-l27-raices width="100%" fig-alt="El plano complejo con la circunferencia de radio 4 y tres puntos rojos sobre ella: 2 raíz de 3 más 2i, menos 2 raíz de 3 más 2i, y menos 4i. Los tres están unidos en un triángulo de lados iguales. Tres arcos desde el eje real marcan sus ángulos: pi sextos, cinco pi sextos y tres pi medios."}
+
+Las tres tienen el mismo módulo, 4, y están en la misma circunferencia. De cada una a la siguiente hay un tercio de vuelta.
+
+### Las n raíces, en un polígono {#c4-poligono}
+
+Nada en el cálculo depende de que sean tres.
+
+::: {.callout-note title="Las raíces n-ésimas"}
+Si $z = r\left(\cos \theta + i\operatorname{sen} \theta\right)$ y $z \neq 0$, sus raíces n-ésimas son $n$:
+
+$$
+w_k = \sqrt[n]{r}\left(\cos \frac{\theta + 2k\pi}{n} + i\operatorname{sen} \frac{\theta + 2k\pi}{n}\right)
+$$
+
+con $k = 0, 1, \ldots, n - 1$.
+:::
+
+De un valor de $k$ al siguiente, el argumento crece $\frac{2\pi}{n}$. Después de $n$ giros como ese se completa una vuelta, y $k = n$ da otra vez la primera raíz. Por eso hay $n$ raíces y no más. Todas tienen módulo $\sqrt[n]{r}$: están en una circunferencia con centro en el origen, a giros iguales. Si $n \geq 3$, son los vértices de un polígono regular.
+
+**Las raíces cuartas de $-8 + 8\sqrt{3}\,i$.** Su forma polar:
+
+$$
+\begin{aligned}
+-8 + 8\sqrt{3}\,i &= 16\left(\cos \frac{2\pi}{3} + i\operatorname{sen} \frac{2\pi}{3}\right)
+\end{aligned}
+$$
+
+El módulo de las raíces es $\sqrt[4]{16} = 2$. El primer argumento es $\frac{2\pi}{3}$ dividido entre 4, que es $\frac{\pi}{6}$, y el giro de una raíz a la siguiente es $\frac{2\pi}{4} = \frac{\pi}{2}$:
+
+$$
+\begin{aligned}
+2\left(\cos \frac{\pi}{6} + i\operatorname{sen} \frac{\pi}{6}\right) &= \sqrt{3} + i && k = 0 \\[6pt]
+2\left(\cos \frac{2\pi}{3} + i\operatorname{sen} \frac{2\pi}{3}\right) &= -1 + \sqrt{3}\,i && k = 1 \\[6pt]
+2\left(\cos \frac{7\pi}{6} + i\operatorname{sen} \frac{7\pi}{6}\right) &= -\sqrt{3} - i && k = 2 \\[6pt]
+2\left(\cos \frac{5\pi}{3} + i\operatorname{sen} \frac{5\pi}{3}\right) &= 1 - \sqrt{3}\,i && k = 3
+\end{aligned}
+$$
+
+![Las cuatro raíces cuartas de $-8 + 8\sqrt{3}\,i$.](assets/l27_cuadrado.svg){#fig-l27-cuadrado width="100%" fig-alt="El plano complejo con la circunferencia de radio 2 y cuatro puntos rojos sobre ella: raíz de 3 más i, menos 1 más raíz de 3 por i, menos raíz de 3 menos i, y 1 menos raíz de 3 por i. Están unidos en orden y forman un cuadrado girado."}
+
+Las cuatro raíces forman un cuadrado. El giro de $\frac{\pi}{2}$ es multiplicar por $i$, y con eso la primera raíz da la segunda:
+
+$$
+\begin{aligned}
+i\left(\sqrt{3} + i\right) &= \sqrt{3}\,i + i^2 \\
+&= -1 + \sqrt{3}\,i && i^2 = -1
+\end{aligned}
+$$
+
+Una raíz y el giro dan todas las demás.
+
+### La tecla que da una vuelta exacta {#c4-nave}
+
+Queda la tercera pregunta. Se busca una tecla nueva, un número $w$. En 12 toques la nave tiene que dar una vuelta en sentido contrario a las manecillas, y su distancia tiene que multiplicarse por 2. Termina, entonces, a la derecha del centro. Doce toques multiplican por $w^{12}$, y la ecuación es $w^{12} = 2$. Esa ecuación dice dónde termina la nave, pero no por qué camino.
+
+Las soluciones son las raíces n-ésimas de 2, con $n = 12$. El argumento de 2 es $0^\circ$. En grados, la fórmula lleva $360^\circ k$ en lugar de $2k\pi$. El módulo de todas:
+
+$$
+\begin{aligned}
+\sqrt[12]{2} &\approx 1.059
+\end{aligned}
+$$
+
+El argumento, $\varphi = 30^\circ k$, con $k$ de 0 a 11. Son doce teclas, y con cualquiera de ellas la nave termina a 100 píxeles del centro, a la derecha. Lo que cambia es el camino:
+
+| $k$ | Giro de un toque | Vueltas en 12 toques |
+|---|---|---|
+| 0 | $0^\circ$ | 0 |
+| 1 | $30^\circ$ | 1 |
+| 2 | $60^\circ$ | 2 |
+
+Con $k = 0$ la nave se aleja en línea recta. La tecla pedida, la de una vuelta en sentido contrario a las manecillas, es la de $k = 1$:
+
+$$
+w = \sqrt[12]{2}\left(\cos 30^\circ + i\operatorname{sen} 30^\circ\right)
+$$
+
+Gira $30^\circ$, como la tecla del principio, y alarga menos.
+
+![Doce toques con la tecla de $k = 1$ y con la de $k = 2$.](assets/l27_vueltas.svg){#fig-l27-vueltas width="100%" fig-alt="Dos planos complejos a la misma escala, cada uno con trece puntos unidos en orden. Los dos caminos empiezan en 50 y terminan en 100, en el eje real. A la izquierda, con k igual a 1, el camino azul da una vuelta alrededor del origen. A la derecha, con k igual a 2, el camino rojo da dos."}
+
+Los dos caminos empiezan y terminan en los mismos puntos.
+
+La última tecla es la de $k = 11$. Su argumento es $330^\circ$, que es el mismo giro que $-30^\circ$: un toque lleva la nave $30^\circ$ en el sentido de las manecillas. En 12 toques también da una vuelta, pero al revés. Cumple la ecuación, y no es la tecla que se pidió.
+
+## Para leer después {#leer-despues}
+
+**Las fórmulas del doble, en una potencia.** El cuadrado de un número de módulo 1 se puede hallar de dos maneras: con De Moivre y multiplicando. La primera línea es De Moivre, y de ahí en adelante se multiplica:
+
+$$
+\begin{aligned}
+\cos 2\theta + i\operatorname{sen} 2\theta &= \left(\cos \theta + i\operatorname{sen} \theta\right)^2 \\
+&= \cos^2 \theta + 2i\operatorname{sen} \theta \cos \theta + i^2\operatorname{sen}^2 \theta \\
+&= \left(\cos^2 \theta - \operatorname{sen}^2 \theta\right) + i\left(2\operatorname{sen} \theta \cos \theta\right)
+\end{aligned}
+$$
+
+Dos números iguales tienen la misma parte real y la misma parte imaginaria. De una sola igualdad salen dos:
+
+$$
+\begin{aligned}
+\cos 2\theta &= \cos^2 \theta - \operatorname{sen}^2 \theta && \text{parte real} \\
+\operatorname{sen} 2\theta &= 2\operatorname{sen} \theta \cos \theta && \text{parte imaginaria}
+\end{aligned}
+$$
+
+Son el [coseno del doble](../u05_identidades/l25_concept_angulo_doble_mitad.qmd#c1-coseno) y el [seno del doble](../u05_identidades/l25_concept_angulo_doble_mitad.qmd#c1-seno) de la L25, las dos a la vez. Con el cubo salen las del triple: es el [Ejercicio 13 de la página de ejercicios](l27_exercises_forma_polar_complejos.qmd#ejercicio-13-avanzado).
+
+## Errores comunes {#errores-comunes}
+
+1. **Tomar el argumento de $\tan \theta = \frac{b}{a}$ sin mirar el punto.** En $-\sqrt{3} - 3i$ el cociente es $\sqrt{3}$, y es un error responder $\frac{\pi}{3}$. El punto está en el cuadrante III. El argumento es $\frac{4\pi}{3}$, y la forma polar, $2\sqrt{3}\left(\cos \frac{4\pi}{3} + i\operatorname{sen} \frac{4\pi}{3}\right)$.
+
+2. **Dar el exponente a cada parte.** Es un error escribir $1 + 4i^2$ en lugar de $\left(1 + 2i\right)^2$: falta el término del medio. Lo correcto es $\left(1 + 2i\right)^2 = 1 + 4i + 4i^2 = -3 + 4i$.
+
+3. **Dar solo la raíz real.** En $w^3 = 8$ es un error responder solo 2. Son tres soluciones:
+
+   $$
+   \begin{aligned}
+   2\left(\cos 0 + i\operatorname{sen} 0\right) &= 2 && k = 0 \\[6pt]
+   2\left(\cos \frac{2\pi}{3} + i\operatorname{sen} \frac{2\pi}{3}\right) &= -1 + \sqrt{3}\,i && k = 1 \\[6pt]
+   2\left(\cos \frac{4\pi}{3} + i\operatorname{sen} \frac{4\pi}{3}\right) &= -1 - \sqrt{3}\,i && k = 2
+   \end{aligned}
+   $$
+
+4. **Multiplicar los argumentos.** Los factores son $7\left(\cos \frac{\pi}{4} + i\operatorname{sen} \frac{\pi}{4}\right)$ y $2\left(\cos \frac{\pi}{6} + i\operatorname{sen} \frac{\pi}{6}\right)$. Es un error tomar como argumento del producto $\frac{\pi}{4} \cdot \frac{\pi}{6} = \frac{\pi^2}{24}$. Los argumentos se suman: $\frac{\pi}{4} + \frac{\pi}{6} = \frac{5\pi}{12}$. El producto es $14\left(\cos \frac{5\pi}{12} + i\operatorname{sen} \frac{5\pi}{12}\right)$.
+
+## Pregunta frecuente {#pregunta-frecuente}
+
+**¿Cuál de las dos formas uso?** La que haga corta la operación.
+
+- **Para sumar o restar,** la forma $a + bi$: parte con parte.
+- **Para un producto o un cociente,** sirven las dos.
+- **Para una potencia alta, o para hallar todas las raíces,** la forma polar suele ser más corta.
+
+En forma polar no hay una regla corta para la suma. Los módulos, en particular, no se suman. Con los dos primeros números de esta página, $4 + i$ y $-1 + 2i$, el módulo de la suma es este:
+
+$$
+\begin{aligned}
+\left|3 + 3i\right| &= 3\sqrt{2} \\
+&\approx 4.243
+\end{aligned}
+$$
+
+Y la suma de los módulos es mayor:
+
+$$
+\begin{aligned}
+\sqrt{17} + \sqrt{5} &\approx 6.359
+\end{aligned}
+$$
+
+El origen, $4 + i$ y la suma $3 + 3i$ forman un triángulo. El lado de $4 + i$ a la suma mide $\sqrt{5}$, como el segmento del origen a $-1 + 2i$: son lados opuestos del paralelogramo. Y dos lados de un triángulo suman más que el tercero.
+
+## Ejercicios
+
+- En la [página de ejercicios](l27_exercises_forma_polar_complejos.qmd):
+    - [El plano y la forma polar](l27_exercises_forma_polar_complejos.qmd#sec-polar) (Ejercicios 1 a 5): puntos y módulos, las dos formas, los ejes, la calculadora y conjuntos.
+    - [Multiplicar y dividir](l27_exercises_forma_polar_complejos.qmd#sec-productos) (Ejercicios 6 a 9): productos, cocientes, giros y por qué se restan los argumentos.
+    - [Potencias](l27_exercises_forma_polar_complejos.qmd#sec-potencias) (Ejercicios 10 a 13): De Moivre, exponentes negativos y muy grandes, una foto que gira y el triple del ángulo.
+    - [Raíces n-ésimas](l27_exercises_forma_polar_complejos.qmd#sec-raices) (Ejercicios 14 a 16): todas las raíces, ecuaciones con potencias y una situación.
+    - [Juicio](l27_exercises_forma_polar_complejos.qmd#sec-juicio) (Ejercicios 17 a 19): trabajos terminados, un tesoro y ocho afirmaciones.
+    - [Casos especiales y errores comunes](l27_exercises_forma_polar_complejos.qmd#sec-casos).
+- **Ejercicios del texto:** sección 8.3, impares 1-95.
+
+## Resumen
+
+En todas las filas, $r$ es el módulo y $\theta$ un argumento de un número distinto de 0.
+
+| Qué quieres | Qué haces | Cuidado |
+|---|---|---|
+| pasar a forma polar | módulo $\sqrt{a^2 + b^2}$; argumento, con el ángulo de referencia y el cuadrante | $\tan \theta = \frac{b}{a}$ no basta |
+| volver a $a + bi$ | los valores del coseno y del seno, por $r$ | el modo de la calculadora |
+| multiplicar | $r_1r_2$ y $\theta_1 + \theta_2$ | los argumentos no se multiplican |
+| dividir | $\frac{r_1}{r_2}$ y $\theta_1 - \theta_2$ | en el mismo orden |
+| una potencia | $r^n$ y $n\theta$ | quita las vueltas |
+| las raíces n-ésimas | $\sqrt[n]{r}$ y $\frac{\theta + 2k\pi}{n}$, con $k$ de 0 a $n - 1$ | son $n$, no una |
+| sumar o restar | en forma $a + bi$, parte con parte | los módulos no se suman |
+
+## Ideas clave
+
+- Un número complejo $a + bi$ es el punto $(a, b)$, y su módulo $r = \sqrt{a^2 + b^2}$ es su distancia al origen. Si el número no es 0, su argumento $\theta$ es un ángulo en posición normal cuyo lado terminal pasa por el punto. La tangente inversa de $\frac{b}{a}$ no basta para hallar $\theta$: mira en qué cuadrante está el punto.
+
+- En forma polar, para multiplicar se multiplican los módulos y se suman los argumentos; para dividir entre un número distinto de 0, se dividen los módulos y se restan los argumentos, en el mismo orden.
+
+- Teorema de De Moivre: si $z \neq 0$ y $n$ es entero, $z^n$ tiene módulo $r^n$ y argumento $n\theta$. Después se quitan las vueltas que sobran y se vuelve a $a + bi$.
+
+- Un número distinto de 0 tiene $n$ raíces n-ésimas, todas de módulo $\sqrt[n]{r}$. La primera tiene argumento $\frac{\theta}{n}$, y de cada una a la siguiente se suma $\frac{2\pi}{n}$.
+
+- Multiplicar por un número complejo distinto de 0 gira el punto: el ángulo del giro es el argumento de ese número. Además, multiplica la distancia al origen por su módulo. Multiplicar por $i$ es girar un cuarto de vuelta.
+
+## Lecturas adicionales
+
+- **Texto del curso:** Stewart, Redlin y Watson, *Precálculo*, sexta edición, sección 8.3 (forma polar de números complejos; teorema de De Moivre).
